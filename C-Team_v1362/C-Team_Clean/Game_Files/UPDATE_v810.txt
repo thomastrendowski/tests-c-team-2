@@ -1,0 +1,15 @@
+Lilo & Stitch supporting cast update
+
+Lilo & Stitch is one supporting cast entry. Lilo starts active. Use the existing Duo Switch binding (default P1 J, P2 N, or the configured controller duo button), or jump again while airborne, to switch characters. Health, attack cooldown and remaining special uses are shared.
+
+ATTACK: F/O for Player 1, V for Player 2, or the configured attack button. The character dives into the first wave pose, rises with the other character onto the surfboard, surfs forward through enemies, dives again, and returns as the previously active character. Uses the supplied wave sound.
+
+SPECIAL: [ for Player 1, X for Player 2, or the configured special button. The active character performs the Hawaiian dance with the supplied music. Enemies visible when the dance starts are stunned for five seconds, with music notes above their heads. Each visible, vulnerable boss can take one HP damage per activation. Existing boss shield and vulnerability rules remain in effect. The special uses the existing supporting cast allowance per level.
+
+Uses the supplied hurt sound for both characters. Includes 29 cleaned transparent WebP frames: six walking frames from the supplied 2, 4, 3 cycles; eleven dance poses; four shared surfing poses; and eight wave frames. Removed disconnected residue and white edge artifacts while retaining interior highlights and wave foam.
+
+Previous Jafar, Evil-Lyn and Moonracer changes are retained.
+
+Validation: JavaScript syntax checks passed. Focused behavior tests passed for switching, input/context priority, both surf directions, cooldowns, shared charge accounting, two-player isolation, viewport targeting, five-second stun duration, one-HP boss damage, shield handling, restoration of movement and attack timers, pause and cleanup. All 29 frames loaded and the animation phases were visually inspected in a browser canvas renderer. A full game playtest could not be completed because the complete game crashed the test browser.
+
+Open Game/Local_Test.html for the unlocked playtest, or Game/index.html for the normal game.

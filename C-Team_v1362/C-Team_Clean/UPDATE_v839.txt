@@ -1,0 +1,13 @@
+C-Team Playtest v839
+
+Wonder Woman: punch range is now one star. Shield Dash uses the existing dash sound. Carnage and Wonder Woman animations now run at nine frames per second.
+
+Carnage: Tentacle Whip collision follows the visible extension. Windup frames deal no damage; the two extended poses reach roughly 133 and 214 world pixels respectively, instead of applying full reach before the tentacle extends. The same timing applies to NYC enemies.
+
+Venom: added as selectable supporting cast, with one idle pose, four walking poses, four jump poses, four web-shot poses and four swing poses. F fires a moving web projectile. Special uses a visible, connected web to swing forward and damages enemies touched by his body. Five special charges. Four NYC Venoms swing, land at the next ground or roof surface, fire a web shot with an existing villain laugh, and take off again. The existing Spider-Man web sound plays on shots and swings. No unused attack, hit or death sprites were added.
+
+Super Bear: added as selectable supporting cast with eight run poses, four punch poses and six flight poses. Five-star ratings and special charges, with one-star punch range. F punches and knocks an enemy backward. Special flies while firing visible eye lasers at enemies ahead. Three NYC Super Bears fly across their patrols and fire lasers toward players ahead with the existing laser sound. New character animations run at nine frames per second.
+
+Only 35 new transparent lossless WebP images are included. Existing Carnage and Wonder Woman art is reused. The 80-character attack/draw smoke check, charge checks and focused attack timing checks passed without reported runtime errors. See VALIDATION_v839.json for detailed results.
+
+Extract the ZIP before opening Start_Local_Test.html.

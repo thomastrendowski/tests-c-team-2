@@ -1,0 +1,13 @@
+C-Team Playtest v837
+
+Carnage F: a visible clawed hand now opens, wraps around the opponent and pulls them in on a connected stretching forearm. The broad web-shot shape is no longer used for the grab. Press Attack again within two seconds to throw; the existing whip and Browns throw sounds remain.
+
+Running: eight distinct, consistently sized running sprites now advance from a clock that updates for supporting cast characters. Run and swing animation timing is seven frames per second. The throw animation also uses seven frames per second.
+
+Swing: retained the original authored swing poses after testing an alternate arm that looked unnatural. The poses run forward and back through a smooth fourteen-step loop at seven frames per second. Web anchors stay fixed during each leg and blend during the handoff. Removed rooftop-height snapping. NYC patrols stay above the ground, with feet 16 to 56 pixels up. The collision box follows the torso, excluding the raised arm and rope. A one-star jump can stomp him near the bottom of the arc. Turns still happen offscreen. The special uses the same loop and keeps five charges.
+
+Wonder Woman: replaced the old supporting cast entry and active artwork with the supplied new run, jump and shield sprites. F performs Shield Dash. Special jumps and lands with a shield shockwave. Menu art, descriptions and old-entry equip routing now point to the new supporting cast version. NYC enemies already use the new sheet.
+
+Validation: all eight run frames advance; hand grip targets the intended enemy; throwing finishes; five specials succeed and a sixth is rejected; all fourteen swing steps render; one-star stomp collision passed; patrol motion stays above the floor with about one pixel of visible vertical movement per 60 Hz update and no visible turns; Wonder Woman shield dash and special landing passed. JavaScript syntax check passed. No runtime errors were reported in these checks.
+
+Extract the ZIP before opening Start_Local_Test.html.

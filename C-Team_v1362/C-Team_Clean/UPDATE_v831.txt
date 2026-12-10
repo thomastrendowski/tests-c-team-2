@@ -1,0 +1,35 @@
+The C-Team v831
+
+GOTHAM AND ROSTER
+- Clayface is a regular playable character, replacing Mr. Freeze on the character roster.
+- Mr. Freeze is now supporting cast. His walking and firing images use dedicated, clean WebP files.
+- Supporting cast practice works before the full game is completed. Campaign unlock rules remain in effect.
+- Gotham's final boss sequence: Clayface, Harley Quinn, Pirate Batman, Joker + Batmobile.
+- Office Hours replaces Joker + Batmobile with Kool-Aid Man. The preceding Office Hours encounters remain intact.
+- Updated Gotham, Office Hours, and the ending storyboard, including thumbnails.
+
+CLAYFACE
+- Speed 3, jump 3, range 3, recharge 1, five special uses.
+- Cleaned idle sprite.
+- F copies the nearest enemy and keeps its borrowed powers until a hit or air jump returns Clayface.
+- Special cycles Batman, Joker, Bane, Mr. Freeze, Riddler, lasting 10 seconds.
+- Freeze uses the frosty audio; Riddler uses the attached riddle clip.
+- Borrowed forms have unlimited special uses and repeat attacks.
+- Clayface's 12 second recharge pauses while transformed. Returning starts the full 12 second wait, blocking both copying and the next transformation.
+- Attached Clayface clip plays for selection and hurt.
+
+HARLEY QUINN
+- F is the short Hammer Heart Slam, range 2, recharge 4 (4.5 seconds).
+- Special summons Penguin, Riddler, and Poison Ivy.
+- Five special uses.
+
+KOOL-AID MAN
+- Replaces Clayface as a Morph Up, with five stars in every category and five specials.
+- F fires the red Hadouken; special dashes through enemies and brick walls.
+- Wall breakthrough uses Randy's crash/explosion sounds and explosion art. The wall disappears and no longer blocks movement or projectiles. Portals remain usable.
+- Oh Yeah plays on selection, pickup, and attacks.
+
+TESTING
+- Runtime checks covered roster categories, both boss lineups, all five transformations, transformation return, 12 second recharge, copy/return, five charges, Harley's separate actions, locked-campaign supporting cast previews, three Freeze ice spikes, and a dash through a destroyed wall.
+- JavaScript syntax validation passed. No runtime exceptions appeared in these checks.
+- Extract the complete ZIP before launching. Use Start_Game.html for normal play or Start_Local_Test.html for unlocked testing.

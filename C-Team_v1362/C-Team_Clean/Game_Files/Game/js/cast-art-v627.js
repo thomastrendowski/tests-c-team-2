@@ -1,0 +1,1 @@
+window.__CT627_ART__={"portraits": {"Mega Man": window.__CT648_DATA__[66], "Crash Bandicoot": window.__CT648_DATA__[115], "Darth Maul": window.__CT648_DATA__[133], "Nami": window.__CT648_DATA__[91]}, "jumps": [window.__CT648_DATA__[67], window.__CT648_DATA__[111]], "rocks": [window.__CT648_DATA__[37], window.__CT648_DATA__[141], window.__CT648_DATA__[78]]};

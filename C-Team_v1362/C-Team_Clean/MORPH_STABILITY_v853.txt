@@ -1,0 +1,33 @@
+The C-Team v853 - Morph Stability
+Based on the complete v852 game. All changes are included in this ZIP.
+
+Myers:
+- Dexter/Ghostface special no longer pins Michael Myers to the cast position or zeroes his movement velocity.
+- Removed the legacy cast lock from this special.
+- Restored the four-frame Tweety stun animation above stunned targets.
+
+Morph conflicts:
+- Colonel Sanders' promoted-playable handler now yields to active Morph Ups and pending transformations.
+- Uses the character name instead of an obsolete numeric roster position.
+- Colonel body renderers yield to foreign Morph Up bodies.
+- Shredder and Lara's legacy native input handlers yield to foreign forms.
+- Cache the composed Morph Up catalog once per simulation frame and progression catalog lookups per game time/screen, avoiding repeated full catalog construction and sorting.
+- v852 independent per-character/per-Morph-Up F recharge behavior retained.
+
+Size and rendering:
+- Removed 3,767 embedded image occurrences from gameplay/data scripts and consolidated them into 3,720 shared image payloads.
+- Registers the image payloads as short Blob URLs before game startup, preserving pixel processing when opened directly as local HTML.
+- Main game script reduced from about 14 MB to about 6 MB.
+- No artwork removed, no resizing or lossy conversion performed. Exact duplicate images are shared.
+- Avoids repeated scans, comparisons and sorting involving enormous image URLs during gameplay.
+- Final extracted-size reduction is smaller than the initial external-file estimate because the offline-safe payload must be included in JavaScript.
+
+Validation:
+- All JavaScript packs parsed successfully.
+- Independent recharge regression checks passed.
+- Tests of the actual Myers reunion tick preserve movement position and velocity.
+- Tweety draw and Colonel identity regression checks passed.
+- All shared image references checked, original image bytes verified, and Blob registration/resolution checked for local launching.
+- Browser gameplay/FPS not verified: the test environment has no installed browser and the browser download failed. These changes target confirmed code faults; full playtest remains necessary.
+
+Extract the entire ZIP, then open Start_Game.html. Start_Local_Test.html is the unlocked test launcher.

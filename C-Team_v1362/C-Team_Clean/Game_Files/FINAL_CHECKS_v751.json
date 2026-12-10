@@ -1,0 +1,149 @@
+{
+  "errors": [],
+  "loads": [
+    {
+      "key": "pridelands",
+      "bricks": 0
+    },
+    {
+      "key": "goomba",
+      "bricks": 0
+    },
+    {
+      "key": "pizza",
+      "bricks": 0
+    },
+    {
+      "key": "office",
+      "bricks": 0
+    },
+    {
+      "key": "desert",
+      "bricks": 0
+    },
+    {
+      "key": "lava",
+      "bricks": 0
+    },
+    {
+      "key": "spooky",
+      "bricks": 0
+    },
+    {
+      "key": "jungle",
+      "bricks": 0
+    },
+    {
+      "key": "snow",
+      "bricks": 0
+    },
+    {
+      "key": "coral",
+      "bricks": 0
+    },
+    {
+      "key": "meadow",
+      "bricks": 0
+    },
+    {
+      "key": "mountain",
+      "bricks": 0
+    },
+    {
+      "key": "mills",
+      "bricks": 0
+    },
+    {
+      "key": "sentinel",
+      "bricks": 0
+    },
+    {
+      "key": "coonfriends",
+      "bricks": 0
+    },
+    {
+      "key": "evergreen",
+      "bricks": 0
+    },
+    {
+      "key": "dazed",
+      "bricks": 0
+    },
+    {
+      "key": "andy",
+      "bricks": 0
+    },
+    {
+      "key": "space",
+      "bricks": 0
+    },
+    {
+      "key": "tokoyo",
+      "bricks": 0
+    },
+    {
+      "key": "waterfall",
+      "bricks": 0
+    },
+    {
+      "key": "wonka",
+      "bricks": 0
+    }
+  ],
+  "secondTree": {
+    "index": 1,
+    "mode": "underground",
+    "roster": [
+      {
+        "name": "Dixie Kong & Rambi",
+        "x": 343,
+        "lane": {
+          "left": 295,
+          "right": 385
+        }
+      },
+      {
+        "name": "Donkey Kong & Rambi",
+        "x": 583,
+        "lane": {
+          "left": 535,
+          "right": 625
+        }
+      },
+      {
+        "name": "Crocodile",
+        "x": 251.86666666666667,
+        "lane": {
+          "left": 226,
+          "right": 274
+        }
+      },
+      {
+        "name": "Crocodile",
+        "x": 648.1333333333332,
+        "lane": {
+          "left": 626,
+          "right": 674
+        }
+      }
+    ],
+    "dk": [
+      {
+        "src": "file:///workspace/scratch/45cbd2fad4a1/game/Game/assets/v751/dk-walk-0.webp",
+        "loaded": 240
+      },
+      {
+        "src": "file:///workspace/scratch/45cbd2fad4a1/game/Game/assets/v751/dk-walk-1.webp",
+        "loaded": 240
+      },
+      {
+        "src": "file:///workspace/scratch/45cbd2fad4a1/game/Game/assets/v751/dk-walk-2.webp",
+        "loaded": 0
+      },
+      {
+        "src": "file:///workspace/scratch/45cbd2fad4a1/game/Game/assets/v751/dk-walk-3.webp",
+        "loaded": 240
+      }
+    ]
+  }
+}

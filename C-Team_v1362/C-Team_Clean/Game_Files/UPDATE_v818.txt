@@ -1,0 +1,12 @@
+v818 includes all v817 changes.
+
+Mulan releases the dragon bomb and returns to her normal sprite after the two release frames, at approximately 1.24 seconds. The projectile, explosion, sounds and recharge continue independently.
+Michael Myers attack and shadow poses now match the visible height of his regular walk. Existing opaque bounds align feet and avoid framing differences. Freddy uses the same reference-height normalization for walk/claw frames, and the summon clipping region is larger.
+Grinch sleigh total height is 90px, below Grinch's regular 100px height. Max in the sleigh is approximately his normal 54px size.
+Adam Sandler and Bender forms use their regular F dash cooldown. The protected hit that removes the form still causes no damage and starts the 10-second unlimited F bonus after returning to normal. Three transformations remain available. Descriptions updated.
+Colors of the Wind retains its art, size, animation and audio, now starting fully offscreen left and exiting fully offscreen right regardless of facing direction.
+Simpsons family special: Maggie drops into screen center and attacks the closest visible enemy first; Lisa pops up ahead and attacks; Bart walks in from the left, uses his original batarang volley once, and exits right. Removed old Maggie walking/stun sequence and added clean exit timing.
+
+Validation: JavaScript syntax; mocked-browser initialization and focused logic tests covering bomb release, regular form cooldowns, protected hit, exact post-form bonus duration, wind edge-to-edge travel, pose normalization, nearest-target Maggie timing and Bart cleanup. Actual canvas comparisons inspected for Michael, Freddy, sleigh size and wind travel. Full manual browser gameplay and audio listening were not performed.
+
+Freddy's normalized drawing also compensates for the scrolling camera exactly once; focused camera-coordinate test passed.

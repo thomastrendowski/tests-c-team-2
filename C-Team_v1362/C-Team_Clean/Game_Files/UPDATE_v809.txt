@@ -1,0 +1,13 @@
+Supporting cast update v809
+
+Jafar now uses the supplied artwork as transparent, lossless WebP frames.
+Included: idle, four walking poses, the supplied jump pose, three staff attack poses, staff projectile, seven transformation poses and eight cobra rush poses.
+Action retains Gandalf's existing magic shot sound and timing.
+Special transforms Jafar into a cobra, plays magic at the start, then plays the existing monster sound as he launches forward. The rush damages enemies along its path and uses one existing special charge.
+King Moonracer's Action now moves him forward and damages enemies along the dash path, with the existing dash sound and cooldown.
+
+Evil-Lyn: removed the neighboring sprite fragment and disconnected crop debris from her WebP frames while preserving frame dimensions and animation alignment.
+
+Validation: JavaScript syntax check and isolated behavior tests passed for pose selection, charge accounting, transformation timing, sound events, damage paths, movement in both directions, world bounds, pause and character swap cleanup. Full browser gameplay was not verified in this environment.
+
+Open Game/Local_Test.html for the unlocked playtest.

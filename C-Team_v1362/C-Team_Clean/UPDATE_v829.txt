@@ -1,0 +1,18 @@
+C-Team v829: Joker + Batmobile replacement
+
+Replaced the old vehicle sprite set with the user-supplied October 31 WebP sheet.
+19 transparent WebP frames: 4 drive, 3 poison-gas firing, 4 jump, and 8 lingering gas.
+The supplied purple background and labels were removed by deterministic atlas extraction.
+Shared canvases, pixel scale and wheel baselines keep the vehicle stable between frames.
+Drive frames run at 7 fps. Jump poses follow ascent, apex and descent.
+The poison-gas F attack displays the supplied firing poses and lingering gas sequence.
+Existing sounds, attacks and special abilities are retained.
+The dossier and selection portrait now use the new vehicle.
+Old embedded vehicle sprites and portrait payloads were removed; compatibility aliases point to the new art.
+Standalone Joker, Batman and preserved old Clayface assets are unchanged.
+
+Validation: all 19 WebP frames decoded and loaded in the actual game.
+Dossier driving, jumping and firing render checks passed with opacity 1.
+No page errors during the targeted runtime check.
+
+Art processing note: image background extraction was requested through the built-in image tool, which rejected it. No generated replacement was used. The supplied image was cropped and background-segmented directly, then encoded as quality-95 WebP with full alpha.

@@ -1,0 +1,16 @@
+INITIALIZED 885
+CATALOG 275
+PASS Full production script initializes with 80 playable characters and exactly 42 Morph Ups
+PASS All 24 boards build and step with the production controller stack
+PASS Bikini Bottom adds exactly three of each requested enemy in separate thirds
+PASS Kansas has Supergirl and Superman on each side of the real portal
+PASS Brady and Gronk share a gated pair encounter, take attacks, and have working hostile attacks
+BOSS VARIANTS 12
+PASS Every discovered attack-only boss accepts regular and special attacks, rejects stomps, and deduplicates each activation
+PASS Wonder Woman equips as a four-star Morph Up and summons Batman, Lantern and one Superman
+PASS Green Lantern and Superman Supporting Cast equip, draw and emit correctly positioned shots
+PASS Toolshed and Human Kite switch within one roster slot and clear duo markers on another equip
+PASS Sauron and Skeletor all poses draw at one fixed XY scale with their opaque foot on the ground
+PASS Skeletor projectile originates at sceptre height and steers gently toward targets
+PASS Legacy owned projectile HP writes route to canonical damage while a pure stomp write stays blocked
+TOTAL 12

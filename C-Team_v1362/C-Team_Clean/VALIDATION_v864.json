@@ -1,0 +1,1609 @@
+{
+  "targeted": {
+    "errors": [],
+    "checks": {
+      "actualLinkCopy": {
+        "pass": true,
+        "data": {
+          "type": "goomba",
+          "copy": "Link + Epona"
+        }
+      },
+      "hitReturnsClayWithEmptyF": {
+        "pass": true,
+        "data": {
+          "cooldown": 12,
+          "row": 94
+        }
+      },
+      "failedFDoesNotConsumeMeter": {
+        "pass": true,
+        "data": {
+          "ready": true,
+          "cooldown": 0,
+          "transformed": false,
+          "serialBefore": 1,
+          "serialAfter": 2
+        }
+      },
+      "fourthSlotRemoved": {
+        "pass": true
+      },
+      "grinchActualIdentity": {
+        "pass": true,
+        "data": {
+          "form": "grinch",
+          "identity": {
+            "engine": "v478",
+            "key": "grinch",
+            "name": "Grinch + Max"
+          },
+          "name": "Grinch + Max"
+        }
+      },
+      "grinchHudName": {
+        "pass": true,
+        "data": "Grinch + Max \u2014 collect 12 more \ud83e\udda9"
+      },
+      "levels": [
+        {
+          "key": "pridelands",
+          "pass": true
+        },
+        {
+          "key": "gotham",
+          "pass": true
+        },
+        {
+          "key": "waterfall",
+          "pass": true
+        },
+        {
+          "key": "tokoyo",
+          "pass": true
+        },
+        {
+          "key": "goomba",
+          "pass": true
+        },
+        {
+          "key": "mountain",
+          "pass": true
+        },
+        {
+          "key": "playpen",
+          "pass": true
+        },
+        {
+          "key": "wonka",
+          "pass": true
+        },
+        {
+          "key": "space",
+          "pass": true
+        },
+        {
+          "key": "coral",
+          "pass": true
+        },
+        {
+          "key": "jungle",
+          "pass": true
+        },
+        {
+          "key": "desert",
+          "pass": true
+        },
+        {
+          "key": "dazed",
+          "pass": true
+        },
+        {
+          "key": "coonfriends",
+          "pass": true
+        },
+        {
+          "key": "andy",
+          "pass": true
+        },
+        {
+          "key": "pizza",
+          "pass": true
+        },
+        {
+          "key": "spooky",
+          "pass": true
+        },
+        {
+          "key": "sentinel",
+          "pass": true
+        },
+        {
+          "key": "mills",
+          "pass": true
+        },
+        {
+          "key": "meadow",
+          "pass": true
+        },
+        {
+          "key": "snow",
+          "pass": true
+        },
+        {
+          "key": "evergreen",
+          "pass": true
+        },
+        {
+          "key": "lava",
+          "pass": true
+        },
+        {
+          "key": "office",
+          "pass": true
+        }
+      ]
+    },
+    "portraits": [
+      {
+        "name": "Amy Rose",
+        "pass": true,
+        "width": 30,
+        "height": 46
+      },
+      {
+        "name": "Barbarian Homer + Mage Marge",
+        "pass": true,
+        "width": 44,
+        "height": 81
+      },
+      {
+        "name": "Bowser",
+        "pass": true,
+        "width": 288,
+        "height": 245
+      },
+      {
+        "name": "Charizard",
+        "pass": true,
+        "width": 140,
+        "height": 65
+      },
+      {
+        "name": "Count Chocula",
+        "pass": true,
+        "width": 84,
+        "height": 141
+      },
+      {
+        "name": "Crash Bandicoot",
+        "pass": true,
+        "width": 384,
+        "height": 384
+      },
+      {
+        "name": "Darth Maul",
+        "pass": true,
+        "width": 344,
+        "height": 287
+      },
+      {
+        "name": "Death Star",
+        "pass": true,
+        "width": 420,
+        "height": 236
+      },
+      {
+        "name": "Dr. Doom",
+        "pass": true,
+        "width": 109,
+        "height": 67
+      },
+      {
+        "name": "Frodo + Gimli",
+        "pass": true,
+        "width": 420,
+        "height": 236
+      },
+      {
+        "name": "Goku",
+        "pass": true,
+        "width": 420,
+        "height": 236
+      },
+      {
+        "name": "Grinch + Max",
+        "pass": true,
+        "width": 240,
+        "height": 180
+      },
+      {
+        "name": "Iron Man",
+        "pass": true,
+        "width": 320,
+        "height": 180
+      },
+      {
+        "name": "Jafar",
+        "pass": true,
+        "width": 114,
+        "height": 175
+      },
+      {
+        "name": "John Wick",
+        "pass": true,
+        "width": 420,
+        "height": 236
+      },
+      {
+        "name": "Joker + Batmobile",
+        "pass": true,
+        "width": 380,
+        "height": 170
+      },
+      {
+        "name": "King Kong",
+        "pass": true,
+        "width": 420,
+        "height": 236
+      },
+      {
+        "name": "Kool-Aid Man",
+        "pass": true,
+        "width": 280,
+        "height": 240
+      },
+      {
+        "name": "Leroy Jenkins",
+        "pass": true,
+        "width": 420,
+        "height": 236
+      },
+      {
+        "name": "Maleficent",
+        "pass": true,
+        "width": 270,
+        "height": 259
+      },
+      {
+        "name": "McFly + DeLorean",
+        "pass": true,
+        "width": 103,
+        "height": 78
+      },
+      {
+        "name": "Mega Man",
+        "pass": true,
+        "width": 420,
+        "height": 420
+      },
+      {
+        "name": "Megazord",
+        "pass": true,
+        "width": 420,
+        "height": 420
+      },
+      {
+        "name": "Michael Jordan",
+        "pass": true,
+        "width": 420,
+        "height": 369
+      },
+      {
+        "name": "Michael Myers",
+        "pass": true,
+        "width": 88,
+        "height": 100
+      },
+      {
+        "name": "Michelangelo",
+        "pass": true,
+        "width": 420,
+        "height": 236
+      },
+      {
+        "name": "Miss Piggy",
+        "pass": true,
+        "width": 61,
+        "height": 90
+      },
+      {
+        "name": "Ms. Pac-Man",
+        "pass": true,
+        "width": 420,
+        "height": 236
+      },
+      {
+        "name": "Night King",
+        "pass": true,
+        "width": 65,
+        "height": 80
+      },
+      {
+        "name": "Pocahontas",
+        "pass": true,
+        "width": 136,
+        "height": 212
+      },
+      {
+        "name": "Randall",
+        "pass": true,
+        "width": 232,
+        "height": 191
+      },
+      {
+        "name": "Randy Marsh",
+        "pass": true,
+        "width": 420,
+        "height": 315
+      },
+      {
+        "name": "Shaggy + Mystery Machine",
+        "pass": true,
+        "width": 87,
+        "height": 83
+      },
+      {
+        "name": "Shang Tsung",
+        "pass": true,
+        "width": 420,
+        "height": 420
+      },
+      {
+        "name": "Snoopy + Woodstock",
+        "pass": true,
+        "width": 420,
+        "height": 236
+      },
+      {
+        "name": "Storm",
+        "pass": true,
+        "width": 53,
+        "height": 87
+      },
+      {
+        "name": "Supergirl",
+        "pass": true,
+        "width": 175,
+        "height": 177
+      },
+      {
+        "name": "T-101",
+        "pass": true,
+        "width": 420,
+        "height": 236
+      },
+      {
+        "name": "Thanos",
+        "pass": true,
+        "width": 224,
+        "height": 167
+      },
+      {
+        "name": "The Bride",
+        "pass": true,
+        "width": 271,
+        "height": 159
+      },
+      {
+        "name": "Uncle Eddie + RV",
+        "pass": true,
+        "width": 420,
+        "height": 236
+      },
+      {
+        "name": "Woody",
+        "pass": true,
+        "width": 48,
+        "height": 63
+      }
+    ]
+  },
+  "morphStatRestoreChecks": {
+    "errors": [],
+    "results": [
+      {
+        "name": "Amy Rose",
+        "pass": true,
+        "base": {
+          "speed": 3,
+          "jump": 3,
+          "range": 5,
+          "recharge": 1,
+          "power": 3,
+          "extraPower": 5
+        },
+        "active": {
+          "speed": 4,
+          "jump": 4,
+          "range": 4,
+          "recharge": 4,
+          "power": 4
+        },
+        "after": {
+          "speed": 3,
+          "jump": 3,
+          "range": 5,
+          "recharge": 1,
+          "power": 3,
+          "extraPower": 5
+        }
+      },
+      {
+        "name": "Barbarian Homer + Mage Marge",
+        "pass": true,
+        "base": {
+          "speed": 3,
+          "jump": 3,
+          "range": 5,
+          "recharge": 1,
+          "power": 3,
+          "extraPower": 5
+        },
+        "active": {
+          "speed": 5,
+          "jump": 4,
+          "range": 5,
+          "recharge": 4,
+          "power": 4
+        },
+        "after": {
+          "speed": 3,
+          "jump": 3,
+          "range": 5,
+          "recharge": 1,
+          "power": 3,
+          "extraPower": 5
+        }
+      },
+      {
+        "name": "Bowser",
+        "pass": true,
+        "base": {
+          "speed": 3,
+          "jump": 3,
+          "range": 5,
+          "recharge": 1,
+          "power": 3,
+          "extraPower": 5
+        },
+        "active": {
+          "speed": 3,
+          "jump": 5,
+          "range": 3,
+          "recharge": 5,
+          "power": 5,
+          "extraPower": 5
+        },
+        "after": {
+          "speed": 3,
+          "jump": 3,
+          "range": 5,
+          "recharge": 1,
+          "power": 3,
+          "extraPower": 5
+        }
+      },
+      {
+        "name": "Charizard",
+        "pass": true,
+        "base": {
+          "speed": 3,
+          "jump": 3,
+          "range": 5,
+          "recharge": 1,
+          "power": 3,
+          "extraPower": 5
+        },
+        "active": {
+          "speed": 5,
+          "jump": 4,
+          "range": 5,
+          "recharge": 4,
+          "power": 4
+        },
+        "after": {
+          "speed": 3,
+          "jump": 3,
+          "range": 5,
+          "recharge": 1,
+          "power": 3,
+          "extraPower": 5
+        }
+      },
+      {
+        "name": "Count Chocula",
+        "pass": true,
+        "base": {
+          "speed": 3,
+          "jump": 3,
+          "range": 5,
+          "recharge": 1,
+          "power": 3,
+          "extraPower": 5
+        },
+        "active": {
+          "speed": 5,
+          "jump": 4,
+          "range": 5,
+          "recharge": 4,
+          "power": 4
+        },
+        "after": {
+          "speed": 3,
+          "jump": 3,
+          "range": 5,
+          "recharge": 1,
+          "power": 3,
+          "extraPower": 5
+        }
+      },
+      {
+        "name": "Crash Bandicoot",
+        "pass": true,
+        "base": {
+          "speed": 3,
+          "jump": 3,
+          "range": 5,
+          "recharge": 1,
+          "power": 3,
+          "extraPower": 5
+        },
+        "active": {
+          "speed": 5,
+          "jump": 5,
+          "range": 1,
+          "recharge": 5,
+          "power": 5
+        },
+        "after": {
+          "speed": 3,
+          "jump": 3,
+          "range": 5,
+          "recharge": 1,
+          "power": 3,
+          "extraPower": 5
+        }
+      },
+      {
+        "name": "Darth Maul",
+        "pass": true,
+        "base": {
+          "speed": 3,
+          "jump": 3,
+          "range": 5,
+          "recharge": 1,
+          "power": 3,
+          "extraPower": 5
+        },
+        "active": {
+          "speed": 5,
+          "jump": 5,
+          "range": 5,
+          "recharge": 5,
+          "power": 5
+        },
+        "after": {
+          "speed": 3,
+          "jump": 3,
+          "range": 5,
+          "recharge": 1,
+          "power": 3,
+          "extraPower": 5
+        }
+      },
+      {
+        "name": "Death Star",
+        "pass": true,
+        "base": {
+          "speed": 3,
+          "jump": 3,
+          "range": 5,
+          "recharge": 1,
+          "power": 3,
+          "extraPower": 5
+        },
+        "active": {
+          "speed": 4,
+          "jump": 4,
+          "range": 5,
+          "recharge": 4
+        },
+        "after": {
+          "speed": 3,
+          "jump": 3,
+          "range": 5,
+          "recharge": 1,
+          "power": 3,
+          "extraPower": 5
+        }
+      },
+      {
+        "name": "Dr. Doom",
+        "pass": true,
+        "base": {
+          "speed": 3,
+          "jump": 3,
+          "range": 5,
+          "recharge": 1,
+          "power": 3,
+          "extraPower": 5
+        },
+        "active": {
+          "speed": 5,
+          "jump": 5,
+          "range": 3,
+          "recharge": 3,
+          "power": 3
+        },
+        "after": {
+          "speed": 3,
+          "jump": 3,
+          "range": 5,
+          "recharge": 1,
+          "power": 3,
+          "extraPower": 5
+        }
+      },
+      {
+        "name": "Frodo + Gimli",
+        "pass": true,
+        "base": {
+          "speed": 3,
+          "jump": 3,
+          "range": 5,
+          "recharge": 1,
+          "power": 3,
+          "extraPower": 5
+        },
+        "active": {
+          "speed": 4,
+          "jump": 4,
+          "range": 4,
+          "recharge": 4
+        },
+        "after": {
+          "speed": 3,
+          "jump": 3,
+          "range": 5,
+          "recharge": 1,
+          "power": 3,
+          "extraPower": 5
+        }
+      },
+      {
+        "name": "Goku",
+        "pass": true,
+        "base": {
+          "speed": 3,
+          "jump": 3,
+          "range": 5,
+          "recharge": 1,
+          "power": 3,
+          "extraPower": 5
+        },
+        "active": {
+          "speed": 4,
+          "jump": 4,
+          "range": 5,
+          "recharge": 4
+        },
+        "after": {
+          "speed": 3,
+          "jump": 3,
+          "range": 5,
+          "recharge": 1,
+          "power": 3,
+          "extraPower": 5
+        }
+      },
+      {
+        "name": "Grinch + Max",
+        "pass": true,
+        "base": {
+          "speed": 3,
+          "jump": 3,
+          "range": 5,
+          "recharge": 1,
+          "power": 3,
+          "extraPower": 5
+        },
+        "active": {
+          "speed": 4,
+          "jump": 4,
+          "range": 5,
+          "recharge": 4
+        },
+        "after": {
+          "speed": 3,
+          "jump": 3,
+          "range": 5,
+          "recharge": 1,
+          "power": 3,
+          "extraPower": 5
+        }
+      },
+      {
+        "name": "Iron Man",
+        "pass": true,
+        "base": {
+          "speed": 3,
+          "jump": 3,
+          "range": 5,
+          "recharge": 1,
+          "power": 3,
+          "extraPower": 5
+        },
+        "active": {
+          "speed": 4,
+          "jump": 4,
+          "range": 5,
+          "recharge": 4,
+          "power": 4
+        },
+        "after": {
+          "speed": 3,
+          "jump": 3,
+          "range": 5,
+          "recharge": 1,
+          "power": 3,
+          "extraPower": 5
+        }
+      },
+      {
+        "name": "Jafar",
+        "pass": true,
+        "base": {
+          "speed": 3,
+          "jump": 3,
+          "range": 5,
+          "recharge": 1,
+          "power": 3,
+          "extraPower": 5
+        },
+        "active": {
+          "speed": 4,
+          "jump": 4,
+          "range": 4,
+          "recharge": 4,
+          "power": 4,
+          "extraPower": 4
+        },
+        "after": {
+          "speed": 3,
+          "jump": 3,
+          "range": 5,
+          "recharge": 1,
+          "power": 3,
+          "extraPower": 5
+        }
+      },
+      {
+        "name": "John Wick",
+        "pass": true,
+        "base": {
+          "speed": 3,
+          "jump": 3,
+          "range": 5,
+          "recharge": 1,
+          "power": 3,
+          "extraPower": 5
+        },
+        "active": {
+          "speed": 4,
+          "jump": 4,
+          "range": 4,
+          "recharge": 4,
+          "power": 4
+        },
+        "after": {
+          "speed": 3,
+          "jump": 3,
+          "range": 5,
+          "recharge": 1,
+          "power": 3,
+          "extraPower": 5
+        }
+      },
+      {
+        "name": "Joker + Batmobile",
+        "pass": true,
+        "base": {
+          "speed": 3,
+          "jump": 3,
+          "range": 5,
+          "recharge": 1,
+          "power": 3,
+          "extraPower": 5
+        },
+        "active": {
+          "speed": 4,
+          "jump": 4,
+          "range": 5,
+          "recharge": 4,
+          "power": 4
+        },
+        "after": {
+          "speed": 3,
+          "jump": 3,
+          "range": 5,
+          "recharge": 1,
+          "power": 3,
+          "extraPower": 5
+        }
+      },
+      {
+        "name": "King Kong",
+        "pass": true,
+        "base": {
+          "speed": 3,
+          "jump": 3,
+          "range": 5,
+          "recharge": 1,
+          "power": 3,
+          "extraPower": 5
+        },
+        "active": {
+          "speed": 4,
+          "jump": 4,
+          "range": 3,
+          "recharge": 4,
+          "power": 4
+        },
+        "after": {
+          "speed": 3,
+          "jump": 3,
+          "range": 5,
+          "recharge": 1,
+          "power": 3,
+          "extraPower": 5
+        }
+      },
+      {
+        "name": "Kool-Aid Man",
+        "pass": true,
+        "base": {
+          "speed": 3,
+          "jump": 3,
+          "range": 5,
+          "recharge": 1,
+          "power": 3,
+          "extraPower": 5
+        },
+        "active": {
+          "speed": 5,
+          "jump": 5,
+          "range": 5,
+          "recharge": 5,
+          "power": 5,
+          "extraPower": 5
+        },
+        "after": {
+          "speed": 3,
+          "jump": 3,
+          "range": 5,
+          "recharge": 1,
+          "power": 3,
+          "extraPower": 5
+        }
+      },
+      {
+        "name": "Leroy Jenkins",
+        "pass": true,
+        "base": {
+          "speed": 3,
+          "jump": 3,
+          "range": 5,
+          "recharge": 1,
+          "power": 3,
+          "extraPower": 5
+        },
+        "active": {
+          "speed": 5,
+          "jump": 3,
+          "range": 4,
+          "recharge": 4
+        },
+        "after": {
+          "speed": 3,
+          "jump": 3,
+          "range": 5,
+          "recharge": 1,
+          "power": 3,
+          "extraPower": 5
+        }
+      },
+      {
+        "name": "Maleficent",
+        "pass": true,
+        "base": {
+          "speed": 3,
+          "jump": 3,
+          "range": 5,
+          "recharge": 1,
+          "power": 3,
+          "extraPower": 5
+        },
+        "active": {
+          "speed": 5,
+          "jump": 5,
+          "range": 5,
+          "recharge": 5,
+          "power": 5
+        },
+        "after": {
+          "speed": 3,
+          "jump": 3,
+          "range": 5,
+          "recharge": 1,
+          "power": 3,
+          "extraPower": 5
+        }
+      },
+      {
+        "name": "McFly + DeLorean",
+        "pass": true,
+        "base": {
+          "speed": 3,
+          "jump": 3,
+          "range": 5,
+          "recharge": 1,
+          "power": 3,
+          "extraPower": 5
+        },
+        "active": {
+          "speed": 4,
+          "jump": 4,
+          "range": 5,
+          "recharge": 4
+        },
+        "after": {
+          "speed": 3,
+          "jump": 3,
+          "range": 5,
+          "recharge": 1,
+          "power": 3,
+          "extraPower": 5
+        }
+      },
+      {
+        "name": "Mega Man",
+        "pass": true,
+        "base": {
+          "speed": 3,
+          "jump": 3,
+          "range": 5,
+          "recharge": 1,
+          "power": 3,
+          "extraPower": 5
+        },
+        "active": {
+          "speed": 5,
+          "jump": 5,
+          "range": 5,
+          "recharge": 5,
+          "power": 5
+        },
+        "after": {
+          "speed": 3,
+          "jump": 3,
+          "range": 5,
+          "recharge": 1,
+          "power": 3,
+          "extraPower": 5
+        }
+      },
+      {
+        "name": "Megazord",
+        "pass": true,
+        "base": {
+          "speed": 3,
+          "jump": 3,
+          "range": 5,
+          "recharge": 1,
+          "power": 3,
+          "extraPower": 5
+        },
+        "active": {
+          "speed": 4,
+          "jump": 4,
+          "range": 4,
+          "recharge": 4,
+          "power": 4
+        },
+        "after": {
+          "speed": 3,
+          "jump": 3,
+          "range": 5,
+          "recharge": 1,
+          "power": 3,
+          "extraPower": 5
+        }
+      },
+      {
+        "name": "Michael Jordan",
+        "pass": true,
+        "base": {
+          "speed": 3,
+          "jump": 3,
+          "range": 5,
+          "recharge": 1,
+          "power": 3,
+          "extraPower": 5
+        },
+        "active": {
+          "speed": 4,
+          "jump": 4,
+          "range": 4,
+          "recharge": 4,
+          "power": 4
+        },
+        "after": {
+          "speed": 3,
+          "jump": 3,
+          "range": 5,
+          "recharge": 1,
+          "power": 3,
+          "extraPower": 5
+        }
+      },
+      {
+        "name": "Michael Myers",
+        "pass": true,
+        "base": {
+          "speed": 3,
+          "jump": 3,
+          "range": 5,
+          "recharge": 1,
+          "power": 3,
+          "extraPower": 5
+        },
+        "active": {
+          "speed": 3,
+          "jump": 5,
+          "range": 5,
+          "recharge": 3,
+          "power": 3
+        },
+        "after": {
+          "speed": 3,
+          "jump": 3,
+          "range": 5,
+          "recharge": 1,
+          "power": 3,
+          "extraPower": 5
+        }
+      },
+      {
+        "name": "Michelangelo",
+        "pass": true,
+        "base": {
+          "speed": 3,
+          "jump": 3,
+          "range": 5,
+          "recharge": 1,
+          "power": 3,
+          "extraPower": 5
+        },
+        "active": {
+          "speed": 5,
+          "jump": 5,
+          "range": 5,
+          "recharge": 4,
+          "power": 5
+        },
+        "after": {
+          "speed": 3,
+          "jump": 3,
+          "range": 5,
+          "recharge": 1,
+          "power": 3,
+          "extraPower": 5
+        }
+      },
+      {
+        "name": "Miss Piggy",
+        "pass": true,
+        "base": {
+          "speed": 3,
+          "jump": 3,
+          "range": 5,
+          "recharge": 1,
+          "power": 3,
+          "extraPower": 5
+        },
+        "active": {
+          "speed": 4,
+          "jump": 4,
+          "range": 4,
+          "recharge": 4,
+          "power": 5,
+          "extraPower": 5
+        },
+        "after": {
+          "speed": 3,
+          "jump": 3,
+          "range": 5,
+          "recharge": 1,
+          "power": 3,
+          "extraPower": 5
+        }
+      },
+      {
+        "name": "Ms. Pac-Man",
+        "pass": true,
+        "base": {
+          "speed": 3,
+          "jump": 3,
+          "range": 5,
+          "recharge": 1,
+          "power": 3,
+          "extraPower": 5
+        },
+        "active": {
+          "speed": 5,
+          "jump": 5,
+          "range": 1,
+          "recharge": 3,
+          "power": 5
+        },
+        "after": {
+          "speed": 3,
+          "jump": 3,
+          "range": 5,
+          "recharge": 1,
+          "power": 3,
+          "extraPower": 5
+        }
+      },
+      {
+        "name": "Night King",
+        "pass": true,
+        "base": {
+          "speed": 3,
+          "jump": 3,
+          "range": 5,
+          "recharge": 1,
+          "power": 3,
+          "extraPower": 5
+        },
+        "active": {
+          "speed": 3,
+          "jump": 3,
+          "range": 5,
+          "recharge": 5,
+          "power": 5
+        },
+        "after": {
+          "speed": 3,
+          "jump": 3,
+          "range": 5,
+          "recharge": 1,
+          "power": 3,
+          "extraPower": 5
+        }
+      },
+      {
+        "name": "Pocahontas",
+        "pass": true,
+        "base": {
+          "speed": 3,
+          "jump": 3,
+          "range": 5,
+          "recharge": 1,
+          "power": 3,
+          "extraPower": 5
+        },
+        "active": {
+          "speed": 4,
+          "jump": 4,
+          "range": 4,
+          "recharge": 4,
+          "power": 4,
+          "extraPower": 4
+        },
+        "after": {
+          "speed": 3,
+          "jump": 3,
+          "range": 5,
+          "recharge": 1,
+          "power": 3,
+          "extraPower": 5
+        }
+      },
+      {
+        "name": "Randall",
+        "pass": true,
+        "base": {
+          "speed": 3,
+          "jump": 3,
+          "range": 5,
+          "recharge": 1,
+          "power": 3,
+          "extraPower": 5
+        },
+        "active": {
+          "speed": 5,
+          "jump": 5,
+          "range": 5,
+          "recharge": 5,
+          "power": 5,
+          "extraPower": 5
+        },
+        "after": {
+          "speed": 3,
+          "jump": 3,
+          "range": 5,
+          "recharge": 1,
+          "power": 3,
+          "extraPower": 5
+        }
+      },
+      {
+        "name": "Randy Marsh",
+        "pass": true,
+        "base": {
+          "speed": 3,
+          "jump": 3,
+          "range": 5,
+          "recharge": 1,
+          "power": 3,
+          "extraPower": 5
+        },
+        "active": {
+          "speed": 4,
+          "jump": 5,
+          "range": 5,
+          "recharge": 5,
+          "power": 5
+        },
+        "after": {
+          "speed": 3,
+          "jump": 3,
+          "range": 5,
+          "recharge": 1,
+          "power": 3,
+          "extraPower": 5
+        }
+      },
+      {
+        "name": "Shaggy + Mystery Machine",
+        "pass": true,
+        "base": {
+          "speed": 3,
+          "jump": 3,
+          "range": 5,
+          "recharge": 1,
+          "power": 3,
+          "extraPower": 5
+        },
+        "active": {
+          "speed": 4,
+          "jump": 4,
+          "range": 3,
+          "recharge": 4,
+          "power": 4
+        },
+        "after": {
+          "speed": 3,
+          "jump": 3,
+          "range": 5,
+          "recharge": 1,
+          "power": 3,
+          "extraPower": 5
+        }
+      },
+      {
+        "name": "Shang Tsung",
+        "pass": true,
+        "base": {
+          "speed": 3,
+          "jump": 3,
+          "range": 5,
+          "recharge": 1,
+          "power": 3,
+          "extraPower": 5
+        },
+        "active": {
+          "speed": 4,
+          "jump": 4,
+          "range": 3,
+          "recharge": 4,
+          "power": 4
+        },
+        "after": {
+          "speed": 3,
+          "jump": 3,
+          "range": 5,
+          "recharge": 1,
+          "power": 3,
+          "extraPower": 5
+        }
+      },
+      {
+        "name": "Snoopy + Woodstock",
+        "pass": true,
+        "base": {
+          "speed": 3,
+          "jump": 3,
+          "range": 5,
+          "recharge": 1,
+          "power": 3,
+          "extraPower": 5
+        },
+        "active": {
+          "speed": 4,
+          "jump": 4,
+          "range": 5,
+          "recharge": 4
+        },
+        "after": {
+          "speed": 3,
+          "jump": 3,
+          "range": 5,
+          "recharge": 1,
+          "power": 3,
+          "extraPower": 5
+        }
+      },
+      {
+        "name": "Storm",
+        "pass": true,
+        "base": {
+          "speed": 3,
+          "jump": 3,
+          "range": 5,
+          "recharge": 1,
+          "power": 3,
+          "extraPower": 5
+        },
+        "active": {
+          "speed": 4,
+          "jump": 5,
+          "range": 5,
+          "recharge": 4
+        },
+        "after": {
+          "speed": 3,
+          "jump": 3,
+          "range": 5,
+          "recharge": 1,
+          "power": 3,
+          "extraPower": 5
+        }
+      },
+      {
+        "name": "Supergirl",
+        "pass": true,
+        "base": {
+          "speed": 3,
+          "jump": 3,
+          "range": 5,
+          "recharge": 1,
+          "power": 3,
+          "extraPower": 5
+        },
+        "active": {
+          "speed": 5,
+          "jump": 5,
+          "range": 5,
+          "recharge": 3,
+          "power": 4
+        },
+        "after": {
+          "speed": 3,
+          "jump": 3,
+          "range": 5,
+          "recharge": 1,
+          "power": 3,
+          "extraPower": 5
+        }
+      },
+      {
+        "name": "T-101",
+        "pass": true,
+        "base": {
+          "speed": 3,
+          "jump": 3,
+          "range": 5,
+          "recharge": 1,
+          "power": 3,
+          "extraPower": 5
+        },
+        "active": {
+          "speed": 5,
+          "jump": 5,
+          "range": 5,
+          "recharge": 0,
+          "power": 5
+        },
+        "after": {
+          "speed": 3,
+          "jump": 3,
+          "range": 5,
+          "recharge": 1,
+          "power": 3,
+          "extraPower": 5
+        }
+      },
+      {
+        "name": "Thanos",
+        "pass": true,
+        "base": {
+          "speed": 3,
+          "jump": 3,
+          "range": 5,
+          "recharge": 1,
+          "power": 3,
+          "extraPower": 5
+        },
+        "active": {
+          "speed": 5,
+          "jump": 4,
+          "range": 5,
+          "recharge": 4,
+          "power": 5
+        },
+        "after": {
+          "speed": 3,
+          "jump": 3,
+          "range": 5,
+          "recharge": 1,
+          "power": 3,
+          "extraPower": 5
+        }
+      },
+      {
+        "name": "The Bride",
+        "pass": true,
+        "base": {
+          "speed": 3,
+          "jump": 3,
+          "range": 5,
+          "recharge": 1,
+          "power": 3,
+          "extraPower": 5
+        },
+        "active": {
+          "speed": 4,
+          "jump": 4,
+          "range": 4,
+          "recharge": 4,
+          "power": 4
+        },
+        "after": {
+          "speed": 3,
+          "jump": 3,
+          "range": 5,
+          "recharge": 1,
+          "power": 3,
+          "extraPower": 5
+        }
+      },
+      {
+        "name": "Uncle Eddie + RV",
+        "pass": true,
+        "base": {
+          "speed": 3,
+          "jump": 3,
+          "range": 5,
+          "recharge": 1,
+          "power": 3,
+          "extraPower": 5
+        },
+        "active": {
+          "speed": 5,
+          "jump": 2,
+          "range": 5,
+          "recharge": 5,
+          "power": 5
+        },
+        "after": {
+          "speed": 3,
+          "jump": 3,
+          "range": 5,
+          "recharge": 1,
+          "power": 3,
+          "extraPower": 5
+        }
+      },
+      {
+        "name": "Woody",
+        "pass": true,
+        "base": {
+          "speed": 3,
+          "jump": 3,
+          "range": 5,
+          "recharge": 1,
+          "power": 3,
+          "extraPower": 5
+        },
+        "active": {
+          "speed": 5,
+          "jump": 5,
+          "range": 5,
+          "recharge": 5,
+          "power": 5
+        },
+        "after": {
+          "speed": 3,
+          "jump": 3,
+          "range": 5,
+          "recharge": 1,
+          "power": 3,
+          "extraPower": 5
+        }
+      }
+    ]
+  },
+  "movementCheck": {
+    "errors": [],
+    "result": {
+      "cases": [
+        {
+          "name": "Sauron",
+          "before": {
+            "speed": 2,
+            "jump": 2,
+            "range": 2,
+            "recharge": 5,
+            "power": 4
+          },
+          "active": {
+            "speed": 4,
+            "jump": 4,
+            "range": 5,
+            "recharge": 4
+          },
+          "actor": {
+            "speed": 4,
+            "jump": 4,
+            "range": 5,
+            "recharge": 4
+          },
+          "after": {
+            "speed": 2,
+            "jump": 2,
+            "range": 2,
+            "recharge": 5,
+            "power": 4
+          },
+          "max": 450
+        },
+        {
+          "name": "Clayface",
+          "before": {
+            "speed": 3,
+            "jump": 3,
+            "range": 5,
+            "recharge": 1,
+            "power": 3,
+            "extraPower": 5
+          },
+          "active": {
+            "speed": 4,
+            "jump": 4,
+            "range": 5,
+            "recharge": 4
+          },
+          "actor": {
+            "speed": 4,
+            "jump": 4,
+            "range": 5,
+            "recharge": 4
+          },
+          "after": {
+            "speed": 3,
+            "jump": 3,
+            "range": 5,
+            "recharge": 1,
+            "power": 3,
+            "extraPower": 5
+          },
+          "max": 450
+        }
+      ],
+      "pass": true
+    }
+  }
+}

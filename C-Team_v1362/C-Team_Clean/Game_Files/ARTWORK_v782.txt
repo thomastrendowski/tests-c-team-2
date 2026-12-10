@@ -1,0 +1,4 @@
+v782 asset preparation
+Scooby: user-supplied scooby_walk_jump_duck_transparent(1).webp, split into walking/jump-landing/SPECIAL poses. No invented limbs or animation.
+Dr. Octopus: user-supplied dr_octopus_version1_walk_jump(1).webp, four walks and one jump, with artifact removal and fixed source-to-world scale. Prior ATTACK/SPECIAL art retained.
+Optimus: reprocessed the existing v781 authored source at corrected region boundaries, removed disconnected artifacts and alpha halo, recropped whole sprites and stored lossless WebP. Frame zero uses the actual game walking image. No new generated art in v782.

@@ -1,0 +1,19 @@
+The C-Team v852 - Independent F Recharge
+
+Based on the attached v850 full game.
+
+Changes:
+- Recharge identities include the team slot and base character.
+- Each Morph Up has a distinct identity, including newer regular769, Bluey/Bingo, Bowser, v478 and NPC forms.
+- Only the active identity's F recharge advances. Inactive timers pause.
+- Native cooldown fields and both legacy meter maps are banked by identity and restored on change, avoiding inherited timers.
+- Morph Up recharge uses its own catalog recharge rating.
+- Removed the overlapping progression F lock when the unified controller is available; progression penalties remain in the unified recharge calculation.
+- Cached sprite source classification and foot metadata lookup, and stopped repeated pattern scans through embedded image data in the affected rendering paths.
+
+Validation:
+- JavaScript syntax checks passed for both modified scripts.
+- Isolated tests of the actual recharge controller passed: separate team meters, pause/resume on switching, separate Morph Up durations, restore base meter, and pause menu behavior.
+- Full browser gameplay was not verified. In particular, confirm movement smoothness in a playtest.
+
+Run Start_Local_Test.html for unlocked testing, or Start_Game.html for normal play.

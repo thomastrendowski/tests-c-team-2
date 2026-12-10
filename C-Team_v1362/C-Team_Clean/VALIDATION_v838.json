@@ -1,0 +1,643 @@
+{
+  "attacks": {
+    "result": {
+      "catalog": [
+        {
+          "name": "Carnage",
+          "key": "carnage836",
+          "stats": {
+            "speed": 5,
+            "jump": 5,
+            "range": 1,
+            "recharge": 5,
+            "power": 5,
+            "extraPower": 5
+          },
+          "special": "Melee Slash / Tentacle Whip"
+        },
+        {
+          "name": "Wonder Woman",
+          "key": "wonder838",
+          "stats": {
+            "speed": 5,
+            "jump": 5,
+            "range": 5,
+            "recharge": 5,
+            "power": 5,
+            "extraPower": 5
+          },
+          "special": "Punch / Shield Dash"
+        }
+      ],
+      "carnage": {
+        "key": "carnage",
+        "f": true,
+        "keys": [
+          {
+            "key": "carnage-melee-1",
+            "index": 1,
+            "move": "melee"
+          },
+          {
+            "key": "carnage-melee-2",
+            "index": 2,
+            "move": "melee"
+          },
+          {
+            "key": "carnage-melee-3",
+            "index": 3,
+            "move": "melee"
+          },
+          {
+            "key": "carnage-melee-0",
+            "index": 0,
+            "move": "melee"
+          }
+        ],
+        "knock": true,
+        "special": true,
+        "whip": [
+          {
+            "key": "carnage-whip-0",
+            "index": 0,
+            "move": "whip"
+          },
+          {
+            "key": "carnage-whip-1",
+            "index": 1,
+            "move": "whip"
+          },
+          {
+            "key": "carnage-whip-2",
+            "index": 2,
+            "move": "whip"
+          },
+          {
+            "key": "carnage-whip-3",
+            "index": 3,
+            "move": "whip"
+          },
+          {
+            "key": "carnage-whip-4",
+            "index": 4,
+            "move": "whip"
+          }
+        ],
+        "account": {
+          "key": "supporting:npc:carnage836:Carnage",
+          "max": 5,
+          "name": "Carnage",
+          "remaining": 4
+        }
+      },
+      "wonder": {
+        "stats": {
+          "speed": 5,
+          "jump": 5,
+          "range": 5,
+          "recharge": 5,
+          "power": 5,
+          "extraPower": 5
+        },
+        "f": true,
+        "punch": [
+          {
+            "key": "wonder-punch-0",
+            "index": 0,
+            "move": "punch"
+          },
+          {
+            "key": "wonder-punch-1",
+            "index": 1,
+            "move": "punch"
+          },
+          {
+            "key": "wonder-punch-2",
+            "index": 2,
+            "move": "punch"
+          },
+          {
+            "key": "wonder-punch-3",
+            "index": 3,
+            "move": "punch"
+          }
+        ],
+        "special": true,
+        "dash": [
+          {
+            "key": "wonder-dash-0",
+            "index": 0,
+            "move": "dash"
+          },
+          {
+            "key": "wonder-dash-1",
+            "index": 1,
+            "move": "dash"
+          },
+          {
+            "key": "wonder-dash-2",
+            "index": 2,
+            "move": "dash"
+          },
+          {
+            "key": "wonder-dash-3",
+            "index": 3,
+            "move": "dash"
+          },
+          {
+            "key": "wonder-dash-4",
+            "index": 4,
+            "move": "dash"
+          },
+          {
+            "key": "wonder-dash-5",
+            "index": 5,
+            "move": "dash"
+          }
+        ],
+        "finished": true
+      },
+      "enemies": [
+        {
+          "h": 76,
+          "vx": 52,
+          "move": true,
+          "mode": "whip"
+        },
+        {
+          "h": 76,
+          "vx": -52,
+          "move": true,
+          "mode": "whip"
+        },
+        {
+          "h": 76,
+          "vx": 52,
+          "move": true,
+          "mode": "whip"
+        },
+        {
+          "h": 76,
+          "vx": -52,
+          "move": true,
+          "mode": "whip"
+        },
+        {
+          "h": 76,
+          "vx": 52,
+          "move": true,
+          "mode": "whip"
+        },
+        {
+          "h": 76,
+          "vx": -52,
+          "move": true,
+          "mode": "whip"
+        }
+      ],
+      "events": [
+        {
+          "kind": "start",
+          "character": "Wonder Woman",
+          "move": "punch",
+          "special": false
+        },
+        {
+          "kind": "finished",
+          "move": "punch"
+        },
+        {
+          "kind": "attackSound",
+          "character": "Wonder Woman",
+          "src": "punch"
+        },
+        {
+          "kind": "start",
+          "character": "Wonder Woman",
+          "move": "dash",
+          "special": true
+        },
+        {
+          "kind": "finished",
+          "move": "dash"
+        },
+        {
+          "kind": "attackSound",
+          "character": "Carnage",
+          "src": "assets/mk/motaro_action.mp3"
+        },
+        {
+          "kind": "enemyAttack",
+          "character": "Carnage",
+          "move": "whip"
+        },
+        {
+          "kind": "enemyAttack",
+          "character": "Carnage",
+          "move": "whip"
+        },
+        {
+          "kind": "enemyAttack",
+          "character": "Carnage",
+          "move": "whip"
+        },
+        {
+          "kind": "enemyAttack",
+          "character": "Carnage",
+          "move": "whip"
+        },
+        {
+          "kind": "enemyAttack",
+          "character": "Carnage",
+          "move": "whip"
+        },
+        {
+          "kind": "enemyAttack",
+          "character": "Carnage",
+          "move": "whip"
+        }
+      ]
+    },
+    "errors": []
+  },
+  "roster": {
+    "result": {
+      "count": 80,
+      "failed": []
+    },
+    "errors": []
+  },
+  "chargesAndRun": {
+    "result": [
+      {
+        "name": "Carnage",
+        "charges": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          false
+        ],
+        "frames": [
+          "carnage-run-0",
+          "carnage-run-1",
+          "carnage-run-2",
+          "carnage-run-3",
+          "carnage-run-4",
+          "carnage-run-5",
+          "carnage-run-6",
+          "carnage-run-7"
+        ],
+        "remaining": 0
+      },
+      {
+        "name": "Wonder Woman",
+        "charges": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          false
+        ],
+        "frames": [
+          "wonder-run-0",
+          "wonder-run-1",
+          "wonder-run-2",
+          "wonder-run-3",
+          "wonder-run-4",
+          "wonder-run-5",
+          "wonder-run-6"
+        ],
+        "remaining": 0
+      }
+    ],
+    "errors": []
+  },
+  "removedAssets": [
+    "assets/v836/carnage-swing-5.webp",
+    "assets/v836/carnage-jump-0.webp",
+    "assets/v836/carnage-throw-1.webp",
+    "assets/v836/carnage-run-3.webp",
+    "assets/v836/carnage-throw-4.webp",
+    "assets/v836/carnage-idle-0.webp",
+    "assets/v836/carnage-swing-4.webp",
+    "assets/v836/carnage-swing-3.webp",
+    "assets/v836/carnage-reach-4.webp",
+    "assets/v836/carnage-run-2.webp",
+    "assets/v836/carnage-swing-6.webp",
+    "assets/v836/carnage-swing-2.webp",
+    "assets/v836/carnage-reach-1.webp",
+    "assets/v836/carnage-swing-7.webp",
+    "assets/v836/carnage-reach-0.webp",
+    "assets/v836/carnage-jump-1.webp",
+    "assets/v836/carnage-run-0.webp",
+    "assets/v836/carnage-swing-1.webp",
+    "assets/v836/carnage-swing-0.webp",
+    "assets/v836/carnage-reach-3.webp",
+    "assets/v836/carnage-throw-2.webp",
+    "assets/v836/carnage-throw-3.webp",
+    "assets/v836/carnage-run-1.webp",
+    "assets/v836/carnage-throw-0.webp",
+    "assets/v836/carnage-reach-5.webp",
+    "assets/v836/carnage-reach-2.webp",
+    "assets/v836/carnage-throw-5.webp",
+    "assets/v836/ww-run-1.webp",
+    "assets/v836/ww-jump-2.webp",
+    "assets/v836/ww-shield-3.webp",
+    "assets/v836/ww-shield-2.webp",
+    "assets/v836/ww-shield-1.webp",
+    "assets/v836/ww-run-3.webp",
+    "assets/v836/ww-jump-1.webp",
+    "assets/v836/ww-run-0.webp",
+    "assets/v836/ww-jump-0.webp",
+    "assets/v836/ww-jump-3.webp",
+    "assets/v836/ww-shield-0.webp",
+    "assets/v836/ww-run-2.webp",
+    "assets/v837/carnage-run-3.webp",
+    "assets/v837/carnage-hand-1.webp",
+    "assets/v837/carnage-hand-0.webp",
+    "assets/v837/carnage-run-2.webp",
+    "assets/v837/carnage-run-6.webp",
+    "assets/v837/carnage-run-0.webp",
+    "assets/v837/carnage-run-5.webp",
+    "assets/v837/carnage-run-1.webp",
+    "assets/v837/carnage-run-4.webp",
+    "assets/v837/carnage-run-7.webp"
+  ],
+  "newAssets": [
+    {
+      "file": "carnage-run-3.webp",
+      "size": [
+        220,
+        217
+      ],
+      "bytes": 32202
+    },
+    {
+      "file": "carnage-melee-0.webp",
+      "size": [
+        221,
+        181
+      ],
+      "bytes": 32712
+    },
+    {
+      "file": "wonder-punch-0.webp",
+      "size": [
+        165,
+        165
+      ],
+      "bytes": 22262
+    },
+    {
+      "file": "carnage-run-2.webp",
+      "size": [
+        222,
+        216
+      ],
+      "bytes": 33226
+    },
+    {
+      "file": "wonder-run-6.webp",
+      "size": [
+        137,
+        168
+      ],
+      "bytes": 17876
+    },
+    {
+      "file": "carnage-whip-0.webp",
+      "size": [
+        217,
+        202
+      ],
+      "bytes": 32520
+    },
+    {
+      "file": "wonder-run-4.webp",
+      "size": [
+        166,
+        178
+      ],
+      "bytes": 18338
+    },
+    {
+      "file": "wonder-dash-5.webp",
+      "size": [
+        163,
+        155
+      ],
+      "bytes": 25260
+    },
+    {
+      "file": "wonder-run-5.webp",
+      "size": [
+        137,
+        175
+      ],
+      "bytes": 18562
+    },
+    {
+      "file": "wonder-punch-3.webp",
+      "size": [
+        154,
+        167
+      ],
+      "bytes": 22056
+    },
+    {
+      "file": "wonder-run-3.webp",
+      "size": [
+        162,
+        174
+      ],
+      "bytes": 21544
+    },
+    {
+      "file": "wonder-dash-4.webp",
+      "size": [
+        208,
+        146
+      ],
+      "bytes": 24704
+    },
+    {
+      "file": "wonder-run-1.webp",
+      "size": [
+        177,
+        172
+      ],
+      "bytes": 23388
+    },
+    {
+      "file": "carnage-run-6.webp",
+      "size": [
+        178,
+        211
+      ],
+      "bytes": 28010
+    },
+    {
+      "file": "carnage-run-0.webp",
+      "size": [
+        185,
+        216
+      ],
+      "bytes": 30932
+    },
+    {
+      "file": "wonder-dash-0.webp",
+      "size": [
+        190,
+        150
+      ],
+      "bytes": 25074
+    },
+    {
+      "file": "carnage-whip-3.webp",
+      "size": [
+        566,
+        202
+      ],
+      "bytes": 51200
+    },
+    {
+      "file": "wonder-dash-1.webp",
+      "size": [
+        198,
+        149
+      ],
+      "bytes": 24954
+    },
+    {
+      "file": "wonder-dash-3.webp",
+      "size": [
+        245,
+        144
+      ],
+      "bytes": 30502
+    },
+    {
+      "file": "carnage-run-5.webp",
+      "size": [
+        191,
+        210
+      ],
+      "bytes": 29224
+    },
+    {
+      "file": "carnage-whip-1.webp",
+      "size": [
+        284,
+        201
+      ],
+      "bytes": 33568
+    },
+    {
+      "file": "carnage-melee-2.webp",
+      "size": [
+        366,
+        217
+      ],
+      "bytes": 48132
+    },
+    {
+      "file": "carnage-run-1.webp",
+      "size": [
+        235,
+        224
+      ],
+      "bytes": 36228
+    },
+    {
+      "file": "carnage-melee-1.webp",
+      "size": [
+        271,
+        204
+      ],
+      "bytes": 39094
+    },
+    {
+      "file": "carnage-run-4.webp",
+      "size": [
+        209,
+        215
+      ],
+      "bytes": 29796
+    },
+    {
+      "file": "carnage-whip-2.webp",
+      "size": [
+        390,
+        202
+      ],
+      "bytes": 39574
+    },
+    {
+      "file": "wonder-punch-1.webp",
+      "size": [
+        188,
+        165
+      ],
+      "bytes": 22870
+    },
+    {
+      "file": "carnage-whip-4.webp",
+      "size": [
+        244,
+        198
+      ],
+      "bytes": 33214
+    },
+    {
+      "file": "wonder-run-0.webp",
+      "size": [
+        167,
+        169
+      ],
+      "bytes": 21794
+    },
+    {
+      "file": "carnage-run-7.webp",
+      "size": [
+        192,
+        201
+      ],
+      "bytes": 27762
+    },
+    {
+      "file": "carnage-melee-3.webp",
+      "size": [
+        277,
+        187
+      ],
+      "bytes": 35068
+    },
+    {
+      "file": "wonder-dash-2.webp",
+      "size": [
+        237,
+        148
+      ],
+      "bytes": 30478
+    },
+    {
+      "file": "wonder-run-2.webp",
+      "size": [
+        182,
+        170
+      ],
+      "bytes": 21956
+    },
+    {
+      "file": "wonder-punch-2.webp",
+      "size": [
+        245,
+        167
+      ],
+      "bytes": 26900
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+C-Team v883
+
+COMBAT AND SPRITES
+- All attack-only bosses use a shared regular-attack/special damage gateway. Ordinary jump stomps stay blocked; actual shield and alternating phases retain their rules.
+- Old damage callbacks, Hot Dog projectiles, Sauron waves and owned secondary explosions route through the shared gateway.
+- Sauron and Skeletor use one fixed scale for every pose. Transparent bottom margins are compensated with foot anchors. Existing sprite pixels and dimensions are unchanged.
+- Skeletor magic originates at the sceptre skull, gently follows a forward target, and obeys his range and recharge statistics.
+- Lilo/Stitch aspect ratio and supplied hurt audio are retained. Meeko cycles at 7 frames per second. Standalone Sonic has no sparkle field; Amy's summoned Sonic retains it.
+
+JUSTICE LEAGUE
+- Wonder Woman replaces Supergirl in the 42 Morph Ups and unlocks at Jungle.
+- Wonder Woman has four-star maximum statistics and four special charges.
+- Regular attack: Shield Dash. Special: Justice League Unite: punch, Batman batarangs, Green Lantern energy ball, and one overhead Superman firing eye lasers.
+- Supergirl, Superman and Green Lantern are Supporting Cast. Existing Jungle Wonder Woman boss is retained; ordinary Wonder Woman actors become Green Lantern.
+- Toolshed and Human Kite share one Supporting Cast selection with Duo Switch or an airborne Jump hold. Standalone Mage Marge is removed; Barbarian Homer + Mage Marge remains.
+
+LEVELS
+- Definitely Not Kansas has a gated Tom Brady/Gronk pair encounter using the existing paired-room framework. Brady throws footballs; Gronk changes running direction and spikes with an explosion.
+- Orko/Battle Cat, Supergirl and Superman appear on both sides of the Kansas portal. Mint-Berry Crunch and Freddy Krueger are added in the second half.
+- Bikini Bottom adds three each of Donatello, Raphael, Kermit, Sonic and Horatio, spread across thirds. Flamingos render above coral. The marlin stays in an upper floating band.
+- The supplied DK track replaces Jungle music. The old exclusive Jungle MP3 is removed.
+- Fixed a Waterfall validator that incorrectly required a playable boss to be Supporting Cast.
+
+VERIFICATION
+- Full production JavaScript loaded in a Node DOM/canvas simulation; all 24 boards built and stepped.
+- All 42 Morph Up profiles checked against active speed, jump, range and recharge readers. Ground speed and jump velocity checked after transformation animations.
+- Shared attack-only boss checks, paired encounter, roster counts, new hero actions, duo switching, foot anchors and staff origin passed.
+- A real Hot Dog projectile damaged an attack-only Eeyore fixture through the production controller stack.
+- Prior team-switch, Snack Attack, Morph stats and Lilo/Stitch aspect tests passed.
+- Existing artwork, embedded image payloads and menu background preserved byte-for-byte. Supplied new sheets are lossless WebP with unchanged dimensions and RGBA pixels.
+- These are automated simulation and asset checks, not a full browser gameplay playthrough.
+
+Open Start_Game.html for the game or Start_Local_Test.html for the isolated unlocked test save.

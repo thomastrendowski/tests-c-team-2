@@ -1,0 +1,26 @@
+ARTWORK IN v828
+All new gameplay image files are in Game_Files/Game/assets/v828 and use WebP.
+Existing Clayface images remain in the game files. New images were cropped and
+converted at game resolution to avoid packaging full-size PNG atlases.
+
+Built-in image generation was used for the Sonic walking sheet and Clayface
+background extraction. Only the three distinct Sonic poses from the first row
+are included. The full six-pose source is not packaged.
+
+Sonic prompt: A transparent platform-game sheet with six full-body Sonic walking
+poses in a three-column, two-row grid. Grounded walking rather than running,
+consistent body size and baseline, natural arm swing, stable head/torso, complete
+subjects in separate cells, opaque interiors, no text or scenery. Three distinct
+poses were selected from this output to meet the final storage request.
+
+Clayface prompt: Remove only the supplied atlas's dark navy background. Preserve
+every clay sprite, fragment, eye, pose, position, color, size and row layout.
+Keep labels for later cropping; opaque brown interiors and transparent exterior.
+
+Batman and Joker use the user-supplied atlases. Atlas crops exclude labels and
+neighboring poses; the pistol frame was separated from an overlapping adjacent
+leg. Animation frames retain their original colors. Bowser fireballs, the
+explosion effect, Bane and the crocodile reuse existing game assets.
+
+The requested new Batmobile generation was rejected by the image service. No
+replacement car artwork is included or claimed.

@@ -1,0 +1,483 @@
+{
+  "errors": [],
+  "rows": [
+    {
+      "key": "pridelands",
+      "level": "pridelands",
+      "width": 12900,
+      "storyCount": 1,
+      "story": true,
+      "scene": "outdoor",
+      "boxes": 0,
+      "roomBarrels": 0,
+      "minis": [
+        {
+          "name": "Timon",
+          "rule": "ANY ATTACK",
+          "hp": 3,
+          "max": 3
+        }
+      ],
+      "finalBarrels": 0
+    },
+    {
+      "key": "gotham",
+      "level": "gotham",
+      "width": 12900,
+      "storyCount": 1,
+      "story": true,
+      "scene": "outdoor",
+      "boxes": 0,
+      "roomBarrels": 0,
+      "minis": [
+        {
+          "name": "Bane",
+          "rule": "SPECIAL",
+          "hp": 3,
+          "max": 3
+        },
+        {
+          "name": "Bane",
+          "rule": "JUMP",
+          "hp": 3,
+          "max": 3
+        }
+      ],
+      "finalBarrels": 0
+    },
+    {
+      "key": "waterfall",
+      "level": "waterfall",
+      "width": 11700,
+      "storyCount": 1,
+      "story": true,
+      "scene": "outdoor",
+      "boxes": 0,
+      "roomBarrels": 0,
+      "minis": [
+        {
+          "name": "Meeko",
+          "rule": "ANY ATTACK",
+          "hp": 3,
+          "max": 3
+        }
+      ],
+      "finalBarrels": 0
+    },
+    {
+      "key": "tokoyo",
+      "level": "tokoyo",
+      "width": 12900,
+      "storyCount": 1,
+      "story": true,
+      "scene": "outdoor",
+      "boxes": 0,
+      "roomBarrels": 0,
+      "minis": [
+        {
+          "name": "Megazord",
+          "rule": "ANY ATTACK",
+          "hp": 3,
+          "max": 3
+        }
+      ],
+      "finalBarrels": 0
+    },
+    {
+      "key": "goomba",
+      "level": "goomba",
+      "width": 12900,
+      "storyCount": 1,
+      "story": true,
+      "scene": "outdoor",
+      "boxes": 0,
+      "roomBarrels": 0,
+      "minis": [],
+      "finalBarrels": 0
+    },
+    {
+      "key": "mountain",
+      "level": "mountain",
+      "width": 12900,
+      "storyCount": 1,
+      "story": true,
+      "scene": "outdoor",
+      "boxes": 0,
+      "roomBarrels": 0,
+      "minis": [
+        {
+          "name": "Crash Bandicoot",
+          "rule": "ANY ATTACK",
+          "hp": 3,
+          "max": 3
+        }
+      ],
+      "finalBarrels": 0
+    },
+    {
+      "key": "playpen",
+      "level": "playpen",
+      "width": 12900,
+      "storyCount": 1,
+      "story": true,
+      "scene": "outdoor",
+      "boxes": 0,
+      "roomBarrels": 0,
+      "minis": [
+        {
+          "name": "Winnie the Pooh",
+          "rule": "ANY ATTACK",
+          "hp": 3,
+          "max": 3
+        }
+      ],
+      "finalBarrels": 0
+    },
+    {
+      "key": "wonka",
+      "level": "wonka",
+      "width": 12900,
+      "storyCount": 1,
+      "story": true,
+      "scene": "outdoor",
+      "boxes": 0,
+      "roomBarrels": 0,
+      "minis": [
+        {
+          "name": "Willy Wonka",
+          "rule": "ANY ATTACK",
+          "hp": 3,
+          "max": 3
+        },
+        {
+          "name": "Willy Wonka",
+          "rule": "ANY ATTACK",
+          "hp": 3,
+          "max": 3
+        },
+        {
+          "name": "Willy Wonka",
+          "rule": "ANY ATTACK",
+          "hp": 3,
+          "max": 3
+        }
+      ],
+      "finalBarrels": 0
+    },
+    {
+      "key": "space",
+      "level": "space",
+      "width": 12900,
+      "storyCount": 1,
+      "story": true,
+      "scene": "outdoor",
+      "boxes": 0,
+      "roomBarrels": 0,
+      "minis": [
+        {
+          "name": "Snuffleupagus",
+          "rule": "SPECIAL",
+          "hp": 3,
+          "max": 3
+        }
+      ],
+      "finalBarrels": 0
+    },
+    {
+      "key": "coral",
+      "level": "coral",
+      "width": 12900,
+      "storyCount": 1,
+      "story": true,
+      "scene": "outdoor",
+      "boxes": 0,
+      "roomBarrels": 0,
+      "minis": [
+        {
+          "name": "Nami",
+          "rule": "JUMP",
+          "hp": 3,
+          "max": 3
+        },
+        {
+          "name": "Nami",
+          "rule": "SPECIAL",
+          "hp": 3,
+          "max": 3
+        },
+        {
+          "name": "Nami",
+          "rule": "ANY ATTACK",
+          "hp": 3,
+          "max": 3
+        }
+      ],
+      "finalBarrels": 0
+    },
+    {
+      "key": "jungle",
+      "level": "jungle",
+      "width": 12900,
+      "storyCount": 1,
+      "story": true,
+      "scene": "outdoor",
+      "boxes": 0,
+      "roomBarrels": 0,
+      "minis": [],
+      "finalBarrels": 0
+    },
+    {
+      "key": "desert",
+      "level": "desert",
+      "width": 12900,
+      "storyCount": 1,
+      "story": true,
+      "scene": "outdoor",
+      "boxes": 0,
+      "roomBarrels": 0,
+      "minis": [
+        {
+          "name": "Fred Flintstone",
+          "rule": "ANY ATTACK",
+          "hp": 4,
+          "max": 4
+        },
+        {
+          "name": "Fred Flintstone",
+          "rule": "ANY ATTACK",
+          "hp": 4,
+          "max": 4
+        }
+      ],
+      "finalBarrels": 0
+    },
+    {
+      "key": "dazed",
+      "level": "dazed",
+      "width": 11700,
+      "storyCount": 1,
+      "story": true,
+      "scene": "outdoor",
+      "boxes": 0,
+      "roomBarrels": 0,
+      "minis": [],
+      "finalBarrels": 0
+    },
+    {
+      "key": "coonfriends",
+      "level": "coonfriends",
+      "width": 13177,
+      "storyCount": 0,
+      "story": true,
+      "scene": "lair-room",
+      "boxes": 0,
+      "roomBarrels": 0,
+      "minis": [],
+      "finalBarrels": 0
+    },
+    {
+      "key": "andy",
+      "level": "andy",
+      "width": 12900,
+      "storyCount": 1,
+      "story": true,
+      "scene": "outdoor",
+      "boxes": 0,
+      "roomBarrels": 0,
+      "minis": [],
+      "finalBarrels": 0
+    },
+    {
+      "key": "pizza",
+      "level": "pizza",
+      "width": 12900,
+      "storyCount": 1,
+      "story": true,
+      "scene": "outdoor",
+      "boxes": 0,
+      "roomBarrels": 0,
+      "minis": [
+        {
+          "name": "Xena",
+          "rule": "ANY ATTACK",
+          "hp": 3,
+          "max": 3
+        }
+      ],
+      "finalBarrels": 0
+    },
+    {
+      "key": "spooky",
+      "level": "spooky",
+      "width": 12900,
+      "storyCount": 1,
+      "story": true,
+      "scene": "outdoor",
+      "boxes": 0,
+      "roomBarrels": 0,
+      "minis": [],
+      "finalBarrels": 0
+    },
+    {
+      "key": "sentinel",
+      "level": "sentinel",
+      "width": 12900,
+      "storyCount": 1,
+      "story": true,
+      "scene": "outdoor",
+      "boxes": 0,
+      "roomBarrels": 0,
+      "minis": [
+        {
+          "name": "Megatron",
+          "rule": "SPECIAL",
+          "hp": 3,
+          "max": 3
+        }
+      ],
+      "finalBarrels": 0
+    },
+    {
+      "key": "mills",
+      "level": "mills",
+      "width": 12900,
+      "storyCount": 1,
+      "story": true,
+      "scene": "outdoor",
+      "boxes": 0,
+      "roomBarrels": 0,
+      "minis": [
+        {
+          "name": "Snap",
+          "rule": "SPECIAL",
+          "hp": 3,
+          "max": 3
+        }
+      ],
+      "finalBarrels": 0
+    },
+    {
+      "key": "meadow",
+      "level": "meadow",
+      "width": 12900,
+      "storyCount": 1,
+      "story": true,
+      "scene": "outdoor",
+      "boxes": 0,
+      "roomBarrels": 0,
+      "minis": [],
+      "finalBarrels": 0
+    },
+    {
+      "key": "snow",
+      "level": "snow",
+      "width": 18000,
+      "storyCount": 1,
+      "story": true,
+      "scene": "outdoor",
+      "boxes": 0,
+      "roomBarrels": 0,
+      "minis": [
+        {
+          "name": "Santa",
+          "rule": "JUMP",
+          "hp": 3,
+          "max": 3
+        },
+        {
+          "name": "Jovie",
+          "rule": "SPECIAL",
+          "hp": 3,
+          "max": 3
+        },
+        {
+          "name": "Santa",
+          "rule": "ANY ATTACK",
+          "hp": 3,
+          "max": 3
+        },
+        {
+          "name": "Jovie",
+          "rule": "JUMP",
+          "hp": 3,
+          "max": 3
+        },
+        {
+          "name": "Santa",
+          "rule": "SPECIAL",
+          "hp": 3,
+          "max": 3
+        },
+        {
+          "name": "Jovie",
+          "rule": "ANY ATTACK",
+          "hp": 3,
+          "max": 3
+        }
+      ],
+      "finalBarrels": 0
+    },
+    {
+      "key": "evergreen",
+      "level": "evergreen",
+      "width": 12900,
+      "storyCount": 1,
+      "story": true,
+      "scene": "outdoor",
+      "boxes": 0,
+      "roomBarrels": 0,
+      "minis": [
+        {
+          "name": "Bartman",
+          "rule": "ANY ATTACK",
+          "hp": 3,
+          "max": 3
+        },
+        {
+          "name": "Lisa Simpson",
+          "rule": "ANY ATTACK",
+          "hp": 3,
+          "max": 3
+        },
+        {
+          "name": "Troll Moe",
+          "rule": "ANY ATTACK",
+          "hp": 3,
+          "max": 3
+        }
+      ],
+      "finalBarrels": 0
+    },
+    {
+      "key": "lava",
+      "level": "lava",
+      "width": 12900,
+      "storyCount": 1,
+      "story": true,
+      "scene": "outdoor",
+      "boxes": 0,
+      "roomBarrels": 0,
+      "minis": [
+        {
+          "name": "Lord Vader (Before Lava)",
+          "rule": "ANY ATTACK",
+          "hp": 3,
+          "max": 3
+        }
+      ],
+      "finalBarrels": 0
+    },
+    {
+      "key": "office",
+      "level": "office",
+      "width": 12900,
+      "storyCount": 1,
+      "story": true,
+      "scene": "outdoor",
+      "boxes": 0,
+      "roomBarrels": 0,
+      "minis": [],
+      "finalBarrels": 0
+    }
+  ]
+}

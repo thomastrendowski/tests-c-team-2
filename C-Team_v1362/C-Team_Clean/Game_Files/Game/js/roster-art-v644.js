@@ -1,0 +1,1 @@
+window.__CT644_ART__={"randy": window.__CT648_DATA__[73], "cruella": window.__CT648_DATA__[54], "nami": window.__CT648_DATA__[140]};

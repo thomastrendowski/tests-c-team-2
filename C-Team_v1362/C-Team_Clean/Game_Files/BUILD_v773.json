@@ -1,0 +1,14 @@
+{
+  "build": 773,
+  "fix": "Restore near-side arm in Bluey walking frame 3",
+  "sprite": "Game/assets/v772/bluey-walk-2.webp",
+  "size": [
+    228,
+    281
+  ],
+  "format": "WEBP",
+  "alpha": "RGBA",
+  "sha256": "30660480a101d60d2df7c902b5071f9a00c99bf454c451e581df0edfc952b637",
+  "remainingWalkFrames": "unchanged",
+  "gameplayCode": "unchanged apart from version title/cache tags"
+}

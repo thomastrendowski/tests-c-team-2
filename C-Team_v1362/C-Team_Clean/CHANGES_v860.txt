@@ -1,0 +1,13 @@
+C-Team v860
+
+- Removed Piranha Plant selection, enemy spawns, attacks, projectiles, collision handling, and rendering logic. No replacement enemy.
+- Sauron: all 18 frames use one canvas size, shared foot anchor and scale. Animation runs at 7 frames per second, independent of movement animation counters. Existing attack release and damage retained.
+- Lilo & Stitch: all gameplay body sprites, including actions and enemy proxies, render at 1 / 1.3 of their previous size.
+- Goomba Gauntlet: removed the second Larry encounter and the runtime conversion that recreated him. Outdoor second midboss after the cave is Metroid plus Diddy Kong & Dynamo. Both accept any attack. Existing cave Kanye + Yoshi and Peach retained.
+- Bride: six supplied running poses replace walking animation. Other actions retained.
+- Tom Brady: Supporting Cast only. Dedicated profile portrait retained. F throws a football with Browns QB throw sound. Special passes offscreen, plays Motaro tail-whip catch sound, then Gronk runs in from the right and spikes the ball at screen center with explosion sound and area damage.
+- All new gameplay images and portrait are WebP and included in the offline image bundle.
+
+Validation: JavaScript syntax check; brief build/update/draw checks across all 24 levels; cave enter/return encounter persistence; sprite loading and frame timing; Brady attack and full special sequence; Gronk damage against a midboss. No browser script errors in those checks. This is not a full gameplay completion test.
+
+Extract the complete folder and open Start_Game.html.

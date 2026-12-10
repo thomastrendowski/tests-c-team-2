@@ -1,0 +1,85 @@
+{
+  "validation": "Node DOM and native-canvas runtime smoke checks; not a manual browser playthrough",
+  "levels_built_updated_rendered": [
+    "pridelands",
+    "gotham",
+    "waterfall",
+    "tokoyo",
+    "goomba",
+    "mountain",
+    "playpen",
+    "wonka",
+    "space",
+    "coral",
+    "jungle",
+    "desert",
+    "dazed",
+    "coonfriends",
+    "andy",
+    "pizza",
+    "spooky",
+    "sentinel",
+    "mills",
+    "meadow",
+    "snow",
+    "evergreen",
+    "lava",
+    "office"
+  ],
+  "runtime_errors": [],
+  "holiday_attack_checks": [
+    {
+      "key": "walterChristmas867",
+      "special": false,
+      "fired": true,
+      "shots": 1,
+      "sounds": [
+        {
+          "kind": "sound",
+          "sound": "candy"
+        }
+      ]
+    },
+    {
+      "key": "walterChristmas867",
+      "special": true,
+      "fired": true,
+      "shots": 1,
+      "sounds": [
+        {
+          "kind": "sound",
+          "sound": "candy"
+        }
+      ]
+    },
+    {
+      "key": "vaderChristmas867",
+      "special": false,
+      "fired": true,
+      "shots": 0,
+      "sounds": [
+        {
+          "kind": "sound",
+          "sound": "swing"
+        }
+      ]
+    },
+    {
+      "key": "vaderChristmas867",
+      "special": true,
+      "fired": true,
+      "shots": 0,
+      "sounds": [
+        {
+          "kind": "sound",
+          "sound": "force"
+        }
+      ]
+    }
+  ],
+  "factory_kool_aid_patrols": 0,
+  "factory_jubilee_replacement_patrols": 3,
+  "misfit_toys_holiday_platform_enemies": 4,
+  "megaman_room": "Wolverine, Cyclops & Mega Man",
+  "megaman_damage_rule": "ANY ATTACK"
+}

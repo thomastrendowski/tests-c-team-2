@@ -1,0 +1,1080 @@
+{
+  "boards": [
+    {
+      "level": "pridelands",
+      "tests": [
+        {
+          "reward": "morph",
+          "hit": true
+        },
+        {
+          "reward": "heart",
+          "hit": true
+        },
+        {
+          "reward": "coins",
+          "hit": true
+        },
+        {
+          "reward": "coins",
+          "hit": true
+        },
+        {
+          "reward": "heart",
+          "hit": true
+        }
+      ],
+      "minis": [
+        {
+          "name": "Timon",
+          "hp": 3,
+          "timed": false
+        }
+      ],
+      "story": true,
+      "looseHearts": 0,
+      "artReady": true,
+      "brickOverlap": false,
+      "patrols": []
+    },
+    {
+      "level": "gotham",
+      "tests": [
+        {
+          "reward": "coins",
+          "hit": true
+        },
+        {
+          "reward": "heart",
+          "hit": true
+        },
+        {
+          "reward": "morph",
+          "hit": true
+        },
+        {
+          "reward": "heart",
+          "hit": true
+        },
+        {
+          "reward": "coins",
+          "hit": true
+        }
+      ],
+      "minis": [
+        {
+          "name": "Bane",
+          "hp": 3,
+          "timed": false
+        },
+        {
+          "name": "Bane",
+          "hp": 3,
+          "timed": false
+        }
+      ],
+      "story": true,
+      "looseHearts": 0,
+      "artReady": true,
+      "brickOverlap": false,
+      "patrols": []
+    },
+    {
+      "level": "waterfall",
+      "tests": [
+        {
+          "reward": "coins",
+          "hit": true
+        },
+        {
+          "reward": "heart",
+          "hit": true
+        },
+        {
+          "reward": "heart",
+          "hit": true
+        },
+        {
+          "reward": "morph",
+          "hit": true
+        },
+        {
+          "reward": "coins",
+          "hit": true
+        }
+      ],
+      "minis": [
+        {
+          "name": "Meeko",
+          "hp": 3,
+          "timed": false
+        }
+      ],
+      "story": true,
+      "looseHearts": 0,
+      "artReady": true,
+      "brickOverlap": false,
+      "patrols": []
+    },
+    {
+      "level": "tokoyo",
+      "tests": [
+        {
+          "reward": "morph",
+          "hit": true
+        },
+        {
+          "reward": "coins",
+          "hit": true
+        },
+        {
+          "reward": "coins",
+          "hit": true
+        },
+        {
+          "reward": "heart",
+          "hit": true
+        },
+        {
+          "reward": "heart",
+          "hit": true
+        }
+      ],
+      "minis": [
+        {
+          "name": "Megazord",
+          "hp": 3,
+          "timed": false
+        }
+      ],
+      "story": true,
+      "looseHearts": 0,
+      "artReady": true,
+      "brickOverlap": false,
+      "patrols": []
+    },
+    {
+      "level": "goomba",
+      "tests": [
+        {
+          "reward": "morph",
+          "hit": true
+        },
+        {
+          "reward": "heart",
+          "hit": true
+        },
+        {
+          "reward": "coins",
+          "hit": true
+        },
+        {
+          "reward": "heart",
+          "hit": true
+        },
+        {
+          "reward": "coins",
+          "hit": true
+        }
+      ],
+      "minis": [],
+      "story": true,
+      "looseHearts": 0,
+      "artReady": true,
+      "brickOverlap": false,
+      "patrols": []
+    },
+    {
+      "level": "mountain",
+      "tests": [
+        {
+          "reward": "coins",
+          "hit": true
+        },
+        {
+          "reward": "heart",
+          "hit": true
+        },
+        {
+          "reward": "heart",
+          "hit": true
+        },
+        {
+          "reward": "morph",
+          "hit": true
+        },
+        {
+          "reward": "coins",
+          "hit": true
+        }
+      ],
+      "minis": [
+        {
+          "name": "Crash Bandicoot",
+          "hp": 3,
+          "timed": false
+        }
+      ],
+      "story": true,
+      "looseHearts": 0,
+      "artReady": true,
+      "brickOverlap": false,
+      "patrols": []
+    },
+    {
+      "level": "playpen",
+      "tests": [
+        {
+          "reward": "coins",
+          "hit": true
+        },
+        {
+          "reward": "heart",
+          "hit": true
+        },
+        {
+          "reward": "morph",
+          "hit": true
+        },
+        {
+          "reward": "coins",
+          "hit": true
+        },
+        {
+          "reward": "heart",
+          "hit": true
+        }
+      ],
+      "minis": [
+        {
+          "name": "Winnie the Pooh",
+          "hp": 3,
+          "timed": false
+        }
+      ],
+      "story": true,
+      "looseHearts": 0,
+      "artReady": true,
+      "brickOverlap": false,
+      "patrols": []
+    },
+    {
+      "level": "wonka",
+      "tests": [
+        {
+          "reward": "heart",
+          "hit": true
+        },
+        {
+          "reward": "coins",
+          "hit": true
+        },
+        {
+          "reward": "morph",
+          "hit": true
+        },
+        {
+          "reward": "heart",
+          "hit": true
+        },
+        {
+          "reward": "coins",
+          "hit": true
+        }
+      ],
+      "minis": [
+        {
+          "name": "Willy Wonka",
+          "hp": 3,
+          "timed": false
+        },
+        {
+          "name": "Willy Wonka",
+          "hp": 3,
+          "timed": false
+        },
+        {
+          "name": "Willy Wonka",
+          "hp": 3,
+          "timed": false
+        }
+      ],
+      "story": true,
+      "looseHearts": 0,
+      "artReady": true,
+      "brickOverlap": false,
+      "patrols": []
+    },
+    {
+      "level": "space",
+      "tests": [
+        {
+          "reward": "coins",
+          "hit": true
+        },
+        {
+          "reward": "coins",
+          "hit": true
+        },
+        {
+          "reward": "heart",
+          "hit": true
+        },
+        {
+          "reward": "heart",
+          "hit": true
+        },
+        {
+          "reward": "morph",
+          "hit": true
+        }
+      ],
+      "minis": [
+        {
+          "name": "Snuffleupagus",
+          "hp": 3,
+          "timed": false
+        }
+      ],
+      "story": true,
+      "looseHearts": 0,
+      "artReady": true,
+      "brickOverlap": false,
+      "patrols": []
+    },
+    {
+      "level": "coral",
+      "tests": [
+        {
+          "reward": "coins",
+          "hit": true
+        },
+        {
+          "reward": "coins",
+          "hit": true
+        },
+        {
+          "reward": "heart",
+          "hit": true
+        },
+        {
+          "reward": "morph",
+          "hit": true
+        },
+        {
+          "reward": "heart",
+          "hit": true
+        }
+      ],
+      "minis": [
+        {
+          "name": "Nami",
+          "hp": 3,
+          "timed": false
+        },
+        {
+          "name": "Nami",
+          "hp": 3,
+          "timed": false
+        },
+        {
+          "name": "Nami",
+          "hp": 3,
+          "timed": false
+        }
+      ],
+      "story": true,
+      "looseHearts": 0,
+      "artReady": true,
+      "brickOverlap": false,
+      "patrols": []
+    },
+    {
+      "level": "jungle",
+      "tests": [
+        {
+          "reward": "coins",
+          "hit": true
+        },
+        {
+          "reward": "heart",
+          "hit": true
+        },
+        {
+          "reward": "coins",
+          "hit": true
+        },
+        {
+          "reward": "morph",
+          "hit": true
+        },
+        {
+          "reward": "heart",
+          "hit": true
+        }
+      ],
+      "minis": [],
+      "story": true,
+      "looseHearts": 0,
+      "artReady": true,
+      "brickOverlap": false,
+      "patrols": []
+    },
+    {
+      "level": "desert",
+      "tests": [
+        {
+          "reward": "morph",
+          "hit": true
+        },
+        {
+          "reward": "coins",
+          "hit": true
+        },
+        {
+          "reward": "heart",
+          "hit": true
+        },
+        {
+          "reward": "coins",
+          "hit": true
+        },
+        {
+          "reward": "heart",
+          "hit": true
+        }
+      ],
+      "minis": [
+        {
+          "name": "Fred Flintstone",
+          "hp": 4,
+          "timed": false
+        },
+        {
+          "name": "Fred Flintstone",
+          "hp": 4,
+          "timed": false
+        }
+      ],
+      "story": true,
+      "looseHearts": 0,
+      "artReady": true,
+      "brickOverlap": false,
+      "patrols": []
+    },
+    {
+      "level": "dazed",
+      "tests": [
+        {
+          "reward": "morph",
+          "hit": true
+        },
+        {
+          "reward": "heart",
+          "hit": true
+        },
+        {
+          "reward": "coins",
+          "hit": true
+        },
+        {
+          "reward": "coins",
+          "hit": true
+        },
+        {
+          "reward": "heart",
+          "hit": true
+        }
+      ],
+      "minis": [],
+      "story": true,
+      "looseHearts": 0,
+      "artReady": true,
+      "brickOverlap": false,
+      "patrols": []
+    },
+    {
+      "level": "coonfriends",
+      "tests": [
+        {
+          "reward": "coins",
+          "hit": true
+        },
+        {
+          "reward": "heart",
+          "hit": true
+        },
+        {
+          "reward": "morph",
+          "hit": true
+        },
+        {
+          "reward": "heart",
+          "hit": true
+        },
+        {
+          "reward": "coins",
+          "hit": true
+        }
+      ],
+      "minis": [],
+      "story": true,
+      "looseHearts": 0,
+      "artReady": true,
+      "brickOverlap": false,
+      "patrols": []
+    },
+    {
+      "level": "andy",
+      "tests": [
+        {
+          "reward": "coins",
+          "hit": true
+        },
+        {
+          "reward": "morph",
+          "hit": true
+        },
+        {
+          "reward": "coins",
+          "hit": true
+        },
+        {
+          "reward": "heart",
+          "hit": true
+        },
+        {
+          "reward": "heart",
+          "hit": true
+        }
+      ],
+      "minis": [],
+      "story": true,
+      "looseHearts": 0,
+      "artReady": true,
+      "brickOverlap": false,
+      "patrols": []
+    },
+    {
+      "level": "pizza",
+      "tests": [
+        {
+          "reward": "coins",
+          "hit": true
+        },
+        {
+          "reward": "heart",
+          "hit": true
+        },
+        {
+          "reward": "morph",
+          "hit": true
+        },
+        {
+          "reward": "coins",
+          "hit": true
+        },
+        {
+          "reward": "heart",
+          "hit": true
+        }
+      ],
+      "minis": [
+        {
+          "name": "Xena",
+          "hp": 3,
+          "timed": false
+        },
+        {
+          "name": "Evil-Lyn",
+          "hp": 3,
+          "timed": false
+        }
+      ],
+      "story": true,
+      "looseHearts": 0,
+      "artReady": true,
+      "brickOverlap": false,
+      "patrols": []
+    },
+    {
+      "level": "spooky",
+      "tests": [
+        {
+          "reward": "heart",
+          "hit": true
+        },
+        {
+          "reward": "heart",
+          "hit": true
+        },
+        {
+          "reward": "coins",
+          "hit": true
+        },
+        {
+          "reward": "morph",
+          "hit": true
+        },
+        {
+          "reward": "coins",
+          "hit": true
+        }
+      ],
+      "minis": [],
+      "story": true,
+      "looseHearts": 0,
+      "artReady": true,
+      "brickOverlap": false,
+      "patrols": []
+    },
+    {
+      "level": "sentinel",
+      "tests": [
+        {
+          "reward": "coins",
+          "hit": true
+        },
+        {
+          "reward": "heart",
+          "hit": true
+        },
+        {
+          "reward": "coins",
+          "hit": true
+        },
+        {
+          "reward": "heart",
+          "hit": true
+        },
+        {
+          "reward": "morph",
+          "hit": true
+        }
+      ],
+      "minis": [
+        {
+          "name": "Megatron",
+          "hp": 3,
+          "timed": true
+        },
+        {
+          "name": "Wolverine",
+          "hp": 3,
+          "timed": false
+        }
+      ],
+      "story": true,
+      "looseHearts": 0,
+      "artReady": true,
+      "brickOverlap": false,
+      "patrols": [
+        {
+          "name": "Nightcrawler",
+          "x": 1521.3333333333358,
+          "alive": true
+        },
+        {
+          "name": "Jubilee",
+          "x": 3321.3333333333285,
+          "alive": true
+        },
+        {
+          "name": "Nightcrawler",
+          "x": 5121.333333333343,
+          "alive": true
+        }
+      ]
+    },
+    {
+      "level": "mills",
+      "tests": [
+        {
+          "reward": "coins",
+          "hit": true
+        },
+        {
+          "reward": "morph",
+          "hit": true
+        },
+        {
+          "reward": "heart",
+          "hit": true
+        },
+        {
+          "reward": "coins",
+          "hit": true
+        },
+        {
+          "reward": "heart",
+          "hit": true
+        }
+      ],
+      "minis": [
+        {
+          "name": "Snap",
+          "hp": 3,
+          "timed": true
+        }
+      ],
+      "story": true,
+      "looseHearts": 0,
+      "artReady": true,
+      "brickOverlap": false,
+      "patrols": []
+    },
+    {
+      "level": "meadow",
+      "tests": [
+        {
+          "reward": "coins",
+          "hit": true
+        },
+        {
+          "reward": "heart",
+          "hit": true
+        },
+        {
+          "reward": "heart",
+          "hit": true
+        },
+        {
+          "reward": "morph",
+          "hit": true
+        },
+        {
+          "reward": "coins",
+          "hit": true
+        }
+      ],
+      "minis": [],
+      "story": true,
+      "looseHearts": 0,
+      "artReady": true,
+      "brickOverlap": false,
+      "patrols": []
+    },
+    {
+      "level": "snow",
+      "tests": [
+        {
+          "reward": "coins",
+          "hit": true
+        },
+        {
+          "reward": "heart",
+          "hit": true
+        },
+        {
+          "reward": "morph",
+          "hit": true
+        },
+        {
+          "reward": "heart",
+          "hit": true
+        },
+        {
+          "reward": "coins",
+          "hit": true
+        }
+      ],
+      "minis": [
+        {
+          "name": "Santa",
+          "hp": 3,
+          "timed": false
+        },
+        {
+          "name": "Jovie",
+          "hp": 3,
+          "timed": false
+        },
+        {
+          "name": "Santa",
+          "hp": 3,
+          "timed": false
+        },
+        {
+          "name": "Jovie",
+          "hp": 3,
+          "timed": false
+        },
+        {
+          "name": "Santa",
+          "hp": 3,
+          "timed": false
+        },
+        {
+          "name": "Jovie",
+          "hp": 3,
+          "timed": false
+        }
+      ],
+      "story": true,
+      "looseHearts": 0,
+      "artReady": true,
+      "brickOverlap": false,
+      "patrols": []
+    },
+    {
+      "level": "evergreen",
+      "tests": [
+        {
+          "reward": "morph",
+          "hit": true
+        },
+        {
+          "reward": "heart",
+          "hit": true
+        },
+        {
+          "reward": "coins",
+          "hit": true
+        },
+        {
+          "reward": "heart",
+          "hit": true
+        },
+        {
+          "reward": "coins",
+          "hit": true
+        }
+      ],
+      "minis": [
+        {
+          "name": "Bartman",
+          "hp": 3,
+          "timed": true
+        },
+        {
+          "name": "Lisa Simpson",
+          "hp": 3,
+          "timed": false
+        }
+      ],
+      "story": true,
+      "looseHearts": 0,
+      "artReady": true,
+      "brickOverlap": false,
+      "patrols": []
+    },
+    {
+      "level": "lava",
+      "tests": [
+        {
+          "reward": "coins",
+          "hit": true
+        },
+        {
+          "reward": "morph",
+          "hit": true
+        },
+        {
+          "reward": "heart",
+          "hit": true
+        },
+        {
+          "reward": "coins",
+          "hit": true
+        },
+        {
+          "reward": "heart",
+          "hit": true
+        }
+      ],
+      "minis": [
+        {
+          "name": "Lord Vader (Before Lava)",
+          "hp": 3,
+          "timed": true
+        }
+      ],
+      "story": true,
+      "looseHearts": 0,
+      "artReady": true,
+      "brickOverlap": false,
+      "patrols": []
+    },
+    {
+      "level": "office",
+      "tests": [
+        {
+          "reward": "morph",
+          "hit": true
+        },
+        {
+          "reward": "coins",
+          "hit": true
+        },
+        {
+          "reward": "heart",
+          "hit": true
+        }
+      ],
+      "minis": [
+        {
+          "name": "Wolverine",
+          "hp": 3,
+          "timed": true
+        }
+      ],
+      "story": true,
+      "looseHearts": 0,
+      "artReady": true,
+      "brickOverlap": false,
+      "patrols": []
+    }
+  ],
+  "portals": [
+    {
+      "level": "dazed",
+      "mode": "underground",
+      "names": [
+        "Bobby Hill",
+        "Michael Jordan"
+      ],
+      "worldW": 960
+    },
+    {
+      "level": "dazed",
+      "mode": "outdoor",
+      "worldW": 11700
+    },
+    {
+      "level": "evergreen",
+      "mode": "underground",
+      "names": [
+        "Brian Griffin",
+        "Stewie Griffin"
+      ],
+      "worldW": 960
+    },
+    {
+      "level": "evergreen",
+      "mode": "outdoor",
+      "worldW": 12900
+    },
+    {
+      "level": "andy",
+      "mode": "underground",
+      "names": [
+        "Army rifle",
+        "Army bazooka",
+        "Army radio",
+        "Army grenade"
+      ],
+      "worldW": 960
+    },
+    {
+      "level": "andy",
+      "mode": "outdoor",
+      "worldW": 12900
+    },
+    {
+      "level": "spooky",
+      "mode": "underground",
+      "names": [
+        "Peter Venkman",
+        "Ray Stantz",
+        "Boo Ghost",
+        "Boo Ghost"
+      ],
+      "worldW": 960
+    },
+    {
+      "level": "spooky",
+      "mode": "outdoor",
+      "worldW": 12900
+    },
+    {
+      "level": "coonfriends",
+      "mode": "underground",
+      "names": [
+        "Wonder Tweek",
+        "Call Girl"
+      ],
+      "worldW": 960
+    },
+    {
+      "level": "coonfriends",
+      "mode": "outdoor",
+      "worldW": 13177
+    }
+  ],
+  "supports": [
+    {
+      "key": "potato746",
+      "fire": true,
+      "equipped": "potato746"
+    },
+    {
+      "key": "rex746",
+      "fire": true,
+      "equipped": "rex746"
+    },
+    {
+      "key": "evil746",
+      "fire": true,
+      "equipped": "evil746"
+    },
+    {
+      "key": "night746",
+      "fire": true,
+      "equipped": "night746"
+    },
+    {
+      "key": "jubilee746",
+      "fire": true,
+      "equipped": "jubilee746"
+    }
+  ],
+  "errors": [],
+  "ghosts": {
+    "count": 2,
+    "frozen": true,
+    "movesWhenAway": true,
+    "delta": -19.333333333333258
+  },
+  "timer": {
+    "first": true,
+    "hp": 2,
+    "time": 15,
+    "duplicate": false,
+    "paused": 15,
+    "reset": {
+      "hp": 3,
+      "time": null
+    },
+    "hits": [
+      true,
+      true,
+      true
+    ],
+    "dead": true
+  },
+  "pizza": {
+    "damage": [
+      {
+        "name": "Xena",
+        "jump": false,
+        "special": true,
+        "hp": 2
+      },
+      {
+        "name": "Evil-Lyn",
+        "jump": false,
+        "special": true,
+        "hp": 2
+      }
+    ],
+    "events": [
+      {
+        "kind": "evilBolt"
+      },
+      {
+        "kind": "evilTransformRush"
+      }
+    ],
+    "grease": null
+  }
+}

@@ -1,0 +1,29 @@
+C-TEAM v859 - DEBUGGING PASS
+
+Open Start_Game.html after fully extracting this archive.
+
+Changes
+- Selection hover previews now use only gameplay idle or first walking frames, including sheet-based characters, Clayface, and Dr. Trendowski.
+- Hold Jump continuously for two seconds for former air-jump secondary actions, duo swaps, and possession/form exits. Short air taps no longer trigger them. Release before activating again. Normal ground jumps and flight steering remain available.
+- Clayface returns with an empty F meter and recharges for 12 seconds. Borrowed forms start with a full F meter. Other team-slot recharge banks are retained.
+- Jump and controller Confirm continue through unlock notices; notices have priority over any upgrade beneath them.
+- Removed Katniss's obsolete maximum-stat and Mordor development notes.
+- Tokyo: replaced the small Megatron/Rex patrol slots with Juggernaut and Carnage. Juggernaut ground pounds and Carnage uses his tentacle whip. The large T-Rex boss faces the player.
+- Removed Lilo & Stitch's gameplay directions banner.
+- Skeletor walks with three matching, normalized poses.
+- Katniss uses a consistent 100-pixel body height and all four valid walking poses.
+- Goomba Gauntlet has one patrolling Supporting Cast Piranha Plant, firing one fireball per shot with its Supporting Cast fireball art.
+- Diddy Kong & Dynamo joins Metroid in the same midboss room; both accept any attack.
+- Kanye + Yoshi is stomp-only, without a forcefield.
+- Godzilla's atomic F and crashing-plane Extra Power now submit boss damage through the shared damage rules, including special-only bosses.
+- Sauron's supplied sheet is split into WebP walking, mace, and jumping frames. Existing mace and special behavior is retained. Speed and mace range are two stars.
+- Bob Ross's eraser landing emits Bane-style ground waves to both sides, each with two-star travel distance.
+- Corrected Legolas's two Catwoman walking-frame references.
+- Cleaned Juggernaut's ground-pound crop by retaining the complete primary sprite component.
+
+Validation
+- JavaScript syntax checks passed.
+- All 24 levels built, stepped, and rendered without JavaScript errors in the automated browser checks.
+- All playable native previews loaded. Requested animation frames and crops were visually inspected.
+- Targeted checks passed for normal jumping, hold timing, one activation per hold, possession input, flight steering, Clayface's meters and other-slot preservation, controller unlock Continue, Tokyo attacks, plant projectile count, Metroid/Dynamo rules, Kanye/Yoshi stomp-only damage, Sauron's actual mace travel, Bob's waves, and both Godzilla boss-damage paths.
+- These automated checks are not a full end-to-end playthrough of every level and character combination.

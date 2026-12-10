@@ -1,0 +1,28 @@
+C-Team v861
+
+Goomba Gauntlet:
+- Cave encounter restored to Larry + Princess Peach. Kanye + Yoshi appears only in the final encounter.
+- Final Kanye + Yoshi rejects F / Special damage, accepts stomps, has no force field, and displays JUMP ONLY.
+- Metroid patrols on the elevated platform. Diddy Kong & Dynamo patrols a separate ground lane, with no overlapping patrol ranges.
+- The second encounter remains Metroid + Diddy Kong & Dynamo after cave traversal. Larry exists in the first cave encounter only.
+
+Bride:
+- Forward four-frame running loop: 1, 2, 3, 4, repeat. No reverse or ping-pong sequence.
+- Idle, run, jump, dash and combo sprites normalized to a common body height, canvas, foot anchor and render scale. Sword and slash effects retain room outside the body.
+
+Brady:
+- Offscreen catch whip cue moved earlier, before Gronk enters.
+- Regular F football travels to its range or hits a target, drops onto the ground/platform, deflates visibly for 0.45 seconds, then explodes with area damage and explosion sound.
+- Added transparent deflated-football WebP sprite. All new sprites remain WebP and embedded for offline play.
+
+Validation:
+- JavaScript syntax check.
+- Goomba cave enter/exit, correct identities and later encounter persistence.
+- Final Kanye HUD, rejection of power damage, acceptance of stomp damage.
+- Metroid platform height and separated patrol lanes, including a 20-second update check.
+- Larry sprite loading and Goomba attack.
+- Bride frame count and consistent canvas dimensions.
+- Football flying/drop/deflate/explode sequence and early catch cue.
+- Brief build/update/draw checks across all 24 levels. This does not replace a full gameplay completion test.
+
+Extract the complete folder and open Start_Game.html.

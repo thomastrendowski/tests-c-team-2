@@ -1,0 +1,518 @@
+{
+  "errors": [],
+  "boardCount": 24,
+  "boardSweep": [
+    {
+      "key": "pridelands",
+      "width": 12900,
+      "story": true,
+      "activeStories": 1,
+      "boxes": 0
+    },
+    {
+      "key": "gotham",
+      "width": 12900,
+      "story": true,
+      "activeStories": 1,
+      "boxes": 0
+    },
+    {
+      "key": "waterfall",
+      "width": 11700,
+      "story": true,
+      "activeStories": 1,
+      "boxes": 0
+    },
+    {
+      "key": "tokoyo",
+      "width": 12900,
+      "story": true,
+      "activeStories": 1,
+      "boxes": 0
+    },
+    {
+      "key": "goomba",
+      "width": 12900,
+      "story": true,
+      "activeStories": 1,
+      "boxes": 0
+    },
+    {
+      "key": "mountain",
+      "width": 12900,
+      "story": true,
+      "activeStories": 1,
+      "boxes": 0
+    },
+    {
+      "key": "playpen",
+      "width": 12900,
+      "story": true,
+      "activeStories": 1,
+      "boxes": 0
+    },
+    {
+      "key": "wonka",
+      "width": 12900,
+      "story": true,
+      "activeStories": 1,
+      "boxes": 0
+    },
+    {
+      "key": "space",
+      "width": 12900,
+      "story": true,
+      "activeStories": 1,
+      "boxes": 0
+    },
+    {
+      "key": "coral",
+      "width": 12900,
+      "story": true,
+      "activeStories": 1,
+      "boxes": 0
+    },
+    {
+      "key": "jungle",
+      "width": 12900,
+      "story": true,
+      "activeStories": 1,
+      "boxes": 0
+    },
+    {
+      "key": "desert",
+      "width": 12900,
+      "story": true,
+      "activeStories": 1,
+      "boxes": 0
+    },
+    {
+      "key": "dazed",
+      "width": 11700,
+      "story": true,
+      "activeStories": 1,
+      "boxes": 0
+    },
+    {
+      "key": "coonfriends",
+      "width": 13177,
+      "story": true,
+      "activeStories": 0,
+      "boxes": 0
+    },
+    {
+      "key": "andy",
+      "width": 12900,
+      "story": true,
+      "activeStories": 1,
+      "boxes": 0
+    },
+    {
+      "key": "pizza",
+      "width": 12900,
+      "story": true,
+      "activeStories": 1,
+      "boxes": 0
+    },
+    {
+      "key": "spooky",
+      "width": 12900,
+      "story": true,
+      "activeStories": 1,
+      "boxes": 0
+    },
+    {
+      "key": "sentinel",
+      "width": 12900,
+      "story": true,
+      "activeStories": 1,
+      "boxes": 0
+    },
+    {
+      "key": "mills",
+      "width": 12900,
+      "story": true,
+      "activeStories": 1,
+      "boxes": 0
+    },
+    {
+      "key": "meadow",
+      "width": 12900,
+      "story": true,
+      "activeStories": 1,
+      "boxes": 0
+    },
+    {
+      "key": "snow",
+      "width": 18000,
+      "story": true,
+      "activeStories": 1,
+      "boxes": 0
+    },
+    {
+      "key": "evergreen",
+      "width": 12900,
+      "story": true,
+      "activeStories": 1,
+      "boxes": 0
+    },
+    {
+      "key": "lava",
+      "width": 12900,
+      "story": true,
+      "activeStories": 1,
+      "boxes": 0
+    },
+    {
+      "key": "office",
+      "width": 12900,
+      "story": true,
+      "activeStories": 1,
+      "boxes": 0
+    }
+  ],
+  "portalTrips": [
+    {
+      "i": 0,
+      "from": "left",
+      "to": "right",
+      "clear": true,
+      "inside": true,
+      "names": [
+        "Homeless Jafar",
+        "Iago"
+      ],
+      "initialHp": [
+        3,
+        3
+      ],
+      "stomps": [
+        {
+          "name": "Homeless Jafar",
+          "hits": [
+            {
+              "before": 3,
+              "after": 2
+            },
+            {
+              "before": 2,
+              "after": 1
+            },
+            {
+              "before": 1,
+              "after": 0
+            }
+          ],
+          "defeated": true
+        },
+        {
+          "name": "Iago",
+          "hits": [
+            {
+              "before": 3,
+              "after": 2
+            },
+            {
+              "before": 2,
+              "after": 1
+            },
+            {
+              "before": 1,
+              "after": 0
+            }
+          ],
+          "defeated": true
+        }
+      ],
+      "exitLockedBeforeClear": true,
+      "returned": true,
+      "width": 12900,
+      "both": true
+    },
+    {
+      "i": 1,
+      "from": "left",
+      "to": "right",
+      "clear": true,
+      "inside": true,
+      "names": [
+        "Homeless Jafar",
+        "Iago",
+        "Aladdin on Magic Carpet"
+      ],
+      "initialHp": [
+        3,
+        3,
+        3
+      ],
+      "stomps": [
+        {
+          "name": "Homeless Jafar",
+          "hits": [
+            {
+              "before": 3,
+              "after": 2
+            },
+            {
+              "before": 2,
+              "after": 1
+            },
+            {
+              "before": 1,
+              "after": 0
+            }
+          ],
+          "defeated": true
+        },
+        {
+          "name": "Iago",
+          "hits": [
+            {
+              "before": 3,
+              "after": 2
+            },
+            {
+              "before": 2,
+              "after": 1
+            },
+            {
+              "before": 1,
+              "after": 0
+            }
+          ],
+          "defeated": true
+        },
+        {
+          "name": "Aladdin on Magic Carpet",
+          "hits": [
+            {
+              "before": 3,
+              "after": 2
+            },
+            {
+              "before": 2,
+              "after": 1
+            },
+            {
+              "before": 1,
+              "after": 0
+            }
+          ],
+          "defeated": true
+        }
+      ],
+      "exitLockedBeforeClear": true,
+      "returned": true,
+      "width": 12900,
+      "both": true
+    },
+    {
+      "i": 1,
+      "from": "right",
+      "to": "left",
+      "inside": true,
+      "names": [
+        "Homeless Jafar",
+        "Iago",
+        "Aladdin on Magic Carpet"
+      ],
+      "initialHp": [
+        0,
+        0,
+        0
+      ],
+      "stomps": [],
+      "exitLockedBeforeClear": null,
+      "returned": true,
+      "width": 12900,
+      "both": true
+    },
+    {
+      "i": 0,
+      "from": "right",
+      "to": "left",
+      "inside": true,
+      "names": [
+        "Homeless Jafar",
+        "Iago"
+      ],
+      "initialHp": [
+        0,
+        0
+      ],
+      "stomps": [],
+      "exitLockedBeforeClear": null,
+      "returned": true,
+      "width": 12900,
+      "both": true
+    }
+  ],
+  "midbossCues": [
+    "cave727:0",
+    "cave727:1"
+  ],
+  "supportingAttacksAgainstLiveCaveEnemy": [
+    {
+      "key": "homeless744",
+      "hp": 2,
+      "shots": [],
+      "cooldown": 6.383333333333334,
+      "targetX": 1040,
+      "targetY": 376,
+      "targets": [
+        "Homeless Jafar"
+      ]
+    },
+    {
+      "key": "thing744",
+      "hp": 2,
+      "shots": [],
+      "cooldown": 6.300000000000001,
+      "targetX": 1040,
+      "targetY": 376,
+      "targets": [
+        "Homeless Jafar",
+        null
+      ]
+    }
+  ],
+  "supportingMovement": [
+    {
+      "key": "homeless744",
+      "moved": true,
+      "imagesLoaded": true,
+      "stationaryDuringAttack": true
+    },
+    {
+      "key": "thing744",
+      "moved": true,
+      "imagesLoaded": true,
+      "stationaryDuringAttack": true
+    }
+  ],
+  "supportingRosterAudit": [
+    {
+      "key": "callgirl731",
+      "name": "Call Girl"
+    },
+    {
+      "key": "chuck742",
+      "name": "Chuck E. Cheese"
+    },
+    {
+      "key": "dixie732",
+      "name": "Dixie Kong & Rambi"
+    },
+    {
+      "key": "homeless744",
+      "name": "Homeless Jafar"
+    },
+    {
+      "key": "meeko703",
+      "name": "Meeko"
+    },
+    {
+      "key": "mkMega",
+      "name": "Megazord"
+    },
+    {
+      "key": "venkman713",
+      "name": "Peter Venkman"
+    },
+    {
+      "key": "ray713",
+      "name": "Ray Stantz"
+    },
+    {
+      "key": "thing744",
+      "name": "The Thing"
+    },
+    {
+      "key": "timon728",
+      "name": "Timon"
+    },
+    {
+      "key": "pooh714",
+      "name": "Winnie the Pooh"
+    },
+    {
+      "key": "tweek731",
+      "name": "Wonder Tweek"
+    },
+    {
+      "key": "xena617",
+      "name": "Xena"
+    }
+  ],
+  "newWebpFrames": [
+    {
+      "name": "traveler-0",
+      "loaded": true,
+      "width": 256,
+      "height": 256
+    },
+    {
+      "name": "traveler-1",
+      "loaded": true,
+      "width": 256,
+      "height": 256
+    },
+    {
+      "name": "traveler-2",
+      "loaded": true,
+      "width": 256,
+      "height": 256
+    },
+    {
+      "name": "traveler-3",
+      "loaded": true,
+      "width": 256,
+      "height": 256
+    },
+    {
+      "name": "traveler-4",
+      "loaded": true,
+      "width": 256,
+      "height": 256
+    },
+    {
+      "name": "traveler-cast",
+      "loaded": true,
+      "width": 600,
+      "height": 400
+    },
+    {
+      "name": "thing-walk-0",
+      "loaded": true,
+      "width": 30,
+      "height": 67
+    },
+    {
+      "name": "thing-walk-1",
+      "loaded": true,
+      "width": 41,
+      "height": 67
+    },
+    {
+      "name": "thing-walk-2",
+      "loaded": true,
+      "width": 33,
+      "height": 64
+    },
+    {
+      "name": "thing-walk-3",
+      "loaded": true,
+      "width": 25,
+      "height": 67
+    },
+    {
+      "name": "thing-walk-4",
+      "loaded": true,
+      "width": 34,
+      "height": 65
+    }
+  ],
+  "syntax": "passed",
+  "htmlScriptPaths": "passed",
+  "scope": "Targeted local gameplay; not every character/controller or a complete campaign playthrough."
+}

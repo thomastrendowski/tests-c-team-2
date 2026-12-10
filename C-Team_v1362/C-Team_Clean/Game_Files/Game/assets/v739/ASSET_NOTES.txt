@@ -1,0 +1,5 @@
+Built-in imagegen used for tree entrance, hollow-tree interior and repaired crocodile walking row.
+Interior prompt: Replace the selected jungle screenshot with the inside of one enormous hollow jungle tree; enclosing curved bark walls, amber knothole light, roots, vines, flat floor at 82% height; no characters, HUD, text or inset framing.
+Entrance prompt: Isolated enormous jungle tree with roots, canopy and a large dark walk-in hollow doorway; front elevation, painterly game art, transparent background, no characters or text.
+Crocodile prompt: Repair supplied muscular green crocodile in orange shorts into four complete spaced walking poses, alternating wide stride and passing steps, facing right; preserve all snouts, tails, hands and feet; remove stripes and neighboring fragments; transparent background, no labels.
+Crocodile output split into isolated alpha components with 8px transparent padding; each saved losslessly as WebP.

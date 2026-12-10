@@ -1,0 +1,33 @@
+V744 ARTWORK — NEW GAME IMAGES ARE WEBP
+
+Built-in image tool generated the walking-stick traveler from the user's second
+reference image. Production frames are Game/assets/v744/traveler-0.webp through
+traveler-4.webp and traveler-cast.webp. Four poses are used for walking, one for
+airborne/recoil, and the separate casting image preserves the full staff.
+The grid casting pose was excluded because its stick crossed a grid boundary.
+
+Walking prompt: "Use the supplied old animated character as the design reference
+for a 2D platform game sprite sheet: hunched elderly robed traveler with long
+scraggly blue-gray beard, exaggerated wide eyes and crooked teeth, ragged muted
+purple cloak, brown walking stick. Six full body poses facing right, 3 by 2
+equal-cell grid: idle leaning on stick; left-foot forward walking; passing step;
+right-foot forward walking; pointing walking stick forward as a magic staff;
+recoil. True alternate leg positions crossing as he walks. Consistent size and
+feet baseline. Clean hand-drawn cartoon illustration, clearly separated figures,
+transparent background, no scenery, no text or labels."
+
+Casting prompt: "Create one isolated full body casting pose of this same ragged
+elderly cartoon traveler. Match his purple ragged cloak, wild long blue beard,
+wide eyes and crooked teeth. Side view facing right, hunched stance, both feet
+on baseline. He points his brown wooden walking stick horizontally forward like
+a magic staff ... show the entire stick with generous transparent padding ...
+single character only, no grid, no text, no scenery, transparent background."
+
+The floating Genie reference request was rejected by the built-in image tool.
+No generated Genie is claimed or shipped. The user-authorized traveler fallback
+is used instead. No CLI/API fallback was used.
+
+The Thing uses five existing green swamp-creature frames from the game's native
+swamp sheet. Converted to lossless WebP, not newly generated:
+Game/assets/v744/thing-walk-0.webp through thing-walk-4.webp.
+Earlier artwork notes and credits remain in the package.

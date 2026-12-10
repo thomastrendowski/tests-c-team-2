@@ -1,0 +1,7 @@
+THE C-TEAM v778 — FULL GAME
+
+Extract the ENTIRE ZIP into a fresh folder.
+Start_Game.html: actual game with normal progression.
+Start_Local_Test.html: all characters, Morph Ups, upgrades and postgame modes unlocked.
+Keep Game and Media next to the launchers.
+Read README_v778.txt for current changes.

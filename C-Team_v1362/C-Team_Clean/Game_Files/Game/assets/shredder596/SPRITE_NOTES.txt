@@ -1,0 +1,7 @@
+Shredder v596 walking assets
+Generated with the built-in image-generation tool.
+walk_atlas.png: final 3-column, 2-row source atlas.
+walk_0.png through walk_5.png: extracted frames used by the game, normalized to a shared ground baseline at render time.
+
+Final prompt:
+Edit this Shredder WALK animation atlas. Keep the same silver armor, purple cape, upright body, right-facing side view, detailed cartoon sprite style, transparent background and 3 columns by 2 rows with six separate full-body figures. Critical fix: the current bottom row repeats the SAME forward leg as the top row. CHANGE ONLY THE BOTTOM ROW into the opposite half of the walk cycle. The near leg (the leg on the viewer’s side, currently extended diagonally DOWN-RIGHT in frames 1 and 4) must instead extend diagonally DOWN-LEFT BEHIND his body in BOTTOM-LEFT frame, while the FAR leg extends DOWN-RIGHT in front of him; clearly crossing the leg layering. In BOTTOM-CENTER lift the NEAR leg’s knee forward while the far leg supports him. In BOTTOM-RIGHT the near foot passes beneath hips while the FAR foot is lifted behind to complete the opposite half-cycle. Arms swing opposite the legs; change bottom-row arm poses accordingly. Top row unchanged. All six figures same scale, identical baseline per row, generous separation, no glow, no backdrop, no ground shadows, genuine transparent background.

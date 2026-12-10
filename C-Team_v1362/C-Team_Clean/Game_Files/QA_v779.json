@@ -1,0 +1,413 @@
+{
+  "errors": [],
+  "roster": [
+    {
+      "row": 91,
+      "name": "Bluey & Bingo",
+      "unlocked": true
+    }
+  ],
+  "stats": {
+    "speed": 3,
+    "jump": 3,
+    "range": 3,
+    "recharge": 2,
+    "power": 2,
+    "extraPower": 2
+  },
+  "allMoves": [
+    {
+      "name": "Amy Rose",
+      "moves": "ATTACK: Drops her hammer and sends a heart blast along the ground.\nSPECIAL: Dashes forward"
+    },
+    {
+      "name": "Barbarian Homer + Mage Marge",
+      "moves": "ATTACK: Homer stuns enemies with a sword wave and Marge finishes them with fire. Marge freezes enemies and Homer finishes them with electricity.\nSPECIAL: Dashes through enemies"
+    },
+    {
+      "name": "Bowser",
+      "moves": "ATTACK: Flame Breath\nSPECIAL: Spinning Shell Dash"
+    },
+    {
+      "name": "Charizard",
+      "moves": "ATTACK: Fires a fireball that bursts into smaller flames on impact.\nSPECIAL: Dashes forward"
+    },
+    {
+      "name": "Clayface",
+      "moves": "ATTACK: Throws three mud projectiles.\nSPECIAL: Dashes forward"
+    },
+    {
+      "name": "Count Chocula",
+      "moves": "ATTACK: Calls four bats that drop exploding cereal.\nSPECIAL: Dashes forward"
+    },
+    {
+      "name": "Crash Bandicoot",
+      "moves": "ATTACK: Spins through enemies for three seconds.\nSPECIAL: Jumps and lands with a belly flop"
+    },
+    {
+      "name": "Darth Maul",
+      "moves": "ATTACK: Swings his double-bladed lightsaber.\nSPECIAL: Pushes enemies away with the Force"
+    },
+    {
+      "name": "Death Star",
+      "moves": "ATTACK: Fires a charged beam into the ground and leaves ground fire.\nSPECIAL: A TIE Fighter flies across and fires three lasers"
+    },
+    {
+      "name": "Dr. Doom",
+      "moves": "ATTACK: Fires electricity that lifts an enemy, then strikes it with four bolts.\nSPECIAL: Lands and sends electric beams along the ground"
+    },
+    {
+      "name": "Frodo + Gimli",
+      "moves": "ATTACK: Frodo becomes an untouchable shadow. Gimli throws a returning axe.\nSPECIAL: Dashes through enemies"
+    },
+    {
+      "name": "Goku",
+      "moves": "ATTACK: Charges and fires a beam forward.\nSPECIAL: Dashes forward"
+    },
+    {
+      "name": "Grinch + Max",
+      "moves": "ATTACK: Sends Max out to stun enemies and return.\nSPECIAL: Dashes through enemies"
+    },
+    {
+      "name": "Hobgoblin",
+      "moves": "ATTACK: Triple Pumpkin Bombs\nSPECIAL: Glider Flight"
+    },
+    {
+      "name": "Iron Man",
+      "moves": "ATTACK: Charges and fires an electric ball. Landing releases a raccoon that attacks ahead.\nSPECIAL: Takes flight"
+    },
+    {
+      "name": "John Wick",
+      "moves": "ATTACK: Jumps, kicks, lands and fires four shots at low, medium, high and medium heights.\nSPECIAL: Dashes forward with a pencil"
+    },
+    {
+      "name": "Joker + Batmobile",
+      "moves": "ATTACK: Releases poison gas.\nSPECIAL: Batman grapples and kicks across the screen"
+    },
+    {
+      "name": "King Kong",
+      "moves": "ATTACK: Slams the ground and releases a shockwave.\nSPECIAL: Dashes forward"
+    },
+    {
+      "name": "Leroy Jenkins",
+      "moves": "ATTACK: Charges forward.\nSPECIAL: His chicken breathes fire ahead"
+    },
+    {
+      "name": "Maleficent",
+      "moves": "ATTACK: Shoots red staff magic. In dragon form, fires three tracking fireballs.\nSPECIAL: Transforms into a dragon for ten seconds"
+    },
+    {
+      "name": "McFly + DeLorean",
+      "moves": "ATTACK: Dashes to the far visible edge.\nSPECIAL: Toggles flight"
+    },
+    {
+      "name": "Mega Man",
+      "moves": "ATTACK: Fires a small shot when tapped. Holding and releasing fires a charged piercing blast.\nSPECIAL: Dashes forward"
+    },
+    {
+      "name": "Megazord",
+      "moves": "ATTACK: Swings a sword and fires its beam.\nSPECIAL: Jumps and lands with a shockwave"
+    },
+    {
+      "name": "Michael Jordan",
+      "moves": "ATTACK: Throws a flaming basketball that splits into four ground flames on impact.\nSPECIAL: Jumps again in the air"
+    },
+    {
+      "name": "Michael Myers",
+      "moves": "ATTACK: Stabs forward and knocks enemies back.\nSPECIAL: Jumps again in the air"
+    },
+    {
+      "name": "Michelangelo",
+      "moves": "ATTACK: Spins forward and returns.\nSPECIAL: Performs a jumping kick"
+    },
+    {
+      "name": "Miss Piggy",
+      "moves": "ATTACK: Pink Spin & Whoosh\nSPECIAL: Kermit Ground Dash"
+    },
+    {
+      "name": "Ms. Pac-Man",
+      "moves": "ATTACK: Enters power mode and runs through enemies.\nSPECIAL: Dashes forward"
+    },
+    {
+      "name": "Night King",
+      "moves": "ATTACK: An ice dragon flies across, throws ice fireballs and leaves ground fire.\nSPECIAL: Raises five ice effects from the ground"
+    },
+    {
+      "name": "Olaf",
+      "moves": "ATTACK: Fires a freezing attack and creates a snowstorm that slows enemies.\nSPECIAL: Dashes forward"
+    },
+    {
+      "name": "Randall",
+      "moves": "ATTACK: Get Over Here\nSPECIAL: Ground Superlaser"
+    },
+    {
+      "name": "Randy Marsh",
+      "moves": "ATTACK: Throws a beer.\nSPECIAL: Dashes through enemies"
+    },
+    {
+      "name": "Shaggy + Mystery Machine",
+      "moves": "ATTACK: Disappears in an explosion and then reappears.\nSPECIAL: Dashes forward"
+    },
+    {
+      "name": "Shang Tsung",
+      "moves": "ATTACK: Drains up to three enemies with soul tethers.\nSPECIAL: Performs a flying kick"
+    },
+    {
+      "name": "Snoopy + Woodstock",
+      "moves": "ATTACK: Sends Woodstock out to stun enemies.\nSPECIAL: Dashes forward"
+    },
+    {
+      "name": "Storm",
+      "moves": "ATTACK: Sends a tornado forward.\nSPECIAL: Takes flight"
+    },
+    {
+      "name": "Supergirl",
+      "moves": "ATTACK: Fires heat vision from her eyes.\nSPECIAL: Flies offscreen and dives down with a shockwave"
+    },
+    {
+      "name": "T-101",
+      "moves": "ATTACK: Fires a laser that splits into three forward shots.\nSPECIAL: Dashes forward"
+    },
+    {
+      "name": "Thanos",
+      "moves": "ATTACK: Fires magic that lifts an enemy and bursts into expanding magic balls.\nSPECIAL: Slams the ground and sends a shockwave across the screen"
+    },
+    {
+      "name": "The Bride",
+      "moves": "ATTACK: Dashes forward with her sword.\nSPECIAL: Performs a jumping kick, lands and pulls an enemy into a strike"
+    },
+    {
+      "name": "Uncle Eddie + RV",
+      "moves": "ATTACK: Drops a poop bomb that bursts on the road.\nSPECIAL: Grows a Christmas tree that falls forward onto enemies"
+    },
+    {
+      "name": "Woody",
+      "moves": "ATTACK: Ropes enemies toward him and defeats them when they reach him.\nSPECIAL: Dashes forward"
+    }
+  ],
+  "morphs": [
+    {
+      "name": "Amy Rose",
+      "unlock": "mountain",
+      "stats": {
+        "speed": 4,
+        "jump": 4,
+        "range": 4,
+        "recharge": 4,
+        "power": 4
+      },
+      "moves": "ATTACK: Drops her hammer and sends a heart blast along the ground.\nSPECIAL: Dashes forward"
+    },
+    {
+      "name": "Miss Piggy",
+      "unlock": "playpen",
+      "stats": {
+        "speed": 4,
+        "jump": 4,
+        "range": 4,
+        "recharge": 4,
+        "power": 5,
+        "extraPower": 5
+      },
+      "moves": "ATTACK: Pink Spin & Whoosh\nSPECIAL: Kermit Ground Dash"
+    }
+  ],
+  "painting": [
+    {
+      "title": "CRASH BANDICOOT \u00b7 DEFEAT TO UNLOCK",
+      "enemies": [
+        {
+          "name": "Crash Bandicoot",
+          "x": 4430,
+          "lane": {
+            "left": 4430,
+            "right": 4530
+          },
+          "phase": "JUMP"
+        }
+      ]
+    },
+    {
+      "title": "AMY ROSE \u00b7 DEFEAT TO UNLOCK",
+      "enemies": [
+        {
+          "name": "Amy Rose",
+          "x": 8630,
+          "lane": {
+            "left": 8365,
+            "right": 8810
+          },
+          "phase": "ANY ATTACK"
+        }
+      ]
+    }
+  ],
+  "playpen": [
+    {
+      "title": "WINNIE THE POOH + MISS PIGGY",
+      "enemies": [
+        "Winnie the Pooh",
+        "Miss Piggy"
+      ]
+    }
+  ],
+  "bluey": {
+    "active": true,
+    "account": {
+      "key": "character:91",
+      "max": 2,
+      "name": "Bluey & Bingo",
+      "remaining": 2,
+      "entry": {
+        "used": 1
+      }
+    },
+    "morph": false
+  },
+  "blueyF": true,
+  "blueySpecial": true,
+  "equipPig": true,
+  "pig": {
+    "effective": "piggy779",
+    "account": {
+      "key": "morph:regular769:piggy779",
+      "name": "Miss Piggy",
+      "max": 5,
+      "remaining": 5,
+      "entry": {
+        "used": 1
+      }
+    }
+  },
+  "pigF": true,
+  "waves": 1,
+  "pigSpecial": true,
+  "frogs": 1,
+  "player2": {
+    "duo": true,
+    "account": {
+      "key": "character:91",
+      "max": 2,
+      "name": "Bluey & Bingo",
+      "remaining": 2,
+      "entry": {
+        "used": 1
+      }
+    },
+    "switch": true,
+    "special": true
+  },
+  "assets": {
+    "bowser": [
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "amy": [
+      true,
+      true,
+      true,
+      true
+    ]
+  },
+  "boards": [
+    {
+      "key": "pridelands",
+      "pass": true
+    },
+    {
+      "key": "gotham",
+      "pass": true
+    },
+    {
+      "key": "waterfall",
+      "pass": true
+    },
+    {
+      "key": "tokoyo",
+      "pass": true
+    },
+    {
+      "key": "goomba",
+      "pass": true
+    },
+    {
+      "key": "mountain",
+      "pass": true
+    },
+    {
+      "key": "playpen",
+      "pass": true
+    },
+    {
+      "key": "wonka",
+      "pass": true
+    },
+    {
+      "key": "space",
+      "pass": true
+    },
+    {
+      "key": "coral",
+      "pass": true
+    },
+    {
+      "key": "jungle",
+      "pass": true
+    },
+    {
+      "key": "desert",
+      "pass": true
+    },
+    {
+      "key": "dazed",
+      "pass": true
+    },
+    {
+      "key": "coonfriends",
+      "pass": true
+    },
+    {
+      "key": "andy",
+      "pass": true
+    },
+    {
+      "key": "pizza",
+      "pass": true
+    },
+    {
+      "key": "spooky",
+      "pass": true
+    },
+    {
+      "key": "sentinel",
+      "pass": true
+    },
+    {
+      "key": "mills",
+      "pass": true
+    },
+    {
+      "key": "meadow",
+      "pass": true
+    },
+    {
+      "key": "snow",
+      "pass": true
+    },
+    {
+      "key": "evergreen",
+      "pass": true
+    },
+    {
+      "key": "lava",
+      "pass": true
+    },
+    {
+      "key": "office",
+      "pass": true
+    }
+  ]
+}

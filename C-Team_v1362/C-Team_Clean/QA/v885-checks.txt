@@ -1,0 +1,13 @@
+INITIALIZED 885
+CATALOG 275
+PASS Normal Kansas creates and updates all requested enemies without Pick Your Enemies
+PASS Normal play renders custom additions, not just their stored records
+PASS Kansas patrol lanes avoid full vertical moving-platform sweeps
+PASS Supporting Cast has one Oz pair, switches both ways, and enemies remain separate
+PASS Supergirl flies and slams while Superman fires downward eye lasers
+PASS All Superman flight poses use exactly one XY scale
+PASS Justice League Superman moves at 780 px/s, three times old speed
+PASS Godzilla regular F summons planes without spending a special
+PASS Godzilla special uses original atomic blast and consumes one charge
+PASS Oz duo regular attack uses real input and respects recharge
+TOTAL 10 v885 checks

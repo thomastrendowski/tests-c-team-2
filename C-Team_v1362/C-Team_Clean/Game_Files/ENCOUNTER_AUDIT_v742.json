@@ -1,0 +1,865 @@
+{
+  "portals": [
+    {
+      "key": "jungle",
+      "rows": [
+        {
+          "trip": 0,
+          "blocks": true,
+          "entered": true,
+          "small": true,
+          "width": 960,
+          "locked": true,
+          "returned": true,
+          "side": "left",
+          "cooldown": 0.6666666666666656,
+          "treeIndex": 1,
+          "restoredWidth": 12900,
+          "nextWall": 8700
+        },
+        {
+          "trip": 1,
+          "blocks": true,
+          "entered": true,
+          "small": true,
+          "width": 960,
+          "locked": true,
+          "returned": true,
+          "side": "right",
+          "cooldown": 1,
+          "treeIndex": 1,
+          "restoredWidth": 12900
+        }
+      ]
+    },
+    {
+      "key": "dazed",
+      "rows": [
+        {
+          "trip": 0,
+          "blocks": true,
+          "entered": true,
+          "small": true,
+          "width": 960,
+          "locked": true,
+          "returned": true,
+          "side": "right",
+          "cooldown": 0.6666666666666656,
+          "treeIndex": 0,
+          "restoredWidth": 11700,
+          "nextWall": 6450
+        }
+      ]
+    },
+    {
+      "key": "coonfriends",
+      "rows": [
+        {
+          "trip": 0,
+          "blocks": true,
+          "entered": true,
+          "small": true,
+          "width": 960,
+          "locked": true,
+          "returned": true,
+          "side": "right",
+          "cooldown": 0.6666666666666656,
+          "treeIndex": 0,
+          "restoredWidth": 13177,
+          "nextWall": 6952.04
+        }
+      ]
+    },
+    {
+      "key": "andy",
+      "rows": [
+        {
+          "trip": 0,
+          "blocks": true,
+          "entered": true,
+          "small": true,
+          "width": 960,
+          "locked": true,
+          "returned": true,
+          "side": "right",
+          "cooldown": 0.6666666666666656,
+          "treeIndex": 0,
+          "restoredWidth": 12900,
+          "nextWall": 6808
+        }
+      ]
+    },
+    {
+      "key": "spooky",
+      "rows": [
+        {
+          "trip": 0,
+          "blocks": true,
+          "entered": true,
+          "small": true,
+          "width": 960,
+          "locked": true,
+          "returned": true,
+          "side": "right",
+          "cooldown": 0.6666666666666656,
+          "treeIndex": 0,
+          "restoredWidth": 12900,
+          "nextWall": 6808
+        }
+      ]
+    },
+    {
+      "key": "evergreen",
+      "rows": [
+        {
+          "trip": 0,
+          "blocks": true,
+          "entered": true,
+          "small": false,
+          "width": 1200,
+          "locked": true,
+          "returned": true,
+          "side": "right",
+          "cooldown": 1,
+          "treeIndex": 0,
+          "restoredWidth": 12900
+        }
+      ]
+    },
+    {
+      "key": "desert",
+      "rows": [
+        {
+          "trip": 0,
+          "blocks": true,
+          "entered": true,
+          "small": false,
+          "width": 1200,
+          "locked": true,
+          "returned": true,
+          "side": "right",
+          "cooldown": 0.6499999999999989,
+          "treeIndex": 0,
+          "restoredWidth": 12900,
+          "nextWall": 6610
+        }
+      ]
+    },
+    {
+      "key": "goomba",
+      "rows": [
+        {
+          "trip": 0,
+          "blocks": true,
+          "entered": true,
+          "small": false,
+          "width": 2920,
+          "locked": true,
+          "returned": true,
+          "side": "right",
+          "cooldown": 0.6499999999999989,
+          "treeIndex": 0,
+          "restoredWidth": 12900,
+          "nextWall": 6192
+        }
+      ]
+    },
+    {
+      "key": "meadow",
+      "rows": [
+        {
+          "trip": 0,
+          "blocks": true,
+          "entered": true,
+          "small": false,
+          "width": 2920,
+          "locked": true,
+          "returned": true,
+          "side": "right",
+          "cooldown": 0.6499999999999989,
+          "treeIndex": 0,
+          "restoredWidth": 12900,
+          "nextWall": 6192
+        }
+      ]
+    }
+  ],
+  "bosses": [
+    {
+      "key": "desert",
+      "rows": [
+        {
+          "name": "Fred Flintstone",
+          "start": 4,
+          "steps": [
+            {
+              "kind": "stomp",
+              "hp": 3
+            },
+            {
+              "kind": "special",
+              "hp": 2
+            },
+            {
+              "kind": "bubble",
+              "hp": 1
+            },
+            {
+              "kind": "tnt",
+              "hp": 0,
+              "crate": true,
+              "ready": true
+            }
+          ],
+          "hp": 0,
+          "defeated": true
+        },
+        {
+          "name": "Fred Flintstone",
+          "start": 4,
+          "steps": [
+            {
+              "kind": "stomp",
+              "hp": 3
+            },
+            {
+              "kind": "special",
+              "hp": 2
+            },
+            {
+              "kind": "bubble",
+              "hp": 1
+            },
+            {
+              "kind": "tnt",
+              "hp": 0,
+              "crate": true,
+              "ready": true
+            }
+          ],
+          "hp": 0,
+          "defeated": true
+        }
+      ]
+    },
+    {
+      "key": "wonka",
+      "rows": [
+        {
+          "name": "Willy Wonka",
+          "start": 3,
+          "steps": [
+            {
+              "kind": "stomp",
+              "hp": 2
+            },
+            {
+              "kind": "special",
+              "hp": 1
+            },
+            {
+              "kind": "bubble",
+              "hp": 0
+            }
+          ],
+          "hp": 0,
+          "defeated": true
+        },
+        {
+          "name": "Willy Wonka",
+          "start": 3,
+          "steps": [
+            {
+              "kind": "stomp",
+              "hp": 2
+            },
+            {
+              "kind": "special",
+              "hp": 1
+            },
+            {
+              "kind": "bubble",
+              "hp": 0
+            }
+          ],
+          "hp": 0,
+          "defeated": true
+        },
+        {
+          "name": "Willy Wonka",
+          "start": 3,
+          "steps": [
+            {
+              "kind": "stomp",
+              "hp": 2
+            },
+            {
+              "kind": "special",
+              "hp": 1
+            },
+            {
+              "kind": "bubble",
+              "hp": 0
+            }
+          ],
+          "hp": 0,
+          "defeated": true
+        }
+      ]
+    },
+    {
+      "key": "snow",
+      "rows": [
+        {
+          "name": "Santa",
+          "start": 3,
+          "steps": [
+            {
+              "kind": "stomp",
+              "hp": 2
+            },
+            {
+              "kind": "special",
+              "hp": 1
+            },
+            {
+              "kind": "bubble",
+              "hp": 0
+            }
+          ],
+          "hp": 0,
+          "defeated": true
+        },
+        {
+          "name": "Jovie",
+          "start": 3,
+          "steps": [
+            {
+              "kind": "stomp",
+              "hp": 2
+            },
+            {
+              "kind": "special",
+              "hp": 1
+            },
+            {
+              "kind": "bubble",
+              "hp": 0
+            }
+          ],
+          "hp": 0,
+          "defeated": true
+        },
+        {
+          "name": "Santa",
+          "start": 3,
+          "steps": [
+            {
+              "kind": "stomp",
+              "hp": 2
+            },
+            {
+              "kind": "special",
+              "hp": 1
+            },
+            {
+              "kind": "bubble",
+              "hp": 0
+            }
+          ],
+          "hp": 0,
+          "defeated": true
+        },
+        {
+          "name": "Jovie",
+          "start": 3,
+          "steps": [
+            {
+              "kind": "stomp",
+              "hp": 2
+            },
+            {
+              "kind": "special",
+              "hp": 1
+            },
+            {
+              "kind": "bubble",
+              "hp": 0
+            }
+          ],
+          "hp": 0,
+          "defeated": true
+        },
+        {
+          "name": "Santa",
+          "start": 3,
+          "steps": [
+            {
+              "kind": "stomp",
+              "hp": 2
+            },
+            {
+              "kind": "special",
+              "hp": 1
+            },
+            {
+              "kind": "bubble",
+              "hp": 0
+            }
+          ],
+          "hp": 0,
+          "defeated": true
+        },
+        {
+          "name": "Jovie",
+          "start": 3,
+          "steps": [
+            {
+              "kind": "stomp",
+              "hp": 2
+            },
+            {
+              "kind": "special",
+              "hp": 1
+            },
+            {
+              "kind": "bubble",
+              "hp": 0
+            }
+          ],
+          "hp": 0,
+          "defeated": true
+        }
+      ]
+    },
+    {
+      "key": "evergreen",
+      "rows": [
+        {
+          "name": "Bobby Hill",
+          "start": 3,
+          "steps": [
+            {
+              "kind": "stomp",
+              "hp": 2
+            },
+            {
+              "kind": "special",
+              "hp": 1
+            },
+            {
+              "kind": "bubble",
+              "hp": 0
+            }
+          ],
+          "hp": 0,
+          "defeated": true
+        },
+        {
+          "name": "Brian Griffin",
+          "start": 3,
+          "steps": [
+            {
+              "kind": "stomp",
+              "hp": 2
+            },
+            {
+              "kind": "special",
+              "hp": 1
+            },
+            {
+              "kind": "bubble",
+              "hp": 0
+            }
+          ],
+          "hp": 0,
+          "defeated": true
+        },
+        {
+          "name": "Stewie Griffin",
+          "start": 2,
+          "steps": [
+            {
+              "kind": "stomp",
+              "hp": 1
+            },
+            {
+              "kind": "special",
+              "hp": 0
+            }
+          ],
+          "hp": 0,
+          "defeated": true
+        }
+      ]
+    },
+    {
+      "key": "coonfriends",
+      "rows": [
+        {
+          "name": "Wonder Tweek",
+          "start": 4,
+          "steps": [
+            {
+              "kind": "stomp",
+              "hp": 3
+            },
+            {
+              "kind": "special",
+              "hp": 2
+            },
+            {
+              "kind": "bubble",
+              "hp": 2
+            },
+            {
+              "kind": "tnt",
+              "hp": 1,
+              "crate": true,
+              "ready": true
+            },
+            {
+              "kind": "final",
+              "hp": 0
+            }
+          ],
+          "hp": 0,
+          "defeated": true
+        },
+        {
+          "name": "Call Girl",
+          "start": 3,
+          "steps": [
+            {
+              "kind": "stomp",
+              "hp": 2
+            },
+            {
+              "kind": "special",
+              "hp": 1
+            },
+            {
+              "kind": "bubble",
+              "hp": 0
+            }
+          ],
+          "hp": 0,
+          "defeated": true
+        }
+      ]
+    },
+    {
+      "key": "dazed",
+      "rows": [
+        {
+          "name": "Bobby Hill",
+          "start": 3,
+          "steps": [
+            {
+              "kind": "stomp",
+              "hp": 2
+            },
+            {
+              "kind": "special",
+              "hp": 1
+            },
+            {
+              "kind": "bubble",
+              "hp": 0
+            }
+          ],
+          "hp": 0,
+          "defeated": true
+        },
+        {
+          "name": "Michael Jordan",
+          "start": 3,
+          "steps": [
+            {
+              "kind": "stomp",
+              "hp": 2
+            },
+            {
+              "kind": "special",
+              "hp": 1
+            },
+            {
+              "kind": "bubble",
+              "hp": 0
+            }
+          ],
+          "hp": 0,
+          "defeated": true
+        }
+      ]
+    },
+    {
+      "key": "jungle",
+      "rows": [
+        {
+          "name": "Dixie Kong & Rambi",
+          "start": 3,
+          "steps": [
+            {
+              "kind": "stomp",
+              "hp": 2
+            },
+            {
+              "kind": "special",
+              "hp": 1
+            },
+            {
+              "kind": "bubble",
+              "hp": 0
+            }
+          ],
+          "hp": 0,
+          "defeated": true
+        }
+      ]
+    },
+    {
+      "key": "spooky",
+      "rows": [
+        {
+          "name": "Peter Venkman",
+          "start": 3,
+          "steps": [
+            {
+              "kind": "stomp",
+              "hp": 2
+            },
+            {
+              "kind": "special",
+              "hp": 1
+            },
+            {
+              "kind": "bubble",
+              "hp": 0
+            }
+          ],
+          "hp": 0,
+          "defeated": true
+        },
+        {
+          "name": "Ray Stantz",
+          "start": 3,
+          "steps": [
+            {
+              "kind": "stomp",
+              "hp": 2
+            },
+            {
+              "kind": "special",
+              "hp": 1
+            },
+            {
+              "kind": "bubble",
+              "hp": 0
+            }
+          ],
+          "hp": 0,
+          "defeated": true
+        }
+      ]
+    },
+    {
+      "key": "mountain",
+      "rows": [
+        {
+          "name": "Crash Bandicoot",
+          "start": 3,
+          "steps": [
+            {
+              "kind": "stomp",
+              "hp": 2
+            },
+            {
+              "kind": "special",
+              "hp": 1
+            },
+            {
+              "kind": "bubble",
+              "hp": 0
+            }
+          ],
+          "hp": 0,
+          "defeated": true
+        }
+      ]
+    },
+    {
+      "key": "pizza",
+      "rows": [
+        {
+          "name": "Xena",
+          "start": 3,
+          "steps": [
+            {
+              "kind": "stomp",
+              "hp": 2
+            },
+            {
+              "kind": "special",
+              "hp": 1
+            },
+            {
+              "kind": "bubble",
+              "hp": 0
+            }
+          ],
+          "hp": 0,
+          "defeated": true
+        }
+      ]
+    },
+    {
+      "key": "mills",
+      "rows": [
+        {
+          "name": "Snap",
+          "start": 3,
+          "steps": [
+            {
+              "kind": "stomp",
+              "hp": 2
+            },
+            {
+              "kind": "special",
+              "hp": 1
+            },
+            {
+              "kind": "bubble",
+              "hp": 1
+            },
+            {
+              "kind": "tnt",
+              "hp": 0,
+              "crate": true,
+              "ready": true
+            }
+          ],
+          "hp": 0,
+          "defeated": true
+        }
+      ]
+    },
+    {
+      "key": "sentinel",
+      "rows": [
+        {
+          "name": "Megatron",
+          "start": 3,
+          "steps": [
+            {
+              "kind": "stomp",
+              "hp": 2
+            },
+            {
+              "kind": "special",
+              "hp": 1
+            },
+            {
+              "kind": "bubble",
+              "hp": 0
+            }
+          ],
+          "hp": 0,
+          "defeated": true
+        }
+      ]
+    },
+    {
+      "key": "coral",
+      "rows": [
+        {
+          "name": "Nami",
+          "start": 3,
+          "steps": [
+            {
+              "kind": "stomp",
+              "hp": 2
+            },
+            {
+              "kind": "special",
+              "hp": 1
+            },
+            {
+              "kind": "bubble",
+              "hp": 0
+            }
+          ],
+          "hp": 0,
+          "defeated": true
+        },
+        {
+          "name": "Nami",
+          "start": 3,
+          "steps": [
+            {
+              "kind": "stomp",
+              "hp": 2
+            },
+            {
+              "kind": "special",
+              "hp": 1
+            },
+            {
+              "kind": "bubble",
+              "hp": 0
+            }
+          ],
+          "hp": 0,
+          "defeated": true
+        },
+        {
+          "name": "Nami",
+          "start": 3,
+          "steps": [
+            {
+              "kind": "stomp",
+              "hp": 2
+            },
+            {
+              "kind": "special",
+              "hp": 1
+            },
+            {
+              "kind": "bubble",
+              "hp": 0
+            }
+          ],
+          "hp": 0,
+          "defeated": true
+        }
+      ]
+    },
+    {
+      "key": "waterfall",
+      "rows": [
+        {
+          "name": "Meeko",
+          "start": 3,
+          "steps": [
+            {
+              "kind": "stomp",
+              "hp": 2
+            },
+            {
+              "kind": "special",
+              "hp": 1
+            },
+            {
+              "kind": "bubble",
+              "hp": 0
+            }
+          ],
+          "hp": 0,
+          "defeated": true
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "scope": "Local encounters; other route encounters may be cleared in the test setup before approaching a later boss. These are not full campaign playthroughs."
+}

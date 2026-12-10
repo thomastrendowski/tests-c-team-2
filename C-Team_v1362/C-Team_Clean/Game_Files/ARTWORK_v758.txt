@@ -1,0 +1,1 @@
+Ten transparent RGBA WebP crops from the user-supplied Diddy Kong and Dynamo sheet: idle, walk-0..4, jump and flap-0..2. Background alpha speckles removed; no new AI artwork used in v758. Existing Dexter and pony art is aligned by visible alpha bounds rather than transparent canvas edges. Original uploaded sheets and test screenshots are not included.

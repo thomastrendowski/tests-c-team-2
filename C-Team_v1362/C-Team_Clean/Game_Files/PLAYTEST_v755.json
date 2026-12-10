@@ -1,0 +1,113 @@
+{
+  "myers": {
+    "speed": 3,
+    "jump": 5,
+    "range": 5,
+    "recharge": 3,
+    "power": 3
+  },
+  "catalog": {
+    "key": "dexter755",
+    "name": "Dexter Morgan",
+    "kind": "guest",
+    "engine": "npc",
+    "origin": "Dexter",
+    "franchise": "Dexter",
+    "special": "Regular attack: Action: close needle strike. Range: one star; all other base ratings: five stars. Walking changes pose only while moving. Extra Power: ground pound.",
+    "sprite": "assets/v755/idle.webp",
+    "portrait": "assets/v755/idle.webp",
+    "stats": {
+      "speed": 5,
+      "jump": 5,
+      "range": 1,
+      "recharge": 5,
+      "power": 5,
+      "extraPower": 5
+    },
+    "description": "Regular attack: Action: close needle strike. Range: one star; all other base ratings: five stars. Walking changes pose only while moving. Extra Power: ground pound.\nBonus attack: Ground pound.",
+    "id": "guest:npc:dexter755",
+    "extraPower": 5,
+    "extraPowerName": "Ground Pound",
+    "extraPowerDescription": "Automatically jump to your normal jump height, then slam down with a three-star-range shockwave."
+  },
+  "player": {
+    "myers": "myers",
+    "form": false
+  },
+  "errors": [],
+  "freddy": {
+    "ok": true,
+    "capture": true,
+    "y": 382,
+    "cooldown": 6.5,
+    "events": [
+      {
+        "kind": "summon",
+        "who": "freddy",
+        "target": "Needle test"
+      },
+      {
+        "kind": "grab"
+      }
+    ]
+  },
+  "finish": {
+    "alive": false,
+    "hp": 0,
+    "summons": 0,
+    "events": [
+      {
+        "kind": "summon",
+        "who": "freddy",
+        "target": "Needle test"
+      },
+      {
+        "kind": "grab"
+      },
+      {
+        "kind": "pulledUnder"
+      }
+    ]
+  },
+  "extra": {
+    "ok": true,
+    "before": 5,
+    "after": 4,
+    "hp": 0,
+    "alive": false,
+    "events": [
+      {
+        "kind": "summon",
+        "who": "dexter",
+        "target": "Needle test"
+      },
+      {
+        "kind": "needleOrBossHit",
+        "who": "dexter"
+      }
+    ]
+  },
+  "dexter": {
+    "ok": true,
+    "stats": {
+      "speed": 5,
+      "jump": 5,
+      "range": 1,
+      "recharge": 5,
+      "power": 5,
+      "extraPower": 5
+    },
+    "hp": 0,
+    "alive": false,
+    "cooldown": 2.0000000000000018,
+    "account": {
+      "key": "supporting:npc:dexter755:Dexter Morgan",
+      "max": 5,
+      "name": "Dexter Morgan",
+      "remaining": 5,
+      "entry": {
+        "used": 0
+      }
+    }
+  }
+}

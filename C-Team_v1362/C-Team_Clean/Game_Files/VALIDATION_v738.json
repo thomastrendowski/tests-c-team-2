@@ -1,0 +1,15 @@
+{
+  "checks": [
+    "Four walking frames",
+    "Original frames 1 and 3 unchanged",
+    "Exact extracted pose occupies frames 2 and 4",
+    "Approved Force Push asset retained",
+    "File-origin pixel read is blocked: reproduction security condition confirmed",
+    "Gotham animation loop continues when opened as local HTML",
+    "All four walk frames render without pixel readback",
+    "Every Bane punch and Riddler frame renders under file-origin restrictions"
+  ],
+  "errors": [],
+  "asset": "assets/v738/ahsoka-walk-passing.webp",
+  "garment_pixels_restored": 1059
+}

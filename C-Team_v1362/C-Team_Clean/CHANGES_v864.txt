@@ -1,0 +1,31 @@
+C-Team v864: rollback and focused repairs
+
+The v863 fourth-slot rewrite has been removed. Morph equip, switching and protection bookkeeping return to their pre-v863 behavior. Actual Morph Up transformations are retained. This version does not introduce a new fourth-slot system.
+
+Temporary stats
+- While a Morph Up is active, stat readers use its own displayed star ratings for speed, jump, range and recharge.
+- When the form ends, the regular character's normal stats apply again. Permanent character stats and earned upgrades are not modified.
+- Existing progression remains in place: the active form matches the star ratings shown for that Morph Up.
+
+Clayface
+- Link + Epona's real enemy identity is checked before its generic goomba movement type. He now copies as Link + Epona.
+- Other explicit identities/names also take priority over generic movement types.
+- Failed copies play the shrink sound and leave F ready; no Catwoman fallback.
+- Clayface's F meter uses its dedicated cooldown instead of a stale generic cooldown entry.
+- Being hit while borrowed returns Clayface with F empty and a 12-second recharge, as requested.
+
+Portraits and HUD
+- The Grinch selection-header repair now applies to all 42 Morph Up headers.
+- The HUD names the active form, including Grinch + Max, rather than naming the underlying regular character.
+- Gameplay map-pointer fixes, Sauron jump sizing, Kanye stomp fixes and other earlier non-slot repairs remain.
+
+Validation
+- Tested the actual Goomba Gauntlet Link enemy, whose generic type is goomba: Clayface copies Link + Epona.
+- Tested return on hit and empty F recharge, and failed F input remaining ready.
+- Verified no fourth-slot placeholder row or fourth-slot HUD.
+- Visually inspected Grinch + Max in the game after rollback and verified the HUD identity.
+- Verified all 42 Morph Up header images load.
+- Checked active Morph ratings and return to normal stats for all 42 forms. Compared Grinch movement when activated from Sauron and Clayface; active movement matched and original stats returned afterward.
+- JavaScript syntax and brief build/update/draw checks across all 24 levels passed. This is not a full gameplay completion test.
+
+Extract the entire folder and open Start_Game.html.

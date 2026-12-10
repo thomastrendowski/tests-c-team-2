@@ -1,0 +1,24 @@
+{
+  "build": 770,
+  "regularCharacters": 80,
+  "morphUps": 42,
+  "mainBossesNYC": [
+    "Spidey (Fantastic 4)",
+    "Dr. Octopus",
+    "Shredder",
+    "Iron Man"
+  ],
+  "NYCCaveBoss": {
+    "name": "Hobgoblin",
+    "hp": 3,
+    "damage": "stomp only",
+    "exit": "all enemies and Hobgoblin defeated"
+  },
+  "sha256": {
+    "Game/js/cteam-v664.js": "c45faa103b79853ef486c8b8c5d8ea92d2f11b4c9167ffe932f7aa7668eab506",
+    "Game/assets/v733/story-meadow.webp": "b2db254ee0167023cac6bbcb78b6503065f813ba0ca1dd27d09256529a15360c",
+    "Game/assets/v733/story-goomba.webp": "ab34310c23e0e640090b7432a2460a3e324f375e195aceeecbb6d2e2184e2af1",
+    "Game/assets/v770/doc-frames.json": "d56d9fb1ee1ddd7c590cdb8dc13cea14d42530eb042228657c5865592f4b3169",
+    "Game/assets/v770/doc-voice.mp3": "0b4382c198a1fe89d2e8cdaa19c895420f07fc22c9d489582cc75833cca9f78a"
+  }
+}

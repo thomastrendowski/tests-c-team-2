@@ -1,0 +1,28 @@
+{
+  "sound": {
+    "row": 69,
+    "duration": 1.123265,
+    "readyState": 1,
+    "actualHurt": true,
+    "selection": true,
+    "otherCharacterUnaffected": true,
+    "played": [
+      "file:///workspace/scratch/daf1804611be/game/Game/assets/v778/lincoln-hurt.mp3",
+      "file:///workspace/scratch/daf1804611be/game/Game/assets/v778/lincoln-hurt.mp3"
+    ],
+    "events": [
+      {
+        "kind": "lincolnHurt",
+        "row": 69,
+        "src": "assets/v778/lincoln-hurt.mp3"
+      },
+      {
+        "kind": "lincolnHurt",
+        "row": 69,
+        "src": "assets/v778/lincoln-hurt.mp3"
+      }
+    ],
+    "build": "778"
+  },
+  "errors": []
+}

@@ -1,0 +1,23 @@
+HOMELESS JAFAR REPLACEMENT ART
+
+Generated with the built-in image tool using the original user-provided character
+reference. Production assets: Game/assets/v745/walk-0.webp through walk-3.webp and
+Game/assets/v745/attack.webp. Converted from generated raster output to WebP.
+Game/assets/v745/metrics.json records image bounds, foot anchors, and staff tip.
+All v744 traveler sprites were retired from the deliverable.
+
+Walking prompt: "NEW production walking sprite sheet for the same ragged old
+cartoon traveler ... purple tattered robe, wild blue beard, brown walking stick.
+Exactly FOUR sequential frames in a 2 by 2 grid. Classic Leonardo Ninja Turtle
+side-scroller walk-cycle mechanics: near leg forward heel planted / far leg back
+toe planted; legs cross under hips in passing; opposite contact; opposite passing.
+At least one foot touches the same ground baseline in every frame. No floating,
+no jumping ... identical torso size and head height ... transparent background."
+
+Attack prompt: "ONE new attack sprite for this exact traveler ... match the
+walking-sheet proportions ... full body side view facing right ... firmly planted
+feet ... simply extends his brown wooden walking stick straight forward
+horizontally ... other arm relaxed near body ... whole stick visible ... one
+character, one pose, no glowing effects, transparent background."
+
+No CLI/API fallback was used. Existing older artwork credits remain included.

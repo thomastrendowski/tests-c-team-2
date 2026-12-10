@@ -1,0 +1,77 @@
+{
+  "result": {
+    "initialUses": 5,
+    "midTransform": {
+      "form": "batman",
+      "cooldown": 12,
+      "uses": 99
+    },
+    "returned": {
+      "form": false,
+      "base": true,
+      "cooldown": 11.749999999999996,
+      "uses": 4
+    },
+    "halfRecharge": {
+      "cooldown": 5.749999999999952,
+      "blocked": true
+    },
+    "readyAgain": {
+      "cooldown": 0,
+      "started": true,
+      "form": "joker"
+    },
+    "mimic": {
+      "started": true,
+      "choice": "Goomba",
+      "returnedToRow": 94,
+      "base": true,
+      "cooldown": 12
+    },
+    "harley": {
+      "hammer": true,
+      "hammerDoesNotSummon": true,
+      "special": true,
+      "helpers": 1,
+      "remaining": 4
+    },
+    "previews": [
+      {
+        "name": "Mr. Freeze",
+        "row": 31,
+        "choice": "Mr. Freeze",
+        "error": null
+      },
+      {
+        "name": "Riddler",
+        "row": 69,
+        "key": "riddler679",
+        "choice": "Riddler",
+        "error": null
+      },
+      {
+        "name": "Army Man · Radio",
+        "row": 69,
+        "key": "armyradio733",
+        "choice": "Army Man · Radio",
+        "error": null
+      },
+      {
+        "name": "Batman",
+        "row": 69,
+        "key": "batman828",
+        "choice": "Batman",
+        "error": null
+      }
+    ],
+    "kool": {
+      "equip": true,
+      "special": true,
+      "broken": true,
+      "x": 739,
+      "explosions": 1,
+      "remaining": 4
+    }
+  },
+  "errors": []
+}

@@ -1,0 +1,30 @@
+{
+  "result": {
+    "cards": [
+      {
+        "name": "Clayface",
+        "type": "CHARACTER"
+      },
+      {
+        "name": "Kool-Aid Man",
+        "type": "MORPH UP"
+      },
+      {
+        "name": "Mr. Freeze",
+        "type": "SUPPORTING CAST"
+      }
+    ],
+    "koolStats": {
+      "speed": 5,
+      "jump": 5,
+      "range": 5,
+      "recharge": 5,
+      "power": 5,
+      "extraPower": 5
+    },
+    "koolUses": 5,
+    "claySound": "assets/v831/clayface-hurt.mp3",
+    "koolSound": "assets/v760/kool-oh-yeah.mp3"
+  },
+  "errors": []
+}

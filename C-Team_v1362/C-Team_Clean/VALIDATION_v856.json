@@ -1,0 +1,80 @@
+{
+  "normal_launcher": {
+    "waterfall": [
+      "Tommy + Reptar",
+      "Lakitu",
+      "Duffman",
+      "Orko & Battle Cat",
+      "Super Bear",
+      "Tommy + Reptar"
+    ],
+    "cruella": {
+      "x": 4506,
+      "y": 404,
+      "room": [
+        4250,
+        5700
+      ],
+      "hp": 2
+    },
+    "copies": [
+      "Tommy + Reptar",
+      "Lakitu",
+      "Duffman",
+      "Orko & Battle Cat",
+      "Super Bear",
+      "Tommy + Reptar"
+    ],
+    "claySpecialHit": true,
+    "bride": {
+      "pickup": true,
+      "stable": true,
+      "attack": true
+    },
+    "superBear": {
+      "walking": true,
+      "punch": true,
+      "damage": true
+    },
+    "renderedCast": true
+  },
+  "local_test": {
+    "waterfall": [
+      "Tommy + Reptar",
+      "Lakitu",
+      "Duffman",
+      "Orko & Battle Cat",
+      "Super Bear",
+      "Tommy + Reptar"
+    ],
+    "cruella": {
+      "x": 4506,
+      "y": 404,
+      "room": [
+        4250,
+        5700
+      ],
+      "hp": 2
+    },
+    "copies": [
+      "Tommy + Reptar",
+      "Lakitu",
+      "Duffman",
+      "Orko & Battle Cat",
+      "Super Bear",
+      "Tommy + Reptar"
+    ],
+    "claySpecialHit": true,
+    "bride": {
+      "pickup": true,
+      "stable": true,
+      "attack": true
+    },
+    "superBear": {
+      "walking": true,
+      "punch": true,
+      "damage": true
+    },
+    "renderedCast": true
+  }
+}

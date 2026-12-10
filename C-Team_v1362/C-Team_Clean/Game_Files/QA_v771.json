@@ -1,0 +1,1055 @@
+{
+  "initial": {
+    "regular": 80,
+    "morph": 42,
+    "supporting": [
+      "Abominable Snowman",
+      "Aladdin on Magic Carpet",
+      "Apocalypse",
+      "Army Man · Bazooka",
+      "Army Man · Grenade",
+      "Army Man · Radio",
+      "Army Man · Rifle",
+      "Bane",
+      "Bartman",
+      "Bebop",
+      "Bender",
+      "Bobby Hill",
+      "Boo",
+      "Brian Griffin",
+      "Buzz Bee",
+      "Call Girl",
+      "Captain Crunch",
+      "Casper the Friendly Ghost",
+      "Catwoman",
+      "Chain Chomp",
+      "Chuck E. Cheese",
+      "Cosmic Brownie",
+      "Crazy Cat Lady",
+      "Creature from the Black Lagoon",
+      "Crocodile",
+      "Dexter Morgan",
+      "Diddy Kong & Dynamo",
+      "Dilophosaurus",
+      "Dixie Kong & Rambi",
+      "Donatello",
+      "Donkey Kong & Rambi",
+      "Dory",
+      "Duffman",
+      "Evil-Lyn",
+      "Fastpass",
+      "Flying Koopa",
+      "Fred Flintstone",
+      "Freddy Krueger",
+      "Frosty the Snowman",
+      "Gambit",
+      "Gandalf",
+      "Goomba",
+      "Green Goblin",
+      "Green M&M",
+      "Grim Reaper",
+      "Hamburglar",
+      "Homeless Jafar",
+      "Hulk Hogan",
+      "Human Kite",
+      "Iago",
+      "Iceman",
+      "Jafar",
+      "Jax",
+      "Jovie",
+      "Juggernaut",
+      "Kano",
+      "Kermit the Frog",
+      "Kitana",
+      "Kodos",
+      "Kool-Aid Man",
+      "Legolas",
+      "Leonardo (Leo)",
+      "Link + Epona",
+      "Lisa Simpson",
+      "Little Caesar",
+      "Liu Kang",
+      "Loch Ness Monster",
+      "Lord Vader (Before Lava)",
+      "Mace Windu",
+      "Mage Marge",
+      "McDonald's Fries",
+      "Meeko",
+      "Megatron",
+      "Metroid",
+      "Mint-Berry Crunch",
+      "Mordor Orc",
+      "Mosquito",
+      "Mr. Potato Head",
+      "Mummy",
+      "Mysterion",
+      "Nemo",
+      "Nightcrawler",
+      "Oatmeal Creme Pie",
+      "Orko & Battle Cat",
+      "Otto the Orange",
+      "Peddler & Camel",
+      "Penguin",
+      "Peter Venkman",
+      "Poison Ivy",
+      "Pongo",
+      "Principal Skinner",
+      "Rampage",
+      "Raphael",
+      "Ray Stantz",
+      "Red M&M",
+      "Rex",
+      "Riddler",
+      "Road Runner",
+      "Rocksteady",
+      "Ronald McDonald",
+      "Santa with Bazooka",
+      "Scar",
+      "Scorpion",
+      "Sentinel",
+      "Shao Kahn",
+      "Snap",
+      "Snuffleupagus",
+      "Sonya Blade",
+      "Stewie Griffin",
+      "Sub-Zero",
+      "Swiper",
+      "The Coon",
+      "TIE Fighter",
+      "Timon",
+      "Tommy + Reptar",
+      "Tony the Tiger",
+      "Toolshed",
+      "Toucan Sam",
+      "Trix Rabbit",
+      "Troll",
+      "Troll Moe",
+      "Tupperware",
+      "Werewolf",
+      "Willy Wonka",
+      "Winnie the Pooh",
+      "Wonder Tweek",
+      "Wonder Woman",
+      "Xena",
+      "Yellow M&M",
+      "Yeti",
+      "Yukon Cornelius",
+      "Zebra Cakes Zebra"
+    ],
+    "localUnlocked": true,
+    "labels": [
+      [
+        69,
+        [
+          "Axe Throw",
+          "Returning Axe"
+        ]
+      ],
+      [
+        16,
+        [
+          "Lightsaber Wave",
+          "Force Push"
+        ]
+      ],
+      [
+        8,
+        [
+          "Adam Sandler",
+          "Transformation"
+        ]
+      ],
+      [
+        19,
+        [
+          "Twin Erasers",
+          "Palette Toss"
+        ]
+      ],
+      [
+        40,
+        [
+          "QB Swap + Short Erratic Pass",
+          "Ground Pound"
+        ]
+      ],
+      [
+        80,
+        [
+          "Rapid Snowball Volley",
+          "Present Volley"
+        ]
+      ],
+      [
+        49,
+        [
+          "5 Star Professor Chaos",
+          "Coon and Friends Roulette"
+        ]
+      ],
+      [
+        10,
+        [
+          "Laser",
+          "Rex"
+        ]
+      ],
+      [
+        39,
+        [
+          "Passive Counter Kick • Immune to Environments",
+          "Atomic Roundhouse"
+        ]
+      ],
+      [
+        79,
+        [
+          "Death by Obesity",
+          "Dash Attack"
+        ]
+      ],
+      [
+        60,
+        [
+          "Cookie Blast",
+          "Snuffleupagus Stampede"
+        ]
+      ],
+      [
+        82,
+        [
+          "101 Dalmatians",
+          "Cruella’s Roadster"
+        ]
+      ],
+      [
+        45,
+        [
+          "Dragon Sweep",
+          "Twin Dragon Sweep"
+        ]
+      ],
+      [
+        62,
+        [
+          "Force Choke + Push",
+          "Extra Power"
+        ]
+      ],
+      [
+        4,
+        [
+          "Tag-Team Combo",
+          "Gambit’s Kinetic Volley"
+        ]
+      ],
+      [
+        36,
+        [
+          "Dragon Fire",
+          "Fireball"
+        ]
+      ],
+      [
+        22,
+        [
+          "Explorer Star",
+          "Swiper Snatch"
+        ]
+      ],
+      [
+        89,
+        [
+          "Tentacle Punch",
+          "Rock Throw"
+        ]
+      ],
+      [
+        61,
+        [
+          "Wrecking Ball",
+          "Bomb Lob"
+        ]
+      ],
+      [
+        46,
+        [
+          "Flying + Extra Credit Gravity Bomb",
+          "Flight"
+        ]
+      ],
+      [
+        11,
+        [
+          "Gloomy Daze",
+          "Honey Pot Backup"
+        ]
+      ],
+      [
+        86,
+        [
+          "Box of Surprises",
+          "Dash Attack"
+        ]
+      ],
+      [
+        64,
+        [
+          "Corrupting Magic",
+          "Soul Drain"
+        ]
+      ],
+      [
+        21,
+        [
+          "Atomic Blast",
+          "Anti-Air Atomic Breath"
+        ]
+      ],
+      [
+        54,
+        [
+          "I Tawt I Taw a Puddy Tat",
+          "Beep-Beep Backup"
+        ]
+      ],
+      [
+        20,
+        [
+          "Purple Shake",
+          "McDonaldland Backup"
+        ]
+      ],
+      [
+        52,
+        [
+          "Leaf Blower",
+          "Tractor Dash"
+        ]
+      ],
+      [
+        18,
+        [
+          "Propane Flame",
+          "Bobby’s Kick"
+        ]
+      ],
+      [
+        66,
+        [
+          "Hammer Slam + Gotham Helpers",
+          "Hammer Heart Slam"
+        ]
+      ],
+      [
+        28,
+        [
+          "Pizza Toss",
+          "Pizza Monster"
+        ]
+      ],
+      [
+        44,
+        [
+          "Toothbrush Slam",
+          "Flight"
+        ]
+      ],
+      [
+        87,
+        [
+          "Tongue Capture",
+          "Ground Pound"
+        ]
+      ],
+      [
+        88,
+        [
+          "Arrow Shot",
+          "Rainbow Blast"
+        ]
+      ],
+      [
+        78,
+        [
+          "Pistol Shot",
+          "Mummy"
+        ]
+      ],
+      [
+        76,
+        [
+          "5,000-Candle Dash",
+          "Ground Pound"
+        ]
+      ],
+      [
+        55,
+        [
+          "Snack Attack",
+          "Debbie Mascot Dash"
+        ]
+      ],
+      [
+        24,
+        [
+          "The Claw",
+          "Alien Drop"
+        ]
+      ],
+      [
+        33,
+        [
+          "Rainbow Rise",
+          "Projectile Burst"
+        ]
+      ],
+      [
+        53,
+        [
+          "SLH Stun → Fairy Bomb",
+          "Springfield Sibling Backup"
+        ]
+      ],
+      [
+        12,
+        [
+          "Mega Meg",
+          "Griffin Backup"
+        ]
+      ],
+      [
+        9,
+        [
+          "Smooth Sparkle",
+          "Dash Attack"
+        ]
+      ],
+      [
+        0,
+        [
+          "Parkour",
+          "Projectile Burst"
+        ]
+      ],
+      [
+        71,
+        [
+          "Knockout Combo",
+          "Ear Nibble"
+        ]
+      ],
+      [
+        6,
+        [
+          "Minion Mech",
+          "Banana Peel"
+        ]
+      ],
+      [
+        43,
+        [
+          "Pink Whoosh",
+          "Kermit Ground Dash"
+        ]
+      ],
+      [
+        70,
+        [
+          "Tail Whip",
+          "Dash Attack"
+        ]
+      ],
+      [
+        31,
+        [
+          "Freeze Blaster",
+          "Ice Spike Slam"
+        ]
+      ],
+      [
+        57,
+        [
+          "Syrup Hadouken",
+          "Maple Bottle Volley"
+        ]
+      ],
+      [
+        17,
+        [
+          "Magic School Bus",
+          "Seeking Sun"
+        ]
+      ],
+      [
+        72,
+        [
+          "Mushu Dragon Blast",
+          "Mushu Fireball"
+        ]
+      ],
+      [
+        34,
+        [
+          "Shapeshift Copy",
+          "Unstoppable Backup"
+        ]
+      ],
+      [
+        26,
+        [
+          "Pounce",
+          "Ground Pound"
+        ]
+      ],
+      [
+        83,
+        [
+          "Zeus Thunderstorm",
+          "Mirage Tempo"
+        ]
+      ],
+      [
+        27,
+        [
+          "Candy Shot",
+          "Wonka"
+        ]
+      ],
+      [
+        85,
+        [
+          "You Get a Car!",
+          "Dash Attack"
+        ]
+      ],
+      [
+        65,
+        [
+          "Prime Dash Slash",
+          "Decepticon Backup"
+        ]
+      ],
+      [
+        2,
+        [
+          "Shorts Rain",
+          "Ground Pound"
+        ]
+      ],
+      [
+        81,
+        [
+          "Cutlass Swing",
+          "Cannon Blast"
+        ]
+      ],
+      [
+        25,
+        [
+          "Leaf Storm",
+          "Meeko"
+        ]
+      ],
+      [
+        73,
+        [
+          "Mind Control",
+          "Dash Attack"
+        ]
+      ],
+      [
+        14,
+        [
+          "Psychic Burst",
+          "Confusion"
+        ]
+      ],
+      [
+        50,
+        [
+          "Crayon Trap",
+          "Projectile Burst"
+        ]
+      ],
+      [
+        63,
+        [
+          "Ice Beam Burst",
+          "Metroid Hunt"
+        ]
+      ],
+      [
+        29,
+        [
+          "Orange Mace Strike",
+          "Mordor Army"
+        ]
+      ],
+      [
+        13,
+        [
+          "Boo Orbit",
+          "Exploding Scooby Snack"
+        ]
+      ],
+      [
+        23,
+        [
+          "Cactus Rise",
+          "Projectile Burst"
+        ]
+      ],
+      [
+        47,
+        [
+          "Sharing Is Caring",
+          "Rainbow Blast"
+        ]
+      ],
+      [
+        77,
+        [
+          "Technodrome Laser",
+          "Bebop and Rocksteady"
+        ]
+      ],
+      [
+        67,
+        [
+          "Purple Energy Blast",
+          "Staff Possession"
+        ]
+      ],
+      [
+        74,
+        [
+          "Explosive Diarrhea",
+          "Ground Pound"
+        ]
+      ],
+      [
+        48,
+        [
+          "Possession",
+          "Slime Ball"
+        ]
+      ],
+      [
+        38,
+        [
+          "Frog Bolt",
+          "Fireball"
+        ]
+      ],
+      [
+        42,
+        [
+          "Web Pull",
+          "Web Slam"
+        ]
+      ],
+      [
+        58,
+        [
+          "Marshmallow Meltdown",
+          "Cross the Streams"
+        ]
+      ],
+      [
+        35,
+        [
+          "Stomp",
+          "Dinosaur Dash"
+        ]
+      ],
+      [
+        51,
+        [
+          "Kick, Run & People's Elbow",
+          "Hulkamania Backup"
+        ]
+      ],
+      [
+        75,
+        [
+          "Thing, Lend Me a Hand",
+          "Werewolf Ambush"
+        ]
+      ],
+      [
+        37,
+        [
+          "Flying Monkey Horde",
+          "Flight"
+        ]
+      ],
+      [
+        41,
+        [
+          "Dino Spin",
+          "Fred Flintstone"
+        ]
+      ],
+      [
+        15,
+        [
+          "Lobster Drop",
+          "Transformation"
+        ]
+      ]
+    ],
+    "katUses": 4,
+    "stats": {
+      "speed": 2,
+      "jump": 2,
+      "range": 3,
+      "recharge": 5,
+      "power": 2,
+      "extraPower": 4
+    }
+  },
+  "kermit": {
+    "ok": true,
+    "before": {
+      "key": "character:43",
+      "max": 5,
+      "name": "Miss Piggy",
+      "remaining": 5,
+      "entry": {
+        "used": 1
+      }
+    },
+    "after": {
+      "key": "character:43",
+      "max": 5,
+      "name": "Miss Piggy",
+      "remaining": 4,
+      "entry": {
+        "used": 1
+      }
+    },
+    "origin": 1508,
+    "remaining": 0,
+    "events": [
+      {
+        "kind": "kermitEnemyAdded"
+      },
+      {
+        "kind": "kermitEnemyAdded"
+      },
+      {
+        "kind": "kermitRise",
+        "x": 1508,
+        "range": 480
+      },
+      {
+        "kind": "kermitDash"
+      },
+      {
+        "kind": "kermitArrived"
+      }
+    ],
+    "enemies": [
+      {
+        "x": 4986,
+        "y": 272,
+        "floor": 360
+      }
+    ]
+  },
+  "doc": {
+    "ok": true,
+    "rock": true,
+    "events": [
+      {
+        "kind": "docClaw"
+      },
+      {
+        "kind": "docRock"
+      }
+    ],
+    "cast": 0,
+    "rocks": 1
+  },
+  "nessie": {
+    "ok": true,
+    "extra": true,
+    "before": {
+      "key": "supporting:npc:nessie771:Loch Ness Monster",
+      "max": 2,
+      "name": "Loch Ness Monster",
+      "remaining": 2,
+      "entry": {
+        "used": 1
+      }
+    },
+    "after": {
+      "key": "supporting:npc:nessie771:Loch Ness Monster",
+      "max": 2,
+      "name": "Loch Ness Monster",
+      "remaining": 1,
+      "entry": {
+        "used": 1
+      }
+    },
+    "grounded": true,
+    "pounds": 0,
+    "events": [
+      {
+        "kind": "supportAction",
+        "name": "Loch Ness Monster"
+      },
+      {
+        "kind": "nessieGroundImpact"
+      }
+    ],
+    "extraState": {
+      "kind": "dash",
+      "key": "npc:nessie771:Loch Ness Monster",
+      "name": "Loch Ness Monster",
+      "id": "double701:support710:1",
+      "row": 89,
+      "t": 0,
+      "x": 1000,
+      "y": 416,
+      "originY": 416,
+      "dir": 1,
+      "vy": -720,
+      "gravity": 1600,
+      "jump": 3,
+      "seen": {},
+      "phase": "rise",
+      "apex": 416
+    },
+    "copy": [
+      "The legend is real. The landing is everyone else’s problem.",
+      "Action (F): leap, ground-pound, and send out a three-star-range shockwave. Extra Power: dash forward through enemies. Appears as an enemy in Tokyo, Bikini Bottom, and Office Hours."
+    ]
+  },
+  "grounding": [
+    {
+      "r": 86,
+      "key": "forrest682",
+      "events": [
+        {
+          "kind": "groundAnchor",
+          "name": "Forrest Gump",
+          "delta": 6.850202429149817
+        }
+      ],
+      "feet": 472
+    },
+    {
+      "r": 88,
+      "key": "katniss752",
+      "events": [
+        {
+          "kind": "groundAnchor",
+          "name": "Katniss + My Little Pony",
+          "delta": -0.5
+        }
+      ],
+      "feet": 472
+    },
+    {
+      "r": 28,
+      "events": [
+        {
+          "kind": "groundAnchor",
+          "name": "Harry Vanderspiegel",
+          "delta": 1.896000000000015
+        }
+      ],
+      "feet": 472
+    }
+  ],
+  "randall": {
+    "key": "randall769",
+    "events": [
+      {
+        "kind": "groundAnchor",
+        "name": "Forrest Gump",
+        "delta": 6.850202429149817
+      },
+      {
+        "kind": "groundAnchor",
+        "name": "Katniss + My Little Pony",
+        "delta": -0.5
+      },
+      {
+        "kind": "groundAnchor",
+        "name": "Harry Vanderspiegel",
+        "delta": 1.896000000000015
+      },
+      {
+        "kind": "groundAnchor",
+        "name": "Miss Piggy",
+        "delta": 10
+      },
+      {
+        "kind": "groundAnchor",
+        "name": "Miss Piggy",
+        "delta": 0
+      }
+    ]
+  },
+  "harry": {
+    "ok": true,
+    "elapsed": 0.11499999999999999
+  },
+  "rain": {
+    "active": false,
+    "paused": true,
+    "loop": true,
+    "src": "file:///workspace/scratch/daf1804611be/game/Game/assets/v771/rain-loop.mp3",
+    "stuns": 1
+  },
+  "levels": [
+    {
+      "key": "pridelands",
+      "enemies": 13,
+      "nessie": 0,
+      "kermit": 0
+    },
+    {
+      "key": "gotham",
+      "enemies": 10,
+      "nessie": 0,
+      "kermit": 0
+    },
+    {
+      "key": "waterfall",
+      "enemies": 4,
+      "nessie": 0,
+      "kermit": 0
+    },
+    {
+      "key": "tokoyo",
+      "enemies": 20,
+      "nessie": 3,
+      "kermit": 0
+    },
+    {
+      "key": "goomba",
+      "enemies": 29,
+      "nessie": 0,
+      "kermit": 0
+    },
+    {
+      "key": "mountain",
+      "enemies": 0,
+      "nessie": 0,
+      "kermit": 0
+    },
+    {
+      "key": "playpen",
+      "enemies": 26,
+      "nessie": 0,
+      "kermit": 0
+    },
+    {
+      "key": "wonka",
+      "enemies": 28,
+      "nessie": 0,
+      "kermit": 0
+    },
+    {
+      "key": "space",
+      "enemies": 14,
+      "nessie": 0,
+      "kermit": 0
+    },
+    {
+      "key": "coral",
+      "enemies": 16,
+      "nessie": 3,
+      "kermit": 0
+    },
+    {
+      "key": "jungle",
+      "enemies": 12,
+      "nessie": 0,
+      "kermit": 0
+    },
+    {
+      "key": "desert",
+      "enemies": 12,
+      "nessie": 0,
+      "kermit": 0
+    },
+    {
+      "key": "dazed",
+      "enemies": 16,
+      "nessie": 0,
+      "kermit": 1
+    },
+    {
+      "key": "coonfriends",
+      "enemies": 0,
+      "nessie": 0,
+      "kermit": 0
+    },
+    {
+      "key": "andy",
+      "enemies": 7,
+      "nessie": 0,
+      "kermit": 0
+    },
+    {
+      "key": "pizza",
+      "enemies": 36,
+      "nessie": 0,
+      "kermit": 0
+    },
+    {
+      "key": "spooky",
+      "enemies": 31,
+      "nessie": 0,
+      "kermit": 0
+    },
+    {
+      "key": "sentinel",
+      "enemies": 36,
+      "nessie": 0,
+      "kermit": 0
+    },
+    {
+      "key": "mills",
+      "enemies": 19,
+      "nessie": 0,
+      "kermit": 0
+    },
+    {
+      "key": "meadow",
+      "enemies": 16,
+      "nessie": 0,
+      "kermit": 0
+    },
+    {
+      "key": "snow",
+      "enemies": 31,
+      "nessie": 0,
+      "kermit": 0
+    },
+    {
+      "key": "evergreen",
+      "enemies": 10,
+      "nessie": 0,
+      "kermit": 0
+    },
+    {
+      "key": "lava",
+      "enemies": 24,
+      "nessie": 0,
+      "kermit": 0
+    },
+    {
+      "key": "office",
+      "enemies": 39,
+      "nessie": 0,
+      "kermit": 0
+    }
+  ],
+  "errors": []
+}

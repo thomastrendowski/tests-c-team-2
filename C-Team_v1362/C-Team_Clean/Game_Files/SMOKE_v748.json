@@ -1,0 +1,21 @@
+{
+  "errors": [],
+  "barrels": {
+    "count": 4,
+    "hp": [
+      4,
+      3,
+      2,
+      1,
+      0
+    ],
+    "defeated": true,
+    "rule": "TNT ONLY · 4 BLASTS"
+  },
+  "hud": [
+    {
+      "t": "Peter Venkman · SPECIAL   •   Ray Stantz · JUMP   •   King Boo · SPECIAL",
+      "y": 151
+    }
+  ]
+}

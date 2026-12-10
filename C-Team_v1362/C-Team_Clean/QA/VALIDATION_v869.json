@@ -1,0 +1,22 @@
+{
+  "build": 869,
+  "new_webp_frames": 26,
+  "new_webp_bytes": 651880,
+  "checks": [
+    "two new workshop bosses, 2 HP each, special-only",
+    "actual stomps do not damage Kevin or Pigeon Lady",
+    "Sticky Bandits draw only Harry and Marv",
+    "Juggernaut idle static, shared art and five-star stats",
+    "Jack single hand-height projectile and extended-hand pose",
+    "Kevin ground car and Pigeon Lady thrown bird",
+    "three charges and ground-pound specials for both new supporting entries",
+    "PlayPlace pickup and storyboard image mapping",
+    "Harry attack clock 1.2x faster",
+    "snow, spooky, playpen, sentinel build/update/draw",
+    "all launcher script files present",
+    "new images transparent WebP"
+  ],
+  "limitations": [
+    "simulated DOM/canvas/audio engine checks; no full browser playthrough or audio listening check"
+  ]
+}

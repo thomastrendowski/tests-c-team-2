@@ -1,0 +1,37 @@
+BOOT_ERRORS []
+BOSSES [
+  { x: 4250, bosses: [ [Object], [Object] ] },
+  { x: 8500, bosses: [ [Object], [Object], [Object] ] },
+  {
+    x: 12500,
+    bosses: [
+      [Object], [Object],
+      [Object], [Object],
+      [Object], [Object],
+      [Object], [Object]
+    ]
+  }
+]
+BOSS_DAMAGE Kevin McCallister stomp false 2
+BOSS_DAMAGE Kevin McCallister special true 1
+ACTUAL_STOMP_SPECIAL_ONLY Kevin McCallister 2
+BOSS_DAMAGE Pigeon Lady stomp false 2
+BOSS_DAMAGE Pigeon Lady special true 1
+ACTUAL_STOMP_SPECIAL_ONLY Pigeon Lady 2
+NO_EXTRA_GRINCH true
+STICKY_BODY_ONLY 2 NO_BLUEY true
+JUG_IDLE_FIXED true JUG_STATS { speed: 5, jump: 5, range: 5, recharge: 5, power: 5, extraPower: 5 }
+JUG_SHARED_HELPER_ART true
+JACK_SINGLE_PUMPKIN 1 HAND_Y 402 FEET 472 EXTENDED_HAND_FRAME true
+HOME_F Kevin McCallister car y 464 floor 472
+HOME_SPECIAL Kevin McCallister stomp charges 2
+HOME_F Pigeon Lady pigeon y 391.9 floor 472
+HOME_SPECIAL Pigeon Lady stomp charges 2
+BOSS_PROJECTILES [ 'pigeon', 'car' ]
+PLAYPLACE_STORY 9692 323 PRESENT true IMAGE true
+HARRY_ATTACK_CLOCK 0.07935 MULTIPLIER 1.2
+LEVEL snow OK
+LEVEL spooky OK
+LEVEL playpen OK
+LEVEL sentinel OK
+ALL_TARGETED_CHECKS_PASSED

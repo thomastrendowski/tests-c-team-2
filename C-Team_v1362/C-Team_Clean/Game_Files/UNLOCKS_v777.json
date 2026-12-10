@@ -1,0 +1,10 @@
+{
+  "before": false,
+  "afterCoral": false,
+  "afterPlayplace": true,
+  "name": "Bluey & Bingo",
+  "level": "playpen",
+  "regular": 80,
+  "morph": 42,
+  "afterReload": true
+}

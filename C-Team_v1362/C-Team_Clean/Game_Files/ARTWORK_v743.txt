@@ -1,0 +1,34 @@
+V743 ARTWORK
+
+Chuck E. Cheese: generated with the built-in image tool; a six-pose transparent
+walking sheet was generated, then edited to include clear passing and raised-knee
+poses. Equal grid cells were extracted, cleaned at the alpha fringe, and encoded
+as WebP for game rendering: Game/assets/v743/chuck-walk-0.webp through -5.webp.
+Final prompt: "Keep the exact character design, colors, illustration style and
+side view facing right. Replace repeated poses with a functional six-frame walk
+cycle in a 3 by 2 grid of identical cells ... legs visibly alternate and pass one
+another ... full body, consistent scale and ground baseline, separated figures,
+transparent background, no labels, no text."
+
+Brick wall: generated with the built-in image tool and encoded as WebP at
+Game/assets/v743/brick-wall.webp.
+Prompt: "Seamless square brick wall texture for 2D platform game. Front
+orthographic view of weathered reddish brown masonry, small evenly laid
+rectangular bricks, subtle stone variation, fine recessed warm gray mortar,
+polished illustrated videogame environment art ... no perspective, no graffiti,
+no symbols, no holes, no objects, no text, no border."
+
+Jafar: the built-in tool rejected the requested new drawing. No generated Jafar
+image is claimed. Existing Aladdin (Game Gear) sprite artwork was extracted from
+the sheet credited to Mr C at The Spriters Resource and converted to transparent,
+lossless WebP. Files: Game/assets/v743/jafar-idle.webp, jafar-cast.webp, and
+jafar-walk-0.webp through -5.webp.
+Source and extraction credit:
+https://www.spriters-resource.com/game_gear/aladdin/asset/50449/
+The source art is Disney/Sega game artwork; archive sheet supplied by Mr C.
+Prompt attempted: "Jafar from Aladdin, classic red and black robed sorcerer with
+cobra staff ... six separated idle, walking, casting and recoil frames on a
+transparent background, crisp 2D platformer art."
+
+The obsolete v741 pizza monster and v742 Chuck still are no longer shipped.
+Earlier artwork notes are retained as historical version notes.

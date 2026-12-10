@@ -1,0 +1,132 @@
+BOOT []
+ROOMS [
+  { kind: 'workshop614', x: 4250, bosses: [ [Object], [Object] ] },
+  {
+    kind: 'workshop614',
+    x: 8500,
+    bosses: [ [Object], [Object], [Object] ]
+  },
+  {
+    kind: 'workshop614',
+    x: 12500,
+    bosses: [ [Object], [Object], [Object], [Object], [Object], [Object] ]
+  }
+]
+CAST [
+  { name: 'Jack Skellington', x: 1630, y: 370 },
+  { name: 'Clarice', x: 2972, y: 388 },
+  { name: 'Harry', x: 924, y: 390 },
+  { name: 'Marv', x: 3607, y: 376 },
+  { name: 'Jack Skellington', x: 6424, y: 370 },
+  { name: 'Clarice', x: 7462, y: 388 },
+  { name: 'Harry', x: 5878, y: 390 },
+  { name: 'Marv', x: 7953, y: 376 },
+  { name: 'Jack Skellington', x: 10594, y: 370 },
+  { name: 'Clarice', x: 11537, y: 388 },
+  { name: 'Harry', x: 10098, y: 390 },
+  { name: 'Marv', x: 11983, y: 376 },
+  { name: 'Jack Skellington', x: 14725, y: 370 },
+  { name: 'Clarice', x: 15822, y: 388 },
+  { name: 'Harry', x: 14109, y: 390 },
+  { name: 'Marv', x: 16342, y: 376 }
+]
+MUSIC assets/v868/misfit-toys.mp3
+SANTA_STOMP 4250 1 -273.19999999999993 [ { kind: 'workshopStomp', name: 'Santa', hp: 1 } ]
+SANTA_STOMP 8500 1 -273.19999999999993 [ { kind: 'workshopStomp', name: 'Santa', hp: 1 } ]
+SANTA_STOMP 12500 1 -273.19999999999993 [ { kind: 'workshopStomp', name: 'Santa', hp: 1 } ]
+HEART [ { x: 10628, y: 210 }, { x: 12138, y: 255 } ]
+GUNS 0
+SUPPORT Jack Skellington jack868 {
+  key: 'supporting:npc:jack868:Jack Skellington',
+  max: 5,
+  name: 'Jack Skellington',
+  remaining: 5,
+  entry: { used: 0 }
+} 5 STATS { speed: 5, jump: 5, range: 2, recharge: 5, power: 5, extraPower: 5 } { speed: 5, jump: 5, range: 2, recharge: 5, power: 5, extraPower: 5 }
+F true
+ACTIONS 0 0
+EXTRA true
+SUPPORT Clarice clarice868 {
+  key: 'supporting:npc:clarice868:Clarice',
+  max: 2,
+  name: 'Clarice',
+  remaining: 2,
+  entry: { used: 0 }
+} 2 STATS {
+  speed: 4,
+  jump: 3,
+  range: 2,
+  recharge: 4,
+  power: 3,
+  extraPower: undefined
+} {
+  speed: 4,
+  jump: 3,
+  range: 2,
+  recharge: 4,
+  power: 3,
+  extraPower: undefined
+}
+F true
+ACTIONS 0 0
+EXTRA true
+SUPPORT Sticky Bandits stickyBandits868 {
+  key: 'supporting:npc:stickyBandits868:Sticky Bandits',
+  max: 2,
+  name: 'Sticky Bandits',
+  remaining: 2,
+  entry: { used: 0 }
+} 2 STATS {
+  speed: 3,
+  jump: 3,
+  range: 3,
+  recharge: 3,
+  power: 3,
+  extraPower: undefined
+} {
+  speed: 3,
+  jump: 3,
+  range: 3,
+  recharge: 3,
+  power: 3,
+  extraPower: undefined
+}
+F true
+ACTIONS 0 0
+SWAP true marv true true true
+EXTRA true
+DAMAGE 4250 stomp true 1
+DAMAGE 4250 projectile true 1
+DAMAGE 4250 special true 1
+DAMAGE 4250 bubble true 1
+DAMAGE 8500 stomp true 1
+DAMAGE 8500 projectile true 1
+DAMAGE 8500 special true 1
+DAMAGE 8500 bubble true 1
+DAMAGE 12500 stomp true 1
+DAMAGE 12500 projectile true 1
+DAMAGE 12500 special true 1
+DAMAGE 12500 bubble true 1
+MOVEMENT { accel: 0.75, maxSpeed: 0.75, friction: 1, jump: 1, gravity: 1 } { accel: 0.75, maxSpeed: 0.75, friction: 1, jump: 1, gravity: 1 } true
+BANDIT_ATTACK Harry true dash
+BANDIT_SPECIAL Harry true pound
+BANDIT_ATTACK Marv true dash
+BANDIT_SPECIAL Marv true pound
+BANDIT_ATTACK Harry true dash
+BANDIT_SPECIAL Harry true pound
+BANDIT_ATTACK Marv true dash
+BANDIT_SPECIAL Marv true pound
+BANDIT_ATTACK Harry true dash
+BANDIT_SPECIAL Harry true pound
+BANDIT_ATTACK Marv true dash
+BANDIT_SPECIAL Marv true pound
+BANDIT_ATTACK Harry true dash
+BANDIT_SPECIAL Harry true pound
+BANDIT_ATTACK Marv true dash
+BANDIT_SPECIAL Marv true pound
+LEVEL snow assets/v868/misfit-toys.mp3
+LEVEL spooky assets/v868/haunted-hollow.mp3
+LEVEL coral assets/v868/bikini-bottom.mp3
+LEVEL sentinel file:///workspace/scratch/585acd9e86b9/v868/C-Team_Clean/Game_Files/Game/assets/5c65fa14c244ebf2b460.mp3
+LEVEL lava assets/18ce2e2620036643867ecdca.mp3
+ERRORS []

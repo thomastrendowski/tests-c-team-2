@@ -1,0 +1,16 @@
+v1038 supporting cast corrections
+
+Ariel: shared source scale across movement and attack poses.
+Bane: Beetlejuice rumble sound. Bobby: Hank special arrival sound.
+Christmas Vader: attack feet aligned with walking ground anchor.
+Green Lantern: all poses down another 4 pixels. Kodos: explicit 8-pixel lower render.
+Homeless Jafar: 1/1.3 scale and Gandalf-style white orb.
+Jubilee: complete repaired attack frame. Triton: supporting cast doubled.
+Legolas: walk and full bow attack frames enlarged.
+Leo, Raph, Don: 360 px/sec rush plus dash sound.
+Megatron: F jet flyby, Special ground pound.
+Otto: native alpha frames preserve blue trousers.
+Poison Ivy: plant-only attack omits duplicate runner.
+Poppy: retained half-size 52-pixel supporting cast rendering.
+
+Validation: automated engine, render geometry, audio dispatch and ZIP integrity checks. Live browser/controller playtest not completed.

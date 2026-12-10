@@ -1,0 +1,68 @@
+{
+  "result": {
+    "pigInCharacters": false,
+    "pigGuest": [
+      "guest"
+    ],
+    "clayLabels": [
+      "Copy Nearest Enemy",
+      "Gotham Shapeshift"
+    ],
+    "riddlerClean": true,
+    "charges": {
+      "clay": 5,
+      "harley": 5,
+      "pig": 4,
+      "butters": 3
+    },
+    "copyStarted": true,
+    "hitReturn": {
+      "form": false,
+      "base": true,
+      "row": 94,
+      "cooldown": 12
+    },
+    "freezeFireAudio": [
+      "6f281885d77544201621.mp3"
+    ],
+    "freezeHitAudio": [
+      "80aad7373286f2515c56.mp3",
+      "6f281885d77544201621.mp3",
+      "80aad7373286f2515c56.mp3"
+    ],
+    "koolResolved": "assets/v760/kool-oh-yeah.mp3",
+    "koolClick": true,
+    "koolPlayed": "kool-oh-yeah.mp3",
+    "portraits": [
+      {
+        "name": "Army Man \u00b7 Radio",
+        "valid": true,
+        "source": "embedded"
+      },
+      {
+        "name": "Riddler",
+        "valid": true,
+        "source": "embedded"
+      },
+      {
+        "name": "Pig Pen",
+        "valid": true,
+        "source": "embedded"
+      }
+    ]
+  },
+  "errors": [],
+  "portrait_audit": {
+    "missingSupportingPortraits": []
+  },
+  "regression": {
+    "lock": {
+      "returned": true,
+      "cooldown": 12,
+      "blocked": true
+    },
+    "wallBroken": true,
+    "passedWall": true,
+    "errors": []
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "build": 772,
+  "regularCharacters": 80,
+  "morphUps": 42,
+  "changes": [
+    "Bluey + Bingo shared Morph Up; Amy Rose preserved as Supporting Cast",
+    "WebP idle/walk/jump/fall/attack frames and shared portrait",
+    "Riddler F sound for both sisters",
+    "Keyboard and controller duo switching; shared cooldown, shield, health and uses",
+    "Nessie and Kermit Supporting Cast; Nessie Ground Pound / Dash",
+    "Kermit ground emergence and return dash; Dazed & Confused enemy",
+    "Opaque foot anchoring, Doc crop cleanup and sound changes, faster Harry Action",
+    "Both abilities in selection, Katniss Extra Power 4, looped rain, Awesomeo offset"
+  ],
+  "sha256": {
+    "Game/js/cteam-v664.js": "894d7e0825e1136237892be35bae92219ecbdb882be797c4ba0f10575b00c53f",
+    "Game/js/controls-v760.js": "5ae77e9464b02b43fc78b4f9888c2c1f6d35d314f60a3f4a47a33626651cd9b6",
+    "Game/js/gamepad-v760.js": "7309e68bee2b574f6d8761091f2483b5ee1a1cbe91cdd4aad70faa33f1e19400",
+    "Game/assets/v772/portrait.webp": "fbf24ab79c82fd52326726dd207ffdcd7a00ed53f085139d57fff353b3cf30b6"
+  }
+}

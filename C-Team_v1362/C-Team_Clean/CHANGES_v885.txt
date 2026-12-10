@@ -1,0 +1,10 @@
+C-Team v885
+
+- Ordinary authored additions now render and update without Pick Your Enemies enabled.
+- Definitely Not Kansas: Superman and Supergirl on both portal sides, Freddy Krueger, Mint-Berry Crunch, three Cowardly Lions, existing Orko/Battle Cat and NFL encounter.
+- Scarecrow + Cowardly Lion Supporting Cast duo. Separate enemies remain in Kansas. Duo Switch or held airborne Jump swaps members.
+- Enemy lanes avoid full moving-platform sweeps, including portal/platform pockets.
+- Supergirl uses a flight/slam hostile special. Superman uses eye lasers.
+- Justice League Superman flies 3x faster at one common sprite scale.
+- Godzilla regular attack: anti-air breath and falling planes. Special: original atomic blast and shockwave, consuming one special charge.
+- Automated integration/regression checks passed. Full browser playthrough not performed.

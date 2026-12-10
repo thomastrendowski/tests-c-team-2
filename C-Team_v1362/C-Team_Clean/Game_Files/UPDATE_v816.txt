@@ -1,0 +1,5 @@
+v816 includes all v815 changes.
+Supplied Colors of the Wind sheet converted to transparent WebP. Eight effect regions animate outward and expand across screen, with labels excluded from the frame crops. Existing damage and charge logic preserved.
+Added supplied 4.91-second Colors of the Wind audio layered with existing special sound.
+Swapped Grinch F and special voice clips. Kept exploding present visuals, damage and bomb sound.
+Validation: JS syntax, v814/v815 regression checks, targeted wind cast and actual canvas render, new audio decode/duration, ZIP integrity. Full manual gameplay/audio listening not performed.

@@ -1,0 +1,36 @@
+{
+  "errors": [],
+  "catalog": [
+    {
+      "name": "Diddy + Yoshi",
+      "key": "diddyyoshi751"
+    },
+    {
+      "name": "Diddy Kong & Dynamo",
+      "key": "dynamo751"
+    }
+  ],
+  "boards": [
+    {
+      "level": "goomba",
+      "names": [
+        "Diddy + Yoshi",
+        "Diddy + Yoshi"
+      ]
+    },
+    {
+      "level": "jungle",
+      "names": [
+        "Diddy + Yoshi",
+        "Diddy + Yoshi"
+      ]
+    },
+    {
+      "level": "office",
+      "names": [
+        "Diddy + Yoshi",
+        "Diddy + Yoshi"
+      ]
+    }
+  ]
+}

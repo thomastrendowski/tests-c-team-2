@@ -1,0 +1,1404 @@
+{
+  "targeted": {
+    "out": {
+      "checks": [
+        "Controls appear in tutorial",
+        "Controls hidden on menu",
+        "Controls hidden outside tutorial",
+        "Xena in Pizza Panic",
+        "Bane on raised platform",
+        "Bane uses three walking frames",
+        "Bane activates on platform",
+        "Bane punches",
+        "Meeko alone in Waterfall cave",
+        "Meeko within cave",
+        "Pooh mini-boss in PlayPlace",
+        "Megazord mini-boss in Tokyo",
+        "Snap throws treat projectile",
+        "Snap has four walking frames",
+        "Four Army Men Supporting Cast variants",
+        "Bane and Snap Supporting Cast",
+        "Snap supporting cast equips",
+        "Snap supporting power starts",
+        "Supporting Snap throws damaging treat",
+        "Prelude unlocked, other art locked",
+        "Storyboard pickup unlocks and persists",
+        "Gold replacement grants art, no Morph bubble",
+        "Uncollected gallery gray placeholder without revealed artwork",
+        "Collected gallery artwork visible",
+        "Two final level storyboards",
+        "Dora Extra Power starts",
+        "Dora Extra Power plays hurt clip once"
+      ],
+      "audit": [
+        {
+          "level": "pridelands",
+          "name": "The Pride Lands",
+          "rooms": [],
+          "factories": [],
+          "aRooms": [],
+          "mid": [],
+          "other": [],
+          "portal": false,
+          "timon": true,
+          "legacy": [
+            {
+              "key": "_ct695Midbosses",
+              "names": []
+            },
+            {
+              "key": "_ct727Bosses",
+              "names": []
+            },
+            {
+              "key": "_ct621BossKeys",
+              "names": [
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null
+              ]
+            }
+          ]
+        },
+        {
+          "level": "gotham",
+          "name": "Gotham",
+          "rooms": [
+            {
+              "title": "BANE",
+              "enemies": [
+                "Bane"
+              ]
+            }
+          ],
+          "factories": [],
+          "aRooms": [],
+          "mid": [],
+          "other": [],
+          "portal": false,
+          "timon": false,
+          "legacy": [
+            {
+              "key": "_ct695Midbosses",
+              "names": []
+            },
+            {
+              "key": "_ct727Bosses",
+              "names": []
+            },
+            {
+              "key": "_ct621BossKeys",
+              "names": [
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null
+              ]
+            }
+          ]
+        },
+        {
+          "level": "waterfall",
+          "name": "Water \"Fall\"",
+          "rooms": [
+            {
+              "title": "WATERFALL CAVE \u00b7 MEEKO",
+              "enemies": [
+                "Meeko"
+              ]
+            }
+          ],
+          "factories": [],
+          "aRooms": [],
+          "mid": [],
+          "other": [],
+          "portal": false,
+          "timon": false,
+          "legacy": [
+            {
+              "key": "_ct695Midbosses",
+              "names": []
+            },
+            {
+              "key": "_ct727Bosses",
+              "names": []
+            },
+            {
+              "key": "_ct621BossKeys",
+              "names": [
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null
+              ]
+            }
+          ]
+        },
+        {
+          "level": "tokoyo",
+          "name": "Tokoyo",
+          "rooms": [
+            {
+              "title": "MEGAZORD",
+              "enemies": [
+                "Megazord"
+              ]
+            }
+          ],
+          "factories": [],
+          "aRooms": [],
+          "mid": [],
+          "other": [],
+          "portal": false,
+          "timon": false,
+          "legacy": [
+            {
+              "key": "_ct695Midbosses",
+              "names": []
+            },
+            {
+              "key": "_ct727Bosses",
+              "names": []
+            },
+            {
+              "key": "_ct621BossKeys",
+              "names": [
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null
+              ]
+            }
+          ]
+        },
+        {
+          "level": "goomba",
+          "name": "Goomba Gauntlet",
+          "rooms": [],
+          "factories": [],
+          "aRooms": [],
+          "mid": [],
+          "other": [],
+          "portal": false,
+          "timon": false,
+          "legacy": [
+            {
+              "key": "_ct695Midbosses",
+              "names": []
+            },
+            {
+              "key": "_ct727Bosses",
+              "names": []
+            },
+            {
+              "key": "_ct621BossKeys",
+              "names": [
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null
+              ]
+            }
+          ]
+        },
+        {
+          "level": "mountain",
+          "name": "Partly Cloudy Painting",
+          "rooms": [
+            {
+              "title": "CRASH BANDICOOT \u00b7 DEFEAT TO UNLOCK",
+              "enemies": [
+                "Crash Bandicoot"
+              ]
+            }
+          ],
+          "factories": [],
+          "aRooms": [],
+          "mid": [],
+          "other": [],
+          "portal": false,
+          "timon": false,
+          "legacy": [
+            {
+              "key": "_ct695Midbosses",
+              "names": []
+            },
+            {
+              "key": "_ct727Bosses",
+              "names": []
+            },
+            {
+              "key": "_ct621BossKeys",
+              "names": [
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null
+              ]
+            }
+          ]
+        },
+        {
+          "level": "playpen",
+          "name": "PlayPlace",
+          "rooms": [
+            {
+              "title": "WINNIE THE POOH",
+              "enemies": [
+                "Winnie the Pooh"
+              ]
+            }
+          ],
+          "factories": [],
+          "aRooms": [],
+          "mid": [],
+          "other": [],
+          "portal": false,
+          "timon": false,
+          "legacy": [
+            {
+              "key": "_ct695Midbosses",
+              "names": []
+            },
+            {
+              "key": "_ct727Bosses",
+              "names": []
+            },
+            {
+              "key": "_ct621BossKeys",
+              "names": [
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null
+              ]
+            }
+          ]
+        },
+        {
+          "level": "wonka",
+          "name": "Wonka Factory",
+          "rooms": [],
+          "factories": [
+            {
+              "kind": "factory",
+              "name": "Willy Wonka"
+            },
+            {
+              "kind": "factory",
+              "name": "Willy Wonka"
+            },
+            {
+              "kind": "factory",
+              "name": "Willy Wonka"
+            }
+          ],
+          "aRooms": [],
+          "mid": [],
+          "other": [],
+          "portal": false,
+          "timon": false,
+          "legacy": [
+            {
+              "key": "_ct695Midbosses",
+              "names": []
+            },
+            {
+              "key": "_ct727Bosses",
+              "names": []
+            },
+            {
+              "key": "_ct621BossKeys",
+              "names": [
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null
+              ]
+            }
+          ]
+        },
+        {
+          "level": "space",
+          "name": "Definitely Not Kansas",
+          "rooms": [],
+          "factories": [],
+          "aRooms": [],
+          "mid": [],
+          "other": [],
+          "portal": false,
+          "timon": false,
+          "legacy": [
+            {
+              "key": "_ct695Midbosses",
+              "names": []
+            },
+            {
+              "key": "_ct727Bosses",
+              "names": []
+            },
+            {
+              "key": "_ct621BossKeys",
+              "names": [
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null
+              ]
+            }
+          ]
+        },
+        {
+          "level": "coral",
+          "name": "Bikini Bottom",
+          "rooms": [
+            {
+              "title": "CORAL CAVE 1 \u00b7 CLEAR ALL ENEMIES",
+              "enemies": [
+                "Nami",
+                "Nemo",
+                "Dory"
+              ]
+            },
+            {
+              "title": "CORAL CAVE 2 \u00b7 CLEAR ALL ENEMIES",
+              "enemies": [
+                "Nami",
+                "Nemo",
+                "Dory"
+              ]
+            },
+            {
+              "title": "CORAL CAVE 3 \u00b7 CLEAR ALL ENEMIES",
+              "enemies": [
+                "Nami",
+                "Nemo",
+                "Dory"
+              ]
+            }
+          ],
+          "factories": [
+            {
+              "kind": "cave"
+            },
+            {
+              "kind": "cave"
+            },
+            {
+              "kind": "cave"
+            }
+          ],
+          "aRooms": [],
+          "mid": [],
+          "other": [],
+          "portal": false,
+          "timon": false,
+          "legacy": [
+            {
+              "key": "_ct695Midbosses",
+              "names": []
+            },
+            {
+              "key": "_ct727Bosses",
+              "names": []
+            },
+            {
+              "key": "_ct621BossKeys",
+              "names": [
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null
+              ]
+            }
+          ]
+        },
+        {
+          "level": "jungle",
+          "name": "Vamanous Jungle",
+          "rooms": [
+            {
+              "title": "HOLLOW TREE 1",
+              "enemies": [
+                "Dixie Kong & Rambi",
+                "Kremling",
+                "Kremling",
+                "Kremling"
+              ]
+            },
+            {
+              "title": "HOLLOW TREE 2",
+              "enemies": [
+                "Dixie Kong & Rambi",
+                "Donkey Kong & Rambi",
+                "Kremling",
+                "Kremling",
+                "Kremling"
+              ]
+            }
+          ],
+          "factories": [],
+          "aRooms": [],
+          "mid": [],
+          "other": [],
+          "portal": false,
+          "timon": false,
+          "legacy": [
+            {
+              "key": "_ct695Midbosses",
+              "names": []
+            },
+            {
+              "key": "_ct727Bosses",
+              "names": []
+            },
+            {
+              "key": "_ct621BossKeys",
+              "names": [
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null
+              ]
+            }
+          ]
+        },
+        {
+          "level": "desert",
+          "name": "Shaq Shaqti\u2019s Sand Trap",
+          "rooms": [],
+          "factories": [],
+          "aRooms": [
+            {
+              "name": "Michael Jordan",
+              "kind": "pyramid"
+            },
+            {
+              "name": "Fred Flintstone",
+              "kind": "pyramid"
+            },
+            {
+              "kind": "pyramid"
+            },
+            {
+              "name": "Fred Flintstone",
+              "kind": "pyramid"
+            },
+            {
+              "name": "Michael Jordan",
+              "kind": "pyramid"
+            }
+          ],
+          "mid": [],
+          "other": [],
+          "portal": false,
+          "timon": false,
+          "legacy": [
+            {
+              "key": "_ct695Midbosses",
+              "names": []
+            },
+            {
+              "key": "_ct727Bosses",
+              "names": []
+            },
+            {
+              "key": "_ct621BossKeys",
+              "names": [
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null
+              ]
+            }
+          ]
+        },
+        {
+          "level": "dazed",
+          "name": "Wherever Psyduck Lives",
+          "rooms": [],
+          "factories": [],
+          "aRooms": [],
+          "mid": [],
+          "other": [],
+          "portal": true,
+          "timon": false,
+          "legacy": [
+            {
+              "key": "_ct695Midbosses",
+              "names": []
+            },
+            {
+              "key": "_ct727Bosses",
+              "names": []
+            },
+            {
+              "key": "_ct621BossKeys",
+              "names": [
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null
+              ]
+            }
+          ]
+        },
+        {
+          "level": "coonfriends",
+          "name": "Coon & Friends",
+          "rooms": [],
+          "factories": [],
+          "aRooms": [],
+          "mid": [],
+          "other": [],
+          "portal": true,
+          "timon": false,
+          "legacy": [
+            {
+              "key": "_ct695Midbosses",
+              "names": []
+            },
+            {
+              "key": "_ct727Bosses",
+              "names": []
+            },
+            {
+              "key": "_ct621BossKeys",
+              "names": [
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null
+              ]
+            }
+          ]
+        },
+        {
+          "level": "andy",
+          "name": "Andy's Room",
+          "rooms": [
+            {
+              "title": "UNDER ANDY\u2019S BED",
+              "enemies": [
+                "Army rifle",
+                "Army bazooka",
+                "Army radio",
+                "Army grenade",
+                "Army rifle",
+                "Army bazooka",
+                "Army radio",
+                "Army grenade"
+              ]
+            }
+          ],
+          "factories": [],
+          "aRooms": [],
+          "mid": [],
+          "other": [],
+          "portal": false,
+          "timon": false,
+          "legacy": [
+            {
+              "key": "_ct695Midbosses",
+              "names": []
+            },
+            {
+              "key": "_ct727Bosses",
+              "names": []
+            },
+            {
+              "key": "_ct621BossKeys",
+              "names": [
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null
+              ]
+            }
+          ]
+        },
+        {
+          "level": "pizza",
+          "name": "Minion's Pizza Panic",
+          "rooms": [
+            {
+              "title": "XENA \u00b7 WARRIOR PRINCESS",
+              "enemies": [
+                "Xena"
+              ]
+            }
+          ],
+          "factories": [],
+          "aRooms": [],
+          "mid": [],
+          "other": [],
+          "portal": false,
+          "timon": false,
+          "legacy": [
+            {
+              "key": "_ct695Midbosses",
+              "names": []
+            },
+            {
+              "key": "_ct727Bosses",
+              "names": []
+            },
+            {
+              "key": "_ct621BossKeys",
+              "names": [
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null
+              ]
+            }
+          ]
+        },
+        {
+          "level": "spooky",
+          "name": "Haunted Hollow",
+          "rooms": [],
+          "factories": [],
+          "aRooms": [],
+          "mid": [],
+          "other": [],
+          "portal": false,
+          "timon": false,
+          "legacy": [
+            {
+              "key": "_ct695Midbosses",
+              "names": []
+            },
+            {
+              "key": "_ct727Bosses",
+              "names": []
+            },
+            {
+              "key": "_ct621BossKeys",
+              "names": [
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null
+              ]
+            }
+          ]
+        },
+        {
+          "level": "sentinel",
+          "name": "Sentinel Factory",
+          "rooms": [],
+          "factories": [],
+          "aRooms": [],
+          "mid": [
+            "Megatron"
+          ],
+          "other": [],
+          "portal": false,
+          "timon": false,
+          "legacy": [
+            {
+              "key": "_ct695Midbosses",
+              "names": [
+                "Megatron"
+              ]
+            },
+            {
+              "key": "_ct727Bosses",
+              "names": []
+            },
+            {
+              "key": "_ct621BossKeys",
+              "names": [
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null
+              ]
+            }
+          ]
+        },
+        {
+          "level": "mills",
+          "name": "Smooth Criminal Cereal",
+          "rooms": [
+            {
+              "title": "SNAP \u00b7 RICE CRISPY TOSS",
+              "enemies": [
+                "Snap"
+              ]
+            }
+          ],
+          "factories": [],
+          "aRooms": [],
+          "mid": [],
+          "other": [],
+          "portal": false,
+          "timon": false,
+          "legacy": [
+            {
+              "key": "_ct695Midbosses",
+              "names": []
+            },
+            {
+              "key": "_ct727Bosses",
+              "names": []
+            },
+            {
+              "key": "_ct621BossKeys",
+              "names": [
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null
+              ]
+            }
+          ]
+        },
+        {
+          "level": "meadow",
+          "name": "NYC Rooftop",
+          "rooms": [],
+          "factories": [],
+          "aRooms": [],
+          "mid": [],
+          "other": [],
+          "portal": false,
+          "timon": false,
+          "legacy": [
+            {
+              "key": "_ct695Midbosses",
+              "names": []
+            },
+            {
+              "key": "_ct727Bosses",
+              "names": []
+            },
+            {
+              "key": "_ct621BossKeys",
+              "names": [
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null
+              ]
+            }
+          ]
+        },
+        {
+          "level": "snow",
+          "name": "Island of Misfit Toys",
+          "rooms": [],
+          "factories": [],
+          "aRooms": [],
+          "mid": [],
+          "other": [
+            [
+              "Santa",
+              "Jovie"
+            ],
+            [
+              "Santa",
+              "Jovie"
+            ],
+            [
+              "Santa",
+              "Jovie"
+            ]
+          ],
+          "portal": false,
+          "timon": false,
+          "legacy": [
+            {
+              "key": "_ct695Midbosses",
+              "names": []
+            },
+            {
+              "key": "_ct727Bosses",
+              "names": []
+            },
+            {
+              "key": "_ct621BossKeys",
+              "names": [
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null
+              ]
+            }
+          ]
+        },
+        {
+          "level": "evergreen",
+          "name": "Detention on Evergreen Terrace",
+          "rooms": [],
+          "factories": [],
+          "aRooms": [],
+          "mid": [
+            "Bartman",
+            "Lisa Simpson",
+            "Troll Moe"
+          ],
+          "other": [],
+          "portal": false,
+          "timon": false,
+          "legacy": [
+            {
+              "key": "_ct695Midbosses",
+              "names": [
+                "Bartman",
+                "Lisa Simpson",
+                "Troll Moe"
+              ]
+            },
+            {
+              "key": "_ct727Bosses",
+              "names": []
+            },
+            {
+              "key": "_ct621BossKeys",
+              "names": [
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null
+              ]
+            },
+            {
+              "key": "_ct725Bosses",
+              "names": []
+            }
+          ]
+        },
+        {
+          "level": "lava",
+          "name": "Mordor",
+          "rooms": [],
+          "factories": [],
+          "aRooms": [],
+          "mid": [],
+          "other": [],
+          "portal": false,
+          "timon": false,
+          "legacy": [
+            {
+              "key": "_ct695Midbosses",
+              "names": []
+            },
+            {
+              "key": "_ct727Bosses",
+              "names": []
+            },
+            {
+              "key": "_ct725Bosses",
+              "names": []
+            },
+            {
+              "key": "_ct621BossKeys",
+              "names": [
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null
+              ]
+            }
+          ]
+        },
+        {
+          "level": "office",
+          "name": "Office Hours",
+          "rooms": [],
+          "factories": [],
+          "aRooms": [],
+          "mid": [],
+          "other": [],
+          "portal": false,
+          "timon": false,
+          "legacy": [
+            {
+              "key": "_ct695Midbosses",
+              "names": []
+            },
+            {
+              "key": "_ct727Bosses",
+              "names": []
+            },
+            {
+              "key": "_ct725Bosses",
+              "names": []
+            },
+            {
+              "key": "_ct621BossKeys",
+              "names": [
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null
+              ]
+            }
+          ]
+        }
+      ],
+      "dom": [
+        {
+          "id": "score",
+          "cls": "",
+          "text": "P1 \u2b50 3000"
+        },
+        {
+          "id": "",
+          "cls": "v97SpecialS",
+          "text": "ATTACK"
+        }
+      ]
+    },
+    "errors": [],
+    "missing": []
+  },
+  "combat_portals_local": {
+    "data": {
+      "checks": [
+        "Bane encounter activates",
+        "Bane takes exactly one hit",
+        "Bane cannot take duplicate hit",
+        "Subsequent Bane hit",
+        "Bane clears encounter and opens gate",
+        "Meeko encounter activates",
+        "Meeko takes exactly one hit",
+        "Meeko cannot take duplicate hit",
+        "Subsequent Meeko hit",
+        "Meeko clears encounter and opens gate",
+        "Winnie the Pooh encounter activates",
+        "Winnie the Pooh takes exactly one hit",
+        "Winnie the Pooh cannot take duplicate hit",
+        "Subsequent Winnie the Pooh hit",
+        "Winnie the Pooh clears encounter and opens gate",
+        "Megazord encounter activates",
+        "Megazord takes exactly one hit",
+        "Megazord cannot take duplicate hit",
+        "Subsequent Megazord hit",
+        "Subsequent Megazord hit",
+        "Megazord clears encounter and opens gate",
+        "Snap encounter activates",
+        "Snap takes exactly one hit",
+        "Snap cannot take duplicate hit",
+        "Subsequent Snap hit",
+        "Snap clears encounter and opens gate",
+        "Xena encounter activates",
+        "Xena takes exactly one hit",
+        "Xena cannot take duplicate hit",
+        "Subsequent Xena hit",
+        "Xena clears encounter and opens gate",
+        "Authored storyboard has gold-heart size",
+        "Storyboard stays on authored ledge",
+        "Player overlap collects storyboard",
+        "Gold Bubble upgrade removed",
+        "Rice crispy WebP loads",
+        "Meeko uses existing artwork converted to WebP",
+        "All six new Supporting Cast entries in catalog",
+        "goomba passage entrance installed",
+        "Goomba cave guardian preserved",
+        "meadow passage entrance installed",
+        "desert passage entrance installed",
+        "spooky passage entrance installed",
+        "evergreen passage entrance installed",
+        "dazed passage entrance installed",
+        "Cottage bosses preserved",
+        "coonfriends passage entrance installed",
+        "Coon room bosses preserved",
+        "office passage entrance installed"
+      ],
+      "portals": [
+        {
+          "key": "goomba",
+          "names": [
+            "Donkey Kong & Rambi"
+          ]
+        },
+        {
+          "key": "meadow",
+          "names": [
+            "Xena",
+            "Dr. Doom",
+            "Supergirl",
+            "Mega Man",
+            "Bebop",
+            "Rocksteady"
+          ]
+        },
+        {
+          "key": "desert",
+          "names": [
+            "Aladdin on Magic Carpet",
+            "Iago"
+          ]
+        },
+        {
+          "key": "spooky",
+          "names": [
+            "Peter Venkman",
+            "Ray Stantz"
+          ]
+        },
+        {
+          "key": "evergreen",
+          "names": [
+            "Bobby Hill",
+            "Brian Griffin",
+            "Stewie Griffin"
+          ]
+        },
+        {
+          "key": "dazed",
+          "names": [
+            "Brian Griffin",
+            "Stewie Griffin"
+          ]
+        },
+        {
+          "key": "coonfriends",
+          "names": [
+            "The Coon",
+            "Mysterion",
+            "Human Kite",
+            "Toolshed",
+            "Fastpass",
+            "Mosquito",
+            "Call Girl",
+            "Tupperware",
+            "Mint-Berry Crunch",
+            "Professor Timothy",
+            "Wonder Tweek"
+          ]
+        },
+        {
+          "key": "office",
+          "names": []
+        }
+      ],
+      "local": {
+        "flag": true,
+        "locked": 0,
+        "count": 26
+      }
+    },
+    "errors": [],
+    "missing": []
+  },
+  "webp_assets_decoded": 93
+}

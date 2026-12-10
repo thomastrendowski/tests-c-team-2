@@ -1,0 +1,67 @@
+{
+  "before": {
+    "amy": false,
+    "bowser": false,
+    "regular": 80,
+    "morph": 42,
+    "modes": false
+  },
+  "unlock": {
+    "amy": true,
+    "bowserBefore": false,
+    "bowser": true,
+    "savedFavorites": [
+      "native:wonka",
+      "bowser774:bowser774",
+      "bluey772:blueyBingo772"
+    ],
+    "flag": true
+  },
+  "progress": {
+    "current": {
+      "speed": 1,
+      "jump": 3,
+      "range": 1,
+      "recharge": 3,
+      "power": 5,
+      "extraPower": 5
+    },
+    "maximum": {
+      "speed": 3,
+      "jump": 5,
+      "range": 3,
+      "recharge": 5,
+      "power": 5,
+      "extraPower": 5
+    },
+    "shield": 1,
+    "uses": 3
+  },
+  "waves": [
+    [
+      "Bowser",
+      "Kanye + Yoshi"
+    ],
+    [
+      "Samus",
+      "Ganon"
+    ]
+  ],
+  "reload": {
+    "favorites": [
+      "native:wonka",
+      "bowser774:bowser774",
+      "bluey772:blueyBingo772"
+    ],
+    "draft": [
+      "native:wonka",
+      "bowser774:bowser774",
+      "bluey772:blueyBingo772"
+    ],
+    "amy": true,
+    "bowser": true,
+    "amyMorph": true,
+    "peachSupport": true
+  },
+  "errors": []
+}

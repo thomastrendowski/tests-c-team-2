@@ -1,0 +1,253 @@
+{
+  "spriteChecks": {
+    "errors": [],
+    "animation": {
+      "idleStable": true,
+      "idleKey": "walk-0",
+      "frames": [
+        "walk-0",
+        "walk-1",
+        "walk-2",
+        "walk-3"
+      ],
+      "stoppedKey": "walk-0",
+      "attack": true,
+      "attackKey": "attack",
+      "attackBodyHeight": 100
+    },
+    "ground": [
+      {
+        "key": "walk-0",
+        "soleY": 199,
+        "groundY": 200,
+        "gap": 1
+      },
+      {
+        "key": "walk-1",
+        "soleY": 199,
+        "groundY": 200,
+        "gap": 1
+      },
+      {
+        "key": "walk-2",
+        "soleY": 199,
+        "groundY": 200,
+        "gap": 1
+      },
+      {
+        "key": "walk-3",
+        "soleY": 198,
+        "groundY": 200,
+        "gap": 2
+      },
+      {
+        "key": "attack",
+        "soleY": 199,
+        "groundY": 200,
+        "gap": 1
+      }
+    ],
+    "damage": {
+      "hp": 2,
+      "origin": {
+        "x": 950.7118644067797,
+        "y": 400.135593220339
+      },
+      "castFrame": "attack",
+      "loaded": true
+    },
+    "enemy": {
+      "key": "walk-1",
+      "facing": -1,
+      "vx": -40,
+      "frame": 1,
+      "height": 96
+    }
+  },
+  "portalRegression": {
+    "errors": [],
+    "trips": [
+      {
+        "i": 0,
+        "from": "left",
+        "to": "right",
+        "clear": true,
+        "inside": true,
+        "names": [
+          "Homeless Jafar",
+          "Iago"
+        ],
+        "initialHp": [
+          3,
+          3
+        ],
+        "stomps": [
+          {
+            "name": "Homeless Jafar",
+            "hits": [
+              {
+                "before": 3,
+                "after": 2
+              },
+              {
+                "before": 2,
+                "after": 1
+              },
+              {
+                "before": 1,
+                "after": 0
+              }
+            ],
+            "defeated": true
+          },
+          {
+            "name": "Iago",
+            "hits": [
+              {
+                "before": 3,
+                "after": 2
+              },
+              {
+                "before": 2,
+                "after": 1
+              },
+              {
+                "before": 1,
+                "after": 0
+              }
+            ],
+            "defeated": true
+          }
+        ],
+        "exitLockedBeforeClear": true,
+        "returned": true,
+        "width": 12900,
+        "both": true
+      },
+      {
+        "i": 1,
+        "from": "left",
+        "to": "right",
+        "clear": true,
+        "inside": true,
+        "names": [
+          "Homeless Jafar",
+          "Iago",
+          "Aladdin on Magic Carpet"
+        ],
+        "initialHp": [
+          3,
+          3,
+          3
+        ],
+        "stomps": [
+          {
+            "name": "Homeless Jafar",
+            "hits": [
+              {
+                "before": 3,
+                "after": 2
+              },
+              {
+                "before": 2,
+                "after": 1
+              },
+              {
+                "before": 1,
+                "after": 0
+              }
+            ],
+            "defeated": true
+          },
+          {
+            "name": "Iago",
+            "hits": [
+              {
+                "before": 3,
+                "after": 2
+              },
+              {
+                "before": 2,
+                "after": 1
+              },
+              {
+                "before": 1,
+                "after": 0
+              }
+            ],
+            "defeated": true
+          },
+          {
+            "name": "Aladdin on Magic Carpet",
+            "hits": [
+              {
+                "before": 3,
+                "after": 2
+              },
+              {
+                "before": 2,
+                "after": 1
+              },
+              {
+                "before": 1,
+                "after": 0
+              }
+            ],
+            "defeated": true
+          }
+        ],
+        "exitLockedBeforeClear": true,
+        "returned": true,
+        "width": 12900,
+        "both": true
+      },
+      {
+        "i": 1,
+        "from": "right",
+        "to": "left",
+        "inside": true,
+        "names": [
+          "Homeless Jafar",
+          "Iago",
+          "Aladdin on Magic Carpet"
+        ],
+        "initialHp": [
+          0,
+          0,
+          0
+        ],
+        "stomps": [],
+        "exitLockedBeforeClear": null,
+        "returned": true,
+        "width": 12900,
+        "both": true
+      },
+      {
+        "i": 0,
+        "from": "right",
+        "to": "left",
+        "inside": true,
+        "names": [
+          "Homeless Jafar",
+          "Iago"
+        ],
+        "initialHp": [
+          0,
+          0
+        ],
+        "stomps": [],
+        "exitLockedBeforeClear": null,
+        "returned": true,
+        "width": 12900,
+        "both": true
+      }
+    ],
+    "cues": [
+      "cave727:0",
+      "cave727:1"
+    ]
+  },
+  "syntax": "passed",
+  "htmlScriptPaths": "passed",
+  "scope": "Targeted local checks; not a complete new campaign playthrough."
+}

@@ -1,0 +1,11 @@
+C-Team v862
+
+- Brady attack description: ATTACK: Throw a deflated football.
+- Deflated football rendering now anchors the visible ball pixels to the landing surface, correcting the apparent hovering. Existing travel, drop, deflation and explosion sequence retained.
+- Sauron anchors his visible feet to the ground instead of faint pixels below the boots. Detached sheet fragments removed; shared scale and 7 FPS retained.
+- Katniss walking uses elapsed seconds at 8 FPS, correcting the movement counter being multiplied as if it were seconds. Original four walking images retained, with consistent scale and foot anchor.
+- Tom Brady added as a regular enemy at 70% of Definitely Not Kansas, after the Kansas opening. He patrols, winds up, throws footballs, and can be defeated. His footballs drop, deflate and explode. Throw sounds are limited to visible attacks.
+
+Validation includes targeted ground-contact measurements, Katniss frame order, Brady description and player attack sequence, enemy placement/throws/defeat, JavaScript syntax, and brief build/update/draw checks across all 24 levels. No full gameplay completion test.
+
+Extract the complete folder and open Start_Game.html.

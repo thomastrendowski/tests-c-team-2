@@ -1,0 +1,522 @@
+{
+  "assets/v884/wonder-run-2.webp": {
+    "w": 182,
+    "h": 170,
+    "box": [
+      4,
+      4,
+      178,
+      166
+    ]
+  },
+  "assets/v884/wonder-punch-2.webp": {
+    "w": 245,
+    "h": 167,
+    "box": [
+      4,
+      4,
+      241,
+      163
+    ]
+  },
+  "assets/v884/wonder-run-0.webp": {
+    "w": 167,
+    "h": 169,
+    "box": [
+      4,
+      4,
+      163,
+      165
+    ]
+  },
+  "assets/v884/batman-jump-1.webp": {
+    "w": 192,
+    "h": 180,
+    "box": [
+      44,
+      37,
+      148,
+      175
+    ]
+  },
+  "assets/v884/wonder-dash-5.webp": {
+    "w": 163,
+    "h": 155,
+    "box": [
+      4,
+      4,
+      159,
+      151
+    ]
+  },
+  "assets/v884/batman-run-2.webp": {
+    "w": 192,
+    "h": 164,
+    "box": [
+      47,
+      35,
+      145,
+      159
+    ]
+  },
+  "assets/v884/wonder-punch-0.webp": {
+    "w": 165,
+    "h": 165,
+    "box": [
+      4,
+      4,
+      161,
+      161
+    ]
+  },
+  "assets/v884/wonder-dash-2.webp": {
+    "w": 237,
+    "h": 148,
+    "box": [
+      4,
+      4,
+      233,
+      144
+    ]
+  },
+  "assets/v884/wonder-dash-4.webp": {
+    "w": 208,
+    "h": 146,
+    "box": [
+      4,
+      4,
+      204,
+      142
+    ]
+  },
+  "assets/v884/lantern-energy.webp": {
+    "w": 2172,
+    "h": 724,
+    "box": [
+      821,
+      265,
+      1335,
+      450
+    ]
+  },
+  "assets/v884/wonder-run-1.webp": {
+    "w": 177,
+    "h": 172,
+    "box": [
+      4,
+      4,
+      173,
+      168
+    ]
+  },
+  "assets/v884/wonder-run-3.webp": {
+    "w": 162,
+    "h": 174,
+    "box": [
+      4,
+      4,
+      158,
+      170
+    ]
+  },
+  "assets/v884/batman-throw-1.webp": {
+    "w": 122,
+    "h": 115,
+    "box": [
+      0,
+      2,
+      119,
+      112
+    ]
+  },
+  "assets/v884/batman-run-3.webp": {
+    "w": 192,
+    "h": 164,
+    "box": [
+      47,
+      32,
+      146,
+      160
+    ]
+  },
+  "assets/v884/batman-throw-2.webp": {
+    "w": 103,
+    "h": 117,
+    "box": [
+      0,
+      3,
+      100,
+      114
+    ]
+  },
+  "assets/v884/wonder-run-4.webp": {
+    "w": 166,
+    "h": 178,
+    "box": [
+      4,
+      4,
+      162,
+      174
+    ]
+  },
+  "assets/v884/wonder-run-5.webp": {
+    "w": 137,
+    "h": 175,
+    "box": [
+      4,
+      4,
+      133,
+      171
+    ]
+  },
+  "assets/v884/batman-throw-0.webp": {
+    "w": 126,
+    "h": 119,
+    "box": [
+      2,
+      0,
+      126,
+      117
+    ]
+  },
+  "assets/v884/batman-run-1.webp": {
+    "w": 192,
+    "h": 164,
+    "box": [
+      42,
+      32,
+      149,
+      160
+    ]
+  },
+  "assets/v884/batman-run-0.webp": {
+    "w": 192,
+    "h": 164,
+    "box": [
+      31,
+      29,
+      161,
+      159
+    ]
+  },
+  "assets/v884/wonder-punch-1.webp": {
+    "w": 188,
+    "h": 165,
+    "box": [
+      4,
+      4,
+      184,
+      161
+    ]
+  },
+  "assets/v884/wonder-run-6.webp": {
+    "w": 137,
+    "h": 168,
+    "box": [
+      4,
+      4,
+      133,
+      164
+    ]
+  },
+  "assets/v884/batman-jump-2.webp": {
+    "w": 192,
+    "h": 180,
+    "box": [
+      38,
+      54,
+      152,
+      176
+    ]
+  },
+  "assets/v884/wonder-punch-3.webp": {
+    "w": 154,
+    "h": 167,
+    "box": [
+      4,
+      4,
+      150,
+      163
+    ]
+  },
+  "assets/v884/wonder-dash-3.webp": {
+    "w": 245,
+    "h": 144,
+    "box": [
+      4,
+      4,
+      241,
+      140
+    ]
+  },
+  "assets/v884/batman-jump-0.webp": {
+    "w": 192,
+    "h": 180,
+    "box": [
+      48,
+      64,
+      143,
+      176
+    ]
+  },
+  "assets/v884/wonder-dash-1.webp": {
+    "w": 198,
+    "h": 149,
+    "box": [
+      4,
+      4,
+      194,
+      145
+    ]
+  },
+  "assets/v884/wonder-dash-0.webp": {
+    "w": 190,
+    "h": 150,
+    "box": [
+      4,
+      4,
+      186,
+      146
+    ]
+  },
+  "assets/v883/superman-walk-0.webp": {
+    "w": 95,
+    "h": 123,
+    "box": [
+      10,
+      8,
+      85,
+      110
+    ]
+  },
+  "assets/v883/lantern-fire-0.webp": {
+    "w": 88,
+    "h": 123,
+    "box": [
+      13,
+      8,
+      71,
+      115
+    ]
+  },
+  "assets/v883/superman-walk-3.webp": {
+    "w": 93,
+    "h": 123,
+    "box": [
+      3,
+      8,
+      81,
+      111
+    ]
+  },
+  "assets/v883/lantern-walk-2.webp": {
+    "w": 84,
+    "h": 131,
+    "box": [
+      2,
+      11,
+      69,
+      119
+    ]
+  },
+  "assets/v883/lantern-walk-3.webp": {
+    "w": 88,
+    "h": 131,
+    "box": [
+      6,
+      7,
+      72,
+      115
+    ]
+  },
+  "assets/v883/lantern-fire-1.webp": {
+    "w": 92,
+    "h": 123,
+    "box": [
+      13,
+      8,
+      76,
+      115
+    ]
+  },
+  "assets/v883/superman-fly-3.webp": {
+    "w": 147,
+    "h": 83,
+    "box": [
+      6,
+      14,
+      134,
+      72
+    ]
+  },
+  "assets/v883/lantern-fire-2.webp": {
+    "w": 106,
+    "h": 123,
+    "box": [
+      21,
+      8,
+      91,
+      114
+    ]
+  },
+  "assets/v883/superman-jump-0.webp": {
+    "w": 97,
+    "h": 107,
+    "box": [
+      7,
+      6,
+      86,
+      102
+    ]
+  },
+  "assets/v883/superman-fly-1.webp": {
+    "w": 174,
+    "h": 83,
+    "box": [
+      5,
+      14,
+      162,
+      68
+    ]
+  },
+  "assets/v883/superman-walk-2.webp": {
+    "w": 95,
+    "h": 123,
+    "box": [
+      6,
+      9,
+      87,
+      111
+    ]
+  },
+  "assets/v883/superman-walk-5.webp": {
+    "w": 92,
+    "h": 123,
+    "box": [
+      10,
+      8,
+      76,
+      111
+    ]
+  },
+  "assets/v883/lantern-walk-0.webp": {
+    "w": 89,
+    "h": 129,
+    "box": [
+      10,
+      14,
+      78,
+      118
+    ]
+  },
+  "assets/v883/lantern-fire-5.webp": {
+    "w": 117,
+    "h": 123,
+    "box": [
+      2,
+      8,
+      72,
+      114
+    ]
+  },
+  "assets/v883/superman-walk-1.webp": {
+    "w": 91,
+    "h": 123,
+    "box": [
+      8,
+      8,
+      77,
+      111
+    ]
+  },
+  "assets/v883/lantern-walk-1.webp": {
+    "w": 86,
+    "h": 129,
+    "box": [
+      13,
+      8,
+      86,
+      119
+    ]
+  },
+  "assets/v883/superman-idle-0.webp": {
+    "w": 75,
+    "h": 123,
+    "box": [
+      11,
+      10,
+      61,
+      119
+    ]
+  },
+  "assets/v883/lantern-idle-0.webp": {
+    "w": 70,
+    "h": 138,
+    "box": [
+      7,
+      13,
+      62,
+      131
+    ]
+  },
+  "assets/v883/lantern-jump-0.webp": {
+    "w": 107,
+    "h": 103,
+    "box": [
+      8,
+      4,
+      102,
+      96
+    ]
+  },
+  "assets/v883/superman-fly-0.webp": {
+    "w": 166,
+    "h": 83,
+    "box": [
+      3,
+      10,
+      160,
+      67
+    ]
+  },
+  "assets/v883/superman-walk-4.webp": {
+    "w": 91,
+    "h": 123,
+    "box": [
+      7,
+      8,
+      86,
+      111
+    ]
+  },
+  "assets/v883/lantern-fire-4.webp": {
+    "w": 109,
+    "h": 123,
+    "box": [
+      5,
+      7,
+      97,
+      114
+    ]
+  },
+  "assets/v883/superman-fly-2.webp": {
+    "w": 176,
+    "h": 83,
+    "box": [
+      2,
+      17,
+      171,
+      65
+    ]
+  },
+  "assets/v883/lantern-fire-3.webp": {
+    "w": 108,
+    "h": 123,
+    "box": [
+      10,
+      7,
+      97,
+      114
+    ]
+  }
+}

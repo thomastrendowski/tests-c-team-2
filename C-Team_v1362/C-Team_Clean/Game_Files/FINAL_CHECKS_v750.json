@@ -1,0 +1,19 @@
+{
+  "errors": [],
+  "crypt": {
+    "hp": [
+      3,
+      2
+    ],
+    "locked": true,
+    "exit": "outdoor",
+    "players": [
+      7228,
+      7252
+    ]
+  },
+  "pause": {
+    "before": 0.08333333333333333,
+    "after": 0.08333333333333333
+  }
+}

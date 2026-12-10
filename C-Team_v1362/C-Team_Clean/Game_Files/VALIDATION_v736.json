@@ -1,0 +1,736 @@
+{
+  "targeted": {
+    "checks": [
+      "Home detected",
+      "Change Controls visible on front screen",
+      "pridelands final pair has six HP",
+      "No storyboard question boxes in pridelands",
+      "pridelands mini-boss HP follows tier",
+      "pridelands wave 2 has six HP",
+      "gotham final pair has six HP",
+      "No storyboard question boxes in gotham",
+      "gotham mini-boss HP follows tier",
+      "gotham wave 2 has six HP",
+      "waterfall final pair has six HP",
+      "No storyboard question boxes in waterfall",
+      "waterfall mini-boss HP follows tier",
+      "waterfall wave 2 has six HP",
+      "tokoyo final pair has six HP",
+      "No storyboard question boxes in tokoyo",
+      "tokoyo mini-boss HP follows tier",
+      "tokoyo wave 2 has six HP",
+      "goomba final pair has six HP",
+      "No storyboard question boxes in goomba",
+      "goomba mini-boss HP follows tier",
+      "goomba wave 2 has six HP",
+      "mountain final pair has six HP",
+      "No storyboard question boxes in mountain",
+      "mountain mini-boss HP follows tier",
+      "mountain wave 2 has six HP",
+      "playpen final pair has six HP",
+      "No storyboard question boxes in playpen",
+      "playpen mini-boss HP follows tier",
+      "playpen wave 2 has six HP",
+      "wonka final pair has six HP",
+      "No storyboard question boxes in wonka",
+      "wonka mini-boss HP follows tier",
+      "wonka wave 2 has six HP",
+      "space final pair has six HP",
+      "No storyboard question boxes in space",
+      "space mini-boss HP follows tier",
+      "space wave 2 has six HP",
+      "coral final pair has six HP",
+      "No storyboard question boxes in coral",
+      "coral mini-boss HP follows tier",
+      "coral wave 2 has six HP",
+      "jungle final pair has six HP",
+      "No storyboard question boxes in jungle",
+      "jungle mini-boss HP follows tier",
+      "jungle wave 2 has six HP",
+      "desert final pair has six HP",
+      "No storyboard question boxes in desert",
+      "desert mini-boss HP follows tier",
+      "desert wave 2 has six HP",
+      "dazed final pair has six HP",
+      "No storyboard question boxes in dazed",
+      "dazed mini-boss HP follows tier",
+      "dazed wave 2 has six HP",
+      "coonfriends final pair has six HP",
+      "No storyboard question boxes in coonfriends",
+      "coonfriends mini-boss HP follows tier",
+      "coonfriends wave 2 has six HP",
+      "andy final pair has six HP",
+      "No storyboard question boxes in andy",
+      "andy mini-boss HP follows tier",
+      "andy wave 2 has six HP",
+      "pizza final pair has six HP",
+      "No storyboard question boxes in pizza",
+      "pizza mini-boss HP follows tier",
+      "pizza wave 2 has six HP",
+      "spooky final pair has six HP",
+      "No storyboard question boxes in spooky",
+      "spooky mini-boss HP follows tier",
+      "spooky wave 2 has six HP",
+      "sentinel final pair has six HP",
+      "No storyboard question boxes in sentinel",
+      "sentinel mini-boss HP follows tier",
+      "sentinel wave 2 has six HP",
+      "mills final pair has six HP",
+      "No storyboard question boxes in mills",
+      "mills mini-boss HP follows tier",
+      "mills wave 2 has six HP",
+      "meadow final pair has six HP",
+      "No storyboard question boxes in meadow",
+      "meadow mini-boss HP follows tier",
+      "meadow wave 2 has six HP",
+      "snow final pair has six HP",
+      "No storyboard question boxes in snow",
+      "snow mini-boss HP follows tier",
+      "snow wave 2 has six HP",
+      "evergreen final pair has six HP",
+      "No storyboard question boxes in evergreen",
+      "evergreen mini-boss HP follows tier",
+      "evergreen wave 2 has six HP",
+      "lava final pair has six HP",
+      "No storyboard question boxes in lava",
+      "lava mini-boss HP follows tier",
+      "lava wave 2 has six HP",
+      "lava wave 3 has six HP",
+      "office final pair has six HP",
+      "No storyboard question boxes in office",
+      "office mini-boss HP follows tier",
+      "office wave 2 has six HP",
+      "office wave 3 has six HP",
+      "office wave 4 has six HP",
+      "goomba transported room mini-bosses follow HP tier",
+      "Cave guardian receives early-level two HP",
+      "dazed transported room mini-bosses follow HP tier",
+      "coonfriends transported room mini-bosses follow HP tier",
+      "meadow transported room mini-bosses follow HP tier",
+      "spooky transported room mini-bosses follow HP tier",
+      "office transported room mini-bosses follow HP tier",
+      "Extra final boss has six HP",
+      "No Change Controls during gameplay",
+      "No Change Controls on pause",
+      "Settings cannot open away from front screen",
+      "Main TNT barrel 1 removes one HP",
+      "Main TNT barrel 2 removes one HP",
+      "Main TNT barrel 3 removes one HP",
+      "Main TNT barrel 4 removes one HP",
+      "Main TNT barrel 5 removes one HP",
+      "Main TNT barrel 6 removes one HP",
+      "Side TNT boss has six crates",
+      "Side TNT barrel 1 removes one HP",
+      "Side TNT barrel 2 removes one HP",
+      "Side TNT barrel 3 removes one HP",
+      "Side TNT barrel 4 removes one HP",
+      "Side TNT barrel 5 removes one HP",
+      "Side TNT barrel 6 removes one HP",
+      "Two Gotham Bane encounters",
+      "Bane bubble rejects damage",
+      "Bane takes one hit when bubble opens",
+      "Bane bubble rejects damage",
+      "Bane takes one hit when bubble opens",
+      "Four punch source poses retained",
+      "Call Girl catalog range one star",
+      "Butters helper pool corrected",
+      "Butters can summon coon",
+      "Butters can summon kite",
+      "Butters can summon toolshed",
+      "Butters can summon mysterion",
+      "Butters can summon fastpass",
+      "Butters can summon mosquito",
+      "Butters can summon tupperware",
+      "Butters can summon callgirl",
+      "Butters can summon tweek",
+      "Call Girl Power activates",
+      "Call Girl Power uses Wilma audio {\"fire\":\"function fire(p){const e=ours(p);if(!e||p._ct586NPC.cooldown>0||casts.has(p)||window.__CT710__.states.has(p))return false;p.specialAbilitySerial=(p.specialAbilitySerial||0)+1;p._ct586NPC.cooldown=6.5;p._ct586NPC.t=.7;const dir=p.facing<0?-1:1,id='guest731:'+ ++serial;\\n casts.set(p,{key:e.key,t:0,kind:['dk','dixie'].includes(e.kind731)?'charge':'cast',dir,id,seen:new Set()});if(['dk','dixie'].includes(e.kind731))window.__CT627__.dashSound(p);else if(e.kind731==='tweek'){p._ct583Cooldown=0;window.__CT583__.start(p,'f');}else {window.__CT736__.sound(PIGGY_WILMA_F_SFX_V67.src,'Wilma F');M.damage(p,id,{x:dir>0?p.x+p.w-10:p.x-95,y:p.y,w:105,h:p.h},new Set());}return true;}\",\"player\":{\"key\":\"callgirl731\",\"t\":0.7,\"cooldown\":6.5,\"anim\":0,\"hoverY\":null},\"play\":\"function(){heard.push(this.src);return Promise.resolve()}\",\"heard\":[{\"start\":\"http://127.0.0.1:8765/game/Game/assets/da01a6f6543852d50012.mp3\",\"len\":63}],\"expected\":{\"start\":\"http://127.0.0.1:8765/game/Game/assets/da01a6f6543852d50012.mp3\",\"len\":63}}",
+      "Buzz Extra Power activates",
+      "Buzz Extra Power plays Riddler F sound",
+      "Alien Extra Power activates",
+      "Alien Extra Power uses Stay Puft beam sound",
+      "rifle projectile count",
+      "radio projectile count",
+      "Radio electricity travels both directions",
+      "Radio plays Dr Doom cast",
+      "bazooka projectile count",
+      "bazooka explodes",
+      "grenade projectile count",
+      "grenade explodes",
+      "Army Man \u00b7 Rifle description",
+      "Army Man \u00b7 Bazooka description",
+      "Army Man \u00b7 Radio description",
+      "Army Man \u00b7 Grenade description",
+      "Default Supporting Cast line updated",
+      "Bane platforms persist through physics",
+      "Final HP remains six after stepping",
+      "Change Controls returns on front screen"
+    ],
+    "levels": [
+      {
+        "key": "pridelands",
+        "tier": 2,
+        "mini": [
+          {
+            "name": "Timon",
+            "hp": 2,
+            "max": 2
+          }
+        ],
+        "final": [
+          {
+            "name": "Nala",
+            "hp": 6
+          },
+          {
+            "name": "Mike Tyson",
+            "hp": 6
+          }
+        ]
+      },
+      {
+        "key": "gotham",
+        "tier": 2,
+        "mini": [
+          {
+            "name": "Bane",
+            "hp": 2,
+            "max": 2
+          },
+          {
+            "name": "Bane",
+            "hp": 2,
+            "max": 2
+          }
+        ],
+        "final": [
+          {
+            "name": "Harley Quinn",
+            "hp": 6
+          },
+          {
+            "name": "Clayface",
+            "hp": 6
+          }
+        ]
+      },
+      {
+        "key": "waterfall",
+        "tier": 2,
+        "mini": [
+          {
+            "name": "Meeko",
+            "hp": 2,
+            "max": 2
+          }
+        ],
+        "final": [
+          {
+            "name": "Pocahontas",
+            "hp": 6
+          },
+          {
+            "name": "Mulan + Mushu",
+            "hp": 6
+          }
+        ]
+      },
+      {
+        "key": "tokoyo",
+        "tier": 2,
+        "mini": [
+          {
+            "name": "Megazord",
+            "hp": 2,
+            "max": 2
+          }
+        ],
+        "final": [
+          {
+            "name": "Godzilla",
+            "hp": 6
+          },
+          {
+            "name": "King Kong",
+            "hp": 6
+          }
+        ]
+      },
+      {
+        "key": "goomba",
+        "tier": 2,
+        "mini": [],
+        "final": [
+          {
+            "name": "Larry",
+            "hp": 6
+          },
+          {
+            "name": "Princess Peach",
+            "hp": 6
+          }
+        ]
+      },
+      {
+        "key": "mountain",
+        "tier": 2,
+        "mini": [
+          {
+            "name": "Crash Bandicoot",
+            "hp": 2,
+            "max": 2
+          }
+        ],
+        "final": [
+          {
+            "name": "Bob Ross",
+            "hp": 6
+          },
+          {
+            "name": "Eeyore",
+            "hp": 6
+          }
+        ]
+      },
+      {
+        "key": "playpen",
+        "tier": 2,
+        "mini": [
+          {
+            "name": "Winnie the Pooh",
+            "hp": 2,
+            "max": 2
+          }
+        ],
+        "final": [
+          {
+            "name": "Grimace",
+            "hp": 6
+          },
+          {
+            "name": "Cookie Monster",
+            "hp": 6
+          }
+        ]
+      },
+      {
+        "key": "wonka",
+        "tier": 2,
+        "mini": [
+          {
+            "name": "Willy Wonka",
+            "hp": 2,
+            "max": 2
+          },
+          {
+            "name": "Willy Wonka",
+            "hp": 2,
+            "max": 2
+          },
+          {
+            "name": "Willy Wonka",
+            "hp": 2,
+            "max": 2
+          }
+        ],
+        "final": [
+          {
+            "name": "Oompa Loompa",
+            "hp": 6
+          },
+          {
+            "name": "Sketchy Hot Dog",
+            "hp": 6
+          }
+        ]
+      },
+      {
+        "key": "space",
+        "tier": 2,
+        "mini": [
+          {
+            "name": "Snuffleupagus",
+            "hp": 2,
+            "max": 2
+          }
+        ],
+        "final": [
+          {
+            "name": "Wicked Witch",
+            "hp": 6
+          },
+          {
+            "name": "Snape",
+            "hp": 6
+          }
+        ]
+      },
+      {
+        "key": "coral",
+        "tier": 2,
+        "mini": [
+          {
+            "name": "Nami",
+            "hp": 2,
+            "max": 2
+          },
+          {
+            "name": "Nami",
+            "hp": 2,
+            "max": 2
+          },
+          {
+            "name": "Nami",
+            "hp": 2,
+            "max": 2
+          }
+        ],
+        "final": [
+          {
+            "name": "Patrick",
+            "hp": 6
+          },
+          {
+            "name": "Zoidberg",
+            "hp": 6
+          }
+        ]
+      },
+      {
+        "key": "jungle",
+        "tier": 2,
+        "mini": [
+          {
+            "name": "Dixie Kong & Rambi",
+            "hp": 2,
+            "max": 2
+          },
+          {
+            "name": "Dixie Kong & Rambi",
+            "hp": 2,
+            "max": 2
+          },
+          {
+            "name": "Donkey Kong & Rambi",
+            "hp": 2,
+            "max": 2
+          }
+        ],
+        "final": [
+          {
+            "name": "Dora",
+            "hp": 6
+          },
+          {
+            "name": "Lara Croft",
+            "hp": 6
+          }
+        ]
+      },
+      {
+        "key": "desert",
+        "tier": 3,
+        "mini": [
+          {
+            "name": "Michael Jordan",
+            "hp": 3,
+            "max": 3
+          },
+          {
+            "name": "Fred Flintstone",
+            "hp": 3,
+            "max": 3
+          },
+          {
+            "name": "Fred Flintstone",
+            "hp": 3,
+            "max": 3
+          },
+          {
+            "name": "Michael Jordan",
+            "hp": 3,
+            "max": 3
+          }
+        ],
+        "final": [
+          {
+            "name": "Shaq(dis)",
+            "hp": 6
+          },
+          {
+            "name": "Michael Scott",
+            "hp": 6
+          }
+        ]
+      },
+      {
+        "key": "dazed",
+        "tier": 3,
+        "mini": [],
+        "final": [
+          {
+            "name": "Psyduck",
+            "hp": 6
+          },
+          {
+            "name": "Charizard",
+            "hp": 6
+          }
+        ]
+      },
+      {
+        "key": "coonfriends",
+        "tier": 3,
+        "mini": [],
+        "final": [
+          {
+            "name": "Butters",
+            "hp": 6
+          },
+          {
+            "name": "Mint-Berry Crunch",
+            "hp": 6
+          }
+        ]
+      },
+      {
+        "key": "andy",
+        "tier": 3,
+        "mini": [],
+        "final": [
+          {
+            "name": "Buzz",
+            "hp": 6
+          },
+          {
+            "name": "Woody",
+            "hp": 6
+          }
+        ]
+      },
+      {
+        "key": "pizza",
+        "tier": 3,
+        "mini": [
+          {
+            "name": "Xena",
+            "hp": 3,
+            "max": 3
+          }
+        ],
+        "final": [
+          {
+            "name": "Harry Vanderspiegel",
+            "hp": 6
+          },
+          {
+            "name": "Colonel Sanders",
+            "hp": 6
+          }
+        ]
+      },
+      {
+        "key": "spooky",
+        "tier": 3,
+        "mini": [],
+        "final": [
+          {
+            "name": "Scooby",
+            "hp": 6
+          },
+          {
+            "name": "Shaggy + Mystery Machine",
+            "hp": 6
+          }
+        ]
+      },
+      {
+        "key": "sentinel",
+        "tier": 4,
+        "mini": [
+          {
+            "name": "Megatron",
+            "hp": 4,
+            "max": 4
+          }
+        ],
+        "final": [
+          {
+            "name": "Mystique",
+            "hp": 6
+          },
+          {
+            "name": "Storm",
+            "hp": 6
+          }
+        ]
+      },
+      {
+        "key": "mills",
+        "tier": 4,
+        "mini": [
+          {
+            "name": "Snap",
+            "hp": 4,
+            "max": 4
+          }
+        ],
+        "final": [
+          {
+            "name": "Lucky",
+            "hp": 6
+          },
+          {
+            "name": "Count Chocula",
+            "hp": 6
+          }
+        ]
+      },
+      {
+        "key": "meadow",
+        "tier": 4,
+        "mini": [],
+        "final": [
+          {
+            "name": "Shredder",
+            "hp": 6
+          },
+          {
+            "name": "Iron Man",
+            "hp": 6
+          }
+        ]
+      },
+      {
+        "key": "snow",
+        "tier": 4,
+        "mini": [
+          {
+            "name": "Santa",
+            "hp": 4,
+            "max": 4
+          },
+          {
+            "name": "Jovie",
+            "hp": 4,
+            "max": 4
+          },
+          {
+            "name": "Santa",
+            "hp": 4,
+            "max": 4
+          },
+          {
+            "name": "Jovie",
+            "hp": 4,
+            "max": 4
+          },
+          {
+            "name": "Santa",
+            "hp": 4,
+            "max": 4
+          },
+          {
+            "name": "Jovie",
+            "hp": 4,
+            "max": 4
+          }
+        ],
+        "final": [
+          {
+            "name": "Hermey & Rudolph",
+            "hp": 6
+          },
+          {
+            "name": "Buddy the Elf",
+            "hp": 6
+          }
+        ]
+      },
+      {
+        "key": "evergreen",
+        "tier": 4,
+        "mini": [
+          {
+            "name": "Bartman",
+            "hp": 4,
+            "max": 4
+          },
+          {
+            "name": "Lisa Simpson",
+            "hp": 4,
+            "max": 4
+          },
+          {
+            "name": "Troll Moe",
+            "hp": 4,
+            "max": 4
+          }
+        ],
+        "final": [
+          {
+            "name": "Maggie",
+            "hp": 6
+          },
+          {
+            "name": "Barbarian Homer + Mage Marge",
+            "hp": 6
+          }
+        ]
+      },
+      {
+        "key": "lava",
+        "tier": 4,
+        "mini": [
+          {
+            "name": "Lord Vader (Before Lava)",
+            "hp": 4,
+            "max": 4
+          }
+        ],
+        "final": [
+          {
+            "name": "Darth Vader",
+            "hp": 6
+          },
+          {
+            "name": "Death Star",
+            "hp": 6
+          }
+        ]
+      },
+      {
+        "key": "office",
+        "tier": 4,
+        "mini": [],
+        "final": [
+          {
+            "name": "Chuck Norris",
+            "hp": 6
+          },
+          {
+            "name": "Dr. Trendowski",
+            "hp": 6
+          }
+        ]
+      }
+    ],
+    "errors": [],
+    "missing": []
+  },
+  "normal_live_loop": {
+    "checks": [
+      "Front-screen settings work for both players",
+      "Normal image decoding and live-loop movement work",
+      "Settings absent during gameplay",
+      "rifle damages a real regular-enemy entry",
+      "bazooka damages a real regular-enemy entry",
+      "Bane 1 encounter renders in foreground on platform",
+      "Bane 2 encounter renders in foreground on platform",
+      "All Bane punches and Riddler walk frames render"
+    ],
+    "errors": []
+  },
+  "passed_checks": 172,
+  "scope_note": "Automated encounter, weapon, sound-routing and UI checks plus visual frame inspection; not a complete human playthrough of all characters and levels."
+}

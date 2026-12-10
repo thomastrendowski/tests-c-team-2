@@ -1,0 +1,5 @@
+Casper: user's supplied 1000009146.png, eight full-body poses. Top row supplies four gentle floating poses; bottom row supplies four forward-flight/dash poses. Detached alpha/color speckles are removed using the largest connected character silhouette; enclosed facial detail is preserved. Frames are cropped, resized to at most 240 pixels per edge, and exported to transparent lossless WebP. Head position/size metadata anchors the animation consistently. The supplied PNG is not shipped. No new Casper image was generated or redrawn.
+
+Game paths: Game/assets/v749/casper-0.webp through casper-7.webp.
+
+The former code-drawn King Boo crown/rendering is removed. Existing Boo ghosts retain their original art. All other credits remain in the versioned artwork documents. Rights remain with their owners.

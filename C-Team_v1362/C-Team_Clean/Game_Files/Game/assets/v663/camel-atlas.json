@@ -1,0 +1,117 @@
+{
+  "source": "Generated Aladdin camel and peddler sprite atlas",
+  "frames": [
+    {
+      "file": "camel-0.webp",
+      "sourceCell": 0,
+      "crop": [
+        21,
+        9,
+        367,
+        452
+      ],
+      "canvas": [
+        560,
+        520
+      ]
+    },
+    {
+      "file": "camel-1.webp",
+      "sourceCell": 1,
+      "crop": [
+        391,
+        9,
+        744,
+        449
+      ],
+      "canvas": [
+        560,
+        520
+      ]
+    },
+    {
+      "file": "camel-2.webp",
+      "sourceCell": 2,
+      "crop": [
+        750,
+        9,
+        1131,
+        450
+      ],
+      "canvas": [
+        560,
+        520
+      ]
+    },
+    {
+      "file": "camel-3.webp",
+      "sourceCell": 3,
+      "crop": [
+        1153,
+        9,
+        1512,
+        448
+      ],
+      "canvas": [
+        560,
+        520
+      ]
+    },
+    {
+      "file": "camel-4.webp",
+      "sourceCell": 4,
+      "crop": [
+        10,
+        503,
+        379,
+        859
+      ],
+      "canvas": [
+        560,
+        520
+      ]
+    },
+    {
+      "file": "camel-5.webp",
+      "sourceCell": 5,
+      "crop": [
+        386,
+        596,
+        753,
+        953
+      ],
+      "canvas": [
+        560,
+        520
+      ]
+    },
+    {
+      "file": "camel-6.webp",
+      "sourceCell": 6,
+      "crop": [
+        752,
+        560,
+        1074,
+        967
+      ],
+      "canvas": [
+        560,
+        520
+      ]
+    },
+    {
+      "file": "camel-7.webp",
+      "sourceCell": 7,
+      "crop": [
+        1074,
+        586,
+        1536,
+        974
+      ],
+      "canvas": [
+        560,
+        520
+      ]
+    }
+  ]
+}

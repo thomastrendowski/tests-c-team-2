@@ -1,0 +1,15 @@
+C-Team playtest v834
+
+Fixed the shared Batmobile asset mapping that contaminated unrelated sprites. Restored 53 embedded entries and 136 aliases from the v819 source while preserving the current Batmobile atlas. The recovered entries include 14 actual images and 39 transparent cells. Empty Psyduck and Spider-Man attack cells now hold their own intact adjacent poses.
+
+Ahsoka: corrected the passing walk frame bounds from 272 x 685 to its actual 136 x 343 dimensions. All four walking poses use explicit foot anchors and a consistent 90 pixel body height.
+
+Psyduck: both psychic pulse renderers now expire using simulation elapsed time. The dossier pauses the world clock, which previously left the older purple ring on screen indefinitely. Pulse damage and confusion remain intact.
+
+Clayface: SPECIAL transformations have no cooldown and still consume one special charge. He can immediately use the next SPECIAL after returning from a form. His F copy keeps its separate 12 second recharge. Borrowed forms keep unlimited powers.
+
+Joker + Batmobile F and Zoidberg SPECIAL now use Little Green Man's SPECIAL sound, the existing proton beam clip.
+
+Validation: tested F attacks and drawing across all 80 playable characters, with no unexpected Batmobile images or runtime errors. Checked all four Ahsoka ground anchors, shared sound paths, Clayface immediate SPECIAL reuse and charge consumption, and psychic pulse expiry with the dossier world clock frozen.
+
+Extract the entire ZIP. Open Start_Local_Test.html for unlocked playtesting or Start_Game.html for regular play.

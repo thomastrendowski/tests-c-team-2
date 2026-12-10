@@ -1,0 +1,160 @@
+{
+  "tongue": {
+    "ok": true,
+    "start": 490,
+    "attached": true,
+    "x": 435.7097288676236,
+    "secondAlive": true,
+    "mouth": {
+      "x": 355.27272727272725,
+      "y": 434.1212121212121
+    },
+    "events": [
+      {
+        "kind": "tongueLatch",
+        "name": "Test target"
+      }
+    ]
+  },
+  "tongueFinish": {
+    "firstHp": 0,
+    "secondHp": 1,
+    "casts": 0,
+    "events": [
+      {
+        "kind": "tongueLatch",
+        "name": "Test target"
+      },
+      {
+        "kind": "tongueReeledIn"
+      }
+    ]
+  },
+  "dexter": {
+    "ok": true,
+    "under": 0.24999999999999997,
+    "stabbed": 0,
+    "ended": true,
+    "foot": 472,
+    "ground": 472,
+    "events": [
+      {
+        "kind": "dexterBurrow"
+      },
+      {
+        "kind": "dexterNeedle"
+      },
+      {
+        "kind": "dexterReturned"
+      }
+    ]
+  },
+  "arrow": {
+    "ok": true,
+    "first": [
+      {
+        "x": 395.16666666666674,
+        "y": 408.3423963133641,
+        "vy": 176.8479262672811
+      }
+    ],
+    "hp": 0,
+    "foot": 472,
+    "ground": 472
+  },
+  "dynamo": {
+    "ok": true,
+    "top": 20,
+    "hp": 0,
+    "foot": 472,
+    "ground": 472,
+    "flights": 0,
+    "events": [
+      {
+        "kind": "dynamoRise"
+      },
+      {
+        "kind": "dynamoLanded"
+      }
+    ],
+    "sounds": [
+      "file:///workspace/scratch/45cbd2fad4a1/game/Game/assets/riddler-v679/magic.wav"
+    ]
+  },
+  "layers": {
+    "trace": [
+      "portal",
+      "portal",
+      "portal",
+      "portal",
+      "platform",
+      "platform",
+      "platform",
+      "platform",
+      "platform",
+      "platform",
+      "platform",
+      "platform",
+      "platform",
+      "platform",
+      "platform",
+      "platform",
+      "platform",
+      "platform",
+      "platform",
+      "platform"
+    ],
+    "caves": 2,
+    "loaded": 280
+  },
+  "preview": {
+    "office": [
+      "Deadpool & Wolverine",
+      "Joker + Batmobile",
+      "Chuck Norris",
+      "Dr. Trendowski"
+    ],
+    "lava": [
+      "Sauron",
+      "Daenerys",
+      "Darth Vader",
+      "Death Star"
+    ]
+  },
+  "pad": {
+    "keys": {
+      "arrowright": true,
+      "p": true,
+      "o": true,
+      "a": true,
+      "x": true,
+      "b": true
+    },
+    "held": [
+      "arrowright",
+      "p",
+      "o",
+      "a",
+      "x",
+      "b"
+    ],
+    "released": true,
+    "paused": true,
+    "resumed": true
+  },
+  "portalTravel": {
+    "entered": true,
+    "mode": "underground"
+  },
+  "portalReturn": {
+    "returned": true,
+    "mode": "outdoor"
+  },
+  "keyboard": {
+    "rightStillHeld": true
+  },
+  "padMenu": {
+    "clicks": 2
+  },
+  "errors": []
+}

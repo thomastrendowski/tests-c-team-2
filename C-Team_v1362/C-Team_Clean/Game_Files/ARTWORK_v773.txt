@@ -1,0 +1,1 @@
+Built-in image-editing skill used on Bluey’s third walking frame. Prompt: add the missing near-side arm swinging backward/downward with a rounded paw, retaining the existing far arm, head, body, legs, tail, facing and transparent background. Result normalized to the existing 228 × 281 frame and saved losslessly as WebP at Game/assets/v772/bluey-walk-2.webp.

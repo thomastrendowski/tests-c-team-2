@@ -1,0 +1,27 @@
+THE C-TEAM v856 - COMPLETE GAME
+
+Extract the entire ZIP, then open Start_Game.html.
+Start_Local_Test.html is also included.
+
+WATERFALL
+Regular enemies are now registered Supporting Cast actors:
+- Tommy + Reptar, with Reptar visible in their shared walking artwork.
+- Lakitu, selectable in Supporting Cast.
+- Duffman, using the canonical full-opacity artwork.
+- Orko & Battle Cat.
+- Super Bear, patrolling on foot and using a close-range punch.
+Old Waterfall regular enemy collections and unrelated flying character spawns are disabled on this board. Environmental falling rocks remain.
+
+CLAYFACE
+Copies resolve to those exact Supporting Cast entries. Saved numeric roster rows cannot select Lincoln. Unresolved copies fall back to Catwoman. Releasing F while copied now releases the input latch, so the next press works after recharge. Copied forms and SPECIAL forms return to Clayface on a hit.
+
+CRUELLA
+The lane-safety routine could move cave bosses to the far end of the level when overhead platforms blocked its preferred lanes. Room enemies now stay in their room. An obsolete rider cleanup can no longer delete the registered Katniss + My Little Pony cave encounter. Cruella also uses a loaded, trimmed canonical frame through the actual room-enemy renderer.
+
+THE BRIDE
+Her pickup now equips the real form immediately, clears the previous form and pending transformation, preserves the feet position and base character, and uses her actual katana attack engine. Existing Morph Up health accounting is retained.
+
+VALIDATION
+Executed the complete game in Chromium from file URLs using BOTH the normal Start_Game.html and the Local Test launcher. Browser regression checks passed for Waterfall cast identity, removal of legacy regular enemies, Cruella remaining within the cave after 300 updates and producing visible pixels, repeated F-input copying and hit returns for every Waterfall cast type, Clayface SPECIAL hit return, the Bride emoji collision pickup plus 120 updates and katana attack, and Super Bear walking/punch damage. No page exceptions occurred in those runs. This is targeted regression coverage, not an exhaustive playthrough of every level.
+
+The complete game, offline images, audio and existing levels are included. No patch installation is required.

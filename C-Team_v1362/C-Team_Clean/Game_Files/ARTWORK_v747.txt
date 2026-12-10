@@ -1,0 +1,5 @@
+Iceman, Apocalypse and Nightcrawler: exact four walking poses extracted from the user's supplied Firefly sprite sheet. White exterior flood-filled to transparency, opaque highlights preserved, cropped and exported to lossless WebP. These are supplied images, not newly drawn characters.
+Gambit: existing native in-game six walking and two throwing frames, exported to transparent lossless WebP. Existing source/rights remain with their owners.
+Evil-Lyn transformation: existing native five-frame PIZZA_MONSTER_SHEET, matching the user's pizza-creature reference, exported to transparent lossless WebP. The former Harry alien transformation has been replaced.
+Troll Moe: existing game sprite sheet and animation reused. No additional raster image needed.
+Old v746 Nightcrawler/Jubilee extracted images removed from this build. Other shared legacy assets retained to avoid breaking references. See earlier ARTWORK documents for historical art credits.

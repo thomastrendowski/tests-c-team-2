@@ -1,0 +1,1353 @@
+{
+  "results863": {
+    "errors": [],
+    "checks": {
+      "noOpponentKeepsMeter": {
+        "pass": true
+      },
+      "unknownNeverCatwoman": {
+        "pass": true
+      },
+      "clayCopiesRegularEnemy": {
+        "pass": true,
+        "data": {
+          "kind": "guest",
+          "engine": "npc",
+          "key": "goomba619",
+          "name": "Goomba",
+          "special": "Regular attack: Charges forward.",
+          "sprite": "blob:null/bc9e9539-6921-4a76-95b6-1dd2854d900a",
+          "stats": {
+            "speed": 3,
+            "jump": 3,
+            "range": 3,
+            "recharge": 3,
+            "power": 3,
+            "extraPower": 2
+          },
+          "franchise": "Super Mario",
+          "origin": "Super Mario",
+          "description": "Regular attack: Charges forward.\nBonus attack: Jumps and lands with a shockwave.",
+          "portrait": "blob:null/bc9e9539-6921-4a76-95b6-1dd2854d900a",
+          "id": "guest:npc:goomba619",
+          "extraPower": 2,
+          "extraPowerName": "Ground Pound",
+          "extraPowerDescription": "Automatically jump to your normal jump height, then slam down with a three-star-range shockwave."
+        }
+      },
+      "clayCopiesBoss": {
+        "pass": true,
+        "data": "Sauron"
+      },
+      "clayRangeFive": {
+        "pass": true
+      },
+      "fourthSlotIndependentIdentity": {
+        "pass": true
+      },
+      "switchBackRestoresRegular": {
+        "pass": true
+      },
+      "cycleEntersFourthSlot": {
+        "pass": true,
+        "data": {
+          "indexBefore": 2,
+          "index": 3,
+          "shield": 2,
+          "power": "bride"
+        }
+      },
+      "emptyProtectionRemovesFourthSlot": {
+        "pass": true
+      },
+      "morphs": [
+        {
+          "name": "Amy Rose",
+          "pass": true
+        },
+        {
+          "name": "Barbarian Homer + Mage Marge",
+          "pass": true
+        },
+        {
+          "name": "Bowser",
+          "pass": true
+        },
+        {
+          "name": "Charizard",
+          "pass": true
+        },
+        {
+          "name": "Count Chocula",
+          "pass": true
+        },
+        {
+          "name": "Crash Bandicoot",
+          "pass": true
+        },
+        {
+          "name": "Darth Maul",
+          "pass": true
+        },
+        {
+          "name": "Death Star",
+          "pass": true
+        },
+        {
+          "name": "Dr. Doom",
+          "pass": true
+        },
+        {
+          "name": "Frodo + Gimli",
+          "pass": true
+        },
+        {
+          "name": "Goku",
+          "pass": true
+        },
+        {
+          "name": "Grinch + Max",
+          "pass": true
+        },
+        {
+          "name": "Iron Man",
+          "pass": true
+        },
+        {
+          "name": "Jafar",
+          "pass": true
+        },
+        {
+          "name": "John Wick",
+          "pass": true
+        },
+        {
+          "name": "Joker + Batmobile",
+          "pass": true
+        },
+        {
+          "name": "King Kong",
+          "pass": true
+        },
+        {
+          "name": "Kool-Aid Man",
+          "pass": true
+        },
+        {
+          "name": "Leroy Jenkins",
+          "pass": true
+        },
+        {
+          "name": "Maleficent",
+          "pass": true
+        },
+        {
+          "name": "McFly + DeLorean",
+          "pass": true
+        },
+        {
+          "name": "Mega Man",
+          "pass": true
+        },
+        {
+          "name": "Megazord",
+          "pass": true
+        },
+        {
+          "name": "Michael Jordan",
+          "pass": true
+        },
+        {
+          "name": "Michael Myers",
+          "pass": true
+        },
+        {
+          "name": "Michelangelo",
+          "pass": true
+        },
+        {
+          "name": "Miss Piggy",
+          "pass": true
+        },
+        {
+          "name": "Ms. Pac-Man",
+          "pass": true
+        },
+        {
+          "name": "Night King",
+          "pass": true
+        },
+        {
+          "name": "Pocahontas",
+          "pass": true
+        },
+        {
+          "name": "Randall",
+          "pass": true
+        },
+        {
+          "name": "Randy Marsh",
+          "pass": true
+        },
+        {
+          "name": "Shaggy + Mystery Machine",
+          "pass": true
+        },
+        {
+          "name": "Shang Tsung",
+          "pass": true
+        },
+        {
+          "name": "Snoopy + Woodstock",
+          "pass": true
+        },
+        {
+          "name": "Storm",
+          "pass": true
+        },
+        {
+          "name": "Supergirl",
+          "pass": true
+        },
+        {
+          "name": "T-101",
+          "pass": true
+        },
+        {
+          "name": "Thanos",
+          "pass": true
+        },
+        {
+          "name": "The Bride",
+          "pass": true
+        },
+        {
+          "name": "Uncle Eddie + RV",
+          "pass": true
+        },
+        {
+          "name": "Woody",
+          "pass": true
+        }
+      ],
+      "everyKanyeLandingCostsOneHp": {
+        "pass": true,
+        "data": [
+          3,
+          2,
+          1,
+          0
+        ]
+      },
+      "markers": [
+        {
+          "name": "Abraham Lincoln: Vampire Hunter",
+          "pass": true,
+          "alpha": 3320
+        },
+        {
+          "name": "Ahsoka Tano",
+          "pass": true,
+          "alpha": 2060
+        },
+        {
+          "name": "Awesomeo",
+          "pass": true,
+          "alpha": 3131
+        },
+        {
+          "name": "Bluey & Bingo",
+          "pass": true
+        },
+        {
+          "name": "Bob Ross",
+          "pass": true,
+          "alpha": 3215
+        },
+        {
+          "name": "Browns QBs 99\u201326",
+          "pass": true,
+          "alpha": 2504
+        },
+        {
+          "name": "Buddy the Elf",
+          "pass": true,
+          "alpha": 1580
+        },
+        {
+          "name": "Butters",
+          "pass": true,
+          "alpha": 2054
+        },
+        {
+          "name": "Buzz",
+          "pass": true,
+          "alpha": 2329
+        },
+        {
+          "name": "Chuck Norris",
+          "pass": true,
+          "alpha": 2108
+        },
+        {
+          "name": "Clayface",
+          "pass": true
+        },
+        {
+          "name": "Colonel Sanders",
+          "pass": true
+        },
+        {
+          "name": "Cookie Monster",
+          "pass": true,
+          "alpha": 4003
+        },
+        {
+          "name": "Cruella de Vil",
+          "pass": true,
+          "alpha": 2149
+        },
+        {
+          "name": "Daenerys",
+          "pass": true,
+          "alpha": 3144
+        },
+        {
+          "name": "Darth Vader",
+          "pass": true,
+          "alpha": 4413
+        },
+        {
+          "name": "Deadpool & Wolverine",
+          "pass": true,
+          "alpha": 4889
+        },
+        {
+          "name": "Donkey + Dragon",
+          "pass": true,
+          "alpha": 5769
+        },
+        {
+          "name": "Dora",
+          "pass": true,
+          "alpha": 1800
+        },
+        {
+          "name": "Dr. Octopus",
+          "pass": true
+        },
+        {
+          "name": "Dr. Robotnik",
+          "pass": true,
+          "alpha": 8380
+        },
+        {
+          "name": "Dr. Trendowski",
+          "pass": true
+        },
+        {
+          "name": "Eeyore",
+          "pass": true,
+          "alpha": 4188
+        },
+        {
+          "name": "Forrest Gump",
+          "pass": true
+        },
+        {
+          "name": "Ganon",
+          "pass": true,
+          "alpha": 4117
+        },
+        {
+          "name": "Godzilla",
+          "pass": true,
+          "alpha": 27289
+        },
+        {
+          "name": "Granny",
+          "pass": true
+        },
+        {
+          "name": "Grimace",
+          "pass": true,
+          "alpha": 2752
+        },
+        {
+          "name": "Groundskeeper Willie",
+          "pass": true,
+          "alpha": 2278
+        },
+        {
+          "name": "Hank Hill",
+          "pass": true,
+          "alpha": 1583
+        },
+        {
+          "name": "Harley Quinn",
+          "pass": true
+        },
+        {
+          "name": "Harry Vanderspiegel",
+          "pass": true,
+          "alpha": 2928
+        },
+        {
+          "name": "Hermey & Rudolph",
+          "pass": true,
+          "alpha": 4609
+        },
+        {
+          "name": "Kanye + Yoshi",
+          "pass": true
+        },
+        {
+          "name": "Katniss + My Little Pony",
+          "pass": true
+        },
+        {
+          "name": "Lara Croft",
+          "pass": true,
+          "alpha": 2338
+        },
+        {
+          "name": "Li'l Sebastian",
+          "pass": true,
+          "alpha": 4776
+        },
+        {
+          "name": "Lilo & Stitch",
+          "pass": true
+        },
+        {
+          "name": "Little Debbie",
+          "pass": true,
+          "alpha": 3247
+        },
+        {
+          "name": "Little Green Man",
+          "pass": true,
+          "alpha": 1722
+        },
+        {
+          "name": "Lucky",
+          "pass": true,
+          "alpha": 2182
+        },
+        {
+          "name": "Maggie",
+          "pass": true,
+          "alpha": 3230
+        },
+        {
+          "name": "Meg",
+          "pass": true,
+          "alpha": 1903
+        },
+        {
+          "name": "Michael Jackson",
+          "pass": true,
+          "alpha": 1245
+        },
+        {
+          "name": "Michael Scott",
+          "pass": true,
+          "alpha": 2985
+        },
+        {
+          "name": "Mike Tyson",
+          "pass": true,
+          "alpha": 3491
+        },
+        {
+          "name": "Minion",
+          "pass": true,
+          "alpha": 1729
+        },
+        {
+          "name": "Motaro",
+          "pass": true,
+          "alpha": 2710
+        },
+        {
+          "name": "Mrs. Butterworth",
+          "pass": true,
+          "alpha": 2508
+        },
+        {
+          "name": "Ms. Frizzle",
+          "pass": true
+        },
+        {
+          "name": "Mulan & Mushu",
+          "pass": true
+        },
+        {
+          "name": "Mystique",
+          "pass": true,
+          "alpha": 2203
+        },
+        {
+          "name": "Nala",
+          "pass": true,
+          "alpha": 1647
+        },
+        {
+          "name": "Nami",
+          "pass": true,
+          "alpha": 1974
+        },
+        {
+          "name": "Oompa Loompa",
+          "pass": true,
+          "alpha": 712
+        },
+        {
+          "name": "Oprah",
+          "pass": true
+        },
+        {
+          "name": "Optimus Prime",
+          "pass": true
+        },
+        {
+          "name": "Patrick",
+          "pass": true,
+          "alpha": 1549
+        },
+        {
+          "name": "Pirate Batman",
+          "pass": true
+        },
+        {
+          "name": "Professor Timothy",
+          "pass": true
+        },
+        {
+          "name": "Psyduck",
+          "pass": true,
+          "alpha": 955
+        },
+        {
+          "name": "Ralph Wiggum",
+          "pass": true,
+          "alpha": 1502
+        },
+        {
+          "name": "Samus",
+          "pass": true,
+          "alpha": 1480
+        },
+        {
+          "name": "Sauron",
+          "pass": true,
+          "alpha": 2770
+        },
+        {
+          "name": "Scooby",
+          "pass": true
+        },
+        {
+          "name": "Shaq(tis)",
+          "pass": true,
+          "alpha": 3173
+        },
+        {
+          "name": "Share Bear",
+          "pass": true,
+          "alpha": 2592
+        },
+        {
+          "name": "Shredder",
+          "pass": true,
+          "alpha": 4527
+        },
+        {
+          "name": "Skeletor",
+          "pass": true,
+          "alpha": 3963
+        },
+        {
+          "name": "Sketchy Hot Dog",
+          "pass": true
+        },
+        {
+          "name": "Slimer",
+          "pass": true,
+          "alpha": 4427
+        },
+        {
+          "name": "Snape",
+          "pass": true,
+          "alpha": 2946
+        },
+        {
+          "name": "Spidey (Fantastic 4)",
+          "pass": true,
+          "alpha": 2325
+        },
+        {
+          "name": "Stay Puft",
+          "pass": true,
+          "alpha": 21562
+        },
+        {
+          "name": "T-Rex (Jurassic Park)",
+          "pass": true,
+          "alpha": 37018
+        },
+        {
+          "name": "The Rock",
+          "pass": true,
+          "alpha": 4091
+        },
+        {
+          "name": "Wednesday Addams",
+          "pass": true,
+          "alpha": 1908
+        },
+        {
+          "name": "Wicked Witch",
+          "pass": true,
+          "alpha": 3250
+        },
+        {
+          "name": "Wilma",
+          "pass": true,
+          "alpha": 2812
+        },
+        {
+          "name": "Zoidberg",
+          "pass": true,
+          "alpha": 2382
+        }
+      ],
+      "markerNoFallbacks": {
+        "pass": true,
+        "data": []
+      },
+      "grinchHeader": {
+        "pass": true,
+        "data": {
+          "src": "blob:null/841cbf7a-6b02-45c4-87d0-1855f593aa0e",
+          "width": 443,
+          "height": 690
+        }
+      }
+    }
+  },
+  "extra863": {
+    "errors": [],
+    "checks": {
+      "pickupResolvesFullChoice": {
+        "pass": true
+      },
+      "morphHasNoBaseMace": {
+        "pass": true
+      },
+      "actualShieldLossReturnsBase": {
+        "pass": true,
+        "data": {
+          "absorbed": true,
+          "row": 29
+        }
+      },
+      "cooperativeSlotsIndependent": {
+        "pass": true
+      },
+      "playerTwoUnaffected": {
+        "pass": true
+      },
+      "integratedKanyeStomps": {
+        "pass": true,
+        "data": [
+          3,
+          2,
+          1,
+          0
+        ]
+      },
+      "actualMapUsesGameplaySprite": {
+        "pass": true,
+        "data": {
+          "name": "Clayface",
+          "background": "transparent"
+        }
+      },
+      "levels": [
+        {
+          "key": "pridelands",
+          "pass": true
+        },
+        {
+          "key": "gotham",
+          "pass": true
+        },
+        {
+          "key": "waterfall",
+          "pass": true
+        },
+        {
+          "key": "tokoyo",
+          "pass": true
+        },
+        {
+          "key": "goomba",
+          "pass": true
+        },
+        {
+          "key": "mountain",
+          "pass": true
+        },
+        {
+          "key": "playpen",
+          "pass": true
+        },
+        {
+          "key": "wonka",
+          "pass": true
+        },
+        {
+          "key": "space",
+          "pass": true
+        },
+        {
+          "key": "coral",
+          "pass": true
+        },
+        {
+          "key": "jungle",
+          "pass": true
+        },
+        {
+          "key": "desert",
+          "pass": true
+        },
+        {
+          "key": "dazed",
+          "pass": true
+        },
+        {
+          "key": "coonfriends",
+          "pass": true
+        },
+        {
+          "key": "andy",
+          "pass": true
+        },
+        {
+          "key": "pizza",
+          "pass": true
+        },
+        {
+          "key": "spooky",
+          "pass": true
+        },
+        {
+          "key": "sentinel",
+          "pass": true
+        },
+        {
+          "key": "mills",
+          "pass": true
+        },
+        {
+          "key": "meadow",
+          "pass": true
+        },
+        {
+          "key": "snow",
+          "pass": true
+        },
+        {
+          "key": "evergreen",
+          "pass": true
+        },
+        {
+          "key": "lava",
+          "pass": true
+        },
+        {
+          "key": "office",
+          "pass": true
+        }
+      ]
+    }
+  },
+  "final863": {
+    "errors": [],
+    "checks": {
+      "failedCopyPreservesF": {
+        "pass": true
+      },
+      "kanyeSlides": {
+        "pass": true,
+        "data": {
+          "before": 12018,
+          "after": 12093
+        }
+      },
+      "sauronSixJumpFrames": {
+        "pass": true,
+        "data": [
+          [
+            0,
+            0,
+            360,
+            278,
+            -71.75,
+            -110.81388888888888,
+            143.5,
+            110.81388888888888
+          ],
+          [
+            0,
+            0,
+            360,
+            303,
+            -60.71153846153845,
+            -102.1977564102564,
+            121.4230769230769,
+            102.1977564102564
+          ],
+          [
+            0,
+            0,
+            360,
+            231,
+            -70.67910447761193,
+            -90.70485074626865,
+            141.35820895522386,
+            90.70485074626865
+          ],
+          [
+            0,
+            0,
+            360,
+            202,
+            -81.64655172413792,
+            -91.62557471264367,
+            163.29310344827584,
+            91.62557471264367
+          ],
+          [
+            0,
+            0,
+            360,
+            300,
+            -64.28280542986425,
+            -107.13800904977376,
+            128.5656108597285,
+            107.13800904977376
+          ],
+          [
+            0,
+            0,
+            360,
+            306,
+            -70.32920792079207,
+            -119.55965346534653,
+            140.65841584158414,
+            119.55965346534653
+          ]
+        ]
+      },
+      "sauronJumpMatchesWalking": {
+        "pass": true,
+        "data": [
+          78.925,
+          78.92499999999998,
+          78.92499999999998,
+          78.92499999999998,
+          78.925,
+          78.92499999999998
+        ]
+      }
+    }
+  },
+  "copy863": {
+    "errors": [],
+    "checks": {
+      "pickupWhileBorrowing": {
+        "pass": true
+      },
+      "copyLockedBossWithoutUnlocking": {
+        "pass": true,
+        "data": {
+          "copied": true,
+          "form": "Death Star"
+        }
+      },
+      "failedCopyStillReady": {
+        "pass": true
+      }
+    }
+  },
+  "morphFChecks": {
+    "errors": [],
+    "results": [
+      {
+        "name": "Amy Rose",
+        "equipped": true,
+        "attempted": true,
+        "serialBefore": 0,
+        "serialAfter": 2,
+        "remaining": 4.5,
+        "active": true,
+        "readyBefore": true,
+        "readyAfter": false
+      },
+      {
+        "name": "Barbarian Homer + Mage Marge",
+        "equipped": true,
+        "attempted": true,
+        "serialBefore": 0,
+        "serialAfter": 1,
+        "remaining": 4.5,
+        "active": true,
+        "readyBefore": true,
+        "readyAfter": false
+      },
+      {
+        "name": "Bowser",
+        "equipped": true,
+        "attempted": true,
+        "serialBefore": 0,
+        "serialAfter": 2,
+        "remaining": 2.0500000000000016,
+        "active": false,
+        "readyBefore": true,
+        "readyAfter": false
+      },
+      {
+        "name": "Charizard",
+        "equipped": true,
+        "attempted": true,
+        "serialBefore": 0,
+        "serialAfter": 2,
+        "remaining": 4.4,
+        "active": false,
+        "readyBefore": true,
+        "readyAfter": false
+      },
+      {
+        "name": "Count Chocula",
+        "equipped": true,
+        "attempted": true,
+        "serialBefore": 0,
+        "serialAfter": 2,
+        "remaining": 4.4,
+        "active": false,
+        "readyBefore": true,
+        "readyAfter": false
+      },
+      {
+        "name": "Crash Bandicoot",
+        "equipped": true,
+        "attempted": true,
+        "serialBefore": 0,
+        "serialAfter": 2,
+        "remaining": 2.5,
+        "active": true,
+        "readyBefore": true,
+        "readyAfter": false
+      },
+      {
+        "name": "Darth Maul",
+        "equipped": true,
+        "attempted": true,
+        "serialBefore": 0,
+        "serialAfter": 2,
+        "remaining": 2.45,
+        "active": false,
+        "readyBefore": true,
+        "readyAfter": false
+      },
+      {
+        "name": "Death Star",
+        "equipped": true,
+        "attempted": true,
+        "serialBefore": 0,
+        "serialAfter": 2,
+        "remaining": 4.4,
+        "active": false,
+        "readyBefore": true,
+        "readyAfter": false
+      },
+      {
+        "name": "Dr. Doom",
+        "equipped": true,
+        "attempted": true,
+        "serialBefore": 0,
+        "serialAfter": 2,
+        "remaining": 6.4,
+        "active": false,
+        "readyBefore": true,
+        "readyAfter": false
+      },
+      {
+        "name": "Frodo + Gimli",
+        "equipped": true,
+        "attempted": true,
+        "serialBefore": 0,
+        "serialAfter": 2,
+        "remaining": 4.050000000000002,
+        "active": false,
+        "readyBefore": true,
+        "readyAfter": false
+      },
+      {
+        "name": "Goku",
+        "equipped": true,
+        "attempted": true,
+        "serialBefore": 0,
+        "serialAfter": 2,
+        "remaining": 4.4,
+        "active": false,
+        "readyBefore": true,
+        "readyAfter": false
+      },
+      {
+        "name": "Grinch + Max",
+        "equipped": true,
+        "attempted": true,
+        "serialBefore": 0,
+        "serialAfter": 2,
+        "remaining": 4.5,
+        "active": true,
+        "readyBefore": true,
+        "readyAfter": false
+      },
+      {
+        "name": "Iron Man",
+        "equipped": true,
+        "attempted": true,
+        "serialBefore": 0,
+        "serialAfter": 2,
+        "remaining": 4.4,
+        "active": false,
+        "readyBefore": true,
+        "readyAfter": false
+      },
+      {
+        "name": "Jafar",
+        "equipped": true,
+        "attempted": true,
+        "serialBefore": 0,
+        "serialAfter": 2,
+        "remaining": 4.050000000000002,
+        "active": false,
+        "readyBefore": true,
+        "readyAfter": false
+      },
+      {
+        "name": "John Wick",
+        "equipped": true,
+        "attempted": true,
+        "serialBefore": 0,
+        "serialAfter": 1,
+        "remaining": 4.050000000000002,
+        "active": false,
+        "readyBefore": true,
+        "readyAfter": false
+      },
+      {
+        "name": "Joker + Batmobile",
+        "equipped": true,
+        "attempted": true,
+        "serialBefore": 0,
+        "serialAfter": 2,
+        "remaining": 4.050000000000002,
+        "active": false,
+        "readyBefore": true,
+        "readyAfter": false
+      },
+      {
+        "name": "King Kong",
+        "equipped": true,
+        "attempted": true,
+        "serialBefore": 0,
+        "serialAfter": 2,
+        "remaining": 4.4,
+        "active": false,
+        "readyBefore": true,
+        "readyAfter": false
+      },
+      {
+        "name": "Kool-Aid Man",
+        "equipped": true,
+        "attempted": true,
+        "serialBefore": 0,
+        "serialAfter": 2,
+        "remaining": 2.5,
+        "active": true,
+        "readyBefore": true,
+        "readyAfter": false
+      },
+      {
+        "name": "Leroy Jenkins",
+        "equipped": true,
+        "attempted": true,
+        "serialBefore": 0,
+        "serialAfter": 2,
+        "remaining": 4.4,
+        "active": false,
+        "readyBefore": true,
+        "readyAfter": false
+      },
+      {
+        "name": "Maleficent",
+        "equipped": true,
+        "attempted": true,
+        "serialBefore": 0,
+        "serialAfter": 2,
+        "remaining": 2.5,
+        "active": true,
+        "readyBefore": true,
+        "readyAfter": false
+      },
+      {
+        "name": "McFly + DeLorean",
+        "equipped": true,
+        "attempted": true,
+        "serialBefore": 0,
+        "serialAfter": 2,
+        "remaining": 4.4,
+        "active": false,
+        "readyBefore": true,
+        "readyAfter": false
+      },
+      {
+        "name": "Mega Man",
+        "equipped": true,
+        "attempted": true,
+        "serialBefore": 0,
+        "serialAfter": 2,
+        "remaining": 2.5,
+        "active": false,
+        "readyBefore": true,
+        "readyAfter": false
+      },
+      {
+        "name": "Megazord",
+        "equipped": true,
+        "attempted": true,
+        "serialBefore": 0,
+        "serialAfter": 2,
+        "remaining": 4.050000000000002,
+        "active": false,
+        "readyBefore": true,
+        "readyAfter": false
+      },
+      {
+        "name": "Michael Jordan",
+        "equipped": true,
+        "attempted": true,
+        "serialBefore": 0,
+        "serialAfter": 2,
+        "remaining": 4.4,
+        "active": false,
+        "readyBefore": true,
+        "readyAfter": false
+      },
+      {
+        "name": "Michael Myers",
+        "equipped": true,
+        "attempted": true,
+        "serialBefore": 0,
+        "serialAfter": 2,
+        "remaining": 6.4,
+        "active": false,
+        "readyBefore": true,
+        "readyAfter": false
+      },
+      {
+        "name": "Michelangelo",
+        "equipped": true,
+        "attempted": true,
+        "serialBefore": 0,
+        "serialAfter": 2,
+        "remaining": 4.4,
+        "active": false,
+        "readyBefore": true,
+        "readyAfter": false
+      },
+      {
+        "name": "Miss Piggy",
+        "equipped": true,
+        "attempted": true,
+        "serialBefore": 0,
+        "serialAfter": 2,
+        "remaining": 4.4,
+        "active": false,
+        "readyBefore": true,
+        "readyAfter": false
+      },
+      {
+        "name": "Ms. Pac-Man",
+        "equipped": true,
+        "attempted": true,
+        "serialBefore": 0,
+        "serialAfter": 2,
+        "remaining": 6.4,
+        "active": false,
+        "readyBefore": true,
+        "readyAfter": false
+      },
+      {
+        "name": "Night King",
+        "equipped": true,
+        "attempted": true,
+        "serialBefore": 0,
+        "serialAfter": 2,
+        "remaining": 2.4000000000000004,
+        "active": false,
+        "readyBefore": true,
+        "readyAfter": false
+      },
+      {
+        "name": "Pocahontas",
+        "equipped": true,
+        "attempted": true,
+        "serialBefore": 0,
+        "serialAfter": 1,
+        "remaining": 4.5,
+        "active": true,
+        "readyBefore": true,
+        "readyAfter": false
+      },
+      {
+        "name": "Randall",
+        "equipped": true,
+        "attempted": true,
+        "serialBefore": 0,
+        "serialAfter": 1,
+        "remaining": 0,
+        "active": true,
+        "readyBefore": true,
+        "readyAfter": true
+      },
+      {
+        "name": "Randy Marsh",
+        "equipped": true,
+        "attempted": true,
+        "serialBefore": 0,
+        "serialAfter": 2,
+        "remaining": 2.5,
+        "active": true,
+        "readyBefore": true,
+        "readyAfter": false
+      },
+      {
+        "name": "Shaggy + Mystery Machine",
+        "equipped": true,
+        "attempted": true,
+        "serialBefore": 0,
+        "serialAfter": 2,
+        "remaining": 4.4,
+        "active": false,
+        "readyBefore": true,
+        "readyAfter": false
+      },
+      {
+        "name": "Shang Tsung",
+        "equipped": true,
+        "attempted": true,
+        "serialBefore": 0,
+        "serialAfter": 2,
+        "remaining": 4.050000000000002,
+        "active": false,
+        "readyBefore": true,
+        "readyAfter": false
+      },
+      {
+        "name": "Snoopy + Woodstock",
+        "equipped": true,
+        "attempted": true,
+        "serialBefore": 0,
+        "serialAfter": 2,
+        "remaining": 4.4,
+        "active": false,
+        "readyBefore": true,
+        "readyAfter": false
+      },
+      {
+        "name": "Storm",
+        "equipped": true,
+        "attempted": true,
+        "serialBefore": 0,
+        "serialAfter": 2,
+        "remaining": 4.4,
+        "active": false,
+        "readyBefore": true,
+        "readyAfter": false
+      },
+      {
+        "name": "Supergirl",
+        "equipped": true,
+        "attempted": true,
+        "serialBefore": 0,
+        "serialAfter": 2,
+        "remaining": 6.5,
+        "active": false,
+        "readyBefore": true,
+        "readyAfter": false
+      },
+      {
+        "name": "T-101",
+        "equipped": true,
+        "attempted": true,
+        "serialBefore": 0,
+        "serialAfter": 2,
+        "remaining": 0,
+        "active": false,
+        "readyBefore": true,
+        "readyAfter": true
+      },
+      {
+        "name": "Thanos",
+        "equipped": true,
+        "attempted": true,
+        "serialBefore": 0,
+        "serialAfter": 2,
+        "remaining": 4.4,
+        "active": false,
+        "readyBefore": true,
+        "readyAfter": false
+      },
+      {
+        "name": "The Bride",
+        "equipped": true,
+        "attempted": true,
+        "serialBefore": 0,
+        "serialAfter": 2,
+        "remaining": 4.5,
+        "active": true,
+        "readyBefore": true,
+        "readyAfter": false
+      },
+      {
+        "name": "Uncle Eddie + RV",
+        "equipped": true,
+        "attempted": true,
+        "serialBefore": 0,
+        "serialAfter": 2,
+        "remaining": 2.4000000000000004,
+        "active": false,
+        "readyBefore": true,
+        "readyAfter": false
+      },
+      {
+        "name": "Woody",
+        "equipped": true,
+        "attempted": true,
+        "serialBefore": 0,
+        "serialAfter": 2,
+        "remaining": 2.4000000000000004,
+        "active": false,
+        "readyBefore": true,
+        "readyAfter": false
+      }
+    ]
+  }
+}

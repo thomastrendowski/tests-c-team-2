@@ -1,0 +1,25 @@
+{
+  "removed": [
+    {
+      "file": "assets/v741/pizza-monster.webp",
+      "bytes": 37906,
+      "reason": "Superseded pizza mascot / still Chuck artwork; live rendering uses v743 six-pose WebP cycle."
+    },
+    {
+      "file": "assets/v741/pizza-walk-0.webp",
+      "bytes": 8578,
+      "reason": "Superseded pizza mascot / still Chuck artwork; live rendering uses v743 six-pose WebP cycle."
+    },
+    {
+      "file": "assets/v741/pizza-walk-1.webp",
+      "bytes": 7666,
+      "reason": "Superseded pizza mascot / still Chuck artwork; live rendering uses v743 six-pose WebP cycle."
+    },
+    {
+      "file": "assets/v742/chuck-e-cheese.webp",
+      "bytes": 137242,
+      "reason": "Superseded pizza mascot / still Chuck artwork; live rendering uses v743 six-pose WebP cycle."
+    }
+  ],
+  "policy": "Removed only confirmed replaced files. Retained older dynamic sprite packs because their frame keys are built at runtime; absence of a literal path alone is not proof they are unused."
+}

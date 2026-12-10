@@ -1,0 +1,3 @@
+Original winter prop art generated with image_gen (transparent atlas).
+Includes two matching igloo exterior/interior views and two snowmen.
+Game renderer crops the atlas, anchors props to snow ground, and fades igloo fronts when either player enters.

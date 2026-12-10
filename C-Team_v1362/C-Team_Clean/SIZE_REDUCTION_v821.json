@@ -1,0 +1,302 @@
+{
+  "removed": [
+    {
+      "path": "Game_Files/Media/Intro_Video/.intro_v588.mp4.cYUA60",
+      "bytes": 24641536,
+      "reason": "incomplete duplicate intro download"
+    },
+    {
+      "path": "Game_Files/Media/Storyboards/waterfall/storyboard.webp",
+      "bytes": 518648,
+      "reason": "retired original storyboard; active WebP retained in game assets"
+    },
+    {
+      "path": "Game_Files/Media/Storyboards/wonka/storyboard.png",
+      "bytes": 2395221,
+      "reason": "retired original storyboard; active WebP retained in game assets"
+    },
+    {
+      "path": "Game_Files/Media/Storyboards/office/storyboard.png",
+      "bytes": 350924,
+      "reason": "retired original storyboard; active WebP retained in game assets"
+    },
+    {
+      "path": "Game_Files/Media/Storyboards/playpen/storyboard.png",
+      "bytes": 308460,
+      "reason": "retired original storyboard; active WebP retained in game assets"
+    },
+    {
+      "path": "Game_Files/Media/Storyboards/pridelands/storyboard.png",
+      "bytes": 335978,
+      "reason": "retired original storyboard; active WebP retained in game assets"
+    },
+    {
+      "path": "Game_Files/Media/Storyboards/pizza/storyboard.png",
+      "bytes": 2485478,
+      "reason": "retired original storyboard; active WebP retained in game assets"
+    },
+    {
+      "path": "Game_Files/Media/Storyboards/sentinel/storyboard.png",
+      "bytes": 321920,
+      "reason": "retired original storyboard; active WebP retained in game assets"
+    },
+    {
+      "path": "Game_Files/Media/Storyboards/mills/storyboard.png",
+      "bytes": 371456,
+      "reason": "retired original storyboard; active WebP retained in game assets"
+    },
+    {
+      "path": "Game_Files/Media/Storyboards/dazed/storyboard.png",
+      "bytes": 301814,
+      "reason": "retired original storyboard; active WebP retained in game assets"
+    },
+    {
+      "path": "Game_Files/Media/Storyboards/andy/storyboard.png",
+      "bytes": 291582,
+      "reason": "retired original storyboard; active WebP retained in game assets"
+    },
+    {
+      "path": "Game_Files/Media/Storyboards/tokoyo/storyboard.png",
+      "bytes": 2869605,
+      "reason": "retired original storyboard; active WebP retained in game assets"
+    },
+    {
+      "path": "Game_Files/Media/Storyboards/spooky/storyboard.png",
+      "bytes": 298260,
+      "reason": "retired original storyboard; active WebP retained in game assets"
+    },
+    {
+      "path": "Game_Files/Media/Storyboards/coral/storyboard-v660.webp",
+      "bytes": 487898,
+      "reason": "retired original storyboard; active WebP retained in game assets"
+    },
+    {
+      "path": "Game_Files/Media/Storyboards/jungle/storyboard.png",
+      "bytes": 2951668,
+      "reason": "retired original storyboard; active WebP retained in game assets"
+    },
+    {
+      "path": "Game_Files/Media/Storyboards/mountain/storyboard.png",
+      "bytes": 333718,
+      "reason": "retired original storyboard; active WebP retained in game assets"
+    },
+    {
+      "path": "Game_Files/Media/Storyboards/goomba/storyboard.png",
+      "bytes": 2561137,
+      "reason": "retired original storyboard; active WebP retained in game assets"
+    },
+    {
+      "path": "Game_Files/Media/Storyboards/coonfriends/storyboard.png",
+      "bytes": 282630,
+      "reason": "retired original storyboard; active WebP retained in game assets"
+    },
+    {
+      "path": "Game_Files/Media/Storyboards/evergreen/storyboard.png",
+      "bytes": 356040,
+      "reason": "retired original storyboard; active WebP retained in game assets"
+    },
+    {
+      "path": "Game_Files/Media/Storyboards/space/storyboard.png",
+      "bytes": 355628,
+      "reason": "retired original storyboard; active WebP retained in game assets"
+    },
+    {
+      "path": "Game_Files/Media/Storyboards/lava/storyboard.png",
+      "bytes": 316076,
+      "reason": "retired original storyboard; active WebP retained in game assets"
+    },
+    {
+      "path": "Game_Files/Media/Storyboards/gotham/storyboard.png",
+      "bytes": 361294,
+      "reason": "retired original storyboard; active WebP retained in game assets"
+    },
+    {
+      "path": "Game_Files/Media/Storyboards/snow/storyboard.png",
+      "bytes": 2782197,
+      "reason": "retired original storyboard; active WebP retained in game assets"
+    },
+    {
+      "path": "Game_Files/Media/Storyboards/meadow/storyboard.png",
+      "bytes": 2796612,
+      "reason": "retired original storyboard; active WebP retained in game assets"
+    },
+    {
+      "path": "Game_Files/Media/Storyboards/desert/storyboard.webp",
+      "bytes": 474934,
+      "reason": "retired original storyboard; active WebP retained in game assets"
+    },
+    {
+      "path": "Game_Files/Media/Storyboards/desert/storyboard.png",
+      "bytes": 385436,
+      "reason": "retired original storyboard; active WebP retained in game assets"
+    },
+    {
+      "path": "Game_Files/Media/Storyboards/introduction/storyboard.png",
+      "bytes": 400126,
+      "reason": "retired original storyboard; active WebP retained in game assets"
+    },
+    {
+      "path": "Game_Files/Game/assets/clay-v678/morph-0.webp",
+      "bytes": 680,
+      "reason": "exact bytes retained by embedded image alias"
+    },
+    {
+      "path": "Game_Files/Game/assets/clay-v678/morph-1.webp",
+      "bytes": 758,
+      "reason": "exact bytes retained by embedded image alias"
+    },
+    {
+      "path": "Game_Files/Game/assets/clay-v678/morph-2.webp",
+      "bytes": 814,
+      "reason": "exact bytes retained by embedded image alias"
+    },
+    {
+      "path": "Game_Files/Game/assets/clay-v678/morph-3.webp",
+      "bytes": 868,
+      "reason": "exact bytes retained by embedded image alias"
+    },
+    {
+      "path": "Game_Files/Game/assets/v706/maggie-mounted.webp",
+      "bytes": 4434,
+      "reason": "exact bytes retained by embedded image alias"
+    },
+    {
+      "path": "Game_Files/Game/assets/v706/wick-jump_0.webp",
+      "bytes": 28348,
+      "reason": "exact bytes retained by embedded image alias"
+    },
+    {
+      "path": "Game_Files/Game/assets/v706/wick-kick_0.webp",
+      "bytes": 29140,
+      "reason": "exact bytes retained by embedded image alias"
+    },
+    {
+      "path": "Game_Files/Game/assets/v706/wick-kick_1.webp",
+      "bytes": 38328,
+      "reason": "exact bytes retained by embedded image alias"
+    },
+    {
+      "path": "Game_Files/Game/assets/v706/wick-kick_2.webp",
+      "bytes": 31110,
+      "reason": "exact bytes retained by embedded image alias"
+    },
+    {
+      "path": "Game_Files/Game/assets/v706/wick-kick_3.webp",
+      "bytes": 31730,
+      "reason": "exact bytes retained by embedded image alias"
+    },
+    {
+      "path": "Game_Files/Game/assets/v706/wick-pencil_0.webp",
+      "bytes": 22612,
+      "reason": "exact bytes retained by embedded image alias"
+    },
+    {
+      "path": "Game_Files/Game/assets/v706/wick-pencil_1.webp",
+      "bytes": 26712,
+      "reason": "exact bytes retained by embedded image alias"
+    },
+    {
+      "path": "Game_Files/Game/assets/v706/wick-pencil_2.webp",
+      "bytes": 21690,
+      "reason": "exact bytes retained by embedded image alias"
+    },
+    {
+      "path": "Game_Files/Game/assets/v706/wick-pencil_3.webp",
+      "bytes": 21038,
+      "reason": "exact bytes retained by embedded image alias"
+    },
+    {
+      "path": "Game_Files/Game/assets/v706/wick-shoot_0.webp",
+      "bytes": 27488,
+      "reason": "exact bytes retained by embedded image alias"
+    },
+    {
+      "path": "Game_Files/Game/assets/v706/wick-shoot_1.webp",
+      "bytes": 11738,
+      "reason": "exact bytes retained by embedded image alias"
+    },
+    {
+      "path": "Game_Files/Game/assets/v706/wick-shoot_2.webp",
+      "bytes": 35200,
+      "reason": "exact bytes retained by embedded image alias"
+    },
+    {
+      "path": "Game_Files/Game/assets/v706/wick-shoot_3.webp",
+      "bytes": 37084,
+      "reason": "exact bytes retained by embedded image alias"
+    },
+    {
+      "path": "Game_Files/Game/assets/v706/wick-shoot_4.webp",
+      "bytes": 34734,
+      "reason": "exact bytes retained by embedded image alias"
+    },
+    {
+      "path": "Game_Files/Game/assets/v706/wick-walk_0.webp",
+      "bytes": 24308,
+      "reason": "exact bytes retained by embedded image alias"
+    },
+    {
+      "path": "Game_Files/Game/assets/v706/wick-walk_1.webp",
+      "bytes": 16854,
+      "reason": "exact bytes retained by embedded image alias"
+    },
+    {
+      "path": "Game_Files/Game/assets/v706/wick-walk_2.webp",
+      "bytes": 19854,
+      "reason": "exact bytes retained by embedded image alias"
+    },
+    {
+      "path": "Game_Files/Game/assets/v706/wick-walk_3.webp",
+      "bytes": 17074,
+      "reason": "exact bytes retained by embedded image alias"
+    },
+    {
+      "path": "Game_Files/Game/assets/v706/wick-walk_4.webp",
+      "bytes": 21662,
+      "reason": "exact bytes retained by embedded image alias"
+    },
+    {
+      "path": "Game_Files/Game/assets/v819/thanos.mp3",
+      "bytes": 95134,
+      "reason": "superseded or unused resource"
+    },
+    {
+      "path": "Game_Files/Game/assets/v819/michael-jordan.mp3",
+      "bytes": 24366,
+      "reason": "superseded or unused resource"
+    },
+    {
+      "path": "Game_Files/Game/assets/v820/coconut-attack.webp",
+      "bytes": 849764,
+      "reason": "superseded or unused resource"
+    },
+    {
+      "path": "SOUND_UPDATE_v819.txt",
+      "bytes": 1268,
+      "reason": "superseded sound notes"
+    },
+    {
+      "path": "SOUND_UPDATE_v820.txt",
+      "bytes": 1545,
+      "reason": "superseded sound notes"
+    },
+    {
+      "path": "SELECTION_SOUNDS_v819.json",
+      "bytes": 2069,
+      "reason": "superseded sound notes"
+    },
+    {
+      "path": "SELECTION_SOUNDS_v820.json",
+      "bytes": 2049,
+      "reason": "superseded sound notes"
+    }
+  ],
+  "removed_bytes": 51816729,
+  "intro_video_saved_bytes": 0,
+  "visual_assets": "Sprite aliases retain exact original bytes. Intro video remains 1280 x 720 with unchanged duration and audio.",
+  "local_portrait_storage": {
+    "images": 20,
+    "original_bytes": 3594490,
+    "note": "Portrait bytes moved, not duplicated, into the local image resolver so background removal works without a web server."
+  }
+}

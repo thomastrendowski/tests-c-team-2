@@ -1,0 +1,57 @@
+{
+  "larry": {
+    "equipped": true,
+    "supporting": true,
+    "morph": "larry769",
+    "account": {
+      "key": "supporting:regular769:larry769:Larry",
+      "name": "Larry",
+      "max": 2,
+      "remaining": 2,
+      "entry": {
+        "used": 1
+      }
+    },
+    "extra": true,
+    "after": {
+      "key": "supporting:regular769:larry769:Larry",
+      "name": "Larry",
+      "max": 2,
+      "remaining": 1,
+      "entry": {
+        "used": 1
+      }
+    },
+    "helpers": 3
+  },
+  "cave": {
+    "mode": "underground",
+    "world": 2920,
+    "room": {
+      "x": 2100,
+      "w": 760,
+      "title": "CAVE GUARDIANS · PEACH + DONKEY KONG",
+      "enemies": [
+        {
+          "name": "Donkey Kong & Rambi",
+          "hp": 2,
+          "max": 2,
+          "active": true
+        },
+        {
+          "name": "Princess Peach",
+          "hp": 2,
+          "max": 2,
+          "active": true
+        }
+      ]
+    }
+  },
+  "controls": {
+    "firing": true,
+    "castCount": 1,
+    "rows": 80,
+    "morphs": 42
+  },
+  "errors": []
+}

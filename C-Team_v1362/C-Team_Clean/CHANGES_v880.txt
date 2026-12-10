@@ -1,0 +1,24 @@
+C-Team v880
+
+MAIN MENU
+Wider translucent menu at the top of the screen. Yellow The C-Team title using the game UI font. Existing background artwork and background positioning preserved.
+Four question-set buttons per page across four pages, original order retained. Paging does not select or load another set. Original selection buttons, listeners and yellow selected border retained.
+Selected set and Continue immediately below the question row.
+Game Modes: No Questions, Anything Goes, Rivalry. Existing unlocks retained.
+The Extras: Prize Room, Storyboards, Character Profiles, How to Play.
+Game Settings: Change Controls, Replay Introduction.
+Reset All Progress on a separate bottom row with original confirmation.
+
+CHARACTER ART
+Native NPC identity markers no longer bypass Sauron/Skeletor's normalized renderer. Idle, walking, attack and both jump directions use the same 104-pixel visible height. Inherited canvas scaling is reset locally and restored afterward. Skeletor attack cells are alpha-trimmed before sizing.
+
+MORPH UP RATINGS
+Individual ratings retained. Active-form stat readers now share one authoritative source for both players, with story upgrades retained. Movement no longer stacks starting-character multipliers. Bowser's jump follows his displayed rating. Fractional ratings interpolate consistently. Range and recharge readers follow the active form. Returning to the starting character restores ordinary stat readers. Avoided applying the story jump penalty twice.
+
+EEYORE / SHARED BOSS DAMAGE
+Removed Eeyore's conflicting room-boss mode and stale hit timer. Rebuilt his rule as regular-attacks/extra-powers only, with no stomps. Cleared incompatible TNT, shield, alternating and timed reset rules.
+Shared damage handling no longer treats an unmaintained room-style hit timer as permanent immunity on native bosses. Native hitCooldown remains respected, as do managed boss timers, shields, repeated activations and stomp restrictions.
+
+VALIDATION
+39 focused Node VM logic checks pass across v877-v880 regressions. Includes repeated Eeyore damage using native cooldown ticks, two-player Morph stats, progression, rendering dispatch/recorded dimensions, and live menu control reuse/paging.
+JavaScript syntax and ZIP CRC checks passed. Full browser playthrough unavailable in this environment; unique attack animations and combat still need in-game verification.

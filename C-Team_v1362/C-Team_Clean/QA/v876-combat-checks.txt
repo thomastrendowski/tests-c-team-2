@@ -1,0 +1,4 @@
+PASS selected ghost enemy deals normal contact damage once
+PASS selected ghost enemy can be stomped, player bounces normally
+PASS Ghost + Pick + Hard retains two-hit regular enemies
+ALL_COMBAT_CHECKS_PASS

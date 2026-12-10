@@ -1,0 +1,28 @@
+{
+  "build": 769,
+  "regularCharacters": 80,
+  "morphUps": 42,
+  "changedStoryboards": [
+    "goomba"
+  ],
+  "startUnlocked": [
+    "Kanye + Yoshi",
+    "Katniss + My Little Pony"
+  ],
+  "removedEnemyPairs": [
+    "Kanye + Yoshi",
+    "Katniss + My Little Pony"
+  ],
+  "newMidbosses": {
+    "goomba": "Larry",
+    "office": "Randall \u2014 with Dr. Doom and Thanos; 3 stomps"
+  },
+  "sha256": {
+    "Game/js/cteam-v664.js": "4afcf7f024056564cebbbaf4627fbd110efde3cb069359bbb6accc2516d116b6",
+    "Game/assets/v769/kanye-yoshi-portrait.webp": "4a9862a23250ffcfe2aa6ff7acd7e3cd544e3f2b6fd4ccd27f76efe21aa59cad",
+    "Game/assets/v769/katniss-pony-portrait.webp": "8cf3ff348b7cbd96ee04e390fb16d162321636ab51d940574a57828c38ca73f0",
+    "Game/assets/v733/story-goomba.webp": "ab34310c23e0e640090b7432a2460a3e324f375e195aceeecbb6d2e2184e2af1",
+    "Game/assets/v733/story-lava.webp": "70cb6fb927e344f1eb604b62416c3c5e9a3d27107ca6fe383ed5d9ba979c7114",
+    "Game/assets/v733/story-office.webp": "8e543284d5c2a2e290888f87d0572294b157d9e4f65df47006e34dbd7c0b833a"
+  }
+}

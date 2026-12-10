@@ -1,0 +1,1 @@
+No new image or audio files. Existing Buzz Bee and Casper transparent WebP frames are reused. Existing native honey-pot drawing, dash audio, Shredder grunt and platform textures are reused. The larger circular field and cave lava are drawn by the game. See historical artwork documents for image sources and credits.

@@ -1,0 +1,21 @@
+THE C-TEAM v857 - COMPLETE GAME
+
+Extract the entire ZIP, then open Start_Game.html. Start_Local_Test.html is also included.
+
+UNIVERSAL FLAMINGO PICKUPS
+One shared pickup check serves every character, Morph Up and Supporting Cast actor for P1, P2 and Rivalry on every board. Active attacks block pickup. Idle animation, stored attack cooldown records, recharging, and defensive shields do not. In particular, Clayface's retained attack object no longer permanently blocks flamingos after its action animation ends. Returning to Clayface also cancels borrowed movement/attack state.
+
+BOSSES
+Pocahontas uses the same supplied frames as her gameplay form at 1.25 times normal size, anchored at her feet. Her oversized legacy boss rectangle is replaced with matching dimensions. She can be stomped or attacked and has no forcefield restriction. Pirate Batman's Gotham boss uses 1.25 times his normal gameplay sprite scale, with matching body dimensions.
+
+WATERFALL
+Cruella and Katniss + My Little Pony each stand and patrol on an actual log platform. Their feet and patrol limits follow their assigned log instead of the shared invisible cave floor.
+Tommy + Reptar is removed from Waterfall enemy slots. Those slots now use Meeko and Pongo. Meeko uses the exact animation renderer used by Pocahontas's summoned raccoon. Both remain valid Supporting Cast copies for Clayface.
+Lakitu's ATTACK is Cloud Dash, and his SPECIAL is Ground Pound. He throws no projectile. The Waterfall enemy also uses dash/pound actions. Supporting Cast descriptions match these moves.
+
+BROWSER VALIDATION
+Both the normal launcher and Local Test launcher passed targeted browser regression checks for the revised Waterfall roster, Clayface copies/hit returns, boss positioning, actual Pocahontas stomp damage, both revised boss sizes, Lakitu dash/pound without projectiles, and previous Bride and Super Bear fixes.
+The idle flamingo collision audit passed for all 80 playable characters, 42 Morph Ups and 149 Supporting Cast entries, with corresponding P2 checks. Actual P1 and P2 pickup calls counted once only. All available Waterfall flamingos were collected through the live update path after clearing the cave encounter. Pickup hitboxes were audited across all 24 boards for the two reported characters.
+These are targeted regression tests, not a complete playthrough of every character on every board.
+
+The complete game, offline images, audio and levels are included. No patch installation is required.

@@ -1,0 +1,26 @@
+C-Team v881
+
+SUPPLIED CHARACTER ART
+Converted both supplied PNG sheets to lossless transparent WebP. Verified exact original dimensions and decoded RGBA pixels. No resizing, recoloring, generation or per-frame normalization.
+Sauron: walking, regular attack and jumping rows. Skeletor: walking, regular attack, special casting pose, regular-attack projectile and jumping.
+Each character uses one fixed gameplay scale for every pose. Deleted the old dedicated Sauron/Skeletor image payloads and jump files. Removed old Skeletor cells from the shared four-character atlas while retaining other characters. Legacy image aliases resolve to the new artwork.
+Removed the invalid trimCell714 call responsible for the Skeletor crash on Mountain/Wonka and other levels.
+
+TEAM CYCLING
+Team switching clears stale borrowed/Morph/native identity and combat state before equipping the next slot. Preserves health, world position and velocity. Forward/backward and both players supported. Missing health entries no longer count as defeated characters.
+Permanent Anything Goes selections no longer stay in the temporary Morph pickup/revert registry. NPC Morph selections now carry their real Morph identity for stat lookup.
+
+MORPH UP STATS
+Individual ratings retained. Profiles and runtime use fresh matching form ratings instead of stale maximum caches or the starting character's stats. Legacy stat/cooldown readers follow the active form. Corrected stacked ground-jump multipliers and fractional ratings. Special launches retain their authored behavior.
+The actual shared recharge controller uses the displayed recharge rating. SPECIAL use limits now match profile limits, including Bowser, Jafar and Pocahontas. Shared regular-attack damage geometry respects active-form range; special abilities retain their authored geometry.
+
+OTHER FIXES
+Little Debbie's Snack Attack explosions now route damage to overlapping bosses with the original firing actor and stable attack identity. The cake remains a regular attack; it does not spend a SPECIAL charge.
+Restored Lilo/Stitch's original full renderer size by removing the 1/1.3 shrink wrapper.
+Mushu walking frame 2 excludes the stray red dot at columns 125-127; body pixels and height retained.
+Restored the missing Browns quarterback throw frame from the original v876 package.
+Upgrade descriptions: Increase special attacks for Morph Ups by 1. / Increase special attacks for regular characters by 1.
+
+VALIDATION
+47 focused checks passed across existing roster/population/menu/boss regressions and the new stat, recharge, switching, geometry and sprite checks. Sprite conversion verified pixel-for-pixel. Embedded image references and ZIP CRC verified.
+Browser access to the local game is blocked in this environment. This release has not received a full browser playthrough; do not interpret focused VM tests as full gameplay certification.
