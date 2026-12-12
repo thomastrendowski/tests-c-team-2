@@ -1,0 +1,7 @@
+Bluey + Bingo F sprites: built-in image generation, transparent sheet, mechanically cropped to six lossless WebP files in Game/assets/v775.
+Prompt: Six right-facing full-body cartoon attack poses, three Bluey balloon preparation/tap/follow-through, three Bingo featherwand ready/wave/follow-through, consistent size and feet baseline, transparent background and separated cells. Cleanup prompt removed loose balloons, motion lines and backgrounds, preserving held balloon and all wands.
+Bowser: image generation rejected two walk-sheet requests. Implemented native four-phase articulated animation using existing transparent WebP art and distance-driven leg positions. Ground alignment and collision body are unchanged throughout the cycle.
+
+Extra Power sprites: built-in image generation. Prompt: transparent six-cell sheet with three right-facing Bluey/Rita and Bingo/Janet shopping-cart charges, granny glasses and purple/pink shawls, alternating legs; three complete Bingo dance poses with both arms and feet visible.
+Released-effect sprites: built-in image generation. Prompt: isolated red balloon normal/squashed/stretched, purple featherwand, golden slam burst and ground shockwave on transparent background.
+All chosen sheets mechanically cropped into project WebP assets. Bowser native rendered four phases exported as WebP sprites for gameplay, retaining native fallback until images decode.

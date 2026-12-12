@@ -1,0 +1,14 @@
+C-Team Playtest v835
+
+Fixed Doc Octopus first F pose and Riddler walking foot cropping. Removed controller instructions from the dossier footer.
+Harley Quinn F now displays her hammer slam opening poses without the barrel.
+Harry Vanderspiegel pizza throw animation runs 1.5x faster; other phases retain their timing.
+Ms. Frizzle F and special swapped: Seeking Sun F, Magic School Bus special. Range 2, recharge 4, special charges 4. Repaired walking sequence. Sketchy Hot Dog has 3 special charges.
+Awesomeo and Bender retain free F attacks for 10 seconds after damage removes their form.
+Restored shared frames incorrectly mapped to Batmobile gas. Replaced transparent jungle dinosaur frames with solid sprite art.
+Clayface borrowed attacks can register separate boss hits on successive attacks.
+Grinch pickup transforms immediately. Morph ups remain attached to their original teammate when switching, including player two, and are removed normally by damage.
+
+Validation: 80 playable character F attack checks, all 42 morph up switch/restore checks, two-player ownership check, focused combat/stat/animation checks, JavaScript syntax check, and visual dossier checks passed. These automated checks do not replace full level playtesting.
+
+Extract the ZIP before opening Start_Local_Test.html.

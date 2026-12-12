@@ -1,0 +1,15 @@
+v817 includes all v816 changes.
+
+Mulan jump poses normalized to 98px. Jafar walking uses an independent seven-fps clock.
+Dossier cooldown/limited-use suffixes removed. Attack and Special align vertically, with their existing separate colors.
+Homer and Marge special summons Lisa ahead, Maggie entering with Santa's Little Helper from the left, and Bartman entering from the right. Existing Lisa and Bartman F systems reused.
+Left TIE flyby renders behind its Death Star owner.
+Nami and Mulan/Mushu selection pictures use cropped storyboard art, including some background. Transparent portrait generation failed; no generated replacements were used. Night King uses a clearer existing character frame.
+Colors of the Wind keeps a fixed size, travels sideways, and cycles eight frames at seven fps. Meeko draws 2px lower and plays the supplied audio.
+Randy crash uses one wide explosion and damage area. Travelling shockwaves removed.
+Myers F uses the original raised-knife/stab frames and three darker shadows at increasing distances. Supplied slash effects converted to WebP. Halloween music and claw sound play on F; pickup music cue removed. Freddy joins the special while Dexter and Ghostface enter together.
+Sentinel Factory removes legacy Goomba-like sentinels and the white/pink robot types. Existing Wolverine remains. New rooms contain Orko & Battle Cat, T-101 and Mega Man. Mega Man patrols removed. T-101 unlocks by completing Sentinel Factory. Added Hobgoblin, clear Green Goblin art, Bender, Kool-Aid Man and additional Juggernauts. Psyduck special deals one hit to vulnerable bosses.
+Awesomeo/Adam Sandler and Zoidberg/Bender protective forms: three uses, the hit that removes the form causes no damage, repeat F dashes without cooldown while transformed, and ten seconds of cooldown-free F after that hit.
+Removed three verified superseded loose assets, about 217KB. Shared packed assets retained to preserve unrelated gameplay.
+
+Validation: JavaScript syntax; full initialization in mocked browser; targeted logic tests for shadows, simultaneous reunion, family helper attacks, factory room gates and health, T-101 unlock, Psyduck boss hit, transformation protection and exact duration, Mushu/Bowser regression, zero-size draw guard. Actual canvas render inspected for Mulan jump, Myers knife pose, wind, portraits and slash effects. All eight new WebPs decoded. Full manual browser playthrough and audio listening were not performed.

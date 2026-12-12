@@ -1,0 +1,74 @@
+{
+  "errors": [],
+  "cast": {
+    "name": "Kanye + Yoshi",
+    "stats": {
+      "speed": 5,
+      "jump": 5,
+      "range": 5,
+      "recharge": 5,
+      "power": 5,
+      "extraPower": 2
+    },
+    "ok": true,
+    "cd": 2.5,
+    "phases": [
+      {
+        "t": 0.09999999999999999,
+        "len": 62.11764705882349
+      },
+      {
+        "t": 0.2333333333333333,
+        "len": 476.235294117647
+      },
+      {
+        "t": 0.35,
+        "len": 482.08695652173924
+      },
+      {
+        "t": 0.4833333333333333,
+        "len": 176.0000000000002
+      },
+      null
+    ],
+    "soundCount": 1,
+    "castEnded": true,
+    "power": "Ground Pound"
+  },
+  "damage": {
+    "fired": true,
+    "dead": true
+  },
+  "mini": {
+    "name": "Kanye + Yoshi",
+    "hpBefore": 3,
+    "hpAfter": 2,
+    "cast": 0
+  },
+  "wall": {
+    "end": 6135,
+    "wall": 6141,
+    "clipped": true
+  },
+  "groundPound": {
+    "ok": true,
+    "poses": [
+      "jump",
+      "pound",
+      "idle"
+    ],
+    "landed": true,
+    "events": [
+      {
+        "kind": "start",
+        "name": "Kanye + Yoshi",
+        "move": "stomp"
+      },
+      {
+        "kind": "land",
+        "name": "Kanye + Yoshi",
+        "height": 260.1269841269844
+      }
+    ]
+  }
+}

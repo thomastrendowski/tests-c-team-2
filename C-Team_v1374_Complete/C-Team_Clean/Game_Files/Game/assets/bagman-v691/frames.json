@@ -1,0 +1,142 @@
+{
+  "flip-0": {
+    "w": 195,
+    "h": 134,
+    "anchor": 0.5,
+    "handY": 134,
+    "scale": 0.5
+  },
+  "flip-1": {
+    "w": 150,
+    "h": 157,
+    "anchor": 0.5,
+    "handY": 157,
+    "scale": 0.5
+  },
+  "flip-2": {
+    "w": 204,
+    "h": 144,
+    "anchor": 0.5,
+    "handY": 144,
+    "scale": 0.5
+  },
+  "down-0": {
+    "w": 153,
+    "h": 302,
+    "anchor": 0.5,
+    "handY": 234,
+    "scale": 0.42
+  },
+  "down-1": {
+    "w": 197,
+    "h": 318,
+    "anchor": 0.5,
+    "handY": 234,
+    "scale": 0.42
+  },
+  "down-2": {
+    "w": 209,
+    "h": 346,
+    "anchor": 0.5,
+    "handY": 241,
+    "scale": 0.42
+  },
+  "down-3": {
+    "w": 166,
+    "h": 361,
+    "anchor": 0.5,
+    "handY": 240,
+    "scale": 0.42
+  },
+  "impact-0": {
+    "w": 251,
+    "h": 148,
+    "anchor": 0.5,
+    "handY": 148,
+    "scale": 0.5
+  },
+  "impact-1": {
+    "w": 262,
+    "h": 145,
+    "anchor": 0.5,
+    "handY": 145,
+    "scale": 0.5
+  },
+  "impact-2": {
+    "w": 276,
+    "h": 142,
+    "anchor": 0.5,
+    "handY": 142,
+    "scale": 0.5
+  },
+  "impact-3": {
+    "w": 297,
+    "h": 122,
+    "anchor": 0.5,
+    "handY": 122,
+    "scale": 0.5
+  },
+  "recover-0": {
+    "w": 202,
+    "h": 141,
+    "anchor": 0.5,
+    "handY": 141,
+    "scale": 0.5
+  },
+  "recover-1": {
+    "w": 124,
+    "h": 157,
+    "anchor": 0.5,
+    "handY": 157,
+    "scale": 0.5
+  },
+  "recover-2": {
+    "w": 128,
+    "h": 157,
+    "anchor": 0.5,
+    "handY": 157,
+    "scale": 0.5
+  },
+  "web-0": {
+    "w": 122,
+    "h": 46,
+    "anchor": 0.5,
+    "handY": 46,
+    "scale": 0.5
+  },
+  "web-1": {
+    "w": 227,
+    "h": 53,
+    "anchor": 0.5,
+    "handY": 53,
+    "scale": 0.5
+  },
+  "web-2": {
+    "w": 267,
+    "h": 83,
+    "anchor": 0.5,
+    "handY": 83,
+    "scale": 0.5
+  },
+  "web-3": {
+    "w": 206,
+    "h": 82,
+    "anchor": 0.5,
+    "handY": 82,
+    "scale": 0.5
+  },
+  "web-4": {
+    "w": 118,
+    "h": 110,
+    "anchor": 0.5,
+    "handY": 110,
+    "scale": 0.5
+  },
+  "web-5": {
+    "w": 165,
+    "h": 87,
+    "anchor": 0.5,
+    "handY": 87,
+    "scale": 0.5
+  }
+}

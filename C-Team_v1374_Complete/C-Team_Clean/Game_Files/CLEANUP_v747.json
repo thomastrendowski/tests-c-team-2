@@ -1,0 +1,11 @@
+{
+  "new_images": 25,
+  "new_image_bytes": 469276,
+  "new_formats": [
+    "WEBP"
+  ],
+  "transparent": true,
+  "removed_old_nightcrawler_jubilee_frames": 14,
+  "controls_bundle": "controls-v747.js",
+  "shared_legacy_assets": "retained to preserve references"
+}

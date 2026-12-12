@@ -1,0 +1,8 @@
+v1039 board adjustments
+
+Haunted Hollow: crypt entrances at one-third and two-thirds of the level. Second crypt contains Peter Venkman, Ray Stantz, two Boos and boss Casper.
+Sentinel Factory: three passages at the start, halfway and near the end of the playable route. Rooms: T-101 and Mega Man; Wolverine and Cyclops; Dr. Doom, three Sentinel Mark IIs and Magneto. Existing factory interior art retained. Outdoor T-101/Mega Man encounters removed. Legacy Goomba/fallback Sentinel enemies removed.
+Both boards retain visible, solid brick walls and reusable portals after returning. Cleared rooms are cached without respawning enemies.
+Dexter enemy and Jubilee attack art use visible sprite bounds to prevent shrinking.
+
+Validation: five room entry/exit cycles, room rosters, cleared-room revisits, native full-frame portal drawing, sprite geometry and board-switch state checked automatically. Live browser/controller playtest not completed.

@@ -1,0 +1,54 @@
+{
+  "mimic": {
+    "mode": "mimic",
+    "used": 0,
+    "unlimited": true,
+    "after12": "mimic",
+    "doubleJumpBack": true,
+    "free": true,
+    "second": true,
+    "hitBack": true
+  },
+  "forms": [
+    {
+      "started": true,
+      "form": "batman",
+      "ttl": 10,
+      "usedDelta": 1,
+      "unlimited": true,
+      "alive9_9": true,
+      "ended": true
+    },
+    {
+      "started": true,
+      "form": "joker",
+      "ttl": 10,
+      "usedDelta": 1,
+      "unlimited": true,
+      "alive9_9": true,
+      "ended": true
+    },
+    {
+      "started": true,
+      "form": "bane",
+      "ttl": 10,
+      "usedDelta": 1,
+      "unlimited": true,
+      "alive9_9": true,
+      "ended": true
+    }
+  ],
+  "wave": {
+    "meleeKilled": true,
+    "plus": 1,
+    "range": 140,
+    "width": 56,
+    "projectiles": 0,
+    "remoteHealth": 0.30000000000000004,
+    "remoteAlive": true,
+    "secondWaveKills": true,
+    "minus": -1
+  },
+  "images": true,
+  "pageErrors": []
+}

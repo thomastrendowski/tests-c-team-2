@@ -1,0 +1,356 @@
+{
+  "errors": [],
+  "result": {
+    "build860": {
+      "pass": true
+    },
+    "bradySupportingOnly": {
+      "pass": true
+    },
+    "bradyPortraitPreserved": {
+      "pass": true
+    },
+    "bradyFramesLoaded": {
+      "pass": true
+    },
+    "noPlantInCatalog": {
+      "pass": true
+    },
+    "sauronUniformCanvases": {
+      "pass": true,
+      "data": [
+        [
+          360,
+          320
+        ],
+        [
+          360,
+          320
+        ],
+        [
+          360,
+          320
+        ],
+        [
+          360,
+          320
+        ],
+        [
+          360,
+          320
+        ],
+        [
+          360,
+          320
+        ],
+        [
+          360,
+          320
+        ],
+        [
+          360,
+          320
+        ],
+        [
+          360,
+          320
+        ],
+        [
+          360,
+          320
+        ],
+        [
+          360,
+          320
+        ],
+        [
+          360,
+          320
+        ],
+        [
+          360,
+          320
+        ],
+        [
+          360,
+          320
+        ],
+        [
+          360,
+          320
+        ],
+        [
+          360,
+          320
+        ],
+        [
+          360,
+          320
+        ],
+        [
+          360,
+          320
+        ]
+      ]
+    },
+    "sauronSevenFps": {
+      "pass": true,
+      "data": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    "brideSixRunFrames": {
+      "pass": true
+    },
+    "brideCyclesEveryRunPose": {
+      "pass": true,
+      "data": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    "liloStitchShrink1point3": {
+      "pass": true,
+      "data": [
+        [
+          0.7692307692307692,
+          0.7692307692307692
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ]
+      ]
+    },
+    "postCavePairInstalled": {
+      "pass": true,
+      "data": {
+        "x": 7161.999999999999,
+        "wall": {
+          "x": 6192,
+          "w": 180
+        },
+        "names": [
+          "Metroid",
+          "Diddy Kong & Dynamo"
+        ]
+      }
+    },
+    "noSecondLarryInitially": {
+      "pass": true
+    },
+    "caveKanyePreserved": {
+      "pass": true,
+      "data": [
+        "Princess Peach",
+        "Kanye + Yoshi"
+      ]
+    },
+    "pairSurvivesCaveReturn": {
+      "pass": true,
+      "data": [
+        {
+          "title": "SECOND MIDBOSS \u00b7 METROID + DIDDY KONG & DYNAMO",
+          "names": [
+            "Metroid",
+            "Diddy Kong & Dynamo"
+          ]
+        },
+        {
+          "title": "CAVE GUARDIANS \u00b7 KANYE + YOSHI & PEACH",
+          "names": [
+            "Princess Peach",
+            "Kanye + Yoshi"
+          ]
+        }
+      ]
+    },
+    "noPlantsAfterCave": {
+      "pass": true
+    },
+    "bradyFReleasesFootball": {
+      "pass": true
+    },
+    "gronkRunsAndSpikes": {
+      "pass": true,
+      "data": {
+        "a": true,
+        "phases": [
+          "run",
+          "spike"
+        ],
+        "events": [
+          {
+            "kind": "footballThrow"
+          },
+          {
+            "kind": "sound",
+            "sound": "throw"
+          },
+          {
+            "kind": "footballReleased"
+          },
+          {
+            "kind": "touchdownStart"
+          },
+          {
+            "kind": "sound",
+            "sound": "throw"
+          },
+          {
+            "kind": "passOffscreen"
+          },
+          {
+            "kind": "sound",
+            "sound": "catch"
+          },
+          {
+            "kind": "gronkCatchOffscreen",
+            "from": "right"
+          },
+          {
+            "kind": "gronkTouchdown",
+            "x": 480
+          },
+          {
+            "kind": "sound",
+            "sound": "explode"
+          },
+          {
+            "kind": "gronkSpikeExplosion",
+            "x": 480
+          },
+          {
+            "kind": "sound",
+            "sound": "explode"
+          },
+          {
+            "kind": "gronkSpikeExplosion",
+            "x": 7761
+          }
+        ]
+      }
+    },
+    "bradySoundSequence": {
+      "pass": true
+    },
+    "gronkDamagesMidboss": {
+      "pass": true,
+      "data": {
+        "before": 3,
+        "after": 2
+      }
+    },
+    "levels": [
+      {
+        "level": "pridelands",
+        "pass": true
+      },
+      {
+        "level": "gotham",
+        "pass": true
+      },
+      {
+        "level": "waterfall",
+        "pass": true
+      },
+      {
+        "level": "tokoyo",
+        "pass": true
+      },
+      {
+        "level": "goomba",
+        "pass": true
+      },
+      {
+        "level": "mountain",
+        "pass": true
+      },
+      {
+        "level": "playpen",
+        "pass": true
+      },
+      {
+        "level": "wonka",
+        "pass": true
+      },
+      {
+        "level": "space",
+        "pass": true
+      },
+      {
+        "level": "coral",
+        "pass": true
+      },
+      {
+        "level": "jungle",
+        "pass": true
+      },
+      {
+        "level": "desert",
+        "pass": true
+      },
+      {
+        "level": "dazed",
+        "pass": true
+      },
+      {
+        "level": "coonfriends",
+        "pass": true
+      },
+      {
+        "level": "andy",
+        "pass": true
+      },
+      {
+        "level": "pizza",
+        "pass": true
+      },
+      {
+        "level": "spooky",
+        "pass": true
+      },
+      {
+        "level": "sentinel",
+        "pass": true
+      },
+      {
+        "level": "mills",
+        "pass": true
+      },
+      {
+        "level": "meadow",
+        "pass": true
+      },
+      {
+        "level": "snow",
+        "pass": true
+      },
+      {
+        "level": "evergreen",
+        "pass": true
+      },
+      {
+        "level": "lava",
+        "pass": true
+      },
+      {
+        "level": "office",
+        "pass": true
+      }
+    ]
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "build": "780",
+  "clicks": [
+    "Slimer",
+    "Snape"
+  ],
+  "stats": {
+    "speed": 2,
+    "jump": 3,
+    "range": 5,
+    "recharge": 3,
+    "power": 2,
+    "extraPower": 2
+  },
+  "dance": true,
+  "balloonTwoTargets": true,
+  "tongueVisiblePull": true,
+  "bowserReturn": true,
+  "katRelease": true,
+  "lincolnAxes": true,
+  "hurtSounds": true,
+  "nightPortrait": true,
+  "boards": [
+    "pridelands",
+    "gotham",
+    "waterfall",
+    "tokoyo",
+    "goomba",
+    "mountain",
+    "playpen",
+    "wonka",
+    "space",
+    "coral",
+    "jungle",
+    "desert",
+    "dazed",
+    "coonfriends",
+    "andy",
+    "pizza",
+    "spooky",
+    "sentinel",
+    "mills",
+    "meadow",
+    "snow",
+    "evergreen",
+    "lava",
+    "office"
+  ],
+  "browserErrors": []
+}

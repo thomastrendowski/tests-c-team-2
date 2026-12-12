@@ -1,0 +1,18 @@
+{
+  "changed_existing_production_files": [
+    "Start_Local_Test.html",
+    "Start_Game.html",
+    "Game_Files/index.html",
+    "Game_Files/Game/index.html",
+    "Game_Files/Game/Local_Test.html",
+    "Game_Files/Game/js/cteam-v664.js"
+  ],
+  "new_assets": [
+    "lion-walk-0.webp",
+    "lion-walk-1.webp",
+    "lion-walk-2.webp",
+    "lion-walk-3.webp"
+  ],
+  "tests": "10 new integration checks, v884 11 checks, v883 12 checks, v881 18 checks, 42 Morph Up runtime checks, Lilo/Stitch aspect checks",
+  "browser_playthrough": false
+}

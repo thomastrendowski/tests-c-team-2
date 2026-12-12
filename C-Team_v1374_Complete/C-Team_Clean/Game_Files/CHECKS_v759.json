@@ -1,0 +1,34 @@
+{
+  "opened": true,
+  "buttons": [
+    "Return to Game",
+    "Exit Board"
+  ],
+  "position": {
+    "x": 300,
+    "y": 416
+  },
+  "stillPaused": {
+    "paused": true,
+    "x": 300,
+    "y": 416
+  },
+  "resume": {
+    "screen": "play",
+    "paused": false,
+    "closed": true
+  },
+  "controllerExit": {
+    "focused": "Exit Board",
+    "screen": "loading",
+    "paused": true,
+    "closed": true,
+    "saveUnchanged": true,
+    "questionOpen": false
+  },
+  "home": {
+    "screen": "loading",
+    "isHome": true
+  },
+  "errors": []
+}

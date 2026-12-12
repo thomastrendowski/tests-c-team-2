@@ -1,0 +1,68 @@
+{
+  "extra": {
+    "before": 5,
+    "after": 3,
+    "cart": true,
+    "cartFrame": 497,
+    "cartKilled": true,
+    "dance": true,
+    "stunned": true,
+    "danceRendered": true,
+    "poses": [
+      {
+        "key": "grannies-0",
+        "loaded": true
+      },
+      {
+        "key": "grannies-1",
+        "loaded": true
+      },
+      {
+        "key": "grannies-2",
+        "loaded": true
+      },
+      {
+        "key": "bingo-dance-0",
+        "loaded": true
+      },
+      {
+        "key": "bingo-dance-1",
+        "loaded": true
+      },
+      {
+        "key": "bingo-dance-2",
+        "loaded": true
+      },
+      {
+        "key": "balloon-0",
+        "loaded": true
+      },
+      {
+        "key": "balloon-1",
+        "loaded": true
+      },
+      {
+        "key": "balloon-2",
+        "loaded": true
+      },
+      {
+        "key": "featherwand",
+        "loaded": true
+      },
+      {
+        "key": "slam-impact",
+        "loaded": true
+      },
+      {
+        "key": "shockwave",
+        "loaded": true
+      }
+    ]
+  },
+  "pad": {
+    "before": "bingo",
+    "after": "bluey",
+    "switched": true
+  },
+  "errors": []
+}

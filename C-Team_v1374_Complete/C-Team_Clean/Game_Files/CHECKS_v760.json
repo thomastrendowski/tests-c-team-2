@@ -1,0 +1,466 @@
+{
+  "menu": {
+    "home": "ct734ControlsDialog",
+    "controlsOpened": true,
+    "after": "ct553ReplayBtn"
+  },
+  "choices": [
+    {
+      "key": "wonka",
+      "selected": true,
+      "unlocked": true
+    },
+    {
+      "key": "homerMarge",
+      "selected": true,
+      "unlocked": true
+    },
+    {
+      "key": "charizard",
+      "selected": true,
+      "unlocked": true
+    },
+    {
+      "key": "clayface",
+      "selected": true,
+      "unlocked": true
+    },
+    {
+      "key": "mills",
+      "selected": true,
+      "unlocked": true
+    },
+    {
+      "key": "crash623",
+      "selected": true,
+      "unlocked": true
+    },
+    {
+      "key": "maul620",
+      "selected": true,
+      "unlocked": true
+    },
+    {
+      "key": "death",
+      "selected": true,
+      "unlocked": true
+    },
+    {
+      "key": "dixie732",
+      "selected": true,
+      "unlocked": true
+    },
+    {
+      "key": "doom",
+      "selected": true,
+      "unlocked": true
+    },
+    {
+      "key": "frodo",
+      "selected": true,
+      "unlocked": true
+    },
+    {
+      "key": "gandalf620",
+      "selected": true,
+      "unlocked": true
+    },
+    {
+      "key": "goku",
+      "selected": true,
+      "unlocked": true
+    },
+    {
+      "key": "grinch",
+      "selected": true,
+      "unlocked": true
+    },
+    {
+      "key": "sentinel",
+      "selected": true,
+      "unlocked": true
+    },
+    {
+      "key": "greenGoblin",
+      "selected": true,
+      "unlocked": true
+    },
+    {
+      "key": "joker",
+      "selected": true,
+      "unlocked": true
+    },
+    {
+      "key": "diddyyoshi751",
+      "selected": true,
+      "unlocked": true
+    },
+    {
+      "key": "katniss752",
+      "selected": true,
+      "unlocked": true
+    },
+    {
+      "key": "jungle",
+      "selected": true,
+      "unlocked": true
+    },
+    {
+      "key": "koolaid760",
+      "automatic": true
+    },
+    {
+      "key": "leroy",
+      "automatic": true
+    },
+    {
+      "key": "lordvader682",
+      "selected": true,
+      "unlocked": true
+    },
+    {
+      "key": "fairy629",
+      "selected": true,
+      "unlocked": true
+    },
+    {
+      "key": "delorean",
+      "selected": true,
+      "unlocked": true
+    },
+    {
+      "key": "megaman616",
+      "selected": true,
+      "unlocked": true
+    },
+    {
+      "key": "mkMega",
+      "automatic": true
+    },
+    {
+      "key": "jordan",
+      "selected": true,
+      "unlocked": true
+    },
+    {
+      "key": "myers",
+      "automatic": true
+    },
+    {
+      "key": "tokoyo",
+      "selected": true,
+      "unlocked": true
+    },
+    {
+      "key": "coonfriends",
+      "selected": true,
+      "unlocked": true
+    },
+    {
+      "key": "msPacman",
+      "selected": true,
+      "unlocked": true
+    },
+    {
+      "key": "goomba",
+      "selected": true,
+      "unlocked": true
+    },
+    {
+      "key": "olaf",
+      "selected": true,
+      "unlocked": true
+    },
+    {
+      "key": "orkocat751",
+      "selected": true,
+      "unlocked": true
+    },
+    {
+      "key": "peach",
+      "selected": true,
+      "unlocked": true
+    },
+    {
+      "key": "randy",
+      "automatic": true
+    },
+    {
+      "key": "mystery",
+      "selected": true,
+      "unlocked": true
+    },
+    {
+      "key": "mkShang",
+      "automatic": true
+    },
+    {
+      "key": "snoopy",
+      "selected": true,
+      "unlocked": true
+    },
+    {
+      "key": "storm",
+      "selected": true,
+      "unlocked": true
+    },
+    {
+      "key": "supergirl617",
+      "selected": true,
+      "unlocked": true
+    },
+    {
+      "key": "pridelands",
+      "selected": true,
+      "unlocked": true
+    },
+    {
+      "key": "thanos",
+      "selected": true,
+      "unlocked": true
+    },
+    {
+      "key": "bride",
+      "selected": true,
+      "unlocked": true
+    },
+    {
+      "key": "tommy",
+      "selected": true,
+      "unlocked": true
+    },
+    {
+      "key": "eddie",
+      "selected": true,
+      "unlocked": true
+    },
+    {
+      "key": "wonderWoman",
+      "selected": true,
+      "unlocked": true
+    },
+    {
+      "key": "desert",
+      "selected": true,
+      "unlocked": true
+    }
+  ],
+  "cap": "3 / 3 selected",
+  "removed": "2 / 3 selected",
+  "nami": {
+    "before": false,
+    "plan": "coral",
+    "label": "Level 10 · Bikini Bottom · Unlock after clearing board",
+    "after": true
+  },
+  "grid": {
+    "cards": 49,
+    "columns": 7,
+    "rows": 7
+  },
+  "testing": false,
+  "promotions": [
+    {
+      "key": "katniss752",
+      "level": "lava",
+      "stats": {
+        "speed": 4,
+        "jump": 4,
+        "range": 4,
+        "recharge": 4,
+        "power": 4,
+        "extraPower": 4
+      }
+    },
+    {
+      "key": "diddyyoshi751",
+      "level": "goomba",
+      "stats": {
+        "speed": 4,
+        "jump": 4,
+        "range": 4,
+        "recharge": 4,
+        "power": 4,
+        "extraPower": 4
+      }
+    },
+    {
+      "key": "dixie732",
+      "level": "jungle",
+      "stats": {
+        "speed": 4,
+        "jump": 4,
+        "range": 4,
+        "recharge": 4,
+        "power": 4,
+        "extraPower": 4
+      }
+    },
+    {
+      "key": "orkocat751",
+      "level": "mountain",
+      "stats": {
+        "speed": 4,
+        "jump": 4,
+        "range": 4,
+        "recharge": 4,
+        "power": 4,
+        "extraPower": 4
+      }
+    },
+    {
+      "key": "gandalf620",
+      "level": "lava",
+      "stats": {
+        "speed": 4,
+        "jump": 4,
+        "range": 4,
+        "recharge": 4,
+        "power": 4,
+        "extraPower": 4
+      }
+    },
+    {
+      "key": "lordvader682",
+      "level": "lava",
+      "stats": {
+        "speed": 4,
+        "jump": 4,
+        "range": 4,
+        "recharge": 4,
+        "power": 4,
+        "extraPower": 4
+      }
+    },
+    {
+      "key": "koolaid760",
+      "level": null,
+      "stats": {
+        "speed": 4,
+        "jump": 4,
+        "range": 4,
+        "recharge": 4,
+        "power": 4,
+        "extraPower": 4
+      }
+    }
+  ],
+  "catalog": [
+    {
+      "key": "dixie732",
+      "kind": "morph"
+    },
+    {
+      "key": "gandalf620",
+      "kind": "morph"
+    },
+    {
+      "key": "diddyyoshi751",
+      "kind": "morph"
+    },
+    {
+      "key": "katniss752",
+      "kind": "morph"
+    },
+    {
+      "key": "koolaid760",
+      "kind": "morph"
+    },
+    {
+      "key": "lordvader682",
+      "kind": "morph"
+    },
+    {
+      "key": "orkocat751",
+      "kind": "morph"
+    }
+  ],
+  "supporting": 0,
+  "attacks": [
+    {
+      "key": "katniss752",
+      "equipped": true,
+      "drawn": true,
+      "attack": true,
+      "extra": true,
+      "max": 4
+    },
+    {
+      "key": "diddyyoshi751",
+      "equipped": true,
+      "drawn": true,
+      "attack": true,
+      "extra": true,
+      "max": 4
+    },
+    {
+      "key": "dixie732",
+      "equipped": true,
+      "drawn": true,
+      "attack": true,
+      "extra": true,
+      "max": 4
+    },
+    {
+      "key": "orkocat751",
+      "equipped": true,
+      "drawn": true,
+      "attack": true,
+      "extra": true,
+      "max": 4
+    },
+    {
+      "key": "gandalf620",
+      "equipped": true,
+      "drawn": true,
+      "attack": true,
+      "extra": true,
+      "max": 4
+    },
+    {
+      "key": "lordvader682",
+      "equipped": true,
+      "drawn": true,
+      "attack": true,
+      "extra": true,
+      "max": 4
+    },
+    {
+      "key": "koolaid760",
+      "equipped": true,
+      "drawn": true,
+      "attack": true,
+      "extra": true,
+      "max": 4
+    }
+  ],
+  "kool": {
+    "F": true,
+    "shots": 1,
+    "projectileHp": 0,
+    "extra": true,
+    "captured": true,
+    "firstHp": 0,
+    "secondHp": 1,
+    "returned": true,
+    "x": 300,
+    "feet": 472,
+    "pause": true,
+    "voices": 2
+  },
+  "pickup": true,
+  "combat": {
+    "name": "Mike Tyson",
+    "seb": 3,
+    "duo": 3,
+    "repeated": 3,
+    "pops": 2,
+    "rules": {
+      "rejected": false,
+      "accepted": true,
+      "hp": 2
+    }
+  },
+  "popup": 3,
+  "errors": []
+}

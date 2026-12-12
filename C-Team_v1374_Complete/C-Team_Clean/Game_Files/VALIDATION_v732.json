@@ -1,0 +1,42 @@
+{
+  "result": {
+    "checks": [
+      "Scar replaces recurring runner",
+      "Scar walks on platform",
+      "Scar turns at platform edge",
+      "Timon arena has no overhead platforms {\"level\":\"pridelands\",\"room\":{\"left\":6601,\"right\":7321,\"entered\":false},\"platforms\":[],\"moving\":[]}",
+      "Visible heart grants red protection",
+      "Red bubble absorbs one hit",
+      "Visible red heart grants protection while morphed",
+      "Gold bubble absorbs hit before Morph shield",
+      "Poop reward does not grant shield",
+      "Native heart collision grants protection {\"heart\":{\"x\":80,\"y\":392,\"w\":32,\"h\":32,\"popped\":true,\"collected\":true,\"gold\":false,\"vy\":0},\"red\":true,\"paused\":false,\"open\":false,\"x\":80,\"y\":392}",
+      "Dixie/Rambi is selectable Supporting Cast",
+      "Dixie renders and starts Rambi charge",
+      "Dixie charge moves",
+      "Boss guide is one popup",
+      "Special hits use multiplier one",
+      "Lincoln double jump starts Riddler sound once",
+      "Wednesday summons one werewolf",
+      "Wednesday attack starts",
+      "Exactly one werewolf created",
+      "Second werewolf rejected while first is active",
+      "Attack meter has a clear gap from label",
+      "Five requested controls rows"
+    ],
+    "scar": {
+      "x": 1443.52,
+      "min": 1310,
+      "max": 1444,
+      "floor": 352
+    },
+    "timon": {
+      "x": 6961,
+      "left": 6601,
+      "right": 7321
+    },
+    "legend": "↑\n↓\n←\n→\n= Movement\nP\n= Jump\nO\n= Power\n[\n= Special\nI\n= Swap",
+    "meterGap": 18
+  },
+  "errors": []
+}

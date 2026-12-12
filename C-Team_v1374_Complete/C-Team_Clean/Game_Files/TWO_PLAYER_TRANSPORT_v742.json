@@ -1,0 +1,88 @@
+{
+  "twoPlayer": [
+    {
+      "key": "jungle",
+      "inside": true,
+      "bothInside": true,
+      "returned": true,
+      "restoredWidth": true,
+      "p1side": "left",
+      "p2side": "left"
+    },
+    {
+      "key": "dazed",
+      "inside": true,
+      "bothInside": true,
+      "returned": true,
+      "restoredWidth": true,
+      "p1side": "right",
+      "p2side": "right"
+    },
+    {
+      "key": "coonfriends",
+      "inside": true,
+      "bothInside": true,
+      "returned": true,
+      "restoredWidth": true,
+      "p1side": "right",
+      "p2side": "right"
+    },
+    {
+      "key": "andy",
+      "inside": true,
+      "bothInside": true,
+      "returned": true,
+      "restoredWidth": true,
+      "p1side": "right",
+      "p2side": "right"
+    },
+    {
+      "key": "spooky",
+      "inside": true,
+      "bothInside": true,
+      "returned": true,
+      "restoredWidth": true,
+      "p1side": "right",
+      "p2side": "right"
+    },
+    {
+      "key": "evergreen",
+      "inside": true,
+      "bothInside": true,
+      "returned": true,
+      "restoredWidth": true,
+      "p1side": "right",
+      "p2side": "right"
+    },
+    {
+      "key": "desert",
+      "inside": true,
+      "bothInside": true,
+      "returned": true,
+      "restoredWidth": true,
+      "p1side": "right",
+      "p2side": "right"
+    },
+    {
+      "key": "goomba",
+      "inside": true,
+      "bothInside": true,
+      "returned": true,
+      "restoredWidth": true,
+      "p1side": "right",
+      "p2side": "right"
+    },
+    {
+      "key": "meadow",
+      "inside": true,
+      "bothInside": true,
+      "returned": true,
+      "restoredWidth": true,
+      "p1side": "right",
+      "p2side": "right"
+    }
+  ],
+  "chuck": {},
+  "screens": [],
+  "errors": []
+}

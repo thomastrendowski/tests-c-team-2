@@ -1,0 +1,9 @@
+v844 refinements
+
+Pocahontas: Colors of the Wind no longer damages visible enemies at activation. The effect and damage use the same moving geometry and source alpha masks. Transparent space does not count as contact. Each target can be hit once per cast.
+Carnage, Wonder Woman, Venom and Super Bear: visual baseline lowered by 3 pixels. Physics and collision position unchanged. Authored sprite draw bypasses old anchor adjustments.
+NYC cave: Orko & Battle Cat now has a direct renderer using its existing four WebP frames. Its actor cannot attack while artwork is unavailable. The Doom midboss remains.
+Leo: original native turtle attack now emits one straight ninja star, with no spread. Offscreen enemies cannot fire it.
+NYC after the right warp: added two Venom patrols, two Carnage patrols and one hovering Green Goblin enemy. These are enemies, not old morph pickups. They use the existing combat behavior and obey the universal warp/wall boundaries. Setup is idempotent.
+
+Validation: 14 v843 regression checks and 8 new v844 checks passed, including actual leaf-alpha collision and native canvas rendering of the real Orko and leaf assets. JS syntax passed. A full browser playthrough was unavailable.

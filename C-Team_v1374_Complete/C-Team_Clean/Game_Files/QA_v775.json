@@ -1,0 +1,108 @@
+{
+  "duo": {
+    "before": {
+      "shield": 3,
+      "charges": 5
+    },
+    "cooldown": 2.5,
+    "images": [
+      {
+        "k": "bluey-f-0",
+        "loaded": true
+      },
+      {
+        "k": "bluey-f-1",
+        "loaded": true
+      },
+      {
+        "k": "bluey-f-2",
+        "loaded": true
+      },
+      {
+        "k": "bingo-f-0",
+        "loaded": true
+      },
+      {
+        "k": "bingo-f-1",
+        "loaded": true
+      },
+      {
+        "k": "bingo-f-2",
+        "loaded": true
+      }
+    ]
+  },
+  "switch": {
+    "active": "bingo",
+    "shield": 3,
+    "charges": 5,
+    "cooldown": 2.4504000000000015,
+    "render": true
+  },
+  "boss": {
+    "title": "WINNIE THE POOH + BLUEY & BINGO",
+    "all": [
+      {
+        "name": "Winnie the Pooh",
+        "max": 3
+      },
+      {
+        "name": "Bluey + Bingo",
+        "max": 2
+      }
+    ],
+    "phase": "JUMP",
+    "one": true,
+    "hp1": 1,
+    "two": true,
+    "hp2": 0,
+    "defeated": true,
+    "unlock": "playpen"
+  },
+  "bowser": {
+    "frames": [
+      1038151997,
+      1768042249,
+      1055026917,
+      2109711848
+    ],
+    "distinct": 4,
+    "loaded": 288,
+    "ground": 472,
+    "camera": 0,
+    "is": true
+  },
+  "attacks": {
+    "balloonKilled": true,
+    "lifted": true,
+    "slamKilled": true
+  },
+  "sounds": [
+    {
+      "kind": "selectionHurtVoice",
+      "row": 69,
+      "name": "Abraham Lincoln: Vampire Hunter"
+    },
+    {
+      "kind": "selectionHurtVoice",
+      "row": 16,
+      "name": "Ahsoka Tano"
+    },
+    {
+      "kind": "selectionHurtVoice",
+      "row": 8,
+      "name": "Awesomeo"
+    },
+    {
+      "kind": "selectionHurtVoice",
+      "row": 19,
+      "name": "Bob Ross"
+    },
+    {
+      "kind": "selectionHurtVoice",
+      "row": 40,
+      "name": "Browns QBs 99–26"
+    }
+  ],
+  "errors": []
+}

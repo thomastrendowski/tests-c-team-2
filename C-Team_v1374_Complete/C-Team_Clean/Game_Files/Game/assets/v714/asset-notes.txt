@@ -1,0 +1,1 @@
+The retained four-frame red tractor cycle has gold WILLY lettering. The duplicate character overlay is removed; the player rides the tractor. Replaced Fred, Pooh and Godzilla files were removed in v718. See assets/v718/ART_NOTES.txt for replacement sprite information.

@@ -1,0 +1,867 @@
+{
+  "playableRoster": {
+    "result": {
+      "count": 80,
+      "failed": []
+    },
+    "errors": []
+  },
+  "newEnemiesAndBosses": {
+    "result": {
+      "nyc": {
+        "count": 20,
+        "names": {
+          "Green Goblin": 4,
+          "Wonder Woman": 2,
+          "Supergirl": 2,
+          "Raphael": 4,
+          "King Kong": 2,
+          "Carnage": 6
+        },
+        "bees": 0,
+        "oldGoblins": 0
+      },
+      "draws": [
+        {
+          "name": "Green Goblin",
+          "calls": 1,
+          "dims": [
+            153,
+            200
+          ]
+        },
+        {
+          "name": "Green Goblin",
+          "calls": 1,
+          "dims": [
+            153,
+            200
+          ]
+        },
+        {
+          "name": "Green Goblin",
+          "calls": 1,
+          "dims": [
+            153,
+            200
+          ]
+        },
+        {
+          "name": "Green Goblin",
+          "calls": 1,
+          "dims": [
+            153,
+            200
+          ]
+        },
+        {
+          "name": "Wonder Woman",
+          "calls": 1,
+          "dims": [
+            214,
+            213
+          ]
+        },
+        {
+          "name": "Supergirl",
+          "calls": 1,
+          "dims": [
+            71,
+            112
+          ]
+        },
+        {
+          "name": "Wonder Woman",
+          "calls": 1,
+          "dims": [
+            214,
+            213
+          ]
+        },
+        {
+          "name": "Supergirl",
+          "calls": 1,
+          "dims": [
+            71,
+            112
+          ]
+        },
+        {
+          "name": "Raphael",
+          "calls": 1,
+          "dims": [
+            271,
+            320
+          ]
+        },
+        {
+          "name": "Raphael",
+          "calls": 1,
+          "dims": [
+            271,
+            320
+          ]
+        },
+        {
+          "name": "Raphael",
+          "calls": 1,
+          "dims": [
+            271,
+            320
+          ]
+        },
+        {
+          "name": "Raphael",
+          "calls": 1,
+          "dims": [
+            271,
+            320
+          ]
+        },
+        {
+          "name": "King Kong",
+          "calls": 1,
+          "dims": [
+            116,
+            185
+          ]
+        },
+        {
+          "name": "King Kong",
+          "calls": 1,
+          "dims": [
+            116,
+            185
+          ]
+        },
+        {
+          "name": "Carnage",
+          "calls": 1,
+          "dims": [
+            136,
+            160
+          ]
+        },
+        {
+          "name": "Carnage",
+          "calls": 1,
+          "dims": [
+            153,
+            157
+          ]
+        },
+        {
+          "name": "Carnage",
+          "calls": 1,
+          "dims": [
+            167,
+            158
+          ]
+        },
+        {
+          "name": "Carnage",
+          "calls": 1,
+          "dims": [
+            155,
+            176
+          ]
+        },
+        {
+          "name": "Carnage",
+          "calls": 1,
+          "dims": [
+            138,
+            195
+          ]
+        },
+        {
+          "name": "Carnage",
+          "calls": 1,
+          "dims": [
+            142,
+            181
+          ]
+        }
+      ],
+      "carnageMove": {
+        "delta": 12,
+        "y": 341.18063908746615,
+        "floor": 472,
+        "bodyH": 104
+      },
+      "noVisibleTurn": true,
+      "offscreenTurns": true,
+      "cave": {
+        "actors": [
+          "Xena",
+          "Dr. Doom",
+          "Supergirl",
+          "Bebop",
+          "Rocksteady"
+        ],
+        "bosses": [
+          {
+            "name": "Hobgoblin",
+            "hp": 4,
+            "max": 4,
+            "rule": [
+              "JUMP",
+              "SPECIAL",
+              "JUMP",
+              "SPECIAL"
+            ]
+          },
+          {
+            "name": "Dr. Doom",
+            "hp": 4,
+            "max": 4,
+            "rule": [
+              "SPECIAL",
+              "JUMP",
+              "SPECIAL",
+              "JUMP"
+            ]
+          }
+        ]
+      },
+      "Hobgoblin": [
+        {
+          "mode": "JUMP",
+          "hit": true,
+          "hp": 3
+        },
+        {
+          "mode": "SPECIAL",
+          "hit": true,
+          "hp": 2
+        },
+        {
+          "mode": "JUMP",
+          "hit": true,
+          "hp": 1
+        },
+        {
+          "mode": "SPECIAL",
+          "hit": true,
+          "hp": 0
+        }
+      ],
+      "Dr. Doom": [
+        {
+          "mode": "SPECIAL",
+          "hit": true,
+          "hp": 3
+        },
+        {
+          "mode": "JUMP",
+          "hit": true,
+          "hp": 2
+        },
+        {
+          "mode": "SPECIAL",
+          "hit": true,
+          "hp": 1
+        },
+        {
+          "mode": "JUMP",
+          "hit": true,
+          "hp": 0
+        }
+      ],
+      "support": {
+        "key": "carnage836",
+        "found": true,
+        "metadata": {
+          "extraPower": 5,
+          "extraPowerName": "Web Swing",
+          "extraPowerDescription": "ATTACK: Tendril Reach. Extend a long symbiote tentacle in front of you.\nSPECIAL: Web Swing. Sweep forward on a low web arc and hit enemies in your path. NYC enemies patrol in wide web swings and turn around offscreen. Range: three stars; all other ratings: five stars."
+        },
+        "f": true,
+        "fFinished": true,
+        "special": true,
+        "swingFinished": true,
+        "errors": [
+          {
+            "kind": "carnageAttack",
+            "swing": false
+          },
+          {
+            "kind": "carnageAttack",
+            "swing": true
+          }
+        ]
+      },
+      "harley": {
+        "startDelay": 0.38,
+        "at300": 0.08000000000000006,
+        "at450": -0.01999999999999995,
+        "waveT": 0.1
+      },
+      "mosquito": [
+        [
+          260,
+          216
+        ],
+        [
+          269,
+          218
+        ],
+        [
+          272,
+          215
+        ],
+        [
+          269,
+          218
+        ]
+      ],
+      "kingFrames": 5
+    },
+    "errors": []
+  },
+  "grabThrowAndRelease": {
+    "result": {
+      "start": true,
+      "grab": {
+        "phase": "hold",
+        "enemy": "Grab target",
+        "x": 265,
+        "alive": true,
+        "held": true
+      },
+      "throw": true,
+      "after": {
+        "selfAlive": false,
+        "otherAlive": false,
+        "thrown": 0,
+        "cast": false,
+        "flags": false
+      },
+      "autoStart": true,
+      "auto": {
+        "cast": false,
+        "flags": false,
+        "alive": true
+      },
+      "events": [
+        {
+          "kind": "carnageSound",
+          "sound": "tail"
+        },
+        {
+          "kind": "carnageAttack",
+          "swing": false
+        },
+        {
+          "kind": "carnageGrab",
+          "name": "Grab target"
+        },
+        {
+          "kind": "carnageHeld"
+        },
+        {
+          "kind": "carnageSound",
+          "sound": "throw"
+        },
+        {
+          "kind": "carnageThrow"
+        },
+        {
+          "kind": "carnageSound",
+          "sound": "punch"
+        },
+        {
+          "kind": "carnageCollision",
+          "name": "Collision target"
+        },
+        {
+          "kind": "carnageSound",
+          "sound": "tail"
+        },
+        {
+          "kind": "carnageAttack",
+          "swing": false
+        },
+        {
+          "kind": "carnageGrab",
+          "name": "Grab target"
+        },
+        {
+          "kind": "carnageHeld"
+        },
+        {
+          "kind": "carnageAutoRelease"
+        }
+      ]
+    },
+    "errors": []
+  },
+  "rawInputsAndHarleyLanding": {
+    "result": {
+      "first": {
+        "phase": "hold",
+        "held": true,
+        "x": 265
+      },
+      "second": {
+        "cast": false,
+        "thrown": 0,
+        "alive": false
+      },
+      "air": {
+        "age": 0,
+        "frame": "jump",
+        "waveDelay": 0.38
+      },
+      "afterLanding": {
+        "ground": true,
+        "cast": false,
+        "waves": 0
+      }
+    },
+    "errors": []
+  },
+  "chargesAndRatings": {
+    "result": {
+      "entryStats": {
+        "speed": 5,
+        "jump": 5,
+        "range": 3,
+        "recharge": 5,
+        "power": 5,
+        "extraPower": 5
+      },
+      "profile": {
+        "speed": 5,
+        "jump": 5,
+        "range": 3,
+        "recharge": 5,
+        "power": 5,
+        "extraPower": 5
+      },
+      "account": {
+        "key": "supporting:npc:carnage836:Carnage",
+        "max": 5,
+        "name": "Carnage",
+        "remaining": 5
+      },
+      "uses": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        false
+      ],
+      "remaining": 0
+    },
+    "errors": []
+  },
+  "soundAndPlacement": {
+    "result": {
+      "rock": {
+        "active": true,
+        "whiff": false,
+        "events": [
+          {
+            "kind": "rockSound",
+            "first": true,
+            "voice": true,
+            "rewind": true
+          }
+        ]
+      },
+      "maggieAudio": "http://127.0.0.1:8765/assets/v836/maggie-hurt.mp3",
+      "maggieEventsBefore": 1,
+      "maggieEvents": [
+        {
+          "kind": "maggieHurt",
+          "src": "assets/v836/maggie-hurt.mp3"
+        }
+      ],
+      "placements": [
+        {
+          "name": "Wonder Woman",
+          "x": 2700,
+          "foot": 327,
+          "floor": 327
+        },
+        {
+          "name": "Supergirl",
+          "x": 5400,
+          "foot": 357,
+          "floor": 357
+        },
+        {
+          "name": "Wonder Woman",
+          "x": 8050,
+          "foot": 322,
+          "floor": 322
+        },
+        {
+          "name": "Supergirl",
+          "x": 10600,
+          "foot": 352,
+          "floor": 352
+        }
+      ]
+    },
+    "errors": []
+  },
+  "animationAndCave": {
+    "result": {
+      "counts": {
+        "goblin836": 4,
+        "wonder836": 2,
+        "super836": 2,
+        "raph836": 4,
+        "kong836": 2,
+        "carnage836": 6
+      },
+      "caveActors": [
+        {
+          "name": "Xena",
+          "h": 112,
+          "x": 338
+        },
+        {
+          "name": "Dr. Doom",
+          "h": 112,
+          "x": 648
+        },
+        {
+          "name": "Supergirl",
+          "h": 112,
+          "x": 1108
+        },
+        {
+          "name": "Bebop",
+          "h": 112,
+          "x": 2028
+        },
+        {
+          "name": "Rocksteady",
+          "h": 112,
+          "x": 2468
+        }
+      ],
+      "frizzle": [
+        {
+          "size": [
+            540,
+            480
+          ],
+          "args": [
+            -47.72727272727273,
+            -89.72727272727273,
+            103.0909090909091,
+            91.63636363636364
+          ]
+        },
+        {
+          "size": [
+            540,
+            480
+          ],
+          "args": [
+            -47.72727272727273,
+            -89.72727272727273,
+            103.0909090909091,
+            91.63636363636364
+          ]
+        },
+        {
+          "size": [
+            540,
+            480
+          ],
+          "args": [
+            -47.72727272727273,
+            -89.72727272727273,
+            103.0909090909091,
+            91.63636363636364
+          ]
+        },
+        {
+          "size": [
+            540,
+            480
+          ],
+          "args": [
+            -47.72727272727273,
+            -89.72727272727273,
+            103.0909090909091,
+            91.63636363636364
+          ]
+        }
+      ]
+    },
+    "errors": []
+  },
+  "assets": [
+    {
+      "file": "carnage-swing-5.webp",
+      "width": 144,
+      "height": 135,
+      "bytes": 10500
+    },
+    {
+      "file": "ww-run-1.webp",
+      "width": 234,
+      "height": 215,
+      "bytes": 38574
+    },
+    {
+      "file": "carnage-jump-0.webp",
+      "width": 114,
+      "height": 109,
+      "bytes": 12306
+    },
+    {
+      "file": "carnage-throw-1.webp",
+      "width": 163,
+      "height": 123,
+      "bytes": 17352
+    },
+    {
+      "file": "carnage-run-3.webp",
+      "width": 131,
+      "height": 146,
+      "bytes": 14566
+    },
+    {
+      "file": "carnage-throw-4.webp",
+      "width": 136,
+      "height": 130,
+      "bytes": 13472
+    },
+    {
+      "file": "carnage-idle-0.webp",
+      "width": 112,
+      "height": 146,
+      "bytes": 15532
+    },
+    {
+      "file": "carnage-swing-4.webp",
+      "width": 139,
+      "height": 131,
+      "bytes": 9528
+    },
+    {
+      "file": "carnage-swing-3.webp",
+      "width": 153,
+      "height": 157,
+      "bytes": 10358
+    },
+    {
+      "file": "dr-t-idle.webp",
+      "width": 136,
+      "height": 221,
+      "bytes": 35916
+    },
+    {
+      "file": "ww-jump-2.webp",
+      "width": 209,
+      "height": 182,
+      "bytes": 36058
+    },
+    {
+      "file": "carnage-reach-4.webp",
+      "width": 255,
+      "height": 137,
+      "bytes": 19448
+    },
+    {
+      "file": "carnage-run-2.webp",
+      "width": 111,
+      "height": 136,
+      "bytes": 11110
+    },
+    {
+      "file": "carnage-swing-6.webp",
+      "width": 138,
+      "height": 195,
+      "bytes": 12920
+    },
+    {
+      "file": "ww-shield-3.webp",
+      "width": 203,
+      "height": 207,
+      "bytes": 42154
+    },
+    {
+      "file": "carnage-swing-2.webp",
+      "width": 155,
+      "height": 176,
+      "bytes": 10514
+    },
+    {
+      "file": "carnage-reach-1.webp",
+      "width": 151,
+      "height": 134,
+      "bytes": 14644
+    },
+    {
+      "file": "carnage-swing-7.webp",
+      "width": 167,
+      "height": 158,
+      "bytes": 11236
+    },
+    {
+      "file": "frizzle-walk-0.webp",
+      "width": 540,
+      "height": 480,
+      "bytes": 119670
+    },
+    {
+      "file": "ww-shield-2.webp",
+      "width": 322,
+      "height": 211,
+      "bytes": 71002
+    },
+    {
+      "file": "carnage-reach-0.webp",
+      "width": 117,
+      "height": 134,
+      "bytes": 14532
+    },
+    {
+      "file": "ww-shield-1.webp",
+      "width": 264,
+      "height": 199,
+      "bytes": 56536
+    },
+    {
+      "file": "ww-run-3.webp",
+      "width": 191,
+      "height": 215,
+      "bytes": 36322
+    },
+    {
+      "file": "carnage-jump-1.webp",
+      "width": 122,
+      "height": 137,
+      "bytes": 12376
+    },
+    {
+      "file": "ww-jump-1.webp",
+      "width": 185,
+      "height": 208,
+      "bytes": 36356
+    },
+    {
+      "file": "carnage-run-0.webp",
+      "width": 132,
+      "height": 139,
+      "bytes": 14544
+    },
+    {
+      "file": "ww-run-0.webp",
+      "width": 214,
+      "height": 213,
+      "bytes": 35140
+    },
+    {
+      "file": "ww-jump-0.webp",
+      "width": 214,
+      "height": 197,
+      "bytes": 37304
+    },
+    {
+      "file": "frizzle-walk-2.webp",
+      "width": 540,
+      "height": 480,
+      "bytes": 112038
+    },
+    {
+      "file": "frizzle-walk-3.webp",
+      "width": 540,
+      "height": 480,
+      "bytes": 114614
+    },
+    {
+      "file": "carnage-swing-1.webp",
+      "width": 142,
+      "height": 181,
+      "bytes": 11598
+    },
+    {
+      "file": "carnage-swing-0.webp",
+      "width": 136,
+      "height": 160,
+      "bytes": 11936
+    },
+    {
+      "file": "carnage-reach-3.webp",
+      "width": 201,
+      "height": 131,
+      "bytes": 16812
+    },
+    {
+      "file": "carnage-throw-2.webp",
+      "width": 172,
+      "height": 150,
+      "bytes": 19556
+    },
+    {
+      "file": "ww-jump-3.webp",
+      "width": 175,
+      "height": 172,
+      "bytes": 33460
+    },
+    {
+      "file": "carnage-throw-3.webp",
+      "width": 177,
+      "height": 150,
+      "bytes": 21110
+    },
+    {
+      "file": "carnage-run-1.webp",
+      "width": 130,
+      "height": 140,
+      "bytes": 12318
+    },
+    {
+      "file": "ww-shield-0.webp",
+      "width": 215,
+      "height": 208,
+      "bytes": 42812
+    },
+    {
+      "file": "ww-run-2.webp",
+      "width": 237,
+      "height": 215,
+      "bytes": 39128
+    },
+    {
+      "file": "frizzle-walk-1.webp",
+      "width": 540,
+      "height": 480,
+      "bytes": 114614
+    },
+    {
+      "file": "carnage-throw-0.webp",
+      "width": 146,
+      "height": 117,
+      "bytes": 14738
+    },
+    {
+      "file": "carnage-reach-5.webp",
+      "width": 132,
+      "height": 130,
+      "bytes": 14606
+    },
+    {
+      "file": "carnage-reach-2.webp",
+      "width": 167,
+      "height": 131,
+      "bytes": 15140
+    },
+    {
+      "file": "carnage-throw-5.webp",
+      "width": 131,
+      "height": 113,
+      "bytes": 14420
+    }
+  ]
+}

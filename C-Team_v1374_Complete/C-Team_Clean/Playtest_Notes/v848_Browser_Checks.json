@@ -1,0 +1,325 @@
+{
+  "results": [
+    {
+      "name": "80 playables; Leroy appears once as a locked Painting Morph-Up",
+      "result": {
+        "playables": 80,
+        "regularLeroy": false,
+        "morphs": [
+          {
+            "name": "Leroy Jenkins",
+            "engine": "final",
+            "key": "leroy",
+            "starter": false,
+            "level": "mountain",
+            "unlocked": false
+          }
+        ],
+        "catalog": [
+          {
+            "name": "Abominable Snowman",
+            "kind": "guest",
+            "engine": "npc",
+            "key": "dino"
+          },
+          {
+            "name": "Catwoman",
+            "kind": "guest",
+            "engine": "npc",
+            "key": "catwoman611"
+          },
+          {
+            "name": "Leroy Jenkins",
+            "kind": "morph",
+            "engine": "final",
+            "key": "leroy"
+          }
+        ],
+        "starters": [
+          "Awesomeo",
+          "Li'l Sebastian",
+          "Little Debbie"
+        ]
+      }
+    },
+    {
+      "name": "All 24 boards build, update and render after cleanup",
+      "result": [
+        {
+          "key": "pridelands",
+          "ok": true
+        },
+        {
+          "key": "gotham",
+          "ok": true
+        },
+        {
+          "key": "waterfall",
+          "ok": true
+        },
+        {
+          "key": "tokoyo",
+          "ok": true
+        },
+        {
+          "key": "goomba",
+          "ok": true
+        },
+        {
+          "key": "mountain",
+          "ok": true
+        },
+        {
+          "key": "playpen",
+          "ok": true
+        },
+        {
+          "key": "wonka",
+          "ok": true
+        },
+        {
+          "key": "space",
+          "ok": true
+        },
+        {
+          "key": "coral",
+          "ok": true
+        },
+        {
+          "key": "jungle",
+          "ok": true
+        },
+        {
+          "key": "desert",
+          "ok": true
+        },
+        {
+          "key": "dazed",
+          "ok": true
+        },
+        {
+          "key": "coonfriends",
+          "ok": true
+        },
+        {
+          "key": "andy",
+          "ok": true
+        },
+        {
+          "key": "pizza",
+          "ok": true
+        },
+        {
+          "key": "spooky",
+          "ok": true
+        },
+        {
+          "key": "sentinel",
+          "ok": true
+        },
+        {
+          "key": "mills",
+          "ok": true
+        },
+        {
+          "key": "meadow",
+          "ok": true
+        },
+        {
+          "key": "snow",
+          "ok": true
+        },
+        {
+          "key": "evergreen",
+          "ok": true
+        },
+        {
+          "key": "lava",
+          "ok": true
+        },
+        {
+          "key": "office",
+          "ok": true
+        }
+      ]
+    },
+    {
+      "name": "Painting enemy Leroy remains with Amy and awards his Morph-Up",
+      "result": {
+        "names": [
+          "Amy Rose",
+          "Leroy Jenkins"
+        ],
+        "rendered": true,
+        "hp": 0,
+        "reward": true,
+        "morph": {
+          "name": "Leroy Jenkins",
+          "engine": "final",
+          "key": "leroy",
+          "starter": false,
+          "level": "mountain",
+          "unlocked": true
+        },
+        "regularLeroy": false
+      }
+    },
+    {
+      "name": "Leroy reward uses the Morph-Up profile popup",
+      "result": {
+        "title": "MORPH UP UNLOCKED: Leroy Jenkins"
+      }
+    },
+    {
+      "name": "Original Leroy Morph-Up equip, dash, shield and double-jump chicken",
+      "result": {
+        "equipped": true,
+        "key": "",
+        "dash": true,
+        "moved": 549.4066907808877,
+        "chicken": true,
+        "chickens": [
+          {
+            "t": 0.6666666666666671,
+            "fired": 2
+          }
+        ],
+        "flames": 2,
+        "health": 1,
+        "power": "leroy"
+      }
+    },
+    {
+      "name": "Catwoman keeps supplied art, stationary whip and four-star supporting stats",
+      "result": {
+        "start": [
+          1050,
+          3650,
+          6950,
+          9300
+        ],
+        "end": [
+          1050,
+          3650,
+          6950,
+          9300
+        ],
+        "whips": 1,
+        "stats": {
+          "speed": 4,
+          "jump": 4,
+          "range": 4,
+          "recharge": 4,
+          "power": 4,
+          "extraPower": 4
+        },
+        "art": [
+          {
+            "i": 41,
+            "path": "assets/v847/cat-walk-3.webp"
+          },
+          {
+            "i": 44,
+            "path": "assets/v847/cat-walk-2.webp"
+          },
+          {
+            "i": 49,
+            "path": "assets/v847/cat-walk-0.webp"
+          },
+          {
+            "i": 51,
+            "path": "assets/v847/cat-walk-1.webp"
+          },
+          {
+            "i": 206,
+            "path": "assets/v847/cat-walk-3.webp"
+          },
+          {
+            "i": 1157,
+            "path": "data:image/webp;base64,UklGRjIzAABXRUJQVlA4TCUzAAAvYkAYEE04bNtGkk72/sr0X/DeXQ0R/Z8AgE02fuY+zy0JFJJZE"
+          },
+          {
+            "i": 1915,
+            "path": "data:image/webp;base64,UklGRooLAABXRUJQVlA4TH0LAAAvL0ATEDXRsQBAkazUzLpOj/ZUu866u7shKw93d3d3dyJ3d4t4X"
+          },
+          {
+            "i": 2438,
+            "path": "data:image/webp;base64,UklGRljHAABXRUJQVlA4TEzHAAAvB8JKAE3Qsm07bNuseyHxkn4H8x8wQJCBuvod0f8J0P9wgKO2s"
+          },
+          {
+            "i": 3422,
+            "path": "data:image/webp;base64,UklGRqAIAABXRUJQVlA4TJQIAAAvM0AMEPUGgrZt4/CHve2nEBETgKIRA1raPuXY2rZISu9gBqj6P"
+          },
+          {
+            "i": 3423,
+            "path": "data:image/webp;base64,UklGRkgHAABXRUJQVlA4TDwHAAAvJ0AMEBXR0fZPceToCLsG1b+qQSw1CEaDraFuscZMwyAz25FD0"
+          },
+          {
+            "i": 3424,
+            "path": "data:image/webp;base64,UklGRmQGAABXRUJQVlA4TFgGAAAvGUAMEDXJzf7/jRMvcae/si5KOt3pnC1dDs45kXPOuU23OUl30"
+          },
+          {
+            "i": 3425,
+            "path": "data:image/webp;base64,UklGRmwGAABXRUJQVlA4TF8GAAAvKIAMEBXRzbZtjR2dIiz93y/9GtaRNGCmAVkzZmZmZnYD07nhg"
+          }
+        ],
+        "loaded": [
+          true,
+          true,
+          true,
+          true
+        ]
+      }
+    },
+    {
+      "name": "Crocodile four frames still render",
+      "result": [
+        {
+          "kind": "crocFrame",
+          "index": 0
+        },
+        {
+          "kind": "crocFrame",
+          "index": 1
+        },
+        {
+          "kind": "crocFrame",
+          "index": 2
+        },
+        {
+          "kind": "crocFrame",
+          "index": 3
+        }
+      ]
+    },
+    {
+      "name": "Repair a v847 regular Leroy favorite without losing other progress",
+      "result": {
+        "favorites": [
+          "Awesomeo",
+          "Superman"
+        ],
+        "morphFavorites": [
+          "v478:grinch",
+          "final:leroy"
+        ],
+        "leroy": {
+          "name": "Leroy Jenkins",
+          "engine": "final",
+          "key": "leroy",
+          "starter": false,
+          "level": "mountain",
+          "unlocked": true
+        },
+        "playables": 80,
+        "retainedCompletion": true,
+        "retainedStory": true,
+        "retainedReward": true,
+        "oldPopup": false,
+        "saveKey": true
+      }
+    }
+  ],
+  "errors": [],
+  "missing": []
+}

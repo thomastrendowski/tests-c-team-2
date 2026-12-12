@@ -1,0 +1,7 @@
+{
+  "unique_images": 5130,
+  "webp_payload_bytes": 156682266,
+  "large_image_quality": "90 with alpha, 84 opaque for images over 60 KB; no resizing; smaller sprites lossless",
+  "chunks": 27,
+  "prior_payload_bytes": 208211834
+}

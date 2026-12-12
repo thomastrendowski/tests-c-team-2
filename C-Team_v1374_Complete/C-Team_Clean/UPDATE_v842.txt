@@ -1,0 +1,4 @@
+v842: Universal enemy boundaries at midlevel warps and brick walls.
+Every enemy position assignment is constrained to its safe patrol segment, including flying, swinging, charging and knockback. Spawns overlapping protected columns move to the closest safe segment. Extra space prevents sprite overhang onto portals.
+Uses midlevel routing geometry only. End bosses and their post-defeat exit portals are excluded.
+Syntax and isolated tests passed for crossings from either direction, spawn relocation, repeated flying movement, and boss exclusion. Full browser visual playtest unavailable.

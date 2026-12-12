@@ -1,0 +1,13 @@
+The C-Team v854 - Character and Story Fixes
+Complete game, based on v853. No patch or merge needed.
+
+- Retired the obsolete v383 Gotham Colonel Sanders disguise and preview. Its independent flag survived modern Morph Up cleanup and could draw old Colonel sprites over Willie. Old flags now clear on form reset and before every game step. P2 receives the selected modern Morph Up instead of the old disguise.
+- Clayface returns with the same foot position, immediately aligns to the supporting floor/platform, clears borrowed dash/slam movement, and preserves the support anchor briefly through dimension changes. Removed the extra two-pixel downward draw offset. Airborne returns preserve height.
+- ATTACK recharge now reads each actor's original rating, including current Morph Up definitions. Original and progression-adjusted catalogs have separate caches. Recharge duration is captured before an attack can alter stats. Independent paused character/Morph Up meters remain.
+- SPECIAL bypasses ATTACK readiness and native F-only gates while preserving the exact existing F timer. Uses/charges still apply. Starting a SPECIAL does not keep a completed F meter stuck in its active phase.
+- Willie leaf-blower F can damage each boss once per use when the boss is in reach and eligible for damage. Failed hits during shielding can retry; successful hits cannot repeat each frame. Using SPECIAL does not grant a second hit from the same blower activation.
+- Every level launch in question/story mode displays its storyboard, including replays. Anything Goes and No Questions skip them. All 24 level storyboard images are present.
+
+Validation: JavaScript syntax checks and targeted regression checks passed for legacy Gotham pickup retirement, P2 pickup, Clayface floor/platform/air returns, Willie boss hits, distinct recharge ratings/caches, independent F meters, SPECIAL during F recharge, and story/replay/Anything Goes behavior. Full browser gameplay was not verified in this environment.
+
+Extract into a new folder. Open Start_Game.html. Start_Local_Test.html is the unlocked test launcher.

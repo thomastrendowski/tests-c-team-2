@@ -1,0 +1,71 @@
+THE C-TEAM v828
+Extract into a NEW folder. Start_Local_Test.html enables all-unlocked testing.
+Start_Game.html keeps normal progression. All v827 content is included.
+
+CLAYFACE
+- New supplied blob run, idle, jump and rise artwork. New images are WebP.
+- F cycles through Batman, Joker and Bane. Each form lasts six seconds.
+- F attacks again with that form. Special uses are unlimited while transformed.
+- Batman throws batarangs and can grapple up into a ground pound. His running
+  and jump poses use the supplied Batman sheet. Transformation plays I'm Batman.
+- Joker throws a gift, then draws a pistol and fires an actual bullet that
+  detonates it. F can fire early. Uses the existing pistol and explosion sounds
+  and the existing explosion artwork. Transformation uses the Joker car voice.
+- Bane punches and throws clay, using Wolverine's claw sound. Transformation
+  plays the supplied Then I Will Break You recording.
+- Clayface's Special mimics the nearest visible different opponent with a
+  corresponding character/Supporting Cast definition. The copied form uses
+  that character's existing abilities with unlimited Special uses. It has no
+  timer and returns to Clayface when hit. The initial mimic costs one charge.
+- Copying regular characters restores the original team row on returning.
+- Regular Gotham Clayface enemies also use the new artwork and borrowed forms
+  rather than the old clay-box routine.
+- OLD CLAYFACE IMAGE ASSETS ARE RETAINED for comparison and later removal.
+
+SUPPORTING CAST AND GOTHAM
+- The supplied Batman and Joker are available in Supporting Cast, including
+  jump poses. Batman replaces the incorrect Batman/Bartman preview there.
+- Gotham's first Bane encounter is now Joker, with the explosive gift combo.
+  Bane remains the second encounter. The first encounter has no Bane bubble.
+- Creature from the Black Lagoon has Swamp Dash and a ground pound.
+- The separate Donkey Kong Country Crocodile keeps its correct existing art,
+  gets working charge/pound controls and no longer falls into an undefined
+  attack-definition handler. Its portrait now uses the actual crocodile.
+
+OTHER REFINEMENTS
+- Count Chocula renders at full opacity with visible feet on the landing plane.
+- Sonic uses only three distinct new walking poses. Walking advances only
+  while moving. His screen crossing, F dash and Special run at half speed,
+  with dash duration adjusted to keep the same travel distance.
+- Four superseded Sonic image files were removed. Compatibility asset aliases
+  point at the three new WebP frames. Amy's music loop is retained.
+- Turtle allies share a short ground emergence and start away from the player.
+  Full visible image bounds anchor each frame. Turtle Power plays the beam cue.
+- Snoopy's Pig Pen special plays Storm's wind sound.
+- Charizard points upward, flies fully offscreen, turns 180 degrees relative
+  to takeoff to point downward, and dives back. Landing uses thud/flame sounds
+  and draws all six projectiles with Bowser's existing fireball artwork.
+- Goku's Special uses his jump pose, an orange departure/arrival effect and
+  an instantaneous forward teleport. His existing teleport sound is retained.
+- Anything Goes puts stats in a bordered box beside the name. The header
+  grows to fit wrapped text instead of cutting the stars off.
+
+VALIDATION
+- Count opacity 1 and exact visible-foot alignment verified in the renderer.
+- Sonic: three loaded frames, 450 px/s helper speed instead of 900.
+- Charizard: flyup/offscreen/dive/land sequence; six Bowser fireball draw calls.
+- Goku: only departure/arrival X positions, correct retained audio clip.
+- All three six-second Clayface forms expire and preserve base Special charges.
+- NPC and regular-character mimic tested; unlimited powers, no six-second expiry,
+  hit-to-return and restoration of the original row/remaining charges verified.
+- Crocodile, swamp creature, Batman and Joker F attacks defeat the practice target.
+- Gotham: Joker first, Bane second, with hostile gift/bullet/explosion sequence.
+- New Clayface enemy transformation and old-box suppression checked.
+- Stats layout and WebP decoding checked. JavaScript syntax, archive integrity
+  and retention of previous assets checked before delivery.
+
+REMAINING ART LIMITATION
+The image service rejected the optional Batmobile redraw. Existing car artwork
+remains. The supplied Batman/Joker frames are used for their new forms and cast
+entries. Broader opponent combinations and actual controller play still benefit
+from user playtesting.

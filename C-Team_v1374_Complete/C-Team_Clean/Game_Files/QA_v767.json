@@ -1,0 +1,27 @@
+{
+  "build": "767",
+  "ok": true,
+  "pulling": {
+    "hp": 1,
+    "alive": true,
+    "x": 748.1977671451356
+  },
+  "eaten": {
+    "hp": 0,
+    "alive": false,
+    "x": 631.2727272727273,
+    "events": [
+      {
+        "kind": "tongueEaten",
+        "alive": false,
+        "hp": 0
+      }
+    ]
+  },
+  "cancelled": {
+    "alive": true,
+    "hp": 1,
+    "x": 800
+  },
+  "errors": []
+}

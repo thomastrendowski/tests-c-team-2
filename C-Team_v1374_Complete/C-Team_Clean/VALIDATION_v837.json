@@ -1,0 +1,231 @@
+{
+  "gripThrowChargesAndWonder": {
+    "result": {
+      "grip": {
+        "phase": "hold",
+        "actualTarget": true,
+        "attached": true
+      },
+      "throw": {
+        "done": true,
+        "removed": true
+      },
+      "special": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        false
+      ],
+      "swingSteps": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "charges": 0,
+      "wonder": {
+        "key": "wonder837",
+        "f": true,
+        "walkFrames": [],
+        "special": true,
+        "landed": true,
+        "catalog": [
+          {
+            "key": "wonder837",
+            "engine": "npc",
+            "portrait": "assets/v836/ww-shield-0.webp",
+            "sprite": "assets/v836/ww-run-0.webp"
+          }
+        ]
+      },
+      "description": "ATTACK: Shield Dash. Charge forward with the shield.\nSPECIAL: Shield Landing. Jump and land with a shield shockwave. Run, jump and shield poses use the new sprite sheet."
+    },
+    "errors": []
+  },
+  "oneStarStomp": {
+    "result": {
+      "stomp": {
+        "hit": true,
+        "at": 0.44166666666666665,
+        "feet": 403.2058737135389,
+        "starOne": true
+      }
+    },
+    "errors": []
+  },
+  "patrolMotion": {
+    "result": {
+      "maxVisibleDy": 1.046719124858896,
+      "minGap": 16,
+      "maxGap": 56,
+      "turns": 3,
+      "visibleTurns": 0,
+      "loopFrames": 14,
+      "fps": 7,
+      "usesOriginalSwingArt": true
+    },
+    "errors": []
+  },
+  "running": {
+    "fps": 7,
+    "frames": [
+      0,
+      0,
+      1,
+      2,
+      2,
+      3,
+      0,
+      4,
+      5,
+      6,
+      7,
+      7,
+      0,
+      1,
+      1,
+      2,
+      3,
+      3
+    ],
+    "unique": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "sources": [
+      {
+        "w": 168,
+        "h": 158
+      },
+      {
+        "w": 168,
+        "h": 158
+      },
+      {
+        "w": 168,
+        "h": 158
+      },
+      {
+        "w": 168,
+        "h": 158
+      },
+      {
+        "w": 168,
+        "h": 158
+      },
+      {
+        "w": 168,
+        "h": 158
+      },
+      {
+        "w": 168,
+        "h": 158
+      },
+      {
+        "w": 168,
+        "h": 158
+      }
+    ]
+  },
+  "swingArt": "Original authored poses. Alternate arm experiment removed after visual review.",
+  "newAssets": [
+    {
+      "file": "carnage-run-3.webp",
+      "size": [
+        168,
+        158
+      ],
+      "bytes": 12958
+    },
+    {
+      "file": "carnage-hand-1.webp",
+      "size": [
+        188,
+        155
+      ],
+      "bytes": 20644
+    },
+    {
+      "file": "carnage-hand-0.webp",
+      "size": [
+        188,
+        148
+      ],
+      "bytes": 17464
+    },
+    {
+      "file": "carnage-run-2.webp",
+      "size": [
+        168,
+        158
+      ],
+      "bytes": 12814
+    },
+    {
+      "file": "carnage-run-6.webp",
+      "size": [
+        168,
+        158
+      ],
+      "bytes": 14374
+    },
+    {
+      "file": "carnage-run-0.webp",
+      "size": [
+        168,
+        158
+      ],
+      "bytes": 15042
+    },
+    {
+      "file": "carnage-run-5.webp",
+      "size": [
+        168,
+        158
+      ],
+      "bytes": 14362
+    },
+    {
+      "file": "carnage-run-1.webp",
+      "size": [
+        168,
+        158
+      ],
+      "bytes": 14574
+    },
+    {
+      "file": "carnage-run-4.webp",
+      "size": [
+        168,
+        158
+      ],
+      "bytes": 11720
+    },
+    {
+      "file": "carnage-run-7.webp",
+      "size": [
+        168,
+        158
+      ],
+      "bytes": 12488
+    }
+  ]
+}
