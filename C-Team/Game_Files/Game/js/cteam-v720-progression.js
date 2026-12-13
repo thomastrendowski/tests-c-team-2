@@ -10,11 +10,11 @@ const cards=[
  ['MORPH UP SPECIAL ATTACKS +1','Increase special attacks for Morph Ups by 1.'],['MORPH UP SPECIAL ATTACKS +1','Increase special attacks for Morph Ups by 1.','morphExtra1'],
  ['MORPH SHIELD +1','Your Morph Ups can survive one additional hit.'],['MORPH SHIELD +1','Give your Morph Ups another hit of protection.','shield1'],
  ['RED BUBBLE','Unlock red protection from ? boxes.'],['EXTRA JUMP','+1 Jump star for all characters, up to 5.']];
-let rawDepth=0, dialog=null, choiceBusy=false, continuation=null, clock=0;
+let fullRatingsDepth=0,rawDepth=0, dialog=null, choiceBusy=false, continuation=null, clock=0;
 const originalStats=B.stats, originalActorStats=B.actorStats, originalRows=B.rows;
 const regularMax=new Map(), morphMax=new Map(), actorLocks=new WeakMap();
 const raw=fn=>{rawDepth++;try{return fn();}finally{rawDepth--;}};
-const full=()=>window.__CT580_LOCAL__===true||!!S._ct586Run||S.screen==='secretRoster'||!!S.v161BattleActive||!!S.v161BattleSetup;
+const full=()=>fullRatingsDepth>0||window.__CT580_LOCAL__===true||!!S._ct586Run||S.screen==='secretRoster'||!!S.v161BattleActive||!!S.v161BattleSetup;
 const normalized=new WeakSet();
 function data(){const v=save();if(!v.powerUp720||v.powerUp720.version!==1)v.powerUp720={version:1,earned:[],milestones:{}};const p=v.powerUp720;if(!normalized.has(p)){p.earned=[...new Set((p.earned||[]).filter(i=>ids.includes(i)))];p.milestones=p.milestones||{};normalized.add(p);}return p;}
 const has=id=>full()||data().earned.includes(id);
@@ -27,7 +27,7 @@ function morphOriginal(r){const id=r.engine+':'+r.key;if(!morphMax.has(id))morph
 // Capture untransformed roster maxima once, before practice can substitute a form.
 for(let row=0;row<B.names.length;row++)regularOriginal(row);
 for(const r of raw(()=>originalRows()))morphOriginal(r);
-function current(stats,type='character'){const out={...stats};if(Number.isFinite(out.jump))out.jump=Math.max(2,out.jump);if(stats?._ct866Bowser)return out;if(full())return out;delete out.rangeDisplay;for(const k of ['speed','jump','range','recharge']){if(k==='range'&&stats?.fixedRange)continue;const max=Number(stats?.[k]);if(!(max>0))continue;let value;if(type==='morph')value=Math.min(max,Math.max(.5,max-2)+stages('morphPower1','morphPower2'));else{const id=k==='speed'||k==='jump'?'agility':k==='recharge'?'cooldown':'range';value=has(id)?max:Math.max(.5,max-1);}out[k]=k==='jump'?Math.min(5,Math.max(2,value)+Number(has('jumpPlus'))):value;}return out;}
+function current(stats,type='character'){const out={...stats};if(Number.isFinite(out.jump))out.jump=Math.max(2,out.jump);if(full())return out;delete out.rangeDisplay;for(const k of ['speed','jump','range','recharge']){if(k==='range'&&stats?.fixedRange)continue;const max=Number(stats?.[k]);if(!(max>0))continue;let value;if(type==='morph')value=Math.min(max,Math.max(.5,max-2)+stages('morphPower1','morphPower2'));else{const id=k==='speed'||k==='jump'?'agility':k==='recharge'?'cooldown':'range';value=has(id)?max:Math.max(.5,max-1);}out[k]=k==='jump'?Math.min(5,Math.max(2,value)+Number(has('jumpPlus'))):value;}return out;}
 let morphRows853=null,morphTime853=null,morphScreen853=null;function choiceFor(p){const id=p?._ct649MorphIdentity||p?._v463Transform?.choice;if(!morphRows853||morphTime853!==S.time||morphScreen853!==S.screen){morphRows853=raw(()=>window.__CT681__?.rows?window.__CT681__.rows():originalRows());for(const r of morphRows853)if(r?.stats)morphMax.set(r.engine+':'+r.key,Object.freeze({...r.stats}));morphTime853=S.time;morphScreen853=S.screen;}const rows=morphRows853;if(id){const r=rows.find(r=>r.engine===id.engine&&r.key===id.key);if(r)return r;}const key=p?._ct586NPC?.key||window.__V498_MORPH_QA__?.key(p);return rows.find(r=>r.key===key||key==='homer'&&r.key==='homerMarge');}
 function isMorph(p){return !!p&&(!!p._v532Shield||!!p._ct612AnyMorph||!!p._ct586MorphActive||window.__CT644__?.otherMorph(p)&&!p._ct586Guest);}
 function actorOriginal(p){if(isMorph(p)){const r=choiceFor(p);if(r)return morphOriginal(r);}const st=raw(()=>originalActorStats?.(p));if(p?._ct586Guest||isMorph(p))return {...(st||regularOriginal(B.row(p)))};return regularOriginal(B.row(p));}
@@ -139,6 +139,6 @@ for(const api of ['__CT847__','__CT810__','__CT817__','__CT827__','__CT828__','_
 // Universal flamingo collision policy: used by P1, P2 and Rivalry on every board.
 // Only an active attack phase blocks collection; cooldowns and defensive shields do not.
 function collectionTouch(p,c){if(abilityBusy(p))return false;const loss=8*deficit(p,'jump');return B.overlap({x:p.x-14,y:p.y-loss-24,w:p.w+28,h:p.h+loss+28},c);}
-const API={rechargeSeconds,abilityBusy,collectionTouch,gamepadPoll,lock,entryStats,state:S,ids,cards,data,has,full,available,due,current,regularOriginal,morphOriginal,actorOriginal,actor,deficit,factor,uses,morphHP,morphUses,stars,canvasStars,choose,show,afterUnlock,shield,heart,reward,box,jumpVelocity,raw,trimProjectiles,locks:actorLocks,levels:B.levels,render:refresh,get dialog(){return dialog;},get rawDepth(){return rawDepth;}};
+const API={withFullRatings(fn){fullRatingsDepth++;try{return fn();}finally{fullRatingsDepth--;}},setRegularMaximum(row,stats){regularMax.set(row,Object.freeze({...stats}));},rechargeSeconds,abilityBusy,collectionTouch,gamepadPoll,lock,entryStats,state:S,ids,cards,data,has,full,available,due,current,regularOriginal,morphOriginal,actorOriginal,actor,deficit,factor,uses,morphHP,morphUses,stars,canvasStars,choose,show,afterUnlock,shield,heart,reward,box,jumpVelocity,raw,trimProjectiles,locks:actorLocks,levels:B.levels,render:refresh,get dialog(){return dialog;},get rawDepth(){return rawDepth;}};
 window.__CT720__=API;data();if(!full())persist();return API;
 };
