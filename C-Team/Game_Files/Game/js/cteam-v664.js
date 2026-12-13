@@ -45530,7 +45530,6 @@ window.__V551_QA__={ironPortraitSource:"assets/3378911f9eafaca8a5670c22.png",nyc
 const SAVE_KEY=window.__CT580_LOCAL__?'cteam_local_test_save_v580':'cteam_gameplay_save_v553';
 const norm=s=>String(s||'').toLowerCase().replace(/[^a-z0-9]/g,'');
 const automatic=new Set(['Awesomeo',"Li'l Sebastian",'Little Debbie']);
-const campaignRewards=new Set(['Deadpool & Wolverine']);
 const aliases={greengoblin:'hobgoblin',shaqtis:'shaqdis',trexjurassicpark:'trex',hermeyrudolph:'hermeyrudolph',amy:'amyrose'};
 const identity=s=>aliases[norm(s)]||norm(s);
 let save;
@@ -45605,10 +45604,10 @@ function pickSix(){const ov=overlay('Pick your six favorite characters');ov.id='
  cursorStyle.textContent='#ct553Pick6, #ct553Pick6 * {cursor:default!important;user-select:none;-webkit-user-drag:none} #ct553Pick6 button:not(:disabled), #ct553Pick6 button:not(:disabled) * {cursor:pointer!important} #ct553Pick6 canvas[data-fixed-portrait] {background:#000!important}';
  ov.appendChild(cursorStyle);
  ov.addEventListener('dragstart',event=>event.preventDefault());
- ov.addEventListener('mousedown',event=>{if(event.button===1)event.preventDefault();});const body=ov.querySelector('.ctBody'),foot=ov.querySelector('.ct553Footer');const grid=document.createElement('div');grid.className='ct553Grid';body.appendChild(grid);const draft=new Set(save.draft.filter(n=>!campaignRewards.has(n)&&!window.__CT847__?.fixed.has(n)&&v160Roster().some(r=>CHARACTER_NAMES[r]===n)).slice(0,6));const count=document.createElement('strong');count.id='ct553Count';count.setAttribute('aria-live','polite');foot.appendChild(count);const confirm=button('Continue',()=>{if(draft.size!==6)return;save.favorites=[...draft];save.butterworthStarterChosen=draft.has('Mrs. Butterworth');save.draft=[];save.setupDone=true;if(persist())pickMorphs572();},foot);confirm.id='ct553Confirm';
+ ov.addEventListener('mousedown',event=>{if(event.button===1)event.preventDefault();});const body=ov.querySelector('.ctBody'),foot=ov.querySelector('.ct553Footer');const grid=document.createElement('div');grid.className='ct553Grid';body.appendChild(grid);const draft=new Set(save.draft.filter(n=>!window.__CT847__?.fixed.has(n)&&v160Roster().some(r=>CHARACTER_NAMES[r]===n)).slice(0,6));const count=document.createElement('strong');count.id='ct553Count';count.setAttribute('aria-live','polite');foot.appendChild(count);const confirm=button('Continue',()=>{if(draft.size!==6)return;save.favorites=[...draft];save.butterworthStarterChosen=draft.has('Mrs. Butterworth');save.draft=[];save.setupDone=true;if(persist())pickMorphs572();},foot);confirm.id='ct553Confirm';
  const cards=[];function refresh(){count.textContent=draft.size+' / 6 selected';confirm.disabled=draft.size!==6;for(const {b,name} of cards)b.setAttribute('aria-pressed',String(draft.has(name)));save.draft=[...draft];persist();}
  for(const row of v160Roster().slice().sort((a,b)=>CHARACTER_NAMES[a].localeCompare(CHARACTER_NAMES[b]))){const name=CHARACTER_NAMES[row],b=document.createElement('button');b.type='button';b.className='ct553Card';b.dataset.character=name;b.setAttribute('aria-label',name+'. '+label(row));b.title=name;
- const alreadyOwned=campaignRewards.has(name)||(name==='Ted Lasso'?save.completed.office===true:isCharacterUnlocked(row));
+ const alreadyOwned=name==='Ted Lasso'?save.completed.office===true:name==='Deadpool & Wolverine'?save.completed.sentinel===true:isCharacterUnlocked(row);
  if(alreadyOwned){b.disabled=true;b.title=name+' · '+label(row);if(window.__CT847__?.fixed.has(name))b.classList.add('ct589Automatic');}const c=document.createElement('canvas');c.width=240;c.height=180;c.setAttribute('role','img');c.setAttribute('aria-label',name);const portraitPath=Object.hasOwn(pickSixPortraits,name)?pickSixPortraits[name]:null;
  if(portraitPath){
    c.dataset.fixedPortrait='true';
@@ -56267,10 +56266,10 @@ const powerRows=v412PowerRows;v412PowerRows=function(){return powerRows.apply(th
 function leroyUnlocked(){return P.testing()||(save.morphFavorites||[]).includes('final:leroy')||!!earned().leroy||!!save.completed.mountain;}
 function leroyLabel(){return (save.morphFavorites||[]).includes('final:leroy')?'Starting Morph Up':'Level '+(LEVELS.findIndex(l=>l.key==='mountain')+1);}
 function characterLevel(r){const n=CHARACTER_NAMES[r];if(n==='Perry the Platypus')return 'coral';if(n==='Psyduck')return 'dazed';if(n==='The Rock')return 'jungle';if(n==='Hank Hill')return 'coonfriends';if(n==='Cookie Monster')return 'playpen';if(n==='Daenerys')return oldPlan.get('Darth Vader')||LEVELS[22]?.key;if(r===53||n==='Maggie & SLH')return 'evergreen';return fixed.has(n)?null:rewards[n]?.level||oldPlan.get(n)||null;}
-function owned(r){const n=CHARACTER_NAMES[r],k=characterLevel(r),def=rewards[n];if(n==='Ted Lasso')return P.testing()||save.favorites.includes(n)||save.completed.office===true;if(n==='Deadpool & Wolverine')return P.testing()||!!save.completed[k];if(n==='Mrs. Butterworth'){
+function owned(r){const n=CHARACTER_NAMES[r],k=characterLevel(r),def=rewards[n];if(n==='Ted Lasso')return P.testing()||save.favorites.includes(n)||save.completed.office===true;if(n==='Mrs. Butterworth'){
  return window.__CT580_LOCAL__===true||save.butterworthStarterChosen===true&&save.favorites.includes(n)||save.completed.wonka===true&&save.wonkaButterworthEarned===true;
 }return P.testing()||fixed.has(n)||save.favorites.includes(n)||!!(def?.flag&&earned()[def.flag])||!!(k&&save.completed[k]);}
-function label(r){const n=CHARACTER_NAMES[r];if(n==='Forrest Gump')return 'Level 1';if(n==='Mrs. Butterworth')return save.butterworthStarterChosen===true&&save.favorites.includes(n)?'Starting character':'Level 8';if(fixed.has(n))return 'Available from Start';if(!['Deadpool & Wolverine','Ted Lasso'].includes(n)&&save.favorites.includes(n))return 'Starting character';const k=characterLevel(r),i=LEVELS.findIndex(l=>l.key===k);return i>=0?'Level '+(i+1):'Unlock path unavailable';}
+function label(r){const n=CHARACTER_NAMES[r];if(n==='Forrest Gump')return 'Level 1';if(n==='Mrs. Butterworth')return save.butterworthStarterChosen===true&&save.favorites.includes(n)?'Starting character':'Level 8';if(fixed.has(n))return 'Available from Start';if(n!=='Ted Lasso'&&save.favorites.includes(n))return 'Starting character';const k=characterLevel(r),i=LEVELS.findIndex(l=>l.key===k);return i>=0?'Level '+(i+1):'Unlock path unavailable';}
 function nightUnlocked(r){return P.testing()||(save.morphFavorites||[]).includes('native:goomba')||!!earned().nightKing||!!save.completed.desert;}
 function nightLabel(r){return (save.morphFavorites||[]).includes('native:goomba')?'Starting Morph Up':'Level '+(LEVELS.findIndex(l=>l.key==='desert')+1);}
 window.__CT847__={STATE:S,events,fixed,rewards,characterLevel,owned,label,nightUnlocked,nightLabel,leroyUnlocked,leroyLabel};
@@ -79038,7 +79037,7 @@ for(const unlocked of window.__CT847__.unlockedEntries()){
  window.__CT847__.known.add(unlocked.type==='morph'?
   'm:'+unlocked.choice.engine+':'+unlocked.choice.key:'c:'+unlocked.row);
 }
-(()=>{const label=()=>{document.title="The C-Team — v1385 Debug";document.documentElement.dataset.cteamBuild="1385";window.__CTEAM_BUILD__=1385;};label();setTimeout(label,0);})();
+(()=>{const label=()=>{document.title="The C-Team — v1386 Debug";document.documentElement.dataset.cteamBuild="1386";window.__CTEAM_BUILD__=1386;};label();setTimeout(label,0);})();
 
 
 
