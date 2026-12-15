@@ -997,24 +997,38 @@ EXTRA_CHARACTERS[29].fps = 8;
   const CHUCK_F_ALT_SFX = null; // v72: retired; only V72_CHUCK_ONLY_F_SFX is used
   function playChuckFSfx(){ playAudioSafe(Math.random()<0.5?CHUCK_F_SFX:CHUCK_F_ALT_SFX); }
   EXTRA_CHARACTERS[39] = {name:"Chuck Norris",walk:CHUCK_WALK_FRAMES,fire:CHUCK_KICK_FRAMES,facing:"right",drawH:92,walkDrawH:92,fireDrawH:94,fps:8,walkSpeed:1,walkAnchorX:.50,fireAnchorX:.48};
-  const BROWNS_QB_SRCS = [[__CTEAM_ASSETS["assets/2f36f9da2416d32da605.png"],__CTEAM_ASSETS["assets/ba04be3cd4ac7a23e5ce.png"],__CTEAM_ASSETS["assets/a80fda4242738e5e3d90.png"],__CTEAM_ASSETS["assets/38e2b41af3eca3e7de3c.png"]],[__CTEAM_ASSETS["assets/86e846b894e33ae94e11.png"],__CTEAM_ASSETS["assets/bf740bacb60785348c54.png"],__CTEAM_ASSETS["assets/730e18dfaff9a912ce96.png"],__CTEAM_ASSETS["assets/47b4521aaac86ef8d79e.png"]],[__CTEAM_ASSETS["assets/55888c8cf876f0620173.png"],__CTEAM_ASSETS["assets/63ae7b55bc6738d15522.png"],__CTEAM_ASSETS["assets/9062e7b5c392a9ee0d5b.png"],__CTEAM_ASSETS["assets/3d1fb04b659e9869ca7c.png"]],[__CTEAM_ASSETS["assets/3bc978b738f0c6f0531d.png"],__CTEAM_ASSETS["assets/06e273b2f56c8b6a075c.png"],__CTEAM_ASSETS["assets/3400a3c80690b7e8c372.png"],__CTEAM_ASSETS["assets/143728ff987f7a8e2e23.png"]],[__CTEAM_ASSETS["assets/cdb6b83744705545cea6.png"],__CTEAM_ASSETS["assets/38e800f8bc09d38cc3c5.png"],__CTEAM_ASSETS["assets/6e5fd0abb5002d9001c7.png"],__CTEAM_ASSETS["assets/f99918a6937dbfc484c4.png"]],[__CTEAM_ASSETS["assets/5ef9b3058a6b42bd6666.png"],__CTEAM_ASSETS["assets/8dbc4850ff73ac6c1e20.png"],__CTEAM_ASSETS["assets/c48924c5cef62dbfb114.png"],__CTEAM_ASSETS["assets/2169dac695d2ec1b5a43.png"]],[__CTEAM_ASSETS["assets/66ac406bc5c7f9586761.png"],__CTEAM_ASSETS["assets/c314ecc7af1c172e8c03.png"],__CTEAM_ASSETS["assets/1ef4011059e16218dfa7.png"],__CTEAM_ASSETS["assets/056f0803996e94bd7b32.png"]],[__CTEAM_ASSETS["assets/dccbb7fab267e5380e3c.png"],__CTEAM_ASSETS["assets/fd74cffde45945e9ee17.png"],__CTEAM_ASSETS["assets/c28dd79e6522efc48ef3.png"],__CTEAM_ASSETS["assets/5c360120b49d331f4cf1.png"]],[__CTEAM_ASSETS["assets/4e512ca0206c394bf19e.png"],__CTEAM_ASSETS["assets/ead6ec827f36d7ff3eed.png"],__CTEAM_ASSETS["assets/b750039f65edd5d63528.png"],__CTEAM_ASSETS["assets/8be58d5511725952b258.png"]],[__CTEAM_ASSETS["assets/74379657344f1c94db3b.png"],__CTEAM_ASSETS["assets/49f0172c4861f58a64af.png"],__CTEAM_ASSETS["assets/92d4ecae965c7d4735a6.png"],__CTEAM_ASSETS["assets/a876aa4e43af58071fa1.png"]],[__CTEAM_ASSETS["assets/bd6e1d71fa4974115059.png"],__CTEAM_ASSETS["assets/07777dd16feccc87f40f.png"],__CTEAM_ASSETS["assets/467d108cf8183d7b7545.png"],__CTEAM_ASSETS["assets/e193cb7095561a072006.png"]],[__CTEAM_ASSETS["assets/9256f5aa083a08663642.png"],__CTEAM_ASSETS["assets/d55786cdf839262224fc.png"],__CTEAM_ASSETS["assets/ba29655d025b414e3d30.png"],__CTEAM_ASSETS["assets/f570365b25d734df77ef.png"]],[__CTEAM_ASSETS["assets/384d82049b7e76444947.png"],__CTEAM_ASSETS["assets/d904195b989bffc0ed9f.png"],__CTEAM_ASSETS["assets/536ad62e2e69047a7a04.png"],__CTEAM_ASSETS["assets/f07474b83790f3e15422.png"]],[__CTEAM_ASSETS["assets/d71b1c2e9942e6e2e2ea.png"],__CTEAM_ASSETS["assets/6638639cff086e9bdbfd.png"],__CTEAM_ASSETS["assets/3353c377487fcbf4a98a.png"],__CTEAM_ASSETS["assets/888f15815e1fac1f06b4.png"]],[__CTEAM_ASSETS["assets/33e934df09b3b6579a45.png"],__CTEAM_ASSETS["assets/1c2208c4e39628fe38ae.png"],__CTEAM_ASSETS["assets/14c6b8f7aee29856f31d.png"],__CTEAM_ASSETS["assets/04a2a0d430505d8b93f2.png"]],[__CTEAM_ASSETS["assets/f93e0c4dae7136935288.png"],__CTEAM_ASSETS["assets/5b9d7e7fdab73f17ae2e.png"],__CTEAM_ASSETS["assets/2d44e8c1b947cc41d36c.png"],__CTEAM_ASSETS["assets/5f25cf0377a48d0735e1.png"]],[__CTEAM_ASSETS["assets/1d785802acc74d0051e5.png"],__CTEAM_ASSETS["assets/8cb5885295b907645f96.png"],__CTEAM_ASSETS["assets/53fbd484acb3542ebb62.png"],__CTEAM_ASSETS["assets/39b56119f81e660d905e.png"]],[__CTEAM_ASSETS["assets/5c1cd24c40c08efc9eaa.png"],__CTEAM_ASSETS["assets/85d0bb3b86b6d2b6f78b.png"],__CTEAM_ASSETS["assets/1268e42ea8f56f42f147.png"],__CTEAM_ASSETS["assets/5907333a151a359c6e9c.png"]],[__CTEAM_ASSETS["assets/802f3f88f37db8433ad3.png"],__CTEAM_ASSETS["assets/f85604ea7510107da4be.png"],__CTEAM_ASSETS["assets/fe2101239753d938c069.png"],__CTEAM_ASSETS["assets/e3fd210f628bf01fe9e8.png"]],[__CTEAM_ASSETS["assets/741f26a6860f085975a3.png"],__CTEAM_ASSETS["assets/dd12fcba7aca0273d4aa.png"],__CTEAM_ASSETS["assets/69c12c651fb1e5bca6fd.png"],__CTEAM_ASSETS["assets/5d9a1308d033f535125f.png"]],[__CTEAM_ASSETS["assets/1060af1ab8cbe5450d7f.png"],__CTEAM_ASSETS["assets/b6654a634e80d954cd15.png"],__CTEAM_ASSETS["assets/b2f00841d939b51cefad.png"],__CTEAM_ASSETS["assets/dc0a7c0e5900afbf36bb.png"]],[__CTEAM_ASSETS["assets/1c00d622beee2841f8f6.png"],__CTEAM_ASSETS["assets/2eb89aeba766a9a8c68e.png"],__CTEAM_ASSETS["assets/08d5a06bad2f9ed465a9.png"],__CTEAM_ASSETS["assets/1beca62b826260b42733.png"]],[__CTEAM_ASSETS["assets/d97d4511c3e25f76ea3b.png"],__CTEAM_ASSETS["assets/e4302b44058bed2eb0d8.png"],__CTEAM_ASSETS["assets/3e3dc63e6a76c4806477.png"],__CTEAM_ASSETS["assets/6aa41affc3862282a350.png"]],[__CTEAM_ASSETS["assets/1675fe83ecc5adbb7d0a.png"],__CTEAM_ASSETS["assets/268f0e431a6dd75486d2.png"],__CTEAM_ASSETS["assets/31f2099966e22404edcf.png"],__CTEAM_ASSETS["assets/8aece1f704e4385b7a59.png"]]];
-  const BROWNS_QB_FRAME_SETS = BROWNS_QB_SRCS.map(srcs=>loadSpriteFrames(srcs));
-  EXTRA_CHARACTERS[40] = {name:"Browns QB",walk:BROWNS_QB_FRAME_SETS[0].slice(0,3),fire:[BROWNS_QB_FRAME_SETS[0][3]],qbSets:BROWNS_QB_FRAME_SETS,facing:"right",drawH:78,walkDrawH:78,fireDrawH:80,fps:9,walkSpeed:1,walkAnchorX:.50,fireAnchorX:.50};
   const WILMA_WALK_SRCS = [__CTEAM_ASSETS["assets/75a1d87e328a4f872979.png"],__CTEAM_ASSETS["assets/88225b9ca10e7e6c6c5b.png"],__CTEAM_ASSETS["assets/f140388551b9aeeeb2db.png"],__CTEAM_ASSETS["assets/0949e088582903bae3da.png"],__CTEAM_ASSETS["assets/bee57ff781eab91258d0.png"],__CTEAM_ASSETS["assets/c003d5058ac347695adc.png"]];
   const WILMA_SPIN_SRCS = [__CTEAM_ASSETS["assets/f7a7f16bab1c96500503.png"],__CTEAM_ASSETS["assets/5e6d6a1b71c05ad52b1b.png"],__CTEAM_ASSETS["assets/5e58817ca5b12044f3ae.png"]];
   const WILMA_WALK_FRAMES = loadSpriteFrames(WILMA_WALK_SRCS);
   const WILMA_SPIN_FRAMES = loadSpriteFrames(WILMA_SPIN_SRCS);
   EXTRA_CHARACTERS[41] = {name:"Wilma",walk:WILMA_WALK_FRAMES,fire:WILMA_SPIN_FRAMES,facing:"right",drawH:76,walkDrawH:76,fireDrawH:80,fps:9,walkSpeed:1,walkAnchorX:.50,fireAnchorX:.50};
   // --- v63: 2026 Browns QBs + starter attack refinements + runtime freeze fix ---
-  const V62_BROWNS_QB_NAMES = ["Tim Couch","Spencer Tillman","Charlie Frye","Derek Anderson","Brady Quinn","Ken Dorsey","Colt McCoy","Thad Lewis","Brandon Weeden","Jason Campbell","Johnny Manziel","Josh McCown","Robert Griffin III","Cody Kessler","Kevin Hogan","DeShone Kizer","Tyrod Taylor","Baker Mayfield","Case Keenum","Jacoby Brissett","Joe Flacco","P.J. Walker","Dorian Thompson-Robinson","Jameis Winston","Deshaun Watson","Dillon Gabriel","Shedeur Sanders"];
-  const V62_BROWNS_QB_FRAME_SETS = [[__CTEAM_ASSETS["assets/1b9b74dfd95680ad0200.png"],__CTEAM_ASSETS["assets/3df8779fe9ede9b83ced.png"],__CTEAM_ASSETS["assets/3829aa222e3ece1c94cf.png"],__CTEAM_ASSETS["assets/bca891788c118b38f87c.png"]],[__CTEAM_ASSETS["assets/dab905930dc293af54be.png"],__CTEAM_ASSETS["assets/36e178eed1352847d1b4.png"],__CTEAM_ASSETS["assets/3ac877f6b6df0519fa55.png"],__CTEAM_ASSETS["assets/63704c3d8c2a88a77438.png"]],[__CTEAM_ASSETS["assets/f252abe0c272ec82c2fc.png"],__CTEAM_ASSETS["assets/c8ff3261767418de9a56.png"],__CTEAM_ASSETS["assets/5a3295da756d340ebe29.png"],__CTEAM_ASSETS["assets/e00e0824c5259ffb626b.png"]],[__CTEAM_ASSETS["assets/12d679c05d788f80b7fa.png"],__CTEAM_ASSETS["assets/f026d7ae83130899cd36.png"],__CTEAM_ASSETS["assets/dcd14c122c72c077f1c6.png"],__CTEAM_ASSETS["assets/b37dcfb82e9b567998e4.png"]],[__CTEAM_ASSETS["assets/137cfa8165cfcf611174.png"],__CTEAM_ASSETS["assets/30f1b9b03a856bec03cf.png"],__CTEAM_ASSETS["assets/efcfde0e94cf2afe4465.png"],__CTEAM_ASSETS["assets/cdb2a86a079f65191c3b.png"]],[__CTEAM_ASSETS["assets/7b496069ee6aeb1c8ec9.png"],__CTEAM_ASSETS["assets/2694e072b9f183c806fd.png"],__CTEAM_ASSETS["assets/6bed45b6fda31c636a6a.png"],__CTEAM_ASSETS["assets/6a433af72cc5d4bf967f.png"]],[__CTEAM_ASSETS["assets/d69c885ddb4121ab8306.png"],__CTEAM_ASSETS["assets/d00593fa28752b9f669b.png"],__CTEAM_ASSETS["assets/6423a85c9d40bff6b7ce.png"],__CTEAM_ASSETS["assets/633cfe49ed084494b91a.png"]],[__CTEAM_ASSETS["assets/a9b4a973867adb72d334.png"],__CTEAM_ASSETS["assets/38a091ee0d6fd6ba984b.png"],__CTEAM_ASSETS["assets/dac7f81aba4d2fd883e3.png"],__CTEAM_ASSETS["assets/bebd209962fc9df30699.png"]],[__CTEAM_ASSETS["assets/49713eeaa89fd5a2dd42.png"],__CTEAM_ASSETS["assets/65a7e75a4789aefb4363.png"],__CTEAM_ASSETS["assets/62b35c650f8c3ee9922e.png"],__CTEAM_ASSETS["assets/99db53b0305483f241dc.png"]],[__CTEAM_ASSETS["assets/86f5e43d48635c6b3907.png"],__CTEAM_ASSETS["assets/1191de94fe88581a9a61.png"],__CTEAM_ASSETS["assets/05757c43614d103bdb92.png"],__CTEAM_ASSETS["assets/913b8a8081533a13bb0e.png"]],[__CTEAM_ASSETS["assets/153fea5ff1822e3d3df8.png"],__CTEAM_ASSETS["assets/3631eeb00b4440fb1788.png"],__CTEAM_ASSETS["assets/9b4ceae499ffda231ebf.png"],__CTEAM_ASSETS["assets/85272fdf811c4c5b5239.png"]],[__CTEAM_ASSETS["assets/c113b16eb617f8df189d.png"],__CTEAM_ASSETS["assets/e3f1dd329ab884b531f3.png"],__CTEAM_ASSETS["assets/9d1848383f3bc153ae15.png"],__CTEAM_ASSETS["assets/7efe6bf7c338f620527a.png"]],[__CTEAM_ASSETS["assets/6ab32975406be82784f7.png"],__CTEAM_ASSETS["assets/bfedcfa1aee3af7ef49d.png"],__CTEAM_ASSETS["assets/16ed986b472618f24527.png"],__CTEAM_ASSETS["assets/fa9f61910669791bb92e.png"]],[__CTEAM_ASSETS["assets/e718cf15f90ecfe9fd51.png"],__CTEAM_ASSETS["assets/c1f712546ddc1a18f738.png"],__CTEAM_ASSETS["assets/0a7f5da9ae8b08cc1e73.png"],__CTEAM_ASSETS["assets/08cc145c41132bd38d8e.png"]],[__CTEAM_ASSETS["assets/cf5766f9261228ca2512.png"],__CTEAM_ASSETS["assets/535f75a56f07cf3ddea7.png"],__CTEAM_ASSETS["assets/1d888761ef0b0411a169.png"],__CTEAM_ASSETS["assets/9a510c431a0899b834c8.png"]],[__CTEAM_ASSETS["assets/c1f759d208e2b54a2035.png"],__CTEAM_ASSETS["assets/ed77e6ceb0045e66bc99.png"],__CTEAM_ASSETS["assets/f3c48393bfc791159845.png"],__CTEAM_ASSETS["assets/11eb419d7a3f443dab2b.png"]],[__CTEAM_ASSETS["assets/18718eb928c1256970ec.png"],__CTEAM_ASSETS["assets/0e9648d6a6aa93626ace.png"],__CTEAM_ASSETS["assets/510dceff322b89aaf82b.png"],__CTEAM_ASSETS["assets/d714dcbbeca2aeb99e20.png"]],[__CTEAM_ASSETS["assets/216b3b965741f575ed8e.png"],__CTEAM_ASSETS["assets/5a8072da9ff6f6939e6e.png"],__CTEAM_ASSETS["assets/cf7c53da7c552fbf350c.png"],__CTEAM_ASSETS["assets/a0a8825edfae9e430ca3.png"]],[__CTEAM_ASSETS["assets/1809703c0ab562229a9e.png"],__CTEAM_ASSETS["assets/c39166b3b8d90f20f917.png"],__CTEAM_ASSETS["assets/4b77dfefe4e2c8e8b736.png"],__CTEAM_ASSETS["assets/4ddb6fa3318ee1ea85b3.png"]],[__CTEAM_ASSETS["assets/4d607b3d7d84319a8bf4.png"],__CTEAM_ASSETS["assets/3bd99ff1367747310428.png"],__CTEAM_ASSETS["assets/fe79788e5ceef38d07f2.png"],__CTEAM_ASSETS["assets/e624c7ff562ebdedc112.png"]],[__CTEAM_ASSETS["assets/fda828ee49990037937e.png"],__CTEAM_ASSETS["assets/df5235e8b17c9ced634c.png"],__CTEAM_ASSETS["assets/f5695c33b0cf6c39504b.png"],__CTEAM_ASSETS["assets/4eb996620c2e1a303cc9.png"]],[__CTEAM_ASSETS["assets/1845ff6d1bd9dec2b735.png"],__CTEAM_ASSETS["assets/aefddb4971070a56cdb6.png"],__CTEAM_ASSETS["assets/cadb49f059bbecd85aac.png"],__CTEAM_ASSETS["assets/4df2d7aaa8a394a350b9.png"]],[__CTEAM_ASSETS["assets/3823411d6709febce655.png"],__CTEAM_ASSETS["assets/23be53532dad5cbee70c.png"],__CTEAM_ASSETS["assets/2264bd1bb6f1f5fce575.png"],__CTEAM_ASSETS["assets/589ea95f8c127d07693d.png"]],[__CTEAM_ASSETS["assets/5e29725a24a90c86f23d.png"],__CTEAM_ASSETS["assets/d53fc2c016357edd147e.png"],__CTEAM_ASSETS["assets/3e2a2f973ad2ac779bca.png"],__CTEAM_ASSETS["assets/2116eea722807e6e7c91.png"]]].map(set => loadSpriteFrames(set));
-  const V63_BROWNS_QB_EXTRA_FRAME_SETS = [[__CTEAM_ASSETS["assets/31cbd75471b8ea0f4fec.png"],__CTEAM_ASSETS["assets/8d7b670f7bf3628a6940.png"],__CTEAM_ASSETS["assets/094ed119abcef98ebff3.png"],__CTEAM_ASSETS["assets/eb9f5b2def0a34e6004e.png"]],[__CTEAM_ASSETS["assets/216b3b965741f575ed8e.png"],__CTEAM_ASSETS["assets/5a8072da9ff6f6939e6e.png"],__CTEAM_ASSETS["assets/cf7c53da7c552fbf350c.png"],__CTEAM_ASSETS["assets/a0a8825edfae9e430ca3.png"]],[__CTEAM_ASSETS["assets/ea482e80df206cb18b87.png"],__CTEAM_ASSETS["assets/81d792f3423165cc530a.png"],__CTEAM_ASSETS["assets/6539fefef5b1de15c74f.png"],__CTEAM_ASSETS["assets/055ea35c61f6a43ae3e6.png"]]].map(set => loadSpriteFrames(set));
+  const V62_BROWNS_QB_NAMES = ["Tim Couch", "Ty Detmer", "Doug Pederson", "Spergon Wynn", "Kelly Holcomb", "Jeff Garcia", "Luke McCown", "Trent Dilfer", "Charlie Frye", "Derek Anderson", "Ken Dorsey", "Brady Quinn", "Bruce Gradkowski", "Colt McCoy", "Jake Delhomme", "Seneca Wallace", "Brandon Weeden", "Thad Lewis", "Jason Campbell", "Brian Hoyer", "Johnny Manziel", "Connor Shaw", "Josh McCown", "Austin Davis", "Robert Griffin III", "Cody Kessler", "DeShone Kizer", "Kevin Hogan", "Tyrod Taylor", "Baker Mayfield", "Case Keenum", "Nick Mullens", "Jacoby Brissett", "Deshaun Watson", "Dorian Thompson-Robinson", "P.J. Walker", "Joe Flacco", "Jeff Driskel", "Jameis Winston", "Bailey Zappe", "Dillon Gabriel", "Shedeur Sanders"];
+  const BROWNS_QB_SOLE = 384 / 400;
+  const BROWNS_QB_POSES = ['idle','walk-1','walk-2','throw-1','throw-2','jump'];
+  // Art row for each QB in chronological roster order. Matching uniforms
+  // and skin tones share frames while each QB keeps their rotation slot.
+  const BROWNS_QB_ART_ROWS = [
+    1, 2, 3, 4, 5, 6, 7,
+    8, 9, 10, 2, 5, 13, 7,
+    15, 16, 10, 18, 19, 20, 1,
+    9, 23, 13, 25, 20, 27, 8,
+    29, 20, 6, 9, 27, 34, 19,
+    25, 37, 7, 29, 1, 16, 42,
+  ];
+  const brownsQBArtByRow = new Map();
+  for(const artRow of new Set(BROWNS_QB_ART_ROWS)){
+    const row=String(artRow).padStart(2,'0');
+    const frames=loadSpriteFrames(BROWNS_QB_POSES.map(pose=>'assets/browns-qbs-v1399/'+row+'-'+pose+'.webp'));
+    for(const frame of frames)frame._ct621GroundedBody=true;
+    brownsQBArtByRow.set(artRow,frames);
+  }
+  const BROWNS_QB_FRAME_SETS = BROWNS_QB_ART_ROWS.map(row=>brownsQBArtByRow.get(row));
+  const firstBrownsQB=BROWNS_QB_FRAME_SETS[0];
   EXTRA_CHARACTERS[40] = {
     name:"Browns QBs 99–26",
-    walk:V62_BROWNS_QB_FRAME_SETS[0].slice(0,3),
-    fire:[V62_BROWNS_QB_FRAME_SETS[0][3]],
-    qbSets:[...V62_BROWNS_QB_FRAME_SETS,...V63_BROWNS_QB_EXTRA_FRAME_SETS],
-    qbNames:V62_BROWNS_QB_NAMES,
+    walk:firstBrownsQB.slice(0,3), fire:firstBrownsQB.slice(3,5), jump:[firstBrownsQB[5]],
+    qbSets:BROWNS_QB_FRAME_SETS, qbNames:V62_BROWNS_QB_NAMES,
     facing:"right",drawH:78,walkDrawH:78,fireDrawH:80,fps:9,walkSpeed:1,walkAnchorX:.50,fireAnchorX:.50
   };
 
@@ -8193,12 +8207,12 @@ function drawHeroSlashEffect(boxes, theme) {
     return true;
   }
 
-  function brownsFootball(p,dir){
-    // Start the erratic pass at the back hand.
-    const x=p.x+p.w*(dir>0?.18:.82)-15;
-    const y=p.y+p.h*(.27+Math.random()*.18);
+  function brownsFootball(p,dir,qbRelease=false,hostile=false){
+    const w=qbRelease?15:30,h=qbRelease?11:22;
+    const x=qbRelease?p.x+p.w/2+dir*20-w/2:p.x+p.w*(dir>0?.18:.82)-15;
+    const y=qbRelease?p.y+p.h-(hostile?p.h*.70:50)-h/2:p.y+p.h*(.27+Math.random()*.18);
     const speed=390+Math.random()*170;
-    return {x,y,w:30,h:22,vx:dir*speed,vy:-280+Math.random()*460,
+    return {x,y,w,h,vx:dir*speed,vy:-280+Math.random()*460,
       life:2.15,maxLife:2.15,spawnX:x,spawnY:y,dir,
       straight:false,ignoreGround:false,
       powerKind:'badFootball',powerEmoji:'🏈',powerLabel:'Bad Football Throw',
@@ -8226,22 +8240,51 @@ function drawHeroSlashEffect(boxes, theme) {
     q.y=q.spawnY-128*progress*(1-progress);
   }
 
-  function spawnBrownsQBThrow(p,ownerIndex=1,hostile=false){const _ct849AudioPrev=window.__CT849_AUDIO__.enter(p);try{
-    if(!p)return;
-    const sets=(EXTRA_CHARACTERS[40]&&EXTRA_CHARACTERS[40].qbSets)||[];
-    const count=Math.max(1,sets.length||24);
-    p.brownsQBIndex=((Number.isInteger(p.brownsQBIndex)?p.brownsQBIndex:0)+1)%count;
-    const qbNames=(EXTRA_CHARACTERS[40]&&EXTRA_CHARACTERS[40].qbNames)||V62_BROWNS_QB_NAMES||[];
+  const BROWNS_QB_THROW_TIME = .38;
+  const BROWNS_QB_RELEASE_TIME = BROWNS_QB_THROW_TIME / 2;
+  const brownsQBThrows = new Map();
+
+  function cycleBrownsQB(p){
+    const {qbSets,qbNames}=EXTRA_CHARACTERS[40];
+    p.brownsQBIndex=((p.brownsQBIndex||0)+1)%qbSets.length;
     p.qbNamePopup=qbNames[p.brownsQBIndex]||"Browns QB";
-    p.qbNamePopupT=1.55;
+    p.qbNamePopupT=p._ct672QB=1.7;
+  }
+
+  function spawnBrownsQBThrow(p,ownerIndex=1,hostile=false){
+    if(!p||brownsQBThrows.has(p))return false;
     p.specialAbilitySerial=(p.specialAbilitySerial||0)+1;
-    p.fireAnimT=.38;
-    (hostile?hostileFireballs:STATE.fireballs).push({
-      ...brownsFootball(p,p.facing>=0?1:-1),maxTravel:v97RangePixels(40),
-      hostileOwner:hostile?p:null,ownerIndex,attackSerial:p.specialAbilitySerial
+    p.fireAnimT=BROWNS_QB_THROW_TIME;
+    brownsQBThrows.set(p,{
+      elapsed:0, released:false, qbIndex:p.brownsQBIndex||0,
+      dir:p.facing>=0?1:-1, ownerIndex, hostile, serial:p.specialAbilitySerial
     });
-    playV73BrownsF();return true;
-  }finally{window.__CT849_AUDIO__.leave(_ct849AudioPrev);}}
+    return true;
+  }
+
+  function updateBrownsQBThrows(dt){
+    for(const [p,attack] of brownsQBThrows){
+      if(p.dead||p.defeated||p.alive===false||p.active===false){
+        brownsQBThrows.delete(p);
+        continue;
+      }
+      attack.elapsed+=dt;
+      if(!attack.released&&attack.elapsed>=BROWNS_QB_RELEASE_TIME){
+        attack.released=true;
+        (attack.hostile?hostileFireballs:STATE.fireballs).push({
+          ...brownsFootball(p,attack.dir,true,attack.hostile),maxTravel:v97RangePixels(40),
+          hostileOwner:attack.hostile?p:null,ownerIndex:attack.ownerIndex,attackSerial:attack.serial
+        });
+        const previousActor=window.__CT849_AUDIO__.enter(p);
+        try{playV73BrownsF();}
+        finally{window.__CT849_AUDIO__.leave(previousActor);}
+      }
+      if(attack.elapsed>=BROWNS_QB_THROW_TIME){
+        brownsQBThrows.delete(p);
+        cycleBrownsQB(p);
+      }
+    }
+  }
 
   function startWilmaDinoSpin(p,ownerIndex=1){const _ct849AudioPrev=window.__CT849_AUDIO__.enter(p);try{
     if(!p)return;
@@ -12177,7 +12220,7 @@ function drawHeart(ht) {
       ctx.shadowBlur=20;ctx.shadowColor='rgba(255,85,0,.95)';ctx.font='48px system-ui,Segoe UI Emoji,Apple Color Emoji';ctx.textAlign='center';ctx.textBaseline='bottom';ctx.fillText('🔥',-24,22);ctx.fillText('🔥',6,20);ctx.fillText('🔥',34,22);
     } else if (kind === 'badFootball') {
       ctx.rotate(Math.atan2(b.vy||0,b.vx||1) + age*2.8*dir);
-      ctx.font='28px system-ui,Segoe UI Emoji,Apple Color Emoji';
+      ctx.font=`${b.w===15?14:28}px system-ui,Segoe UI Emoji,Apple Color Emoji`;
       ctx.textAlign='center';ctx.textBaseline='middle';
       ctx.fillText('🏈',0,0);
     } else if (kind === 'frogBolt') {
@@ -12567,15 +12610,14 @@ function drawHeart(ht) {
       const slashPose = (row === 16 && (p.ahsokaSlashT || 0) > 0);
       const chuckCounterPose = row === 39 && (p.chuckRoundhouseT || 0) > 0;
       const wilmaSpinPose = row === 41 && (p.wilmaSpinT || 0) > 0;
-      const firing = (row !== 30) && ((((p.fireAnimT || 0) > 0) || holdFirePose || slashPose || chuckCounterPose || wilmaSpinPose) && extra.fire && extra.fire.length);
+      const qbThrow = row===40 ? brownsQBThrows.get(p) : null;
+      const firing = row===40 ? !!qbThrow : (row !== 30) && ((((p.fireAnimT || 0) > 0) || holdFirePose || slashPose || chuckCounterPose || wilmaSpinPose) && extra.fire && extra.fire.length);
       const hoverIdleChar=(CHARACTER_NAMES[row]==='Hobgoblin');
       const airborne = !drTFlying && !firing && !holdFirePose && !slashPose && !chuckCounterPose && !wilmaSpinPose && !p.onGround && (!hoverIdleChar||Math.abs(p.vy||0)>35) && extra.jump && extra.jump.length;
       const running = !firing && !airborne && moving && extra.run && extra.run.length;
-      const qbSet = (row===40 && extra.qbSets && extra.qbSets.length)
-        ? (extra.qbSets[(Number.isInteger(p.brownsQBIndex)?p.brownsQBIndex:0)%extra.qbSets.length] || extra.qbSets[0])
-        : null;
-      let frames = qbSet
-        ? (firing ? [qbSet[3]] : qbSet.slice(0,3))
+      const qbSet = row===40 ? BROWNS_QB_FRAME_SETS[qbThrow?.qbIndex ?? p.brownsQBIndex ?? 0] : null;
+      const frames = qbSet
+        ? (firing ? [qbSet[qbThrow.released ? 4 : 3]] : airborne ? [qbSet[5]] : qbSet.slice(0,3))
         : (firing ? extra.fire : (drTFlying ? extra.fly : (airborne ? extra.jump : (running ? extra.run : extra.walk))));
       if (!frames || !frames.length) return;
 
@@ -12635,7 +12677,10 @@ function drawHeart(ht) {
       if (!img || !img.complete || !img.naturalWidth || !img.naturalHeight) return;
 
       const screenCenterX = (p.x - STATE.cameraX) + p.w/2;
-      const bottomY = p.y + p.h + 10 - (extra.hoverLift || 0) + (hoverIdleChar ? Math.sin(performance.now()/180)*2.5 : 0) + (firing ? (extra.fireOffsetY || 0) : 0);
+      const feetY=p.y+p.h;
+      const bottomY = qbSet
+        ? (p.onGround ? window.__CT1002_GEOMETRY__.floorFor(p)+(STATE.levelKey==='profile_test'?3:0) : feetY)
+        : feetY + 10 - (extra.hoverLift || 0) + (hoverIdleChar ? Math.sin(performance.now()/180)*2.5 : 0) + (firing ? (extra.fireOffsetY || 0) : 0);
       let dh = firing
         ? (extra.fireDrawH || extra.drawH || 82)
         : (drTFlying ? (extra.flyDrawH || extra.drawH || 82) : (airborne ? (extra.jumpDrawH || extra.walkDrawH || extra.drawH || 82) : (running ? (extra.runDrawH || extra.walkDrawH || extra.drawH || 82) : (extra.walkDrawH || extra.drawH || 82))));
@@ -12657,12 +12702,12 @@ function drawHeart(ht) {
         STATE.environment.greaseSlip.active
       ) ? (STATE.environment.greaseSlip.dir * Math.PI / 2) : 0;
       if (greaseTilt) ctx.rotate(greaseTilt);
-      ctx.scale(scale * growthScale * (p.facing < 0 ? -1 : 1), scale * growthScale);
+      ctx.scale(scale * growthScale * ((qbThrow?.dir ?? p.facing) < 0 ? -1 : 1), scale * growthScale);
       let anchorX = firing ? (extra.fireAnchorX ?? 0.5) : (drTFlying ? (extra.flyAnchorX ?? 0.5) : (running ? (extra.runAnchorX ?? extra.walkAnchorX ?? 0.5) : (extra.walkAnchorX ?? 0.5)));
       // His final F frame includes a wide energy arc on the right. Anchor on
       // Skeletor's body so the face does not jump sideways as that frame lands.
       if(firing&&CHARACTER_NAMES[row]==='Skeletor'&&idx===frames.length-1)anchorX=.22;
-      ctx.drawImage(img, -dw * anchorX, -dh, dw, dh);
+      ctx.drawImage(img, -dw * anchorX, -dh * (qbSet ? BROWNS_QB_SOLE : 1), dw, dh);
       drawLeafAuraAroundPlayer(0, -dh / 2, dw, dh);
       ctx.restore();
       drawScoobyBooOrbit(p,row);
@@ -14544,7 +14589,7 @@ window.__CT819_AUDIO__={regular,select:r=>{const n=typeof r==='string'?r:r?.name
     const extra=EXTRA_CHARACTERS[row];
     if(extra){
       let frames=null;
-      if(row===40&&extra.qbSets&&extra.qbSets.length){const q=extra.qbSets[0];frames=[q[3]||q[0]];}
+      if(row===40&&extra.qbSets&&extra.qbSets.length){const q=extra.qbSets[0];frames=q.slice(3,5);}
       else frames=(extra.fire&&extra.fire.length)?extra.fire:extra.walk;
       if(!frames||!frames.length)return {w:55,h:90};
       let idx=0;
@@ -14560,7 +14605,7 @@ window.__CT819_AUDIO__={regular,select:r=>{const n=typeof r==='string'?r:r?.name
       let dh=(extra.fireDrawH||extra.drawH||88)*1.38*scaleMul;
       dh=Math.min(dh,170);
       const dw=dh*(img.naturalWidth/img.naturalHeight);
-      pc.save();pc.imageSmoothingEnabled=false;pc.drawImage(img,bottomX-dw*(extra.fireAnchorX??.5),bottomY-dh,dw,dh);pc.restore();
+      pc.save();pc.imageSmoothingEnabled=false;pc.drawImage(img,bottomX-dw*(extra.fireAnchorX??.5),bottomY-dh*(row===40?BROWNS_QB_SOLE:1),dw,dh);pc.restore();
       return {w:dw,h:dh};
     }
     try{
@@ -14795,9 +14840,30 @@ window.__CT819_AUDIO__={regular,select:r=>{const n=typeof r==='string'?r:r?.name
     h.startX=h.targetX+210;
     h.nextAt=(STATE.environment?.elapsed||0)+15.0;
   }
+  // Contact points in the house atlas. The falling pose uses the house's
+  // lower corner, since the loose debris extends farther down.
+  const v69HouseContactY=[415,406,424,437];
+  const v69HouseCrashDuration=.5;
+  function v69DrawHouseCrash(cx,floor,t){
+    if(t>=v69HouseCrashDuration)return;
+    const frame=t<.055?1:t<.2?2:3;
+    const opacity=Math.min(1,(v69HouseCrashDuration-t)/.10);
+    v69DrawHouseCell(frame,cx,v69HouseCellTop(frame,floor),0,opacity);
+  }
+  function v69HouseCellTop(frame,floor){
+    return floor-v69HouseContactY[frame]*241/493;
+  }
+  function v69DrawHouseCell(frame,cx,top,rot=0,alpha=1){
+    if(!V69_FALLING_HOUSE_IMG.naturalWidth)return;
+    const frameW=512,frameH=493,dw=250,dh=241;
+    ctx.save();ctx.globalAlpha=alpha;ctx.translate(cx-STATE.cameraX,top);
+    if(rot){ctx.translate(0,dh*.5);ctx.rotate(rot);ctx.translate(0,-dh*.5);}
+    ctx.drawImage(V69_FALLING_HOUSE_IMG,frame*frameW,0,frameW,frameH,-dw/2,0,dw,dh);
+    ctx.restore();
+  }
   function v69HouseHitBox(h) {
     const drawW=250,drawH=241;
-    const groundTop=STATE.groundY-drawH;
+    const groundTop=v69HouseCellTop(1,STATE.groundY);
     let cx=h.targetX,top=groundTop;
     if(h.phase==='fall'){
       const p=clamp(h.fallP||0,0,1);
@@ -14836,7 +14902,7 @@ window.__CT819_AUDIO__={regular,select:r=>{const n=typeof r==='string'?r:r?.name
       if(h.t<=0){h.phase='fall';h.t=1.08;h.fallP=0;}
     }else if(h.phase==='fall'){
       h.t-=dt;h.fallP=clamp(1-h.t/1.08,0,1);v69CheckHouseDamage(h);
-      if(h.t<=0){h.phase='impact';h.t=.34;h.fallP=1;v69CheckHouseDamage(h);try{v70PlayHouseCrash();}catch(_e){}}
+      if(h.t<=0){h.phase='impact';h.t=v69HouseCrashDuration;h.fallP=1;v69CheckHouseDamage(h);try{v70PlayHouseCrash();}catch(_e){}}
     }else if(h.phase==='impact'){
       v69CheckHouseDamage(h);h.t-=dt;if(h.t<=0){h.phase='ground';h.t=5.0;}
     }else if(h.phase==='ground'){
@@ -14866,11 +14932,8 @@ window.__CT819_AUDIO__={regular,select:r=>{const n=typeof r==='string'?r:r?.name
     _v69DrawEnvironmentForeground();
     const env=STATE.environment,h=env&&env.key==='space'?env.kansasHouse:null;
     if(!h||!h.crossed||h.phase==='idle'||!V69_FALLING_HOUSE_IMG.complete)return;
-    const frameW=512,frameH=493,dw=250,dh=241;
-    const drawCell=(frame,cx,top,rot=0,alpha=1)=>{
-      ctx.save();ctx.globalAlpha=alpha;ctx.translate(cx-STATE.cameraX,top);if(rot){ctx.translate(0,dh*.5);ctx.rotate(rot);ctx.translate(0,-dh*.5);}ctx.drawImage(V69_FALLING_HOUSE_IMG,frame*frameW,0,frameW,frameH,-dw/2,0,dw,dh);ctx.restore();
-    };
-    const topGround=STATE.groundY-dh;
+    const drawCell=v69DrawHouseCell;
+    const topGround=v69HouseCellTop(0,STATE.groundY);
     if(h.phase==='warning'){
       const flash=.72+.28*Math.sin((env.elapsed||0)*15);
       drawCell(0,h.targetX,topGround,0,flash);
@@ -14881,7 +14944,7 @@ window.__CT819_AUDIO__={regular,select:r=>{const n=typeof r==='string'?r:r?.name
       const hb=v69HouseHitBox(h);
       drawCell(1,hb.cx,hb.top,-.12*(1-(h.fallP||0)),1);
     }else if(h.phase==='impact'){
-      drawCell(2,h.targetX,topGround,0,1);
+      v69DrawHouseCrash(h.targetX,STATE.groundY,v69HouseCrashDuration-h.t);
     }else if(h.phase==='ground'){
       // The landed house clears immediately; the warning shadow remains during the fall.
     }
@@ -19090,7 +19153,7 @@ window.__CT819_AUDIO__={regular,select:r=>{const n=typeof r==='string'?r:r?.name
   if(CHARACTER_F_POWERS[40]) CHARACTER_F_POWERS[40].label='QB Swap + Short Erratic Pass';
   if(CHARACTER_PROFILE_DATA[24]) CHARACTER_PROFILE_DATA[24].dossier="A sheriff whose lasso is useful, but not remotely long enough to rope somebody from the next county.";
   if(CHARACTER_PROFILE_DATA[39]) CHARACTER_PROFILE_DATA[39].dossier="No dossier needed. This is Chuck Norris. His roundhouse is passive because buttons wait for Chuck Norris, not the other way around.";
-  if(CHARACTER_PROFILE_DATA[40]) CHARACTER_PROFILE_DATA[40].dossier="Twenty-seven quarterbacks enter; each press swaps the QB and launches a short, optimistic pass in a direction best described as Cleveland.";
+  if(CHARACTER_PROFILE_DATA[40]) CHARACTER_PROFILE_DATA[40].dossier="Forty-two quarterbacks take turns launching short, optimistic passes in a direction best described as Cleveland.";
 
   // Authoritative unlock-location table. Main and side bosses from the same
   // board now report the same actual unlock location in every profile UI.
@@ -23414,13 +23477,6 @@ window.__CT819_AUDIO__={regular,select:r=>{const n=typeof r==='string'?r:r?.name
       hitbox:null
     };
   };
-
-  // Browns QBs: four-star recharge.
-  try{
-    if(typeof V97_CHARACTER_STATS!=='undefined'&&V97_CHARACTER_STATS[40]){
-      V97_CHARACTER_STATS[40].recharge=4;
-    }
-  }catch(_e){}
 
   // Five stars is now "very fast" rather than literally instant. One second
   // gives the animation and HUD a real empty-to-full cycle and prevents attack
@@ -40428,7 +40484,10 @@ const rosterPortraits1245={'Ted Lasso':new Image(),'The Rock':new Image()};
 rosterPortraits1245['Ted Lasso'].src='assets/v1237/ted-portrait-0.webp';
 rosterPortraits1245['The Rock'].src='assets/v1245/rock-portrait.webp';
 function drawTilePortrait434(row,x,y,w,h){
- if(CHARACTER_NAMES[row]==='Grimace'&&drawDraftPortrait917(row,x,y,w,h,true))return;
+ if(CHARACTER_NAMES[row]==='Grimace'){
+  ctx.save();ctx.fillStyle='#000';ctx.fillRect(x,y,w,h);ctx.restore();
+  if(drawDraftPortrait917(row,x,y,w,h,true))return;
+ }
  if(window.__CT832_PORTRAITS__?.region(CHARACTER_NAMES[row],x,y,w,h,ctx))return;
  const portrait=rosterPortraits1245[CHARACTER_NAMES[row]];
  if(portrait?.naturalWidth&&drawUnifiedImage459(portrait,x+2,y+2,w-4,h-4))return;
@@ -42190,7 +42249,7 @@ const WORDS461={
 'awesomeo':["I am the AWESOM-O 4000. Adam Sandler has signed on for twelve sequels.","Move and jump normally. Press the Action button to release a random Adam Sandler variant. He walks forward and disappears on enemy or obstacle contact, or after three seconds in fireworks that defeat nearby enemies."],
 'bobross':["There are no mistakes. Just enemies who stood where the eraser landed.","Move and jump normally. Press the Action button to send two erasers at enemies."],
 'bombasticbagman':["My disguise is a grocery bag. My confidence is industrial strength.","Move and jump normally. Press the Action button for Bag-Man's special strike."],
-'brownsqbs9926':["Thirty quarterbacks, one playbook, and a suspiciously sturdy helmet.","Move and jump normally. Press the Action button to send the Browns quarterback attack ahead."],
+'brownsqbs9926':["Forty-two quarterbacks, one playbook, and a suspiciously sturdy helmet.","Move and jump normally. Press the Action button to send the Browns quarterback attack ahead."],
 'butters':["Oh hamburgers. I think I just became the problem.","Press the Action button to transform into Professor Chaos for 8 seconds with five stars in every stat. While transformed, use the Action button to fire long-range lightning."],
 'buzz':["To infinity, then slightly back because the level ends there.","Move and jump normally. Press the Action button to fire the laser."],
 'chucknorris':["I don't need a health bar. The health bar needs me.","Move and jump normally. Use the Action button for a roundhouse kick that launches enemies 420 pixels—farther than Mike Tyson. Contact triggers a counter-kick. Launched enemies can knock out other enemies."],
@@ -45724,9 +45783,17 @@ if(a.hostile&&a.phase!=='shoot'){
  p.onGround=a.y>=a.floor-p.h;
 }
 if(a.kind==='pencil'){
- const moveT=clamp((a.t-.16)/.44,0,1);p.x=clamp(a.x+a.dir*a.distance*moveT,0,(STATE.worldW||canvas.width)-p.w);p.y=a.y;p.vx=p.vy=0;
- if(a.t<.60)damage({x:Math.min(old,p.x),y:p.y+4,w:Math.abs(p.x-old)+p.w,h:Math.max(20,p.h-8)},a.seen);
- STATE[p===STATE.player2?'invulnT2':'invulnT']=.12;if(a.t>=.78)delete p._v556Action;return;
+ const moveT=clamp((a.t-.16)/.44,0,1);
+ const left=a.hostile?(p._ct739Lane?.left??p.minX??p.room?.left??0):0;
+ const right=a.hostile?(p._ct739Lane?.right??p.maxX??((p.room?.right??STATE.worldW)-p.w)):(STATE.worldW||canvas.width)-p.w;
+ p.x=clamp(a.x+a.dir*a.distance*moveT,left,Math.max(left,right));p.y=a.y;p.vx=p.vy=0;
+ if(a.t<.60){
+  const box={x:Math.min(old,p.x),y:p.y+4,w:Math.abs(p.x-old)+p.w,h:Math.max(20,p.h-8)};
+  if(a.hostile)window.__CT712__.hostileHits(p,box,a.seen);
+  else damage(box,a.seen);
+ }
+ if(!a.hostile)STATE[p===STATE.player2?'invulnT2':'invulnT']=.12;
+ if(a.t>=.78)delete p._v556Action;return;
 }
 p.vx=0;
 if(a.phase==='jump'&&a.t>=.20){a.phase='kick';a.kickX=p.x;}
@@ -45761,7 +45828,7 @@ const oldX=b.x,oldY=b.y;b.x+=b.vx*dt;b.y+=(b.vy||0)*dt;b.travel+=Math.hypot(b.x-
 }bullets=bullets.filter(b=>(b.hostile?!window.__CT665__.deadOwner(b):wick(b.owner))&&b.travel<b.max);return r;};
 function frame(p){const a=p._v556Action;if(!a)return !p.onGround?art.jump[0]:Math.abs(p.vx||0)>10?art.walk[Math.floor((STATE.time||0)*10)%art.walk.length]:art.idle[0];if(a.kind==='pencil')return art.pencil[a.t<.08?0:a.t<.16?1:a.t<.60?2:3];if(a.phase==='jump')return art.jump[0];if(a.phase==='kick')return art.kick[Math.min(3,Math.floor((a.t-.20)/.38*4))];if(a.phase==='land')return art.kick[3];return art.shoot[a.shots?wickShotFrames[Math.min(3,a.shots-1)]:0];}
 function draw(p){
-  if(!wick(p)&&!p?._v556Pending)return false;
+  if(!wick(p)&&!p?._v556Pending&&p?.name!=='John Wick')return false;
   const im=frame(p);
   if(!im?.naturalWidth)return false;
   const {foot}=wickGeometry.get(im),w=im.naturalWidth*wickScale,h=im.naturalHeight*wickScale;
@@ -45795,7 +45862,7 @@ window.__CT556__={art,wick,start,frame,tick,shotOrigin:wickShotOrigin,drawWick:d
 'use strict';
 let morphRows572=null;
 const statChanges={
- 'Deadpool & Wolverine':{speed:3,jump:3,recharge:4},'Colonel Sanders':{speed:2},'Darth Vader':{speed:2,recharge:4},'Dr. Robotnik':{recharge:5},'Dr. Trendowski':{recharge:3},'Ganon':{range:3,speed:2},'Groundskeeper Willie':{speed:3},'Harley Quinn':{recharge:2,speed:2},'Hermey & Rudolph':{range:3,speed:2,jump:4},'Lara Croft':{range:3,recharge:3},"Li'l Sebastian":{recharge:2,speed:3},'Maggie & SLH':{recharge:4},'Michael Jackson':{speed:3,jump:3},'Mike Tyson':{speed:5,recharge:5,jump:2},'Optimus Prime':{recharge:3},'Red M&M':{speed:2,recharge:3},'Samus':{speed:3,jump:3,range:3,recharge:3,power:3},'Sketchy Hot Dog':{range:2},'T-Rex (Jurassic Park)':{speed:4,range:2},'Wicked Witch':{range:3,recharge:2}
+ 'Deadpool & Wolverine':{speed:3,jump:3,recharge:4},'Colonel Sanders':{speed:2},'Darth Vader':{speed:2,recharge:4},'Dr. Robotnik':{recharge:5},'Dr. Trendowski':{recharge:3},'Ganon':{range:3,speed:2},'Groundskeeper Willie':{speed:3},'Harley Quinn':{recharge:2,speed:2},'Hermey & Rudolph':{range:3,speed:2,jump:4},'Lara Croft':{range:3,recharge:3},"Li'l Sebastian":{recharge:2,speed:3},'Maggie & SLH':{recharge:4},'Michael Jackson':{speed:3,jump:3},'Mike Tyson':{speed:5,recharge:5,jump:2},'Optimus Prime':{recharge:3},'Red M&M':{speed:2,recharge:3},'Samus':{speed:3,jump:3,range:3,recharge:3,power:3},'Sketchy Hot Dog':{range:2},'T-Rex (Jurassic Park)':{speed:4,range:2},'Wicked Witch':{range:3,recharge:3}
 };
 function applyStats(){morphRows572=null;for(const [name,change]of Object.entries(statChanges)){const row=CHARACTER_NAMES.indexOf(name);if(row>=0){V97_CHARACTER_STATS[row]={...(V97_CHARACTER_STATS[row]||{}),...change};}}
  Object.assign(V509_MORPH_STATS,{toolshed:{speed:5,jump:5,range:5,recharge:0,power:5},ganon:{...V97_CHARACTER_STATS[CHARACTER_NAMES.indexOf('Ganon')]},samus:{...V97_CHARACTER_STATS[CHARACTER_NAMES.indexOf('Samus')]},rudolph:{...V97_CHARACTER_STATS[CHARACTER_NAMES.indexOf('Hermey & Rudolph')]},lara:{...V97_CHARACTER_STATS[CHARACTER_NAMES.indexOf('Lara Croft')]},optimus:{...V97_CHARACTER_STATS[CHARACTER_NAMES.indexOf('Optimus Prime')]},olaf:{speed:4,jump:4,range:5,recharge:4,power:4}});
@@ -46779,8 +46846,8 @@ const step0=step;step=function(dt){const on=STATE.screen==='play'&&!STATE.paused
 const draw0=drawPlay;drawPlay=function(){enforcePit();const r=draw0.apply(this,arguments);pitFront();return r;};
 // Stat changes feed the same live calculation used by the UI and attacks.
 const sk=CHARACTER_NAMES.indexOf('Skeletor'),witch=CHARACTER_NAMES.indexOf('Wicked Witch');
-V97_CHARACTER_STATS[sk].recharge=4;if(witch>=0)V97_CHARACTER_STATS[witch].jump=5;
-const stats=v97Stats;v97Stats=function(r){const a={...stats.apply(this,arguments)};if(r===sk)a.recharge=4;if(r===witch)a.jump=5;return a;};
+V97_CHARACTER_STATS[sk].recharge=4;if(witch>=0)V97_CHARACTER_STATS[witch].jump=4;
+const stats=v97Stats;v97Stats=function(r){const a={...stats.apply(this,arguments)};if(r===sk)a.recharge=4;if(r===witch)a.jump=4;return a;};
 const seb=CHARACTER_NAMES.findIndex(n=>/sebastian/i.test(n)),clip=new Audio('assets/lil_sebastian_f.mp3');extraHitSfx[seb]=clip;
 const hit=playCharacterHitSfx;playCharacterHitSfx=function(r){if(r===seb){try{clip.currentTime=0;clip.play()?.catch(()=>{});}catch{}return;}return hit.apply(this,arguments);};
 const batmanClip=new Audio('assets/im-batman-v603.mp3');function batmanSound(p){const _ct849AudioPrev=window.__CT849_AUDIO__.enter(p);try{try{if(window.__CT579__?.visible&&!window.__CT579__.visible(p))return;batmanClip.currentTime=0;batmanClip.play()?.catch(()=>{});}catch{}}finally{window.__CT849_AUDIO__.leave(_ct849AudioPrev);}}
@@ -49572,7 +49639,7 @@ const ct682Butters=v143UseButtersPower;
 v143UseButtersPower=function(p,owner=1){const transforming=p&&(p.buttersChaosT||0)<=0,result=ct682Butters.apply(this,arguments);if(result&&transforming)v142ChaosLightning(p,owner);return result;};
 
 // v682: consistent character-specific flavor copy across every roster tab.
-(()=>{const quotes={"Abraham Lincoln: Vampire Hunter": "Four score and seven bites ago, I bought this axe.", "Bob Ross": "There are no mistakes. Just enemies who stood where the eraser landed.", "Browns QBs 99–26": "Thirty quarterbacks, one playbook, and a suspiciously sturdy helmet.", "Captain Crunch": "The roof of your mouth was only the beginning.", "Chuck Norris": "I don't need a health bar. The health bar needs me.", "Colonel Sanders": "My secret recipe has eleven herbs and one extremely judgmental chicken.", "Cookie Monster": "Me count cookies. Me also count casualties. One is more fun.", "Count Chocula": "I vant to eat your cereal! The tiny marshmallow bats are unionizing.", "Donkey + Dragon": "I'm the charming one. She's the fire department's problem.", "Eeyore": "It'll probably rain. On them. That would be nice.", "Freddy Krueger": "A bedtime routine? How thoughtful of you.", "Frosty the Snowman": "I'm on borrowed time and room temperature.", "Godzilla": "I was told this was a quiet neighborhood. I disagree.", "Goku": "You look really strong! Mind if we fight before lunch? Actually, after lunch. And second lunch.", "Granny": "I baked cookies, dear. The trap was complimentary.", "Grim Reaper": "This could have been an email. A final one.", "Hank Hill": "That there is a clean-burning attack, I tell you what.", "John Wick": "I came here for a quiet walk with my dog. You stepped on his squeaky toy.", "King Kong": "I climbed the building for one banana. They called the air force. Terrible room service.", "Lara Croft": "The artifact was guarded. I took that personally.", "Larry": "I brought a Goomba. It says it's an intern.", "Leroy Jenkins": "LeRooooooooooy Jennnnnnkins!", "Li'l Sebastian": "I'm only small if you measure in inches.", "Little Debbie": "The snacks are free. The consequences cost extra.", "Lucky": "Every rainbow has a pot of gold. Mine has a hitbox.", "McFly + DeLorean": "Doc! We hit eighty-eight and the GPS says 'yesterday.' Do I still owe the parking ticket?", "Meg": "This time, when they say 'shut up,' I grow.", "Mega Man": "I copied a weapon and somehow inherited the paperwork.", "Megazord": "Five teenagers, one cockpit. Whoever left gum on the sword controls is paying for it.", "Michael Jackson": "The floor is moving. I prefer to call it choreography.", "Michael Jordan": "I took that personally. Especially the Goomba wearing my shoes.", "Michael Scott": "I declare victory. That's how this works, right?", "Mike Tyson": "Everybody has a plan until the Goomba becomes a bowling ball.", "Minion": "Banana first. Strategy later. Maybe.", "Miss Piggy": "I said 'excuse moi' before the hit. That counts.", "Mrs. Butterworth": "Breakfast is served. Dodging is optional.", "Ms. Frizzle": "Seat belts, everyone. The syllabus did not cover this.", "Ms. Pac-Man": "Waka waka! I ate the ghosts. Now who's paying for the maze buffet?", "Mulan & Mushu": "I brought honor to my family. Mushu brought the fuse.", "Mummy": "Five thousand years of sleep, and this is my wake-up call?", "Oompa Loompa": "The song is free. The candy is not.", "Optimus Prime": "Autobots, roll out. Then roll back; I parked here.", "Otto the Orange": "Orange you glad I learned to throw?", "Patrick": "Is this the Krusty Krab? No, this is Patrick. Those are my pants.", "Pocahontas": "The wind gave me directions. It was oddly specific.", "Rampage": "I was aiming for the door. The building moved.", "Red M&M": "I melt hearts. Armor takes more time.", "Santa with Bazooka": "I've checked the list. You're definitely in splash range.", "Shaq(tis)": "It's not a cactus costume. It's defensive architecture.", "Share Bear": "Sharing is caring. This heart has a generous blast radius.", "Snape": "Obviously, you should have ducked.", "Snoopy + Woodstock": "Snoopy: Another brilliant sortie. Woodstock: chirp chirp. Snoopy: Fine. YOU fly the doghouse.", "T-101": "I'll be back. The cashier forgot my fries.", "The Bride": "I made a list. You're on it. No, it isn't the wedding registry.", "The Rock": "Do you smell what the hitbox is cooking?", "Tommy + Reptar": "Tommy: A baby's gotta do what a baby's gotta do. Reptar: RAAAR! Tommy: Especially when the babysitter is a dinosaur.", "Tony the Tiger": "They're grrr-eat! Your survival odds, less so.", "Toucan Sam": "Follow my nose. Please ignore the cereal projectiles.", "Trix Rabbit": "Silly rabbit? I prefer aggressively motivated.", "Uncle Eddie + RV": "Shitter's full, Clark! And the HOA just became a splash zone.", "Wednesday Addams": "Thing handles introductions. I handle the aftermath.", "Xena": "I throw one accessory and everyone calls it an arsenal.", "Zoidberg": "Hooray, a real attack! My family will be so confused.", "Dr. Trendowski": "Another Day in Paradise...", "Randall": "I am the GOAT. Please stop explaining the acronym.", "Sketchy Hot Dog": "My ingredients are a secret. So is the health inspection.", "Homer and Marge": "Homer: I rage! Marge: Mmm. You haven't even taken out the trash.", "Bartman": "Eat my cape. Actually, don't. It's my only one.", "Crazy Cat Lady": "My lawyers all have whiskers.", "Duffman": "My cape has pockets. My judgment does not.", "Groundskeeper Willie": "I've cleaned worse.", "Kodos": "Take me to your leader. Preferably with fries.", "Lisa Simpson": "I brought a saxophone to a boss fight. Still the best prepared.", "Mage Marge": "Do not make me turn this spell around.", "Maggie & SLH": "I don't talk. My dog has plenty to say.", "Principal Skinner": "Detention is now a ranged attack.", "Ralph Wiggum": "I choo-choo-choose chaos.", "Troll Moe": "Last call. The club has already been raised.", "Awesomeo": "I am the AWESOM-O 4000. Adam Sandler has signed on for twelve sequels.", "Butters": "Oh hamburgers. I think I just became the problem.", "Fastpass": "I can cross a whole screen and still miss the meeting.", "Human Kite": "My superpower is ignoring the wind advisory.", "Mint-Berry Crunch": "Shablagoo! The refreshing power of mint and berries! Yes, Mom, I'm still wearing the cereal box.", "Mosquito": "I'm not annoying. I'm applying pressure.", "Mysterion": "My identity is a secret. My insurance premiums aren't.", "Randy Marsh": "This is not a problem. This is character development.", "The Coon": "I founded this franchise. Please ignore the paperwork.", "Toolshed": "Every problem is a nail if the toolbox is large enough.", "Tupperware": "Your defeat stays fresh for up to three days.", "Bebop": "We had a plan. Rocksteady was supposed to remember it.", "Michelangelo": "Cowabunga! Somebody ordered a large pizza with extra foot soldiers.", "Rocksteady": "Bebop said there'd be a strategy. I brought the heavy option.", "Shredder": "I sharpened everything. Even the team meeting agenda.", "Catwoman": "Nine lives, zero intention of sharing.", "Clayface": "I trained at the theatre. Now every performance ends with someone throwing mud.", "Harley Quinn": "A hammer, a barrel, and three Gotham helpers. Therapy is going great.", "Joker + Batmobile": "Bats left the keys in it! Does the insurance cover laughing gas?", "Mr. Freeze": "I'm giving this Goomba the cold shoulder professionally.", "Pirate Batman": "The cape says Batman. The ship says my parking situation got complicated.", "Poison Ivy": "I talk to my plants. They want you off their lawn.", "Wonder Woman": "The lasso compels the truth. Who ate my last donut? ...Bruce. Of course it was Bruce.", "Deadpool & Wolverine": "Deadpool: “TACO TUESDAY! Fun fact, Peanut! Back in 1933, an El Paso advertisement offered three Mexican tacos for just 15 cents. The earliest documented Taco Tuesday promotion!”\nWolverine: “I'm gonna stab you.”\nDeadpool: “After tacos?”", "Dr. Doom": "DOOM does not wait in line. DOOM annexes the concession stand.", "Gambit": "I brought a full deck. It just keeps exploding.", "Green Goblin": "Pumpkin spice season got out of hand.", "Hobgoblin": "My glider has excellent mileage. The insurance is complicated.", "Iron Man": "Jarvis, put this on my tab. Which tab? The one labeled 'avoidable property damage.'", "Mystique": "You look familiar. That's about to be your problem.", "Sentinel": "Mutant detected. Customer service unavailable.", "Spidey (Fantastic 4)": "I joined the Fantastic Four. They are still counting.", "Storm": "I asked for a gentle breeze. Someone said 'bad hair day.' Now there's a tornado.", "Thanos": "Perfectly balanced. Half your fries, half your drink. Why is everyone so upset?", "Ahsoka Tano": "I left the Jedi Order. Their exit interview was intense.", "Darth Vader": "Your lack of jumping is disturbing.", "Death Star": "Lord Vader, the moon-sized weapon is ready. Who approved that exhaust vent?", "Jax": "These arms cost more than your entire evil plan.", "Kano": "That knife's a rental. I'll need it back.", "Kitana": "I'm your biggest fan. Both of them.", "Liu Kang": "I trained for years. You brought a mushroom.", "Shang Tsung": "Your soul is mine! Keep the receipt. I do store credit, never refunds.", "Shao Kahn": "You may address me as Your Hammer.", "Boo": "Boo! Wait, you're supposed to turn around first.", "Chain Chomp": "They said break the chain. I may have overcommitted.", "Goomba": "No arms, no problem. No brakes, several problems.", "Pizza Chef": "Mario gets the castle. I get another unpaid shift.", "Princess Peach": "Another castle? Wonderful. I'm charging Bowser mileage this time.", "Abominable Snowman": "I asked for a dentist. They sent a boss fight.", "Hermey & Rudolph": "Dentistry is a calling. Rudolph handles pickup.", "Yukon Cornelius": "Silver and gold! Mostly gold. And property damage.", "Frodo + Gimli": "Frodo: We're taking the quiet path. Gimli: Excellent. I'll bring my shouting axe.", "Legolas": "Still only counts as one. Yes, even that guy.", "Sauron": "I see you. I also see your terrible dodge timing.", "Troll": "I understood the assignment. It said hit things.", "Grimace": "They asked about the shake. Nobody asked what it does.", "Hamburglar": "Robble robble is a complete legal defense.", "McDonald's Fries": "I came with the combo. The violence was extra.", "Ronald McDonald": "Would you like a magical orb with that?", "Dilophosaurus": "I said it, then I sprayed it. My apologies to your windshield.", "T-Rex (Jurassic Park)": "I can't reach the controller. I can reach the Goomba.", "Buzz": "To infinity, then slightly back because the level ends there.", "Little Green Man": "The claw chooses. I file the paperwork.", "Woody": "Reach for the sky.", "Charizard": "CHAAAR! Translation: your marshmallow is done. So is the picnic table.", "Psyduck": "My head hurts. That means everybody's problem now.", "Amy Rose": "Sonic said he needed space. Funny—my hammer reaches that space.", "Dr. Robotnik": "My robots are perfectly safe. The waiver is on page seventy-six.", "Dory": "I had a battle plan. It was excellent. What were we doing?", "Nemo": "One small fin. Absolutely no small ambitions.", "Jovie": "I survived retail Christmas. This cave is relaxing.", "Daenerys": "I said 'dracarys,' not 'please stand closer.'”", "Night King": "Winter is coming. The dragon is already here. Your thermostat complaint has been denied.", "Scooby": "Ruh-roh. The ghosts are supposed to run from us now?", "Shaggy + Mystery Machine": "Like, Scoob, the van exploded! Was that part of the plan? We had a plan?!", "Slimer": "I don't believe in personal space. Or walls.", "Stay Puft": "I am soft, fluffy, and a municipal disaster.", "Olaf": "I love warm hugs! Why is everyone running? Oh. Is that the flamethrower?", "Nala": "I'm not waiting for the circle of life to handle this.", "Scar": "I prepared a speech. You can hear it while I charge.", "Iago": "I wasn't yelling. That was my indoor treason.", "Wicked Witch": "I am melting? No, that is somebody else's health bar.", "Wilma": "Yabba-dabba-don't stand there.", "Samus": "The safety instructions are simple: don't stand in the beam.", "Dora": "Can you say 'incoming star'? Great. Duck.", "Grinch + Max": "I stole Christmas. Max stole the sandwich. Apparently we're both monsters.", "Bombastic Bag-Man": "My disguise is a grocery bag. My confidence is industrial strength.", "Supergirl": "My cousin gets the headlines. I get the flamingo rescue mission.", "Crash Bandicoot": "I spin first. The crate insurance claim comes later.", "Cruella de Vil": "One hundred and one dogs, and somehow I am still the one being chased.", "Ganon": "I conquered Hyrule. Apparently a green hat still outranks me.", "Harry Vanderspiegel": "I studied human behavior. Pizza was the only part worth repeating.", "Little Caesar": "Pizza! Pizza! Your defeat arrives in thirty minutes or considerably sooner.", "Maleficent": "You forgot my invitation. I remembered the dragon.", "Michael Myers": "...", "Nami": "I forecast thunderstorms with a one hundred percent chance of charging you for it.", "Pizza Hut Monster": "Nobody out-pizzas the Hut. Nobody outruns it either.", "Pongo": "I counted all the puppies. Now I am counting Cruella out.", "Skeletor": "He-Man gets the muscles. I get cheekbones you could sharpen a sword on.", "Werewolf": "The full moon is my alarm clock. Your door is my scratching post.", "Professor Timothy": "TIMMY! Translation: your brain has a new department chair.", "Donatello": "I built a working battle machine. My brothers asked if it could order pizza.", "Leonardo (Leo)": "I have two swords and three brothers who still will not follow directions.", "Raphael": "Anger management suggested breathing exercises. I suggested the sais.", "Darth Maul": "Two blades. One grievance. Absolutely no interest in letting it go.", "Mace Windu": "The purple blade is so nobody mistakes this for a friendly visit.", "TIE Fighter": "Twin engines. No shields. The Empire calls that a growth opportunity.", "Motaro": "Four legs and a tail. Good luck deciding which end to dodge.", "Scorpion": "Get over here! I am not paying for a second delivery attempt.", "Sonya Blade": "Special Forces training did not cover whatever Johnny Cage is doing.", "Sub-Zero": "I brought the ice. Scorpion brought another unresolved argument.", "Gandalf": "You shall not pass. Office hours ended twenty minutes ago.", "Mordor Orc": "Meat is back on the menu. Benefits are still under review.", "Buddy the Elf": "I planned my whole day: snowballs, singing, and more snowballs.", "Peddler & Camel": "Rare treasures! Fine wares! One camel with absolutely no refund policy.", "Metroid": "I latch on quickly. Letting go was never part of the deal.", "Swiper": "They said no swiping. Nobody mentioned the dash attack.", "Penguin": "An umbrella indoors is bad luck. Especially when I open fire.", "Riddler": "What has a question mark and absolutely no intention of waiting for your answer?", "Pizza Chef": "Your pizza is airborne. Please catch it with someone else.", "Leo": "I have two swords and three brothers who still will not follow directions."};
+(()=>{const quotes={"Abraham Lincoln: Vampire Hunter": "Four score and seven bites ago, I bought this axe.", "Bob Ross": "There are no mistakes. Just enemies who stood where the eraser landed.", "Browns QBs 99–26": "Forty-two quarterbacks, one playbook, and a suspiciously sturdy helmet.", "Captain Crunch": "The roof of your mouth was only the beginning.", "Chuck Norris": "I don't need a health bar. The health bar needs me.", "Colonel Sanders": "My secret recipe has eleven herbs and one extremely judgmental chicken.", "Cookie Monster": "Me count cookies. Me also count casualties. One is more fun.", "Count Chocula": "I vant to eat your cereal! The tiny marshmallow bats are unionizing.", "Donkey + Dragon": "I'm the charming one. She's the fire department's problem.", "Eeyore": "It'll probably rain. On them. That would be nice.", "Freddy Krueger": "A bedtime routine? How thoughtful of you.", "Frosty the Snowman": "I'm on borrowed time and room temperature.", "Godzilla": "I was told this was a quiet neighborhood. I disagree.", "Goku": "You look really strong! Mind if we fight before lunch? Actually, after lunch. And second lunch.", "Granny": "I baked cookies, dear. The trap was complimentary.", "Grim Reaper": "This could have been an email. A final one.", "Hank Hill": "That there is a clean-burning attack, I tell you what.", "John Wick": "I came here for a quiet walk with my dog. You stepped on his squeaky toy.", "King Kong": "I climbed the building for one banana. They called the air force. Terrible room service.", "Lara Croft": "The artifact was guarded. I took that personally.", "Larry": "I brought a Goomba. It says it's an intern.", "Leroy Jenkins": "LeRooooooooooy Jennnnnnkins!", "Li'l Sebastian": "I'm only small if you measure in inches.", "Little Debbie": "The snacks are free. The consequences cost extra.", "Lucky": "Every rainbow has a pot of gold. Mine has a hitbox.", "McFly + DeLorean": "Doc! We hit eighty-eight and the GPS says 'yesterday.' Do I still owe the parking ticket?", "Meg": "This time, when they say 'shut up,' I grow.", "Mega Man": "I copied a weapon and somehow inherited the paperwork.", "Megazord": "Five teenagers, one cockpit. Whoever left gum on the sword controls is paying for it.", "Michael Jackson": "The floor is moving. I prefer to call it choreography.", "Michael Jordan": "I took that personally. Especially the Goomba wearing my shoes.", "Michael Scott": "I declare victory. That's how this works, right?", "Mike Tyson": "Everybody has a plan until the Goomba becomes a bowling ball.", "Minion": "Banana first. Strategy later. Maybe.", "Miss Piggy": "I said 'excuse moi' before the hit. That counts.", "Mrs. Butterworth": "Breakfast is served. Dodging is optional.", "Ms. Frizzle": "Seat belts, everyone. The syllabus did not cover this.", "Ms. Pac-Man": "Waka waka! I ate the ghosts. Now who's paying for the maze buffet?", "Mulan & Mushu": "I brought honor to my family. Mushu brought the fuse.", "Mummy": "Five thousand years of sleep, and this is my wake-up call?", "Oompa Loompa": "The song is free. The candy is not.", "Optimus Prime": "Autobots, roll out. Then roll back; I parked here.", "Otto the Orange": "Orange you glad I learned to throw?", "Patrick": "Is this the Krusty Krab? No, this is Patrick. Those are my pants.", "Pocahontas": "The wind gave me directions. It was oddly specific.", "Rampage": "I was aiming for the door. The building moved.", "Red M&M": "I melt hearts. Armor takes more time.", "Santa with Bazooka": "I've checked the list. You're definitely in splash range.", "Shaq(tis)": "It's not a cactus costume. It's defensive architecture.", "Share Bear": "Sharing is caring. This heart has a generous blast radius.", "Snape": "Obviously, you should have ducked.", "Snoopy + Woodstock": "Snoopy: Another brilliant sortie. Woodstock: chirp chirp. Snoopy: Fine. YOU fly the doghouse.", "T-101": "I'll be back. The cashier forgot my fries.", "The Bride": "I made a list. You're on it. No, it isn't the wedding registry.", "The Rock": "Do you smell what the hitbox is cooking?", "Tommy + Reptar": "Tommy: A baby's gotta do what a baby's gotta do. Reptar: RAAAR! Tommy: Especially when the babysitter is a dinosaur.", "Tony the Tiger": "They're grrr-eat! Your survival odds, less so.", "Toucan Sam": "Follow my nose. Please ignore the cereal projectiles.", "Trix Rabbit": "Silly rabbit? I prefer aggressively motivated.", "Uncle Eddie + RV": "Shitter's full, Clark! And the HOA just became a splash zone.", "Wednesday Addams": "Thing handles introductions. I handle the aftermath.", "Xena": "I throw one accessory and everyone calls it an arsenal.", "Zoidberg": "Hooray, a real attack! My family will be so confused.", "Dr. Trendowski": "Another Day in Paradise...", "Randall": "I am the GOAT. Please stop explaining the acronym.", "Sketchy Hot Dog": "My ingredients are a secret. So is the health inspection.", "Homer and Marge": "Homer: I rage! Marge: Mmm. You haven't even taken out the trash.", "Bartman": "Eat my cape. Actually, don't. It's my only one.", "Crazy Cat Lady": "My lawyers all have whiskers.", "Duffman": "My cape has pockets. My judgment does not.", "Groundskeeper Willie": "I've cleaned worse.", "Kodos": "Take me to your leader. Preferably with fries.", "Lisa Simpson": "I brought a saxophone to a boss fight. Still the best prepared.", "Mage Marge": "Do not make me turn this spell around.", "Maggie & SLH": "I don't talk. My dog has plenty to say.", "Principal Skinner": "Detention is now a ranged attack.", "Ralph Wiggum": "I choo-choo-choose chaos.", "Troll Moe": "Last call. The club has already been raised.", "Awesomeo": "I am the AWESOM-O 4000. Adam Sandler has signed on for twelve sequels.", "Butters": "Oh hamburgers. I think I just became the problem.", "Fastpass": "I can cross a whole screen and still miss the meeting.", "Human Kite": "My superpower is ignoring the wind advisory.", "Mint-Berry Crunch": "Shablagoo! The refreshing power of mint and berries! Yes, Mom, I'm still wearing the cereal box.", "Mosquito": "I'm not annoying. I'm applying pressure.", "Mysterion": "My identity is a secret. My insurance premiums aren't.", "Randy Marsh": "This is not a problem. This is character development.", "The Coon": "I founded this franchise. Please ignore the paperwork.", "Toolshed": "Every problem is a nail if the toolbox is large enough.", "Tupperware": "Your defeat stays fresh for up to three days.", "Bebop": "We had a plan. Rocksteady was supposed to remember it.", "Michelangelo": "Cowabunga! Somebody ordered a large pizza with extra foot soldiers.", "Rocksteady": "Bebop said there'd be a strategy. I brought the heavy option.", "Shredder": "I sharpened everything. Even the team meeting agenda.", "Catwoman": "Nine lives, zero intention of sharing.", "Clayface": "I trained at the theatre. Now every performance ends with someone throwing mud.", "Harley Quinn": "A hammer, a barrel, and three Gotham helpers. Therapy is going great.", "Joker + Batmobile": "Bats left the keys in it! Does the insurance cover laughing gas?", "Mr. Freeze": "I'm giving this Goomba the cold shoulder professionally.", "Pirate Batman": "The cape says Batman. The ship says my parking situation got complicated.", "Poison Ivy": "I talk to my plants. They want you off their lawn.", "Wonder Woman": "The lasso compels the truth. Who ate my last donut? ...Bruce. Of course it was Bruce.", "Deadpool & Wolverine": "Deadpool: “TACO TUESDAY! Fun fact, Peanut! Back in 1933, an El Paso advertisement offered three Mexican tacos for just 15 cents. The earliest documented Taco Tuesday promotion!”\nWolverine: “I'm gonna stab you.”\nDeadpool: “After tacos?”", "Dr. Doom": "DOOM does not wait in line. DOOM annexes the concession stand.", "Gambit": "I brought a full deck. It just keeps exploding.", "Green Goblin": "Pumpkin spice season got out of hand.", "Hobgoblin": "My glider has excellent mileage. The insurance is complicated.", "Iron Man": "Jarvis, put this on my tab. Which tab? The one labeled 'avoidable property damage.'", "Mystique": "You look familiar. That's about to be your problem.", "Sentinel": "Mutant detected. Customer service unavailable.", "Spidey (Fantastic 4)": "I joined the Fantastic Four. They are still counting.", "Storm": "I asked for a gentle breeze. Someone said 'bad hair day.' Now there's a tornado.", "Thanos": "Perfectly balanced. Half your fries, half your drink. Why is everyone so upset?", "Ahsoka Tano": "I left the Jedi Order. Their exit interview was intense.", "Darth Vader": "Your lack of jumping is disturbing.", "Death Star": "Lord Vader, the moon-sized weapon is ready. Who approved that exhaust vent?", "Jax": "These arms cost more than your entire evil plan.", "Kano": "That knife's a rental. I'll need it back.", "Kitana": "I'm your biggest fan. Both of them.", "Liu Kang": "I trained for years. You brought a mushroom.", "Shang Tsung": "Your soul is mine! Keep the receipt. I do store credit, never refunds.", "Shao Kahn": "You may address me as Your Hammer.", "Boo": "Boo! Wait, you're supposed to turn around first.", "Chain Chomp": "They said break the chain. I may have overcommitted.", "Goomba": "No arms, no problem. No brakes, several problems.", "Pizza Chef": "Mario gets the castle. I get another unpaid shift.", "Princess Peach": "Another castle? Wonderful. I'm charging Bowser mileage this time.", "Abominable Snowman": "I asked for a dentist. They sent a boss fight.", "Hermey & Rudolph": "Dentistry is a calling. Rudolph handles pickup.", "Yukon Cornelius": "Silver and gold! Mostly gold. And property damage.", "Frodo + Gimli": "Frodo: We're taking the quiet path. Gimli: Excellent. I'll bring my shouting axe.", "Legolas": "Still only counts as one. Yes, even that guy.", "Sauron": "I see you. I also see your terrible dodge timing.", "Troll": "I understood the assignment. It said hit things.", "Grimace": "They asked about the shake. Nobody asked what it does.", "Hamburglar": "Robble robble is a complete legal defense.", "McDonald's Fries": "I came with the combo. The violence was extra.", "Ronald McDonald": "Would you like a magical orb with that?", "Dilophosaurus": "I said it, then I sprayed it. My apologies to your windshield.", "T-Rex (Jurassic Park)": "I can't reach the controller. I can reach the Goomba.", "Buzz": "To infinity, then slightly back because the level ends there.", "Little Green Man": "The claw chooses. I file the paperwork.", "Woody": "Reach for the sky.", "Charizard": "CHAAAR! Translation: your marshmallow is done. So is the picnic table.", "Psyduck": "My head hurts. That means everybody's problem now.", "Amy Rose": "Sonic said he needed space. Funny—my hammer reaches that space.", "Dr. Robotnik": "My robots are perfectly safe. The waiver is on page seventy-six.", "Dory": "I had a battle plan. It was excellent. What were we doing?", "Nemo": "One small fin. Absolutely no small ambitions.", "Jovie": "I survived retail Christmas. This cave is relaxing.", "Daenerys": "I said 'dracarys,' not 'please stand closer.'”", "Night King": "Winter is coming. The dragon is already here. Your thermostat complaint has been denied.", "Scooby": "Ruh-roh. The ghosts are supposed to run from us now?", "Shaggy + Mystery Machine": "Like, Scoob, the van exploded! Was that part of the plan? We had a plan?!", "Slimer": "I don't believe in personal space. Or walls.", "Stay Puft": "I am soft, fluffy, and a municipal disaster.", "Olaf": "I love warm hugs! Why is everyone running? Oh. Is that the flamethrower?", "Nala": "I'm not waiting for the circle of life to handle this.", "Scar": "I prepared a speech. You can hear it while I charge.", "Iago": "I wasn't yelling. That was my indoor treason.", "Wicked Witch": "I am melting? No, that is somebody else's health bar.", "Wilma": "Yabba-dabba-don't stand there.", "Samus": "The safety instructions are simple: don't stand in the beam.", "Dora": "Can you say 'incoming star'? Great. Duck.", "Grinch + Max": "I stole Christmas. Max stole the sandwich. Apparently we're both monsters.", "Bombastic Bag-Man": "My disguise is a grocery bag. My confidence is industrial strength.", "Supergirl": "My cousin gets the headlines. I get the flamingo rescue mission.", "Crash Bandicoot": "I spin first. The crate insurance claim comes later.", "Cruella de Vil": "One hundred and one dogs, and somehow I am still the one being chased.", "Ganon": "I conquered Hyrule. Apparently a green hat still outranks me.", "Harry Vanderspiegel": "I studied human behavior. Pizza was the only part worth repeating.", "Little Caesar": "Pizza! Pizza! Your defeat arrives in thirty minutes or considerably sooner.", "Maleficent": "You forgot my invitation. I remembered the dragon.", "Michael Myers": "...", "Nami": "I forecast thunderstorms with a one hundred percent chance of charging you for it.", "Pizza Hut Monster": "Nobody out-pizzas the Hut. Nobody outruns it either.", "Pongo": "I counted all the puppies. Now I am counting Cruella out.", "Skeletor": "He-Man gets the muscles. I get cheekbones you could sharpen a sword on.", "Werewolf": "The full moon is my alarm clock. Your door is my scratching post.", "Professor Timothy": "TIMMY! Translation: your brain has a new department chair.", "Donatello": "I built a working battle machine. My brothers asked if it could order pizza.", "Leonardo (Leo)": "I have two swords and three brothers who still will not follow directions.", "Raphael": "Anger management suggested breathing exercises. I suggested the sais.", "Darth Maul": "Two blades. One grievance. Absolutely no interest in letting it go.", "Mace Windu": "The purple blade is so nobody mistakes this for a friendly visit.", "TIE Fighter": "Twin engines. No shields. The Empire calls that a growth opportunity.", "Motaro": "Four legs and a tail. Good luck deciding which end to dodge.", "Scorpion": "Get over here! I am not paying for a second delivery attempt.", "Sonya Blade": "Special Forces training did not cover whatever Johnny Cage is doing.", "Sub-Zero": "I brought the ice. Scorpion brought another unresolved argument.", "Gandalf": "You shall not pass. Office hours ended twenty minutes ago.", "Mordor Orc": "Meat is back on the menu. Benefits are still under review.", "Buddy the Elf": "I planned my whole day: snowballs, singing, and more snowballs.", "Peddler & Camel": "Rare treasures! Fine wares! One camel with absolutely no refund policy.", "Metroid": "I latch on quickly. Letting go was never part of the deal.", "Swiper": "They said no swiping. Nobody mentioned the dash attack.", "Penguin": "An umbrella indoors is bad luck. Especially when I open fire.", "Riddler": "What has a question mark and absolutely no intention of waiting for your answer?", "Pizza Chef": "Your pizza is airborne. Please catch it with someone else.", "Leo": "I have two swords and three brothers who still will not follow directions."};
 window.__V461_DOSSIER_QA__.setFlavor(quotes);
 const supporting=window.__CT619__.copy;window.__CT619__.copy=function(r){const out=supporting.apply(this,arguments);return quotes[r.name]?[quotes[r.name],out[1]]:out;};
 for(const [name,quote]of Object.entries(quotes)){const key=name.toLowerCase().replace(/[^a-z0-9]/g,'');WORDS461[key]=[quote,WORDS461[key]?.[1]||''];const i=CHARACTER_NAMES.indexOf(name);if(i>=0&&CHARACTER_PROFILE_DATA[i])CHARACTER_PROFILE_DATA[i].dossier=quote;}
@@ -50202,16 +50269,16 @@ function setup(){for(const b of S._ct695Midbosses||[])if(b.type==='crash695')win
 function gate(){const first=bosses().find(alive);if(!first)return;const r=first.room;for(const p of ps()){if(p.x+p.w>r.left){r.entered.add(p);p.x=clamp(p.x,r.left+12,r.right-p.w-12);}}if(r.entered.size)first.active=true;}
 function arm(p){for(const b of bosses()){if(!alive(b)||b._ct693Mode!=='tnt'||!b.room.entered.has(p))continue;const t=nearestTnt(p,b.room.barrels);if(t){t.armed=true;t.t=TNT_FUSE_SECONDS;events.push({kind:'armTnt'});return true;}}return false;}
 function finish(b){if(b.type==='crash695')window.__CT628__?.spinSound(b,false);Q.finish(b);for(let i=shots.length-1;i>=0;i--)if(shots[i].owner===b)shots.splice(i,1);for(let i=waves.length-1;i>=0;i--)if(waves[i].owner===b)waves.splice(i,1);events.push({kind:'defeat',name:b.name});}
-function attack(b,target){const _ct849AudioPrev=window.__CT849_AUDIO__.enter(b);try{if(b.type==='trollMoe'){b.facing=b.dir=target.x<b.x?-1:1;b.cd=2.5;window.__CT1036__?.poppy?.start(b,true);return;}if(b.type==='megatron718'){b.dir=b.facing=target.x<b.x?-1:1;b.cd=2.4;b.attack=.75;b.megaVolley={t:0,next:0,dir:b.dir};return;}if(b.type==='wick695'){b.dir=b.facing=target.x<b.x?-1:1;b.cd=2.7;b.attack=.95;b.wickVolley={t:0,next:0,dir:b.dir};events.push({kind:'wickVolley'});return;}b.cd=b.type==='bartmanEnemy'?2.1:b.type==='lisaEnemy'?2.6:2;b.facing=b.dir=target.x<b.x?-1:1;b.attack=.55;b.fireAnimT=.36;if(b.type==='bartmanEnemy'){shots.push({owner:b,x:b.x+b.w/2+b.dir*36,y:b.y+b.h*.43,w:32,h:22,vx:b.dir*400,vy:0,t:0,id:++serial});events.push({kind:'batarang'});}else if(b.type==='lisaEnemy'||b.type==='crash695'){if(b.type==='crash695')window.__CT628__?.spinSound(b,true);b.cartwheel={t:0,x:b.x,dir:b.dir};events.push({kind:b.type==='crash695'?'crashSpin':'cartwheel'});}else{b.smash={t:0,dir:b.dir,hit:false};events.push({kind:'clubWindup'});}}finally{window.__CT849_AUDIO__.leave(_ct849AudioPrev);}}
+function attack(b,target){const _ct849AudioPrev=window.__CT849_AUDIO__.enter(b);try{if(b.type==='trollMoe'){b.facing=b.dir=target.x<b.x?-1:1;b.cd=2.5;window.__CT1036__?.poppy?.start(b,true);return;}if(b.type==='megatron718'){b.dir=b.facing=target.x<b.x?-1:1;b.cd=2.4;b.attack=.75;b.megaVolley={t:0,next:0,dir:b.dir};return;}if(b.type==='wick695'){b.dir=b.facing=target.x<b.x?-1:1;b.cd=2.7;window.__CT556__.start(b,'pencil',true,b.room.floor);return;}b.cd=b.type==='bartmanEnemy'?2.1:b.type==='lisaEnemy'?2.6:2;b.facing=b.dir=target.x<b.x?-1:1;b.attack=.55;b.fireAnimT=.36;if(b.type==='bartmanEnemy'){shots.push({owner:b,x:b.x+b.w/2+b.dir*36,y:b.y+b.h*.43,w:32,h:22,vx:b.dir*400,vy:0,t:0,id:++serial});events.push({kind:'batarang'});}else if(b.type==='lisaEnemy'||b.type==='crash695'){if(b.type==='crash695')window.__CT628__?.spinSound(b,true);b.cartwheel={t:0,x:b.x,dir:b.dir};events.push({kind:b.type==='crash695'?'crashSpin':'cartwheel'});}else{b.smash={t:0,dir:b.dir,hit:false};events.push({kind:'clubWindup'});}}finally{window.__CT849_AUDIO__.leave(_ct849AudioPrev);}}
 function tick(dt,previous){removeMordorMoe();if(!['evergreen','jungle','spooky','sentinel'].includes(S.levelKey))return;gate();for(const b of bosses()){const _ct849LoopPrev=window.__CT849_AUDIO__.enter(b);try{for(const t of b.room.barrels)t.flash=Math.max(0,(t.flash||0)-dt);if(!alive(b)){if(!b._ct695Clean){b._ct695Clean=true;finish(b);}continue;}if(!b.active||b._randallCaptured)continue;const r=b.room,target=ps().filter(p=>r.entered.has(p)).sort((p,q)=>Math.abs(p.x-b.x)-Math.abs(q.x-b.x))[0];if(!target)continue;b.hit=Math.max(0,b.hit-dt);b.attack=Math.max(0,b.attack-dt);b.fireAnimT=Math.max(0,b.fireAnimT-dt);b.animT+=dt;b.cd-=dt;b.y=r.floor-b.h;if(b.type==='megatron718'&&(b.drop719||0)<.65){b.drop719=(b.drop719||0)+dt;const u=clamp(b.drop719/.65,0,1);b.y=(S.cameraY||0)-260+(r.floor-b.h-(S.cameraY||0)+260)*u*u;if(u<1)continue;}
-if(b.megaVolley){const v=b.megaVolley;v.t+=dt;while(v.next<2&&v.t>=.28+v.next*.22){v.next++;window.__CT719__?.enemyLaser(b,v.dir);}if(v.t>.75)delete b.megaVolley;}if(b.wickVolley){const v=b.wickVolley;v.t+=dt;b.facing=b.dir=v.dir;while(v.next<4&&v.t>=.12+v.next*.2){const origin=window.__CT556__.shotOrigin(b,v.next++,v.dir);shots.push({kind:'wick',owner:b,...origin,w:10,h:4,vx:v.dir*620,vy:0,t:0,id:++serial});playAudioSafe(new Audio('assets/517b7079c1625ef1c314aedb.mp3'));}if(v.t>.95)delete b.wickVolley;}if(b.cartwheel){const a=b.cartwheel;a.t+=dt;const u=Math.min(1,a.t/.9);b.x=clamp(a.x+a.dir*Math.sin(u*Math.PI)*200,r.left+65,r.right-b.w-65);if(u===1){delete b.cartwheel;if(b.type==='crash695')window.__CT628__?.spinSound(b,false);}}else if(!b.smash&&!b.wickVolley&&!b.megaVolley){b.x=clamp(b.x+b.vx*dt,r.left+80,r.right-b.w-80);if(b.x<=r.left+80)b.vx=Math.abs(b.vx);if(b.x>=r.right-b.w-80)b.vx=-Math.abs(b.vx);b.dir=b.facing=Math.sign(b.vx)||b.dir;}
+if(b.megaVolley){const v=b.megaVolley;v.t+=dt;while(v.next<2&&v.t>=.28+v.next*.22){v.next++;window.__CT719__?.enemyLaser(b,v.dir);}if(v.t>.75)delete b.megaVolley;}if(b.type==='wick695'&&b._v556Action&&!window.__CT886_ENEMY__?.casts.has(b))window.__CT556__.tick(b,dt);if(b.cartwheel){const a=b.cartwheel;a.t+=dt;const u=Math.min(1,a.t/.9);b.x=clamp(a.x+a.dir*Math.sin(u*Math.PI)*200,r.left+65,r.right-b.w-65);if(u===1){delete b.cartwheel;if(b.type==='crash695')window.__CT628__?.spinSound(b,false);}}else if(!b.smash&&!b._v556Action&&!b.megaVolley){b.x=clamp(b.x+b.vx*dt,r.left+80,r.right-b.w-80);if(b.x<=r.left+80)b.vx=Math.abs(b.vx);if(b.x>=r.right-b.w-80)b.vx=-Math.abs(b.vx);b.dir=b.facing=Math.sign(b.vx)||b.dir;}
 if(b.smash){const a=b.smash;a.t+=dt;b.dir=b.facing=a.dir;b.fireAnimT=.36;if(a.t>=.45&&!a.hit){a.hit=true;const box={x:b.dir>0?b.x+b.w-15:b.x-115,y:r.floor-110,w:130,h:115};for(const p of ps())if(rectsOverlap(p,box))window.__CT601__.hurt(p,b.x);waves.push({owner:b,x:b.x+b.w/2+b.dir*55,y:r.floor,t:0});events.push({kind:'clubSmash'});}if(a.t>.7){delete b.smash;b.fireAnimT=0;}}
-if(b.cd<=0&&!b.cartwheel&&!b.smash&&!b.wickVolley&&!b.megaVolley)attack(b,target);
+if(b.cd<=0&&!b.cartwheel&&!b.smash&&!b._v556Action&&!b.megaVolley)attack(b,target);
 for(const p of ps()){if(!r.entered.has(p))continue;if(window.__CT688__.stomp(b,p,previous.get(p)??p.y+p.h)){if(!alive(b))finish(b);}else if(b.hit<=0&&rectsOverlap(p,b))window.__CT601__.hurt(p,b.x);}
 for(const t of r.barrels){if(!t.armed||t.used)continue;t.t-=dt;if(t.t<=0){t.armed=false;t.used=true;t.flash=.5;b.hp--;playTntExplosion();for(const p of ps())if(Math.abs(p.x+p.w/2-t.x-20)<110&&Math.abs(p.y+p.h-r.floor)<130)window.__CT601__.hurt(p,t.x);events.push({kind:'tntExplosion',hp:b.hp});if(!b.hp)finish(b);}}}finally{window.__CT849_AUDIO__.leave(_ct849LoopPrev);}}
 for(let i=shots.length-1;i>=0;i--){const a=shots[i];a.t+=dt;if(!alive(a.owner)||a.t>1.5){shots.splice(i,1);continue;}const x=a.x;a.x+=a.vx*dt;const box={x:Math.min(x,a.x)-16,y:a.y-11,w:Math.abs(a.x-x)+32,h:22};for(const p of ps())if(rectsOverlap(p,box)){(window.__CT874__?window.__CT874__.withSource(a.owner||a.b,()=>window.__CT601__.hurt(p,a.x)):window.__CT601__.hurt(p,a.x));a.t=2;}}
 for(let i=waves.length-1;i>=0;i--){waves[i].t+=dt;if(waves[i].t>.45||!alive(waves[i].owner))waves.splice(i,1);}gate();}
-function drawBoss(b){if(b.type==='megatron718'){window.__CT718__?.draw(ctx,'Megatron',b.x+b.w/2-(S.cameraX||0),b.y+b.h,217,b.dir,b.animT,!!b.megaVolley);return;}if(b.type==='wick695'){window.__CT556__.drawWick({...b,onGround:true,vx:b.wickVolley?0:b.vx,_v390ExtraPower:'johnWick',_v556Action:b.wickVolley?{kind:'kick',phase:'shoot',t:b.wickVolley.t,shots:b.wickVolley.next}:null});return;}if(b.type==='crash695'){window.__CT623__.drawGuest({...b,onGround:true,vx:b.cartwheel?0:b.vx,_ct586NPC:{key:'crash623',t:b.cartwheel?Math.max(0,.9-b.cartwheel.t):0,duration:.9,anim:S.time||0}});return;}if(b.type==='trollMoe'){window.__V547_QA__.draw(b);return;}const key=b.type==='bartmanEnemy'?'bartman':'lisa',pack=window.__V389_FINAL6_ENGINE__?.assets?.[key]||window.__V389_POWER_ENGINE__?.assets?.[key],arr=b.attack>0||b.cartwheel?pack?.fire:pack?.walk,im=arr?.[Math.floor(b.animT*7)%arr.length]||pack?.walk?.[0];if(!im?.naturalWidth)return;const width=b.h*im.naturalWidth/im.naturalHeight;ctx.save();ctx.translate(b.x+b.w/2-(S.cameraX||0),b.y+b.h);ctx.scale(b.facing<0?-1:1,1);ctx.drawImage(im,-width/2,-b.h,width,b.h);ctx.restore();}
+function drawBoss(b){if(b.type==='megatron718'){window.__CT718__?.draw(ctx,'Megatron',b.x+b.w/2-(S.cameraX||0),b.y+b.h,217,b.dir,b.animT,!!b.megaVolley);return;}if(b.type==='wick695'){window.__CT556__.drawWick(b);return;}if(b.type==='crash695'){window.__CT623__.drawGuest({...b,onGround:true,vx:b.cartwheel?0:b.vx,_ct586NPC:{key:'crash623',t:b.cartwheel?Math.max(0,.9-b.cartwheel.t):0,duration:.9,anim:S.time||0}});return;}if(b.type==='trollMoe'){window.__V547_QA__.draw(b);return;}const key=b.type==='bartmanEnemy'?'bartman':'lisa',pack=window.__V389_FINAL6_ENGINE__?.assets?.[key]||window.__V389_POWER_ENGINE__?.assets?.[key],arr=b.attack>0||b.cartwheel?pack?.fire:pack?.walk,im=arr?.[Math.floor(b.animT*7)%arr.length]||pack?.walk?.[0];if(!im?.naturalWidth)return;const width=b.h*im.naturalWidth/im.naturalHeight;ctx.save();ctx.translate(b.x+b.w/2-(S.cameraX||0),b.y+b.h);ctx.scale(b.facing<0?-1:1,1);ctx.drawImage(im,-width/2,-b.h,width,b.h);ctx.restore();}
 function draw(){for(const b of bosses()){if(!b.room.entered.size)continue;if(alive(b)&&b.active)drawBoss(b);for(const t of b.room.barrels){const x=t.x-(S.cameraX||0);ctx.save();if(t.flash>0){ctx.globalAlpha=t.flash/.5;ctx.fillStyle='#ffb63f';ctx.beginPath();ctx.ellipse(x+20,t.y+25,100,65,0,0,Math.PI*2);ctx.fill();ctx.globalAlpha=1;}if(!t.used&&b.type==='megatron718'){window.__CT718__?.dynamite(ctx,t,x,t.y);}else if(!t.used){ctx.fillStyle=t.armed?'#ff7843':'#923e24';ctx.fillRect(x,t.y,40,50);ctx.strokeStyle='#e4ba75';ctx.lineWidth=3;ctx.strokeRect(x,t.y+6,40,38);ctx.textAlign='center';ctx.font='bold 12px system-ui';ctx.fillStyle='#fff';ctx.fillText(t.armed?Math.ceil(t.t):'TNT',x+20,t.y+28);}ctx.restore();}
 if(!alive(b)||!b.active||window.__CT801_HUD__)continue;ctx.save();ctx.globalAlpha=.94;ctx.fillStyle='#142034';ctx.fillRect(80,78,canvas.width-160,48);ctx.globalAlpha=1;ctx.textAlign='center';ctx.fillStyle='#fff2ad';ctx.font='bold 13px system-ui';const n=bosses().indexOf(b)+1,rule=window.__CT741__?window.__CT741__.phase(b)+' · '+b.maxHp+' HITS':b._ct693Mode==='stomp'?'STOMP · '+b.maxHp+' HITS':b._ct693Mode==='special'?'SPECIAL ONLY · '+b.maxHp+' HITS':b.type==='megatron718'?'DYNAMITE · ARM '+b.maxHp+' BUNDLES WITH ACTION':'TNT · ARM '+b.maxHp+' BARRELS WITH ACTION';ctx.fillText('MIDBOSS '+n+'/'+bosses().length+' · '+b.name.toUpperCase()+' · '+rule,canvas.width/2,97);ctx.fillStyle='#fff';ctx.font='12px system-ui';ctx.fillText(b.hp+'/'+b.maxHp+' HP · Defeat this midboss to continue toward the final battles',canvas.width/2,116);ctx.restore();}
 for(const a of shots){if(!alive(a.owner))continue;if(a.kind==='megatron718'){ctx.fillStyle='#5fe9ff';ctx.fillRect(a.x-(S.cameraX||0)-17,a.y-5,34,10);ctx.fillStyle='#fff';ctx.fillRect(a.x-(S.cameraX||0)-14,a.y-2,28,4);}else if(a.kind==='wick'){ctx.save();ctx.fillStyle='#fff1aa';ctx.shadowColor='#ffb54d';ctx.shadowBlur=6;ctx.fillRect(a.x-(S.cameraX||0)-7,a.y-2,14,4);ctx.restore();}else window.__CT746__?.drawBatarang(a);}for(const a of waves){ctx.save();ctx.globalAlpha=1-a.t/.45;ctx.strokeStyle='#ffd77b';ctx.lineWidth=4;ctx.beginPath();ctx.ellipse(a.x-(S.cameraX||0),a.y,20+a.t*180,5+a.t*16,0,Math.PI,Math.PI*2);ctx.stroke();ctx.restore();}}
@@ -50294,7 +50361,7 @@ function tick(p,dt,input){const a=states.get(p);if(!a)return;if(!is(p)||p._ct684
   if(connected||canCapture)ledger.consume(p,account);
   if(canCapture)capture(p,a);else end(p);
  }return;}if(!live(a.target)){end(p);return;}S[p===S.player2?'invulnT2':'invulnT']=Math.max(.2,S[p===S.player2?'invulnT2':'invulnT']||0);const e=a.target,dir=Number(!!input.right)-Number(!!input.left);a.x=clamp(a.x+dir*260*dt,0,S.worldW-e.w);if(dir)e.facing=e.dir=dir;a.vy+=1100*dt;a.y=Math.min(S.groundY-e.h,a.y+a.vy*dt);if(a.y>=S.groundY-e.h)a.vy=0;e._drTNoTouchUntil=(S.time||0)+.3;if(input.jumpEdge||a.t>=4){end(p,true);return;}S.cameraX=clamp(a.x+e.w/2-canvas.width/2,0,Math.max(0,S.worldW-canvas.width));}
-function staleCaptures(){const active=new Set();for(const b of S.drTBombs||[])for(const c of b._v120Captured||[]){c._ct697Bomb=b;captures.add(c);if(b.stage==='pull')active.add(c.e);}for(const c of captures)if(!(S.drTBombs||[]).includes(c._ct697Bomb)||c._ct697Bomb.stage!=='pull'){v120ReleaseCapture(c);captures.delete(c);}for(const b of window.__CT695__.bosses()){if(b._randallCaptured&&!active.has(b))b._randallCaptured=false;if(!b._randallCaptured&&!b.cartwheel&&!b.smash&&!b.wickVolley&&!b.megaVolley&&Math.abs(b.vx||0)<10)b.vx=(b.facing||-1)*40;}}
+function staleCaptures(){const active=new Set();for(const b of S.drTBombs||[])for(const c of b._v120Captured||[]){c._ct697Bomb=b;captures.add(c);if(b.stage==='pull')active.add(c.e);}for(const c of captures)if(!(S.drTBombs||[]).includes(c._ct697Bomb)||c._ct697Bomb.stage!=='pull'){v120ReleaseCapture(c);captures.delete(c);}for(const b of window.__CT695__.bosses()){if(b._randallCaptured&&!active.has(b))b._randallCaptured=false;if(!b._randallCaptured&&!b.cartwheel&&!b.smash&&!b._v556Action&&!b.megaVolley&&Math.abs(b.vx||0)<10)b.vx=(b.facing||-1)*40;}}
 function spreadMordor(){if(S.levelKey!=='lava'||v70ProfileDemoActive)return;const enemies=[...new Set([...(S.v374MordorEnemies||[]),...(S.enemies||[]).filter(e=>live(e)&&!e._v514Boss)])].filter(live).sort((a,b)=>a.x-b.x),end=(S.v471BossFight?.left||S.worldW-900)-430;enemies.forEach((e,i)=>{const x=500+i*(end-500)/Math.max(1,enemies.length-1);for(const k of ['_v547Platform','_ct666Support','_v118SupportPlatform','_ct667Lane'])delete e[k];e._ct697Lane={min:x-45,max:x+45};Object.assign(e,{x,homeX:x,minX:x-45,maxX:x+45,y:S.groundY-e.h,baseY:S.groundY-e.h,_ct693Ground:true});});S._v118SupportedEnemies=(S._v118SupportedEnemies||[]).filter(e=>!e._ct697Lane);}
 function lanes(){if(S.levelKey!=='lava')return;for(const arr of [S.v374MordorEnemies||[],S.enemies||[]])for(const e of arr){const a=e._ct697Lane;if(!a||!live(e)||e._randallCaptured||e._ct697Controlled)continue;e.x=clamp(e.x,a.min,a.max);e.y=e.baseY=S.groundY-e.h;if(e.x<=a.min){e.dir=e.facing=1;if(e.vx)e.vx=Math.abs(e.vx);}if(e.x>=a.max){e.dir=e.facing=-1;if(e.vx)e.vx=-Math.abs(e.vx);}}}
 function setup(){for(const [p]of states)end(p);captures.clear();bursts.length=0;consumed.fill(false);spreadMordor();}
@@ -50381,7 +50448,7 @@ add('The Rock','stomp','Land the People’s Elbow with a small shockwave.',{pose
 add('Wednesday Addams','helper','A werewolf attacks up to three enemies.',{helper:'Werewolf',leftward:true,duration:3,speed:405});
 add('Wilma','helper','Fred charges through enemies in his car.',{helper:'Fred Flintstone',car:true});
 add('Zoidberg','form','Bender rises from the ground; control him until one hit removes the shield.',{helper:'Bender'});
-const preserved={drtrendowski:'Use the existing flight power.',hermeyrudolph:'Use the existing flight power.',hobgoblin:'Use the existing flight power.',nami:'Use the existing blue double-jump attack.',piratebatman:'Use the existing double-jump cannon.',skeletor:'Use the existing staff possession.',spideyfantastic4:'Use the existing web slam; Tweety birds circle during his dazed recovery.',wickedwitch:'Use the existing flight power.',samus:'Land to release a Metroid that attacks three enemies.'};
+const preserved={drtrendowski:'Use the existing flight power.',hermeyrudolph:'Use the existing flight power.',hobgoblin:'Use the existing flight power.',nami:'Use the existing blue double-jump attack.',piratebatman:'Use the existing double-jump cannon.',skeletor:'Use the existing staff possession.',spideyfantastic4:'Use the existing web slam; Tweety birds circle during his dazed recovery.',samus:'Land to release a Metroid that attacks three enemies.'};
 // v703: independent secondary powers; airborne Jump remains the duo swap.
 add('Ahsoka Tano','mace','Use Mace Windu’s directional Force push and sound.');
 add('Buddy the Elf','gifts','Jovie stands beside you and throws exactly three homing presents.',{helper:'Jovie'});
@@ -50398,7 +50465,43 @@ add('Pocahontas','helper','Meeko scampers to the first enemy and knocks it out. 
 add('Lucky','shot','Throw a mix of five Lucky Charms marshmallows with Wilma’s sound.',{symbols:['💗','⭐','🍀','🌙','🌈'],count:5,wilmaSound:true});
 add('Li’l Sebastian|Li\'l Sebastian','stomp','5,000 Candles in the Wind: Leap and land with a golden shockwave.');
 add('Colonel Sanders','dash','Use the standard forward dash with walking sprites and a white trail.');
-add('Dr. Trendowski|Hermey & Rudolph|Hobgoblin|Wicked Witch','flight','Press the secondary button to take off immediately; press it again to land.',{duration:5});
+add('Dr. Trendowski|Hermey & Rudolph|Hobgoblin','flight','Press the secondary button to take off immediately; press it again to land.',{duration:5});
+add('Wicked Witch','houseDrop','Drop a house after a one-second cast. Its shockwave clears regular enemies on screen and damages vulnerable bosses.',{abilityName:'House Drop'});
+const houseDropImpact=1,houseDropFall=.36,houseDropWave=.5;
+function placeWitchHouse(p,a){
+ const cx=S.cameraX||0,cy=S.levelKey==='waterfall'?(S.cameraY||0):0;
+ const center=p.x+p.w/2;
+ const target=targets(p).map(q=>q.e).filter(e=>{
+  const x=e.x+e.w/2;
+  return (x-center)*a.dir>=0&&x>=cx&&x<=cx+canvas.width&&e.y+e.h>=cy&&e.y<=cy+canvas.height;
+ }).sort((e,f)=>Math.abs(e.x+e.w/2-center)-Math.abs(f.x+f.w/2-center))[0];
+ a.houseX=target?target.x+target.w/2:clamp(center+a.dir*170,cx,Math.min(S.worldW,cx+canvas.width));
+ a.houseFloor=target?.room?.floor??p.room?.floor??S.groundY;
+}
+function drawWitchHouse(a,cx,cy){
+ const floor=a.houseFloor-cy;
+ const landedTop=v69HouseCellTop(1,floor);
+ if(a.t<houseDropImpact-houseDropFall){
+  v69DrawHouseCell(0,a.houseX,v69HouseCellTop(0,floor),0,.65);
+  return;
+ }
+ if(a.t<houseDropImpact){
+  const progress=(a.t-houseDropImpact+houseDropFall)/houseDropFall;
+  v69DrawHouseCell(1,a.houseX+100*(1-progress),-265+(landedTop+265)*progress,-.12*(1-progress));
+  return;
+ }
+ const t=a.t-houseDropImpact;
+ v69DrawHouseCrash(a.houseX,floor,t);
+ const shock=window.__CT828__.art.shock;
+ if(!shock.naturalWidth)return;
+ const progress=clamp(t/houseDropWave,0,1),frame=Math.min(5,Math.floor(progress*6));
+ for(const dir of [-1,1]){
+  const edge=dir<0?cx:cx+canvas.width;
+  const x=a.houseX+(edge-a.houseX)*progress;
+  ctx.save();ctx.globalAlpha=1-progress;ctx.translate(x-cx,a.houseFloor-cy);ctx.scale(dir,1);
+  ctx.drawImage(shock,frame*192,0,192,96,-72,-69,144,72);ctx.restore();
+ }
+}
 function normal(p){if(!p||p._ct684Out||p._ct586Guest)return false;return !window.__CT644__.otherMorph(p);}
 function spec(p){return normal(p)?specs[norm(name(p))]:null;}
 function targets(p){return window.__CT580__.entries().filter(q=>live(q.e)).sort((a,b)=>Math.hypot(a.e.x-p.x,a.e.y-p.y)-Math.hypot(b.e.x-p.x,b.e.y-p.y));}
@@ -50503,8 +50606,9 @@ function pinStatuses(){for(const[e,a]of statuses){if(a.kind==='slow')continue;if
  e.x=a.x;e.y=a.y;e.vx=e.vy=0;continue;
 }e.x=a.x;e.y=a.y;e.vx=e.vy=0;for(const k of ['shotT','fireT','jumpT'])if(a.snap[k]!==undefined)e[k]=k==='shotT'?-999999:999999;if(a.snap.attackT!==undefined)e.attackT=0;}}
 function burst(p,x,y,id,r=100,hostile=false,seen){const _ct849AudioPrev=window.__CT849_AUDIO__.enter(p);try{const box={x:x-r,y:y-r,w:r*2,h:r*2};if(hostile)window.__CT712__.hostileHits(p,box,seen);else hurtBox(box,p,id,seen);waves.push({x,y,t:0,r});sound('thud',p);}finally{window.__CT849_AUDIO__.leave(_ct849AudioPrev);}}
-function start(p,button=false,enemy){const _ct849AudioPrev=window.__CT849_AUDIO__.enter(p);try{if(!enemy&&forms.has(p)){secondaryF(p);return true;}const sp=enemy?specs[norm(enemy.name)]:spec(p)||(button&&window.__CT1176_GANON__?.is(p)?specs.ganon:null);if(actions.get(p)?.kind==='flight'){end(p);window.__V494_SPRITE_QA__?.flightSound(p,false);return true;}if(!sp||actions.has(p)||!enemy&&((!button&&p.onGround)||air.get(p)||forms.has(p)))return false;const row=enemy?enemy.row:base(p);if(!enemy&&sp.kind!=='soul'&&(!v97SpecialReady(p,row)||v261PlayerUsingF?.(p,row)))return false;const a={...sp,hostile:!!enemy,floor:enemy?.floor,row,name:enemy?.name??name(p),dir:p.facing<0?-1:1,t:0,id:'double701:'+ ++serial,seen:new Set(),phase:'air',x:p.x,slamY:p.y,slamVY:-390};const j713=window.__CT710__?.jumpStats(p,{stats:v97Stats(a.row)});if(j713){a.slamVY=-j713.velocity;a.slamGravity713=j713.gravity;}actions.set(p,a);if(!enemy&&!button){air.set(p,true);consumedJump.add(p);}if(['stomp','chop','bomb','ice'].includes(a.kind)){p.vy=a.slamVY;p.onGround=false;}p.specialAbilitySerial=(p.specialAbilitySerial||0)+1;events.push({kind:'start',name:a.name,move:a.kind});
+function start(p,button=false,enemy){const _ct849AudioPrev=window.__CT849_AUDIO__.enter(p);try{if(!enemy&&forms.has(p)){secondaryF(p);return true;}const sp=enemy?specs[norm(enemy.name)]:spec(p)||(button&&window.__CT1176_GANON__?.is(p)?specs.ganon:null);if(actions.get(p)?.kind==='flight'){end(p);window.__V494_SPRITE_QA__?.flightSound(p,false);return true;}if(!sp||actions.has(p)||!enemy&&((!button&&(p.onGround||sp.kind==='houseDrop'))||air.get(p)||forms.has(p)))return false;const row=enemy?enemy.row:base(p);if(!enemy&&sp.kind!=='soul'&&(!v97SpecialReady(p,row)||v261PlayerUsingF?.(p,row)))return false;const a={...sp,hostile:!!enemy,floor:enemy?.floor,row,name:enemy?.name??name(p),dir:p.facing<0?-1:1,t:0,id:'double701:'+ ++serial,seen:new Set(),phase:'air',x:p.x,slamY:p.y,slamVY:-390};const j713=window.__CT710__?.jumpStats(p,{stats:v97Stats(a.row)});if(j713){a.slamVY=-j713.velocity;a.slamGravity713=j713.gravity;}actions.set(p,a);if(!enemy&&!button){air.set(p,true);consumedJump.add(p);}if(['stomp','chop','bomb','ice'].includes(a.kind)){p.vy=a.slamVY;p.onGround=false;}p.specialAbilitySerial=(p.specialAbilitySerial||0)+1;events.push({kind:'start',name:a.name,move:a.kind});
 switch(a.kind){
+case 'houseDrop':placeWitchHouse(p,a);break;
 case 'flight':p._ct703Flying=true;a.flightY=p.y-42;p.y=a.flightY;p.onGround=false;p.vy=0;window.__V494_SPRITE_QA__?.flightSound(p,true);break;
 case 'mace':window.__CT620__.forcePush(p);end(p);break;
 case 'soul':{a.soulTargets=targets(p).filter(q=>q.e!==p&&!q.e.shieldActive&&!statuses.has(q.e)&&window.__CT841_VISIBLE__(q.e)&&Math.abs(q.e.x+q.e.w/2-p.x-p.w/2)<=window.__CT880_STATS__.range(4)).slice(0,3);for(const q of a.soulTargets)status(q,'soul',1.2,p);playAudioSafe(new Audio(__CTEAM_ASSETS['assets/mk/shang_soul.mp3']||'assets/mk/shang_soul.mp3'));break;}
@@ -50630,6 +50734,16 @@ else if(a.kind==='soul'){if(a.t>1.15){for(const q of a.soulTargets){
 else if(a.kind==='ice'){slam704(p,a,dt);}
 
 else if(['stomp','chop','bomb'].includes(a.kind)){if(a.kind==='chop')hurtBox({x:p.x-10,y:p.y+p.h-12,w:p.w+35,h:55},p,a.id,a.seen);slam704(p,a,dt);}
+else if(a.kind==='houseDrop'){
+ if(!a.houseLanded&&a.t>=houseDropImpact){
+  a.houseLanded=true;
+  v70PlayHouseCrash();
+  const cy=S.levelKey==='waterfall'?(S.cameraY||0):0;
+  hurtBox({x:S.cameraX||0,y:cy,w:canvas.width,h:canvas.height,_ct720Geometry:true},p,a.id,a.seen);
+  events.push({kind:'houseDropImpact',x:a.houseX});
+ }
+ if(a.t>=houseDropImpact+houseDropWave)end(p);
+}
 else if(a.kind==='nuke'){if(a.t>=1.18)end(p);}
 else if(a.kind==='tie'){
  if(!a.tieReleased&&a.t>=.42){a.tieReleased=true;window.__V498_MORPH_QA__.spawnTie(p,a.hostile,a.id);}
@@ -50722,7 +50836,7 @@ g.restore();}
 function drawHelper(n,x,y,dir,t,h=88){if(n==='Bebop'||n==='Rocksteady'){window.__CT611__.vector(n==='Bebop'?'bebop616':'rocksteady616',ctx,x,y,105,dir,0,1.6);return true;}if(window.__CT712__?.actor(ctx,n,x,y,dir,t,true))return true;if(n==='Pizza Monster'){drawProcessedSheetFrame('pizzaMonsterFrames',PIZZA_MONSTER_SHEET,makeFixedFrameRects(PIZZA_MONSTER_FRAME_COUNT,PIZZA_MONSTER_FRAME_W,PIZZA_MONSTER_FRAME_H),Math.floor(t*9)%5,x-60,y-98,120,98,{tolerance:18,pad:2,bgColor:[0,0,0],flip:dir<0});return true;}if(n==='Wonka'){const im=window.__CT689__.art.wonka[3];return window.__CT579__.drawTrim(im,x,y,100,dir);}if(n==='Mushu')return true;if(['Fred Flintstone','Bender','Meeko'].includes(n)){cameo(ctx,n,x,y,h,dir,t);return true;}if(n==='Yellow M&M')return window.__CT692__.drawFrame?.(ctx,'yellow',Math.floor(t*8)%8,x,y,dir,66);const entry=window.__CT611_GUESTS__.find(e=>e.name===n||n==='Jovie'&&e.name==='Jovie');const fake={x:x-26+(S.cameraX||0),y:y-90+(S.levelKey==='waterfall'?(S.cameraY||0):0),w:52,h:90,facing:dir,dir,vx:100,onGround:true,_ct586NPC:{key:entry?.key,t:0,anim:t,cooldown:0}};
 if(n==='Jovie'){window.__CT611__.vector('jovie614',ctx,x,y,h,dir,t,1+(t%.48)/.48);return true;}if(n==='Mummy'){window.__CT584_NPC__.draw({...fake,_v272Type:'mummy',animT:t,attackT:0});return true;}if(n==='Swiper'){const im=swiperArt[Math.floor(t*9)%swiperArt.length];return window.__CT579__.drawTrim(im,x,y,h,dir);}if(n==='Mysterion'){fake._ct586NPC.key='mysterion';return window.__CT586__.npcDraw(fake);}if(n==='Flying Koopa'){const im=koopaArt[Math.floor(t*9)%koopaArt.length];return window.__CT579__.drawTrim(im,x,y,h,dir);}if(n==='Pizza Hut Monster'){const im=window.__CT669__.frames[8+Math.floor(t*7)%4];return window.__CT579__.drawTrim(im,x,y,h,dir);}if(n==='Werewolf'){const fs=window.__CT628__?.wolfArt,im=fs?.[Math.floor(t*12)%4];return frame703(im,x,y,h,dir);}if(n==='Dragon'){drawProcessedSheetFrame('lavaDragonFramesClean',LAVA_DRAGON_SHEET,LAVA_DRAGON_FRAME_RECTS,Math.floor(t*9)%6,x-80,y-100,160,100,{bgColor:[0,0,0],tolerance:12,pad:2,flip:dir<0});return true;}if(n==='Rex'){if(REX_SHEET.naturalWidth){const w=REX_SHEET.naturalWidth/6;ctx.save();ctx.translate(x,y);if(dir>0)ctx.scale(-1,1);ctx.drawImage(REX_SHEET,Math.floor(t*9)%6*w,0,w,REX_SHEET.naturalHeight,-65,-85,130,85);ctx.restore();}return true;}return false;}
 const load=src=>{const im=new Image();im.src=src;return im;},swiperArt=Array.from({length:8},(_,i)=>load('assets/v671/swiper-'+i+'.webp')),koopaArt=Array.from({length:9},(_,i)=>load('assets/cast-v689/koopa-'+i+'.png')),mysterionArt=load(__CTEAM_ASSETS['assets/642ed9138854eb8569d0.png']);
-function overlay(){const cx=S.cameraX||0,cy=S.levelKey==='waterfall'?(S.cameraY||0):0;ctx.save();for(const p of ps()){const a=p._ct691Slam;if(a?.phase==='recover'&&a.part<1.5){const im=daze[Math.floor(a.part*8)%4];if(im.naturalWidth)ctx.drawImage(im,p.x+p.w/2-cx-32,p.y-cy-40,64,34);}const action=actions.get(p);if(action?.kind==='snack'&&!action.grown)drawItem706('snack',p.x+p.w/2-cx,action.snackY-cy,48);if(action?.kind==='flames')drawFlameRing(p,action,cx,cy);if(action?.kind==='breath'){ctx.fillStyle='rgba(90,219,255,.65)';ctx.beginPath();ctx.moveTo(p.x+p.w/2-cx,p.y+p.h*.4-cy);ctx.lineTo(p.x-cx-40,p.y+p.h+100-cy);ctx.lineTo(p.x+p.w-cx+40,p.y+p.h+100-cy);ctx.closePath();ctx.fill();}}
+function overlay(){const cx=S.cameraX||0,cy=S.levelKey==='waterfall'?(S.cameraY||0):0;ctx.save();for(const a of actions.values())if(a.kind==='houseDrop')drawWitchHouse(a,cx,cy);for(const p of ps()){const a=p._ct691Slam;if(a?.phase==='recover'&&a.part<1.5){const im=daze[Math.floor(a.part*8)%4];if(im.naturalWidth)ctx.drawImage(im,p.x+p.w/2-cx-32,p.y-cy-40,64,34);}const action=actions.get(p);if(action?.kind==='snack'&&!action.grown)drawItem706('snack',p.x+p.w/2-cx,action.snackY-cy,48);if(action?.kind==='flames')drawFlameRing(p,action,cx,cy);if(action?.kind==='breath'){ctx.fillStyle='rgba(90,219,255,.65)';ctx.beginPath();ctx.moveTo(p.x+p.w/2-cx,p.y+p.h*.4-cy);ctx.lineTo(p.x-cx-40,p.y+p.h+100-cy);ctx.lineTo(p.x+p.w-cx+40,p.y+p.h+100-cy);ctx.closePath();ctx.fill();}}
 for(const z of zones)drawFlameRing(z.owner,z,cx,cy);for(const h of helpers){if(h.t<0)continue;const sink=h.spec.gunner?clamp((h.t-.75)/(h.spec.duration-.75),0,1)*105:0;const y=h.y-cy+(h.spec.rise?Math.max(0,1-h.t/.25)*105:0)+sink;ctx.save();if(h.spec.rise){ctx.beginPath();ctx.rect(h.x-cx-130,-100,260,(h.spec.origin?.foot??S.groundY)-cy+100);ctx.clip();}drawHelper(h.name,h.x-cx,y,h.dir,h.t);ctx.restore();}
 for(const p of ps()){const a=actions.get(p);if(a?.kind==='dash'||p._ct701FormDash||p._v396Optimus||p._v498Dash)dashTrail703(p,a||p._ct701FormDash||p._v396Optimus||p._v498Dash,cx,cy);if(a?.kind==='soul')for(const {e} of a.soulTargets){if(!live(e))continue;ctx.save();ctx.strokeStyle='#bb51ef';ctx.shadowColor='#a72eff';ctx.shadowBlur=14;ctx.lineWidth=6;ctx.beginPath();const hand=hand704(p,a),hx=hand.x-cx,hy=hand.y-cy;ctx.moveTo(hx,hy);ctx.quadraticCurveTo((hx+e.x-cx)/2,hy-30+Math.sin(a.t*24)*15,e.x+e.w/2-cx,e.y+e.h/2-cy);ctx.stroke();ctx.restore();}}
 for(const q of shots){if(q.spec.alienDrop1030){
@@ -50742,7 +50856,14 @@ for(const [e,until] of confusionMarks){
 }
 for(const [e,a]of statuses){if(a.kind==='soul'||a.kind==='confuse'&&confusionMarks.has(e))continue;ctx.textAlign='center';ctx.font='24px serif';ctx.fillText(a.kind==='cheer'?'🎄':a.kind==='confuse'?'❓':a.kind==='slow'?'〰️':a.kind==='daze'?'✦':a.kind==='freeze'&&e.freezePowerKind==='snowball'?'❄️':'',e.x+e.w/2-cx,e.y-cy-10);}
 for(const w of waves){if(w.portalBatman)continue;ctx.globalAlpha=Math.max(0,1-w.t/.5);ctx.strokeStyle=w.color||'#d3f4ff';ctx.lineWidth=4;ctx.beginPath();ctx.ellipse(w.x-cx,w.y-cy,Math.max(5,w.r*w.t/.5),8+w.t*12,0,0,Math.PI*2);ctx.stroke();}ctx.restore();}
-function drawAction(p){const a=actions.get(p)||((p._ct705FaceUntil||0)>S.time?p._ct705Face:null);if(!a)return false;if(a.kind==='tie')return window.__V366_QA__.vaderCall(p,a);const ex=EXTRA_CHARACTERS[a.row]||{};if(a.name==='Buzz'&&a.kind==='helper'&&ex.fire?.length){const im=ex.fire[Math.min(ex.fire.length-1,Math.floor(a.t*7))];return frame703(im,p.x+p.w/2-(S.cameraX||0),p.y+p.h-(S.levelKey==='waterfall'?S.cameraY||0:0),ex.fireDrawH||ex.drawH||95,a.dir);}if(a.name==='Donkey + Dragon'&&a.kind==='shaqCast'){const im=ex.fire?.[1]||ex.fire?.[0];return window.__CT579__.drawTrim(im,p.x+p.w/2-(S.cameraX||0),p.y+p.h-(S.levelKey==='waterfall'?(S.cameraY||0):0),ex.fireDrawH||106,a.dir);}if(a.kind==='mulanCast'||a.kind==='flameCast'||a.kind==='shaqCast'||/^Shaq\(/.test(a.name)){const fs=a.kind==='mulanCast'?mulan706:ex.fire,im=fs?.[a.kind==='mulanCast'?Math.floor(a.t*9)%fs.length:Math.min(fs.length-1,Math.floor(a.t*9))];return frame703(im,p.x+p.w/2-(S.cameraX||0),p.y+p.h-(S.levelKey==='waterfall'?S.cameraY||0:0),a.kind==='mulanCast'?98:ex.fireDrawH||ex.drawH||95,a.dir);}if(a.kind==='soul'){const {im,h}=soulPose704(p,a);return frame703(im,p.x+p.w/2-(S.cameraX||0),p.y+p.h-(S.levelKey==='waterfall'?S.cameraY||0:0),h,a.dir);}if(a.kind==='stomp'&&/Browns/.test(a.name)){const sets=ex.qbSets,set=sets?.[(p.brownsQBIndex||0)%sets.length]||ex.fire,im=sets?set?.[3]:set?.[0];ctx.save();ctx.translate(p.x+p.w/2-(S.cameraX||0),p.y+p.h-(S.levelKey==='waterfall'?S.cameraY||0:0));const face=a.t>.22;if(face)ctx.translate(0,-(im?.naturalWidth&&im?.naturalHeight?(ex.fireDrawH||80)*im.naturalWidth/im.naturalHeight/2:25));ctx.rotate(face?-a.dir*Math.PI/2:0);const out=frame703(im,0,0,ex.fireDrawH||80,a.dir);ctx.restore();return out;}if(a.kind==='dash'){const fs=a.mounted?mag703:(ex.run?.length?ex.run:ex.walk),im=fs?.[Math.floor(a.t*(a.name==='Cruella de Vil'?4.5:9))%fs.length];return frame703(im,p.x+p.w/2-(S.cameraX||0),p.y+p.h-(S.levelKey==='waterfall'?S.cameraY||0:0),a.mounted?92:ex.runDrawH||ex.walkDrawH||ex.drawH||95,a.moveDir||a.dir);}if(a.kind==='flight'&&a.name==='Hermey & Rudolph'){const x=p.x+p.w/2-(S.cameraX||0),y=p.y+p.h-(S.levelKey==='waterfall'?S.cameraY||0:0);const rw=window.__V272_POWERUP_ASSETS__?.IMG?.rudolph_walk;frame703(rw?.[Math.floor((a.moveAnim||0)*8)%rw.length]||rud703,x,y,75,p.facing);frame703(EXTRA_CHARACTERS[a.row]?.walk?.[0],x-5*p.facing,y-38,61,p.facing);return true;}if(a.kind==='flight'){const fs=ex.fly?.length?ex.fly:ex.walk,im=fs?.[Math.floor(a.t*7)%fs.length];return frame703(im,p.x+p.w/2-(S.cameraX||0),p.y+p.h-(S.levelKey==='waterfall'?S.cameraY||0:0),ex.flyDrawH||ex.drawH||95,p.facing);}let im=null;if(a.kind==='bomb'){const fs=window.__V491_SANDLER__?.frames()?.[0];im=fs?.[Math.floor(a.t*8)%fs.length];}else if(a.pose==='elbow'){const fs=ex.elbow;im=fs?.[Math.min(fs.length-1,Math.floor(a.t*9))];}else if(a.pose==='hammer'||a.kind==='slash'||a.kind==='chop'){const fs=ex.fire;im=fs?.[Math.floor(a.t*9)%fs.length];}else if(a.kind==='force'||a.name==='Maggie & SLH'){im=ex.jump?.[0]||ex.walk?.[0];}if(!im?.naturalWidth&&a.kind!=='trip')return false;const x=p.x+p.w/2-(S.cameraX||0),y=p.y+p.h-(S.levelKey==='waterfall'?(S.cameraY||0):0);if(a.kind==='trip'){im=ex.walk?.[0];if(!im?.naturalWidth)return false;ctx.save();ctx.translate(x,y-15);ctx.rotate((p.facing<0?-1:1)*Math.PI/2);window.__CT579__.drawTrim(im,0,35,75,p.facing);ctx.restore();return true;}return window.__CT579__.drawTrim(im,x,y,ex.drawH||95,p.facing);}
+function drawAction(p){const a=actions.get(p)||((p._ct705FaceUntil||0)>S.time?p._ct705Face:null);if(!a)return false;if(a.kind==='tie')return window.__V366_QA__.vaderCall(p,a);const ex=EXTRA_CHARACTERS[a.row]||{};
+if(a.kind==='houseDrop'&&a.t<houseDropImpact)return frame703(ex.fire?.[0],p.x+p.w/2-(S.cameraX||0),p.y+p.h-(S.levelKey==='waterfall'?(S.cameraY||0):0),ex.fireDrawH||92,a.dir);
+if(a.kind==='houseDrop')return false;
+if(a.name==='Buzz'&&a.kind==='helper'&&ex.fire?.length){const im=ex.fire[Math.min(ex.fire.length-1,Math.floor(a.t*7))];return frame703(im,p.x+p.w/2-(S.cameraX||0),p.y+p.h-(S.levelKey==='waterfall'?S.cameraY||0:0),ex.fireDrawH||ex.drawH||95,a.dir);}if(a.name==='Donkey + Dragon'&&a.kind==='shaqCast'){const im=ex.fire?.[1]||ex.fire?.[0];return window.__CT579__.drawTrim(im,p.x+p.w/2-(S.cameraX||0),p.y+p.h-(S.levelKey==='waterfall'?(S.cameraY||0):0),ex.fireDrawH||106,a.dir);}if(a.kind==='mulanCast'||a.kind==='flameCast'||a.kind==='shaqCast'||/^Shaq\(/.test(a.name)){const fs=a.kind==='mulanCast'?mulan706:ex.fire,im=fs?.[a.kind==='mulanCast'?Math.floor(a.t*9)%fs.length:Math.min(fs.length-1,Math.floor(a.t*9))];return frame703(im,p.x+p.w/2-(S.cameraX||0),p.y+p.h-(S.levelKey==='waterfall'?S.cameraY||0:0),a.kind==='mulanCast'?98:ex.fireDrawH||ex.drawH||95,a.dir);}if(a.kind==='soul'){const {im,h}=soulPose704(p,a);return frame703(im,p.x+p.w/2-(S.cameraX||0),p.y+p.h-(S.levelKey==='waterfall'?S.cameraY||0:0),h,a.dir);}if(a.kind==='stomp'&&/Browns/.test(a.name)){const sets=ex.qbSets,set=sets?.[(p.brownsQBIndex||0)%sets.length]||ex.fire,im=sets?set?.[3]:set?.[0];ctx.save();ctx.translate(p.x+p.w/2-(S.cameraX||0),p.y+p.h-(S.levelKey==='waterfall'?S.cameraY||0:0));const face=a.t>.22;if(face&&im?.naturalWidth){
+ const bounds=window.__CT579__.trimBounds(im);
+ const scale=(ex.fireDrawH||80)/im.naturalHeight;
+ ctx.translate(0,((bounds?.x??0)-im.naturalWidth/2)*scale);
+}ctx.rotate(face?-a.dir*Math.PI/2:0);const out=frame703(im,0,0,ex.fireDrawH||80,a.dir);ctx.restore();return out;}if(a.kind==='dash'){const fs=a.mounted?mag703:(ex.run?.length?ex.run:ex.walk),im=fs?.[Math.floor(a.t*(a.name==='Cruella de Vil'?4.5:9))%fs.length];return frame703(im,p.x+p.w/2-(S.cameraX||0),p.y+p.h-(S.levelKey==='waterfall'?S.cameraY||0:0),a.mounted?92:ex.runDrawH||ex.walkDrawH||ex.drawH||95,a.moveDir||a.dir);}if(a.kind==='flight'&&a.name==='Hermey & Rudolph'){const x=p.x+p.w/2-(S.cameraX||0),y=p.y+p.h-(S.levelKey==='waterfall'?S.cameraY||0:0);const rw=window.__V272_POWERUP_ASSETS__?.IMG?.rudolph_walk;frame703(rw?.[Math.floor((a.moveAnim||0)*8)%rw.length]||rud703,x,y,75,p.facing);frame703(EXTRA_CHARACTERS[a.row]?.walk?.[0],x-5*p.facing,y-38,61,p.facing);return true;}if(a.kind==='flight'){const fs=ex.fly?.length?ex.fly:ex.walk,im=fs?.[Math.floor(a.t*7)%fs.length];return frame703(im,p.x+p.w/2-(S.cameraX||0),p.y+p.h-(S.levelKey==='waterfall'?S.cameraY||0:0),ex.flyDrawH||ex.drawH||95,p.facing);}let im=null;if(a.kind==='bomb'){const fs=window.__V491_SANDLER__?.frames()?.[0];im=fs?.[Math.floor(a.t*8)%fs.length];}else if(a.pose==='elbow'){const fs=ex.elbow;im=fs?.[Math.min(fs.length-1,Math.floor(a.t*9))];}else if(a.pose==='hammer'||a.kind==='slash'||a.kind==='chop'){const fs=ex.fire;im=fs?.[Math.floor(a.t*9)%fs.length];}else if(a.kind==='force'||a.name==='Maggie & SLH'){im=ex.jump?.[0]||ex.walk?.[0];}if(!im?.naturalWidth&&a.kind!=='trip')return false;const x=p.x+p.w/2-(S.cameraX||0),y=p.y+p.h-(S.levelKey==='waterfall'?(S.cameraY||0):0);if(a.kind==='trip'){im=ex.walk?.[0];if(!im?.naturalWidth)return false;ctx.save();ctx.translate(x,y-15);ctx.rotate((p.facing<0?-1:1)*Math.PI/2);window.__CT579__.drawTrim(im,0,35,75,p.facing);ctx.restore();return true;}return window.__CT579__.drawTrim(im,x,y,ex.drawH||95,p.facing);}
 const draw1=drawPlayer,draw2=drawPlayer2Coop;function drawForm(p){const f=forms.get(p);if(!f)return drawAction(p);if(f.name==='Bender')return window.__CT1305_BENDER__.body(p);if(f.name==='Adam Sandler'){const fs=window.__V491_SANDLER__.frames()[f.variant],im=fs[Math.floor(f.t*8)%fs.length];return window.__CT579__.drawTrim(im,p.x+p.w/2-(S.cameraX||0),p.y+p.h-(S.levelKey==='waterfall'?(S.cameraY||0):0),90,p.facing);}const savedTime=S.time;S.time=f.t;try{drawHelper(f.name,p.x+p.w/2-(S.cameraX||0),p.y+p.h-(S.levelKey==='waterfall'?(S.cameraY||0):0),p.facing,f.t);}finally{S.time=savedTime;}return true;}drawPlayer=function(){if(!drawForm(S.player))return draw1.apply(this,arguments);};drawPlayer2Coop=function(){if(!drawForm(S.player2))return draw2.apply(this,arguments);};
 // Persistent, two-hit room enemies; ordinary specials and stomps both count.
 const rooms=()=>S.levelKey==='desert'?(S._ct601Shelters||[]).filter(a=>a.kind==='pyramid').sort((a,b)=>a.x-b.x):[];
@@ -51153,7 +51274,7 @@ const buzz718=()=>{const r=CHARACTER_NAMES.findIndex(n=>/^Buzz/.test(n));if(r>=0
 const fire718=R.npcFire;R.npcFire=function(p){const c=Object.values(characters718).find(c=>c.key===p?._ct586NPC?.key);if(!c||!['brian','stewie','megatron','fred'].includes(c.k))return fire718.apply(this,arguments);if(p._ct586NPC.cooldown>0||casts718.has(p)||T.states.has(p)||M.guestCasts.has(p))return false;p._ct586NPC.cooldown=6.5;p._ct586NPC.t=c.k==='stewie'?1.1:c.k==='megatron'?1.6:.65;p.specialAbilitySerial=(p.specialAbilitySerial||0)+1;casts718.set(p,{owner:p,c,t:0,duration:p._ct586NPC.t,x:p.x,y:p.y,dir:p.facing<0?-1:1,id:'support718:'+ ++serial,seen:new Set(),fired:0});return true;};
 // Normalize the supplied ratings to the actual roster spelling without changing level rules.
 const normalized718=Object.fromEntries(Object.entries(ratings708).map(([n,v])=>[norm(n),v]));for(const n of CHARACTER_NAMES){const alias={montaro:'motaro',shaqtis:'shaqtis',lilsebastian:'lilsebastian',brownsqb:'brownsqbs',mulanmushu:'mulanmushu',hankhill:'hank',hermeyrudolph:'hermeyrudolph'};const k=norm(n);if(normalized718[k]||normalized718[alias[k]])ratings708[n]=normalized718[k]||normalized718[alias[k]];}
-const active718=activate;activate=function(p,i=side708(p)){const _ct849AudioPrev=window.__CT849_AUDIO__.enter(p);try{if(p?._ct586NPC?.key==='fairy629')p._ct612AnyMorph=true;if(p?._ct586NPC?.key==='fairy629'&&window.__CT629__.data(p).dragon>0)return window.__CT629__.fireFairy(p);const n=CHARACTER_NAMES[row(p)];if(n==='Chuck Norris'&&account708(p)?.remaining===0){if(!p._deny718||clock-p._deny718>.7){p._deny718=clock;const voice=window.__CT579__?.chuckVoice?.();if(voice)playAudioSafe(typeof voice==='string'?new Audio(voice):voice.cloneNode());}return false;}const ok=active718(p,i);if(ok&&/Browns.*QB/i.test(n)){const ex=EXTRA_CHARACTERS[row(p)];p.brownsQBIndex=((p.brownsQBIndex||0)+1)%(ex?.qbSets?.length||24);p.qbNamePopup=(ex?.qbNames||V62_BROWNS_QB_NAMES)[p.brownsQBIndex];p.qbNamePopupT=p._ct672QB=1.7;}return ok;}finally{window.__CT849_AUDIO__.leave(_ct849AudioPrev);}};
+const active718=activate;activate=function(p,i=side708(p)){const _ct849AudioPrev=window.__CT849_AUDIO__.enter(p);try{if(p?._ct586NPC?.key==='fairy629')p._ct612AnyMorph=true;if(p?._ct586NPC?.key==='fairy629'&&window.__CT629__.data(p).dragon>0)return window.__CT629__.fireFairy(p);const n=CHARACTER_NAMES[row(p)];if(n==='Chuck Norris'&&account708(p)?.remaining===0){if(!p._deny718||clock-p._deny718>.7){p._deny718=clock;const voice=window.__CT579__?.chuckVoice?.();if(voice)playAudioSafe(typeof voice==='string'?new Audio(voice):voice.cloneNode());}return false;}const ok=active718(p,i);if(ok&&/Browns.*QB/i.test(n))cycleBrownsQB(p);return ok;}finally{window.__CT849_AUDIO__.leave(_ct849AudioPrev);}};
 Object.assign(specs,{optimusprime:{kind:'helper',helper:'Megatron',ally712:'megatron718',abilityName:'Decepticon Backup',text:'Megatron walks out and fires three cannon blasts.'},miketyson:{kind:'helper',helper:'Mike Tyson',ally712:'tyson718',abilityName:'Ear Nibble',text:'Tyson appears beside an enemy and takes a bite.'},abrahamlincolnvampirehunter:{kind:'helper',helper:'Boomerang Axe',ally712:'axe718',abilityName:'Returning Axe',text:'Throw an axe that spins out and returns.'}});
 for(const n of CHARACTER_NAMES)if(/Abraham|Lincoln/i.test(n))specs[norm(n)]=specs.abrahamlincolnvampirehunter;
 specs.godzilla.text='Shoot a blue fireball into the sky. Half a second after it leaves the screen, four burning planes crash down.';
@@ -53211,11 +53332,11 @@ function setup(){hostile.length=0;
  if(S.levelKey==='coonfriends'&&S.environment)S.environment.blurb='Randy crosses the street at checkpoints. Hit him with an attack or stomp on him to stop the current pass.';
  events.push({kind:'setup',level:S.levelKey});}
 function shot(owner,kind,dir=owner.facing<0?-1:1){hostile.push({owner,kind,x:owner.x+owner.w/2+dir*38,y:owner.y+owner.h*.42,vx:dir*(kind==='mega'?500:kind==='kool'?430:400),dir,t:0,angle:0,seen:new Set()});events.push({kind:'enemyShot',name:owner.name,type:kind});}
-const attack=B.attack;B.attack=function(e,p){const _ct849AudioPrev=window.__CT849_AUDIO__.enter(e);try{if(e.kind==='wick762'){e.facing=p.x<e.x?-1:1;e.attack=.95;e.cd=2.7;e._ct762Cast={t:0,next:0,fired:false,kind:'bullet'};return true;}if(e.kind==='xena733'){if(hostile.some(q=>q.owner===e&&q.kind==='ring')){e.cd=.4;return true;}e.facing=p.x<e.x?-1:1;e.attack=.65;e.cd=2.6;e._ct762Cast={t:0,fired:false,kind:'ring'};return true;}if(['kool762','mega762'].includes(e.kind)){e.facing=p.x<e.x?-1:1;e.attack=.65;e.cd=e.kind==='kool762'?3.1:2.8;e._ct762Cast={t:0,fired:false,kind:e.kind==='kool762'?'kool':'mega'};if(e.kind==='kool762')playAudioSafe(window.__CT760_MORPHS__.voice.cloneNode());return true;}if(e.kind==='myers762'){e.cd=2.5;e.attack=.6;e.facing=p.x<e.x?-1:1;return true;}if(e.kind==='tommy762'){e.cd=2.8;e.attack=.6;e.charge={t:0,dir:p.x<e.x?-1:1};return true;}return attack.apply(this,arguments);}finally{window.__CT849_AUDIO__.leave(_ct849AudioPrev);}};
-const entity=B.drawEntity;B.drawEntity=function(e){if(e.kind==='wick762')return window.__CT556__.drawWick({...e,onGround:true,vx:e.attack>0?0:e.vx,_v390ExtraPower:'johnWick',_v556Action:e.attack>0?{kind:'kick',phase:'shoot',t:.95-e.attack,shots:e._ct762Cast?.next||0}:null});if(e.kind==='xena733'){const away=hostile.some(q=>q.owner===e&&q.kind==='ring'),att=e.attack>0;if(away&&!att){const fs=B.images['xena-attack'];return packSprite([fs[fs.length-1]],e,103);}return packSprite(B.images['xena-'+(att?'attack':'walk')],e,103,att);}if(e.kind==='kool762'){const art=window.__CT760_MORPHS__.art;return packSprite(e.attack>0?[art.throw]:[art['walk-0'],art['walk-1'],art['walk-2'],art['walk-3']],e,100,e.attack>0);}if(e.kind==='mega762'){const frames=window.__CT611__.images;window.__CT611__.vector('megaman616',ctx,e.x+e.w/2-(S.cameraX||0),e.y+e.h,100,e.facing,e.animT,e.attack>0?1:0);return true;}if(e.kind==='myers762'){const art=window.__CT583__.art.myers;return packSprite(art?.[e.attack>0?'fire':'walk'],e,105,e.attack>0);}if(e.kind==='tommy762'){const art=window.__V389_POWER_ENGINE__.assets.tommy;return packSprite(art?.[e.attack>0?'fire':'walk'],e,94,e.attack>0);}return entity.apply(this,arguments);};
+const attack=B.attack;B.attack=function(e,p){const _ct849AudioPrev=window.__CT849_AUDIO__.enter(e);try{if(e.kind==='wick762'&&e.name==='John Wick'){e.facing=p.x<e.x?-1:1;e.cd=2.7;return window.__CT556__.start(e,'pencil',true,e.room?.floor??S.groundY);}if(e.kind==='wick762'){e.facing=p.x<e.x?-1:1;e.attack=.95;e.cd=2.7;e._ct762Cast={t:0,next:0,fired:false,kind:'bullet'};return true;}if(e.kind==='xena733'){if(hostile.some(q=>q.owner===e&&q.kind==='ring')){e.cd=.4;return true;}e.facing=p.x<e.x?-1:1;e.attack=.65;e.cd=2.6;e._ct762Cast={t:0,fired:false,kind:'ring'};return true;}if(['kool762','mega762'].includes(e.kind)){e.facing=p.x<e.x?-1:1;e.attack=.65;e.cd=e.kind==='kool762'?3.1:2.8;e._ct762Cast={t:0,fired:false,kind:e.kind==='kool762'?'kool':'mega'};if(e.kind==='kool762')playAudioSafe(window.__CT760_MORPHS__.voice.cloneNode());return true;}if(e.kind==='myers762'){e.cd=2.5;e.attack=.6;e.facing=p.x<e.x?-1:1;return true;}if(e.kind==='tommy762'){e.cd=2.8;e.attack=.6;e.charge={t:0,dir:p.x<e.x?-1:1};return true;}return attack.apply(this,arguments);}finally{window.__CT849_AUDIO__.leave(_ct849AudioPrev);}};
+const entity=B.drawEntity;B.drawEntity=function(e){if(e.kind==='wick762'&&e.name==='John Wick')return window.__CT556__.drawWick(e);if(e.kind==='wick762')return window.__CT556__.drawWick({...e,onGround:true,vx:e.attack>0?0:e.vx,_v390ExtraPower:'johnWick',_v556Action:e.attack>0?{kind:'kick',phase:'shoot',t:.95-e.attack,shots:e._ct762Cast?.next||0}:null});if(e.kind==='xena733'){const away=hostile.some(q=>q.owner===e&&q.kind==='ring'),att=e.attack>0;if(away&&!att){const fs=B.images['xena-attack'];return packSprite([fs[fs.length-1]],e,103);}return packSprite(B.images['xena-'+(att?'attack':'walk')],e,103,att);}if(e.kind==='kool762'){const art=window.__CT760_MORPHS__.art;return packSprite(e.attack>0?[art.throw]:[art['walk-0'],art['walk-1'],art['walk-2'],art['walk-3']],e,100,e.attack>0);}if(e.kind==='mega762'){const frames=window.__CT611__.images;window.__CT611__.vector('megaman616',ctx,e.x+e.w/2-(S.cameraX||0),e.y+e.h,100,e.facing,e.animT,e.attack>0?1:0);return true;}if(e.kind==='myers762'){const art=window.__CT583__.art.myers;return packSprite(art?.[e.attack>0?'fire':'walk'],e,105,e.attack>0);}if(e.kind==='tommy762'){const art=window.__V389_POWER_ENGINE__.assets.tommy;return packSprite(art?.[e.attack>0?'fire':'walk'],e,94,e.attack>0);}return entity.apply(this,arguments);};
 // Boss Randy uses his existing animated guest body, with the standard boss card.
 const bossDraw=drawBoss;drawBoss=function(b){if(b?.name!=='Randy Marsh')return bossDraw.apply(this,arguments);if(!b.active||b.defeated)return;R.npcDraw({...b,onGround:true,_ct586NPC:{key:'randy',anim:b.animT||S.time,t:b.fireAnimT||0}});window.__CT649__?.bossCard(b);};
-function tick(dt){for(const e of E.entities()){const _ct849LoopPrev=window.__CT849_AUDIO__.enter(e);try{const a=e._ct762Cast;if(!a||!live(e))continue;a.t+=dt;if(a.kind==='bullet'){while(a.next<4&&a.t>=[.18,.33,.48,.63][a.next]){shot(e,'bullet');a.next++;playAudioSafe(new Audio('assets/517b7079c1625ef1c314aedb.mp3'));}if(a.t>=.95)delete e._ct762Cast;}else{if(a.t>=.2&&!a.fired){a.fired=true;shot(e,a.kind);}if(a.t>=.65)delete e._ct762Cast;}}finally{window.__CT849_AUDIO__.leave(_ct849LoopPrev);}}
+function tick(dt){for(const e of E.entities()){const _ct849LoopPrev=window.__CT849_AUDIO__.enter(e);try{if(e.kind==='wick762'&&e.name==='John Wick'&&e._v556Action&&!window.__CT886_ENEMY__?.casts.has(e))window.__CT556__.tick(e,dt);const a=e._ct762Cast;if(!a||!live(e))continue;a.t+=dt;if(a.kind==='bullet'){while(a.next<4&&a.t>=[.18,.33,.48,.63][a.next]){shot(e,'bullet');a.next++;playAudioSafe(new Audio('assets/517b7079c1625ef1c314aedb.mp3'));}if(a.t>=.95)delete e._ct762Cast;}else{if(a.t>=.2&&!a.fired){a.fired=true;shot(e,a.kind);}if(a.t>=.65)delete e._ct762Cast;}}finally{window.__CT849_AUDIO__.leave(_ct849LoopPrev);}}
  for(let i=hostile.length-1;i>=0;i--){const q=hostile[i];if(!live(q.owner)){hostile.splice(i,1);continue;}q.t+=dt;const old=q.x;if(q.kind==='ring'&&q.t>.55){const dx=q.owner.x+q.owner.w/2-q.x,dy=q.owner.y+q.owner.h*.4-q.y,d=Math.hypot(dx,dy);if(d<22){hostile.splice(i,1);continue;}q.vx=dx/d*460;q.vy=dy/d*460;}q.x+=q.vx*dt;q.y+=(q.vy||0)*dt;if(q.friendly)window.__CT712__.damage(q.owner,q.id,{x:Math.min(old,q.x)-12,y:q.y-12,w:Math.abs(q.x-old)+24,h:24},q.seen);else for(const p of ps())if(!q.seen.has(p)&&rectsOverlap(p,{x:Math.min(old,q.x)-18,y:q.y-15,w:Math.abs(old-q.x)+36,h:30})){(window.__CT874__?window.__CT874__.withSource(q.owner||q.b,()=>window.__CT601__.hurt(p,q.x)):window.__CT601__.hurt(p,q.x));q.seen.add(p);}if(q.t>2.5)hostile.splice(i,1);}
 }
 function queueRandy(r,checkpoint){
@@ -53883,13 +54004,13 @@ const draw=drawPlay;drawPlay=function(){const out=draw.apply(this,arguments);for
 const build=buildWorld;buildWorld=function(){frogs.length=0;pounds.clear();rain.pause();rain.currentTime=0;ct559LiveAudio.delete(rain);raining=false;const out=build.apply(this,arguments);seed();return out;};
 const kindNames={dash:'Dash',stomp:'Ground Pound',flight:'Flight',form:'Protective Transformation',shot:'Projectile Volley',helper:'Summon Helper',rainbow:'Rainbow Blast',force:'Force Push',tie:'TIE Fighter Flyby',chop:'Downward Axe Chop',cheer:'Christmas Cheer',nuke:'Atomic Roundhouse',flames:'Ground Fire Ring',charfire:'Charizard Fireball',breath:'Atomic Breath',boost:'Grease Boost',puddle:'Ground Trap',homing:'Homing Sun',rain:'Alien Drop',daze:'Meeko Daze',confuse:'Confusion',backup:'Bebop & Rocksteady',snapeFire:'Fireball',mace:'Mace Windu Force Push',gifts:'Jovie Presents',soul:'Soul Drain',planes:'Crashing Planes',arcBomb:'Arc Bomb',ice:'Ice Spikes',mushu:'Mushu Fireball'};
 function abilityLabels(r){
- const names={'Michael Scott':['Dundie Awards','Parkour'],'Dr. Octopus':['Rock Throw','Underground Triple Strike'],Patrick:['Pants Toss','SpongeBob Double Team'],'Hermey & Rudolph':['Reindeer Rush','Santa’s Packin’ Heat'],
+ const names={'Wicked Witch':['Flying Monkeys','House Drop'],'Michael Scott':['Dundie Awards','Parkour'],'Dr. Octopus':['Rock Throw','Underground Triple Strike'],Patrick:['Pants Toss','SpongeBob Double Team'],'Hermey & Rudolph':['Reindeer Rush','Santa’s Packin’ Heat'],
   'Mulan & Mushu':['Dragon Bomb','Avalanche'],
   'Perry the Platypus':['Kung Fu Kickin’','Gadget Blast'],
   'Ted Lasso':['Soccer Kick','Motivational Speech'],
   'Shaq(tis)':['Cactus Rise','Cacti Shot']};
  const n=CHARACTER_NAMES[r];if(names[n])return names[n];
- const key=norm(n),primary=String(profilePowerLabel(r)||'Action').split(/\s*\/\s*/)[0],over={'Dr. Octopus':'Underground Triple Strike','Kanye + Yoshi':'Game 6','Katniss + My Little Pony':'Rainbow Blast','Miss Piggy':'Kermit Ground Dash',Randall:'Ground Superlaser',Larry:'Flying Koopas',Hobgoblin:'Glider Flight',nami:'Mirage Tempo'},sp=A.specs[key],pres={drtrendowski:'Flight',hermeyrudolph:'Flight',wickedwitch:'Flight',piratebatman:'Cannon Blast',skeletor:'Staff Possession',spideyfantastic4:'Web Slam',samus:'Metroid Hunt'};return[primary,over[n]||pres[key]||sp?.abilityName||sp?.helper||kindNames[sp?.kind]||String(profilePowerLabel(r)||'').split(/\s*\/\s*/)[1]||'Character Extra Power'];}
+ const key=norm(n),primary=String(profilePowerLabel(r)||'Action').split(/\s*\/\s*/)[0],over={'Dr. Octopus':'Underground Triple Strike','Kanye + Yoshi':'Game 6','Katniss + My Little Pony':'Rainbow Blast','Miss Piggy':'Kermit Ground Dash',Randall:'Ground Superlaser',Larry:'Flying Koopas',Hobgoblin:'Glider Flight',nami:'Mirage Tempo'},sp=A.specs[key],pres={drtrendowski:'Flight',hermeyrudolph:'Flight',piratebatman:'Cannon Blast',skeletor:'Staff Possession',spideyfantastic4:'Web Slam',samus:'Metroid Hunt'};return[primary,over[n]||pres[key]||sp?.abilityName||sp?.helper||kindNames[sp?.kind]||String(profilePowerLabel(r)||'').split(/\s*\/\s*/)[1]||'Character Extra Power'];}
 window.__CT771__={STATE:S,nessie,kermit,frogArt,nessieArt,events,frogs,pounds,handles,beginGround,summon,tick,seed,drawGuest,foot,anchor,abilityLabels,docClaw,docRock,rain,rainTick,step:d=>step(d),draw:()=>drawPlay(),build:key=>{S.levelKey=pendingLevelKey=key;return buildWorld();}};
 document.documentElement.dataset.cteamBuild='778';document.title='The C-Team — v778'+(window.__CT580_LOCAL__?' · LOCAL TEST (ALL UNLOCKED)':'');
 })();
@@ -58762,7 +58883,7 @@ window.__CT885__={setup,safeLanes,tick,swap,pair,lionEntry,crowEntry,lion,godReg
   regular('Grinch + Max', 'dash', 'Sleigh', {range: 275, return: true});
   regular('Iron Man', 'iron', 'electric', {windup: .68});
   regular('Jafar', 'shot', 'purpleMagic', {size: 46});
-  regular('John Wick', 'wick', 'bullet', {count: 4, heights: [.78, .55, .3, .55]});
+  regular('John Wick', 'dash', 'pencil');
   regular('Joker + Batmobile', 'gas', 'gas');
   regular('King Kong', 'pound', 'dust');
   regular('Kool-Aid Man', 'shot', 'redMagic', {size: 54});
@@ -59068,8 +59189,8 @@ window.__CT885__={setup,safeLanes,tick,swap,pair,lionEntry,crowEntry,lion,godReg
       cancel:e=>delete e._v390Attack
     },
     'John Wick':{
-      delay:.38,duration:2.1,
-      start:(e,a)=>window.__CT556__.start(e,'kick',true,a.floor),
+      delay:.12,duration:.92,
+      start:(e,a)=>window.__CT556__.start(e,'pencil',true,a.floor),
       tick:(e,a,dt)=>window.__CT556__.tick(e,dt),
       draw:e=>window.__CT556__.drawWick(e),
       busy:e=>!!e._v556Action,
@@ -59295,7 +59416,12 @@ window.__CT885__={setup,safeLanes,tick,swap,pair,lionEntry,crowEntry,lion,godReg
         if(!live(e))engine.casts.delete(e);
       }
     },
-    'Browns QBs 99–26': {delay:.38,start:e=>spawnBrownsQBThrow(e,1,true)},
+    'Browns QBs 99–26': {
+      delay:BROWNS_QB_RELEASE_TIME,
+      start:e=>spawnBrownsQBThrow(e,1,true),
+      busy:e=>brownsQBThrows.has(e),
+      cancel:e=>brownsQBThrows.delete(e)
+    },
     'The Bride': {
       delay:.38,
       start:e=>window.__CT580__.start(e,'f','bride'),
@@ -59666,9 +59792,19 @@ window.__CT885__={setup,safeLanes,tick,swap,pair,lionEntry,crowEntry,lion,godReg
     const nozzle=center(e)+dir*spriteWidth*.38;
     return {x:dir>0?nozzle:nozzle-w,y:e.y+e.h*.49-h/2,w,h,dir};
   }
+  function drawBrownsQBEnemy(e){
+    const attack=brownsQBThrows.get(e);
+    const frames=BROWNS_QB_FRAME_SETS[attack?.qbIndex ?? e.brownsQBIndex ?? 0];
+    const moving=Math.abs(e.vx||0)>4;
+    const index=attack?(attack.released?4:3):e.onGround===false?5:moving?Math.floor((S.time||0)*9)%3:0;
+    const cy=S.levelKey==='waterfall'?(S.cameraY||0):0;
+    return window.__CT579__.drawTrim(frames[index],center(e)-(S.cameraX||0),e.y+e.h-cy,e.h,attack?.dir ?? e.facing ?? e.dir ?? 1);
+  }
+
   function customBody(e, choice) {
     const a = casts.get(e);
     const art = window.__CT879_ART__;
+    if(choice.row===40)return drawBrownsQBEnemy(e);
     if(a?.shared?.draw?.(e,a))return true;
     if (choice.name === 'Dr. Doom') {
       return drawDoomEnemy(e,a);
@@ -59846,11 +59982,13 @@ window.__CT885__={setup,safeLanes,tick,swap,pair,lionEntry,crowEntry,lion,godReg
   const drawOrdinaryActor=drawEnemy;
   drawEnemy=function(e){
     const a=casts.get(e);
+    if(!e?._ct936Survival&&!e?._ct874Retired&&live(e)&&e.active!==false&&e.name===CHARACTER_NAMES[40]&&drawBrownsQBEnemy(e))return;
     if(e?._ct936Survival||e?._ct874Retired||!live(e)||e.active===false||!a?.shared?.draw?.(e,a))return drawOrdinaryActor.apply(this,arguments);
   };
   const drawRoomActor = window.__CT733__.drawEntity;
   window.__CT733__.drawEntity = function(e) {
     const a = casts.get(e);
+    if(e?.name===CHARACTER_NAMES[40]&&live(e)&&drawBrownsQBEnemy(e))return true;
     if (e?.name==='Dr. Doom'&&live(e)&&drawDoomEnemy(e,a))return true;
     if (a && (a.shared?.draw || ['Sauron','Wonder Woman','Lilo & Stitch'].includes(a.plan.name))
         && customBody(e,{name:a.plan.name})) return true;
@@ -78819,6 +78957,24 @@ function repairFlamingoLocations(){
  }
 })();
 
+;(()=>{
+  const previousStep=step;
+  step=function(dt){
+    const active=STATE.screen==='play'&&!STATE.paused&&!STATE.questionOpen&&!window.__CT611_PIPE__.route.transition;
+    const result=previousStep.apply(this,arguments);
+    if(active&&STATE.screen==='play'&&!STATE.paused&&!STATE.questionOpen&&!window.__CT611_PIPE__.route.transition){
+      updateBrownsQBThrows(dt);
+    }
+    return result;
+  };
+  const previousBuild=buildWorld;
+  buildWorld=function(){
+    brownsQBThrows.clear();
+    return previousBuild.apply(this,arguments);
+  };
+})();
+
+
 })();
 
 (()=>{const style=document.createElement('style');style.textContent='.ct589Automatic:disabled{opacity:1!important;border-color:#61da93!important}#ct572PickMorph .ct589Automatic canvas{opacity:1!important}#ct572PickMorph .ct553Grid{grid-template-columns:repeat(7,minmax(0,1fr))!important;grid-template-rows:repeat(7,minmax(0,1fr))!important}';document.head.append(style);document.title='The C-Team — v689'+(window.__CT580_LOCAL__?' · LOCAL TEST (ALL UNLOCKED)':'');document.documentElement.dataset.cteamBuild='688';
@@ -79157,7 +79313,7 @@ for(const unlocked of window.__CT847__.unlockedEntries()){
  window.__CT847__.known.add(unlocked.type==='morph'?
   'm:'+unlocked.choice.engine+':'+unlocked.choice.key:'c:'+unlocked.row);
 }
-(()=>{const label=()=>{document.title="The C-Team — v1389 Debug";document.documentElement.dataset.cteamBuild="1389";window.__CTEAM_BUILD__=1389;};label();setTimeout(label,0);})();
+(()=>{const label=()=>{document.title="The C-Team — v1404";document.documentElement.dataset.cteamBuild="1404";window.__CTEAM_BUILD__=1404;};label();setTimeout(label,0);})();
 
 
 
