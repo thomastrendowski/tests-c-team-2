@@ -25915,7 +25915,7 @@ window.__CT819_AUDIO__={regular,select:r=>{const n=typeof r==='string'?r:r?.name
 
 
   // ========================================================================
-  // v148 — Ralph Wiggum + Detention on Evergreen Terrace
+  // v148 — Ralph Wiggum + Detention on Evergreen Ter.
   // ========================================================================
   const V148_RALPH_ROW=50;
   const V148_RALPH_WALK_SRCS=[__CTEAM_ASSETS["assets/6718cad74aab22bf8461.png"], __CTEAM_ASSETS["assets/2114a7c0206677118951.png"], __CTEAM_ASSETS["assets/a04330762aff964965df.png"], __CTEAM_ASSETS["assets/0870b7d40114d4d97ef5.png"], __CTEAM_ASSETS["assets/741d2f62200c18b58cb0.png"]];
@@ -25952,7 +25952,7 @@ window.__CT819_AUDIO__={regular,select:r=>{const n=typeof r==='string'?r:r?.name
     name:'Ralph Wiggum',location:'Evergreen Terrace',
     dossier:'A support character with five-star reach. Ralph eats glue to stick every hostile character in place for 10 seconds; while the glue is active, his Speed and Jump rise from two stars to three.'
   };
-  try{V69_PROFILE_LOCATION[V148_RALPH_ROW]='Detention on Evergreen Terrace';}catch(_e){}
+  try{V69_PROFILE_LOCATION[V148_RALPH_ROW]='Detention on Evergreen Ter.';}catch(_e){}
 
   if(!V140_FREE_ROWS.includes(V148_RALPH_ROW)){
     const skin=V140_FREE_ROWS.indexOf(11);
@@ -25965,10 +25965,10 @@ window.__CT819_AUDIO__={regular,select:r=>{const n=typeof r==='string'?r:r?.name
   IMMEDIATE_CHARACTER_ROWS.splice(0,IMMEDIATE_CHARACTER_ROWS.length,...V140_FREE_ROWS);
   try{v93RebuildProfileDropdown();}catch(_e){}
 
-  // New board: Detention on Evergreen Terrace.
+  // New board: Detention on Evergreen Ter..
   const V148_EVERGREEN_LEVEL={
     key:'evergreen',
-    name:'Detention on Evergreen Terrace',
+    name:'Detention on Evergreen Ter.',
     theme:'evergreen',
     thumbSrc:V148_EVERGREEN_SRCS[0],
     bgSrc:V148_EVERGREEN_SRCS[0],
@@ -25981,7 +25981,7 @@ window.__CT819_AUDIO__={regular,select:r=>{const n=typeof r==='string'?r:r?.name
     if(!TRACKED_LEVEL_KEYS.includes('evergreen'))TRACKED_LEVEL_KEYS.push('evergreen');
   }
   ENVIRONMENT_BLURBS.evergreen='No environmental damage — only Coon & Friends enemies and the boss fight.';
-  BOSS_CHARACTER_BY_LEVEL.evergreen={levelKey:'evergreen',levelName:'Detention on Evergreen Terrace',row:11,character:'Principal Skinner'};
+  BOSS_CHARACTER_BY_LEVEL.evergreen={levelKey:'evergreen',levelName:'Detention on Evergreen Ter.',row:11,character:'Principal Skinner'};
   SIDE_BOSS_BY_LEVEL.evergreen={row:V148_RALPH_ROW,name:'Ralph Wiggum'};
 
   // 25 boards = clean 5 x 5 layout.
@@ -26679,7 +26679,7 @@ window.__CT819_AUDIO__={regular,select:r=>{const n=typeof r==='string'?r:r?.name
 
   // ========================================================================
   // v151 — Evergreen full-length spacing pass
-  // Makes Detention on Evergreen Terrace the same full side-scrolling length
+  // Makes Detention on Evergreen Ter. the same full side-scrolling length
   // as the other horizontal boards, distributes carrots/enemies across the
   // whole route, and pans the supplied panorama slowly so it lasts from the
   // opening house all the way to Springfield Elementary without stretching.
@@ -27452,7 +27452,7 @@ window.__CT819_AUDIO__={regular,select:r=>{const n=typeof r==='string'?r:r?.name
     name:'Groundskeeper Willie',location:'Evergreen Terrace',
     dossier:'Speed 4, Jump 2, Range 2, Recharge 2. Willie winds up and uses his leaf blower in a five-second attack. Enemies in his short reach get spun and stacked at the nozzle, then fall and are defeated.'
   };
-  try{V69_PROFILE_LOCATION[V155_WILLIE_ROW]='Detention on Evergreen Terrace';}catch(_e){}
+  try{V69_PROFILE_LOCATION[V155_WILLIE_ROW]='Detention on Evergreen Ter.';}catch(_e){}
 
   CHARACTER_NAMES[V155_CATLADY_ROW]='Crazy Cat Lady';
   CHARACTER_F_POWERS[V155_CATLADY_ROW]={kind:'catThrow',label:'Cat Toss',emoji:null};
@@ -27466,7 +27466,7 @@ window.__CT819_AUDIO__={regular,select:r=>{const n=typeof r==='string'?r:r?.name
     name:'Crazy Cat Lady',location:'Evergreen Terrace',
     dossier:'Everything is 2 stars except Jump at 4 stars. Her F power throws an actual cat projectile.'
   };
-  try{V69_PROFILE_LOCATION[V155_CATLADY_ROW]='Detention on Evergreen Terrace';}catch(_e){}
+  try{V69_PROFILE_LOCATION[V155_CATLADY_ROW]='Detention on Evergreen Ter.';}catch(_e){}
 
   CHARACTER_NAMES[V155_MARGE_ROW]='Marge';
   CHARACTER_F_POWERS[V155_MARGE_ROW]={kind:'margeForceField',label:'Force Field',emoji:'🛡️'};
@@ -27480,7 +27480,7 @@ window.__CT819_AUDIO__={regular,select:r=>{const n=typeof r==='string'?r:r?.name
     name:'Marge',location:'Evergreen Terrace',
     dossier:'Speed 4, Jump 4, Range 1, Recharge 3, Power 4. Her F activates a protective force field for 5 seconds, followed by a 1-second off window.'
   };
-  try{V69_PROFILE_LOCATION[V155_MARGE_ROW]='Detention on Evergreen Terrace';}catch(_e){}
+  try{V69_PROFILE_LOCATION[V155_MARGE_ROW]='Detention on Evergreen Ter.';}catch(_e){}
 
   // Make all three new characters immediately available in this test build.
   for(const r of [V155_WILLIE_ROW,V155_CATLADY_ROW,V155_MARGE_ROW]){
@@ -27493,7 +27493,7 @@ window.__CT819_AUDIO__={regular,select:r=>{const n=typeof r==='string'?r:r?.name
 
   // Evergreen boss order: Willie main, Ralph support, Crazy Cat Lady drops in
   // after either one is defeated.
-  BOSS_CHARACTER_BY_LEVEL.evergreen={levelKey:'evergreen',levelName:'Detention on Evergreen Terrace',row:V155_WILLIE_ROW,character:'Groundskeeper Willie'};
+  BOSS_CHARACTER_BY_LEVEL.evergreen={levelKey:'evergreen',levelName:'Detention on Evergreen Ter.',row:V155_WILLIE_ROW,character:'Groundskeeper Willie'};
   SIDE_BOSS_BY_LEVEL.evergreen={row:V148_RALPH_ROW,name:'Ralph Wiggum'};
 
   function v155IsVisibleEntity(e,pad=40){
@@ -32221,7 +32221,7 @@ card.querySelector('.v163HpFill').style.width=hp/CHARACTER_MAX_HP*100+'%';card.s
   // All characters stay selectable in this build. These requirements are
   // metadata for the future lock pass so every playable boss will be earned by
   // beating the board where that character appears.
-  const V182_BOSS_REQ={"5": {"levelKey": "goomba", "levelName": "Goomba Gauntlet"}, "7": {"levelKey": "goomba", "levelName": "Goomba Gauntlet"}, "6": {"levelKey": "pizza", "levelName": "Minion's Pizza Panic"}, "40": {"levelKey": "pizza", "levelName": "Minion's Pizza Panic"}, "23": {"levelKey": "desert", "levelName": "I Don’t Like Sand"}, "41": {"levelKey": "desert", "levelName": "I Don’t Like Sand"}, "45": {"levelKey": "lava", "levelName": "Epic Penultimate Lava Level"}, "29": {"levelKey": "lava", "levelName": "Epic Penultimate Lava Level"}, "48": {"levelKey": "spooky", "levelName": "Haunted Hollow"}, "13": {"levelKey": "spooky", "levelName": "Haunted Hollow"}, "22": {"levelKey": "jungle", "levelName": "Vámonos! Jungle"}, "30": {"levelKey": "jungle", "levelName": "Vámonos! Jungle"}, "44": {"levelKey": "snow", "levelName": "Island of Misfit Toys"}, "31": {"levelKey": "snow", "levelName": "Island of Misfit Toys"}, "2": {"levelKey": "coral", "levelName": "Bikini Bottom"}, "15": {"levelKey": "coral", "levelName": "Bikini Bottom"}, "42": {"levelKey": "meadow", "levelName": "NYC Rooftop"}, "32": {"levelKey": "meadow", "levelName": "NYC Rooftop"}, "19": {"levelKey": "mountain", "levelName": "Partly Cloudy Painting"}, "17": {"levelKey": "mountain", "levelName": "Partly Cloudy Painting"}, "37": {"levelKey": "space", "levelName": "Definitely Not Kansas"}, "38": {"levelKey": "space", "levelName": "Definitely Not Kansas"}, "9": {"levelKey": "mills", "levelName": "Smooth Criminal Cereal"}, "33": {"levelKey": "mills", "levelName": "Smooth Criminal Cereal"}, "4": {"levelKey": "sentinel", "levelName": "Sentinel Factory"}, "34": {"levelKey": "sentinel", "levelName": "Sentinel Factory"}, "14": {"levelKey": "dazed", "levelName": "Wherever Psyduck Lives"}, "11": {"levelKey": "dazed", "levelName": "Wherever Psyduck Lives"}, "36": {"levelKey": "dazed", "levelName": "Wherever Psyduck Lives"}, "21": {"levelKey": "tokoyo", "levelName": "Tokyo"}, "35": {"levelKey": "tokoyo", "levelName": "Tokyo"}, "27": {"levelKey": "wonka", "levelName": "Wonka Factory"}, "28": {"levelKey": "wonka", "levelName": "Wonka Factory"}, "55": {"levelKey": "wonka", "levelName": "Wonka Factory"}, "26": {"levelKey": "pridelands", "levelName": "The Pride Lands"}, "43": {"levelKey": "pridelands", "levelName": "The Pride Lands"}, "25": {"levelKey": "waterfall", "levelName": "Water \"Fall\""}, "20": {"levelKey": "playpen", "levelName": "PlayPlace"}, "47": {"levelKey": "playpen", "levelName": "PlayPlace"}, "24": {"levelKey": "andy", "levelName": "Andy's Room"}, "10": {"levelKey": "andy", "levelName": "Andy's Room"}, "39": {"levelKey": "office", "levelName": "Office Hours"}, "46": {"levelKey": "office", "levelName": "Office Hours"}, "3": {"levelKey": "office", "levelName": "Office Hours"}, "49": {"levelKey": "coonfriends", "levelName": "Coon & Friends"}, "8": {"levelKey": "coonfriends", "levelName": "Coon & Friends"}, "51": {"levelKey": "coonfriends", "levelName": "Coon & Friends"}, "52": {"levelKey": "evergreen", "levelName": "Detention on Evergreen Terrace"}, "50": {"levelKey": "evergreen", "levelName": "Detention on Evergreen Terrace"}, "53": {"levelKey": "evergreen", "levelName": "Detention on Evergreen Terrace"}};
+  const V182_BOSS_REQ={"5": {"levelKey": "goomba", "levelName": "Goomba Gauntlet"}, "7": {"levelKey": "goomba", "levelName": "Goomba Gauntlet"}, "6": {"levelKey": "pizza", "levelName": "Minion's Pizza Panic"}, "40": {"levelKey": "pizza", "levelName": "Minion's Pizza Panic"}, "23": {"levelKey": "desert", "levelName": "I Don’t Like Sand"}, "41": {"levelKey": "desert", "levelName": "I Don’t Like Sand"}, "45": {"levelKey": "lava", "levelName": "Epic Penultimate Lava Level"}, "29": {"levelKey": "lava", "levelName": "Epic Penultimate Lava Level"}, "48": {"levelKey": "spooky", "levelName": "Haunted Hollow"}, "13": {"levelKey": "spooky", "levelName": "Haunted Hollow"}, "22": {"levelKey": "jungle", "levelName": "Vámonos! Jungle"}, "30": {"levelKey": "jungle", "levelName": "Vámonos! Jungle"}, "44": {"levelKey": "snow", "levelName": "Island of Misfit Toys"}, "31": {"levelKey": "snow", "levelName": "Island of Misfit Toys"}, "2": {"levelKey": "coral", "levelName": "Bikini Bottom"}, "15": {"levelKey": "coral", "levelName": "Bikini Bottom"}, "42": {"levelKey": "meadow", "levelName": "NYC Rooftop"}, "32": {"levelKey": "meadow", "levelName": "NYC Rooftop"}, "19": {"levelKey": "mountain", "levelName": "Partly Cloudy Painting"}, "17": {"levelKey": "mountain", "levelName": "Partly Cloudy Painting"}, "37": {"levelKey": "space", "levelName": "Definitely Not Kansas"}, "38": {"levelKey": "space", "levelName": "Definitely Not Kansas"}, "9": {"levelKey": "mills", "levelName": "Smooth Criminal Cereal"}, "33": {"levelKey": "mills", "levelName": "Smooth Criminal Cereal"}, "4": {"levelKey": "sentinel", "levelName": "Sentinel Factory"}, "34": {"levelKey": "sentinel", "levelName": "Sentinel Factory"}, "14": {"levelKey": "dazed", "levelName": "Wherever Psyduck Lives"}, "11": {"levelKey": "dazed", "levelName": "Wherever Psyduck Lives"}, "36": {"levelKey": "dazed", "levelName": "Wherever Psyduck Lives"}, "21": {"levelKey": "tokoyo", "levelName": "Tokyo"}, "35": {"levelKey": "tokoyo", "levelName": "Tokyo"}, "27": {"levelKey": "wonka", "levelName": "Wonka Factory"}, "28": {"levelKey": "wonka", "levelName": "Wonka Factory"}, "55": {"levelKey": "wonka", "levelName": "Wonka Factory"}, "26": {"levelKey": "pridelands", "levelName": "The Pride Lands"}, "43": {"levelKey": "pridelands", "levelName": "The Pride Lands"}, "25": {"levelKey": "waterfall", "levelName": "Water \"Fall\""}, "20": {"levelKey": "playpen", "levelName": "PlayPlace"}, "47": {"levelKey": "playpen", "levelName": "PlayPlace"}, "24": {"levelKey": "andy", "levelName": "Andy's Room"}, "10": {"levelKey": "andy", "levelName": "Andy's Room"}, "39": {"levelKey": "office", "levelName": "Office Hours"}, "46": {"levelKey": "office", "levelName": "Office Hours"}, "3": {"levelKey": "office", "levelName": "Office Hours"}, "49": {"levelKey": "coonfriends", "levelName": "Coon & Friends"}, "8": {"levelKey": "coonfriends", "levelName": "Coon & Friends"}, "51": {"levelKey": "coonfriends", "levelName": "Coon & Friends"}, "52": {"levelKey": "evergreen", "levelName": "Detention on Evergreen Ter."}, "50": {"levelKey": "evergreen", "levelName": "Detention on Evergreen Ter."}, "53": {"levelKey": "evergreen", "levelName": "Detention on Evergreen Ter."}};
   for(const [rk,req] of Object.entries(V182_BOSS_REQ)){const row=Number(rk);CHARACTER_UNLOCK_BY_ROW[row]={...req,row,character:CHARACTER_NAMES[row]};}
   isCharacterUnlocked=function(){return true;};
 
@@ -34111,7 +34111,7 @@ card.querySelector('.v163HpFill').style.width=hp/CHARACTER_MAX_HP*100+'%';card.s
     V97_CHARACTER_STATS[V224_GRANNY_ROW]={speed:1,jump:1,range:5,recharge:3,power:1};
     EXTRA_CHARACTERS[V224_GRANNY_ROW]={...(EXTRA_CHARACTERS[V224_GRANNY_ROW]||{}),name:'Granny',facing:'right',drawH:102,walkDrawH:102,runDrawH:102,jumpDrawH:102,fireDrawH:112,fps:7.2,walkSpeed:.92,walkAnchorX:.5,runAnchorX:.5,jumpAnchorX:.5,fireAnchorX:.5,walkSrc:V224_WALK_SRC.slice(),runSrc:V224_WALK_SRC.slice(),jumpSrc:V224_WALK_SRC.slice(),fireSrc:V224_FIRE_SRC.slice(),walk:V224_WALK.slice(),run:V224_WALK.slice(),jump:V224_WALK.slice(),fire:V224_FIRE.slice()};
     CHARACTER_PROFILE_DATA[V224_GRANNY_ROW]={...(CHARACTER_PROFILE_DATA[V224_GRANNY_ROW]||{}),name:'Granny',location:'Looney Tunes',dossier:'Sweet, patient, and armed with the original social network. Old School Twitter releases Tweety to tag every enemy that was on screen when the special began. Regular enemies are dazed for six seconds; bosses take one point of damage.'};
-    try{V69_PROFILE_LOCATION[V224_GRANNY_ROW]='Detention on Evergreen Terrace';V97_NONDAMAGE_ROWS.delete(V224_GRANNY_ROW);}catch(_e){}
+    try{V69_PROFILE_LOCATION[V224_GRANNY_ROW]='Detention on Evergreen Ter.';V97_NONDAMAGE_ROWS.delete(V224_GRANNY_ROW);}catch(_e){}
     const V224_PREV_ROSTER=v160Roster;
     v160Roster=function(){const rows=[...new Set(V224_PREV_ROSTER().filter(r=>Number.isInteger(r)&&r>=0&&CHARACTER_NAMES[r]))];rows.sort((a,b)=>String(CHARACTER_NAMES[a]).localeCompare(String(CHARACTER_NAMES[b]),undefined,{sensitivity:'base',numeric:true})||a-b);return rows;};
 
@@ -56633,7 +56633,7 @@ const boundsCache=new WeakMap();function sprite(im,e,h=94){if(!im?.complete||!im
 function frame(fs,e,fps=7){const ready=fs?.filter(im=>im?.naturalWidth>1);return ready?.[Math.floor((e._ct586NPC?.anim??e.animT??S.time??0)*fps)%ready.length];}
 function drawLakitu(e){const im=window.__CT855_LAKITU_IMAGE__;if(!im?.naturalWidth)return false;const i=(e.facing<0?3:0)+Math.floor((e._ct586NPC?.anim??e.animT??0)*6)%3;ctx.save();ctx.globalAlpha=1;ctx.filter='none';ctx.shadowBlur=0;ctx.translate(e.x+e.w/2-(S.cameraX||0),e.y+e.h-cy());CanvasRenderingContext2D.prototype.drawImage.call(ctx,im,i*170,0,170,205,-38,-92,76,92);ctx.restore();return true;}
 function isCruella(e){return e?._ct856Cast==='cruella643'||e?._ct586NPC?.key==='cruella643'||norm(e?.name||e?._v514Identity?.name)==='cruelladevil';}
-function drawActor(e,key=e._ct856Cast||e._ct586NPC?.key){if(key==='mclovin900')return window.__CT896_BAKERY__.body(e);if(key==='lantern883'||e._ct883Lantern)return window.__CT883_HEROES__.body(e);if(key==='wonder838')return !!window.__CT838__.body(e,!!e._ct856Waterfall);const attack=(e.attack||e._ct586NPC?.t||0)>0;if(key==='meeko703'){ctx.save();ctx.globalAlpha=1;ctx.filter='none';const out=window.__CT701__.drawHelper('Meeko',e.x+e.w/2-(S.cameraX||0),e.y+e.h-cy(),e.facing||1,S.time||0,65);ctx.restore();return out;}if(key==='pongo647')return window.__CT647__.drawDog(e.x+e.w/2,e.y+e.h,e.facing||1,Math.floor((e._ct586NPC?.anim??e.animT??0)*7)%4,54);if(key==='lakitu856')return drawLakitu(e);if(key==='duffman856')return drawDuff(e);if(key==='tommySupport762'){const walk=e._ct1228Tommy?tommyArt.walk:tommyCombined;return sprite(frame(attack?tommyAttack:walk,e),e,e._ct1228Tommy?e.h:94);}if(key==='orkocat751'){
+function drawActor(e,key=e._ct856Cast||e._ct586NPC?.key){if(key==='mclovin900')return window.__CT896_BAKERY__.body(e);if(key==='lantern883'||e._ct883Lantern)return window.__CT883_HEROES__.body(e);if(key==='wonder838')return !!window.__CT838__.body(e,!!e._ct856Waterfall);const attack=(e.attack||e._ct586NPC?.t||0)>0;if(key==='meeko703'){ctx.save();ctx.globalAlpha=1;ctx.filter='none';const out=window.__CT701__.drawHelper('Meeko',e.x+e.w/2-(S.cameraX||0),e.y+e.h-cy(),e.facing||1,window.__CT_KONG_PLANE__?.meekoTime(e)??(S.time||0),65);ctx.restore();return out;}if(key==='pongo647')return window.__CT647__.drawDog(e.x+e.w/2,e.y+e.h,e.facing||1,Math.floor((e._ct586NPC?.anim??e.animT??0)*7)%4,54);if(key==='lakitu856')return drawLakitu(e);if(key==='duffman856')return drawDuff(e);if(key==='tommySupport762'){const walk=e._ct1228Tommy?tommyArt.walk:tommyCombined;return sprite(frame(attack?tommyAttack:walk,e),e,e._ct1228Tommy?e.h:94);}if(key==='orkocat751'){
  const {art,casts}=window.__CT751__,cast=casts.get(e);
  const pose=cast?'cast-'+Math.min(2,Math.floor(cast.t*10)):'walk-'+Math.floor((e._ct586NPC?.anim??e.animT??0)*7)%4;
  return sprite(art['orko-'+pose],cast?{...e,facing:cast.dir}:e,104);
@@ -57167,7 +57167,7 @@ const draw=drawPlay;drawPlay=function(){const out=draw.apply(this,arguments);if(
 })();
 
 (()=>{'use strict';const S=STATE,U=window.__CT866__,R=window.__CT586__;
-function render(p,old,self,args){const m=U.morphs.get(p);U.renderLast={name:m?.choice.name,key:p?._ct586NPC?.key};if(!m)return old.apply(self,args);const field=p===S.player2?'selectedHorseRow2':'selectedHorseRow',base=S[field];S[field]=Number.isInteger(m.choice.row)?m.choice.row:0;try{if(p._ct586NPC){if(window.__CT805__?.cars.has(p))return;return R.npcDraw(p);}if(['King Kong','Woody'].includes(m.choice.name)&&window.__V273_POWERUPS_QA__.draw(p))return;if(m.choice.name==='Leroy Jenkins'&&window.__V389_FINAL6_ENGINE__.draw(p))return;if(m.choice.key==='doom'&&window.__CT583__.draw(p,'doom'))return;return old.apply(self,args);}finally{S[field]=base;}}
+function render(p,old,self,args){if(window.__CT_KONG_PLANE__?.draw(p))return;const m=U.morphs.get(p);U.renderLast={name:m?.choice.name,key:p?._ct586NPC?.key};if(!m)return old.apply(self,args);const field=p===S.player2?'selectedHorseRow2':'selectedHorseRow',base=S[field];S[field]=Number.isInteger(m.choice.row)?m.choice.row:0;try{if(p._ct586NPC){if(window.__CT805__?.cars.has(p))return;return R.npcDraw(p);}if(['King Kong','Woody'].includes(m.choice.name)&&window.__V273_POWERUPS_QA__.draw(p))return;if(m.choice.name==='Leroy Jenkins'&&window.__V389_FINAL6_ENGINE__.draw(p))return;if(m.choice.key==='doom'&&window.__CT583__.draw(p,'doom'))return;return old.apply(self,args);}finally{S[field]=base;}}
 const one=drawPlayer,two=drawPlayer2Coop;drawPlayer=function(){return render(S.player,one,this,arguments);};drawPlayer2Coop=function(){return render(S.player2,two,this,arguments);};U.drawActor=p=>render(p,p===S.player2?two:one,null,[]);setTimeout(()=>{const d1=drawPlayer,d2=drawPlayer2Coop;drawPlayer=function(){return render(S.player,d1,this,arguments);};drawPlayer2Coop=function(){return render(S.player2,d2,this,arguments);};},120);
 })();
 
@@ -78975,6 +78975,187 @@ function repairFlamingoLocations(){
 })();
 
 
+// Kong uses dedicated poses and separate damage for the wreck and its fire.
+(()=>{
+ const S=STATE,A=window.__CT701__,morphs=window.__CT866__.morphs,ledger=window.__CT708__;
+ const casts=new Map(),wrecks=[],fires=[],waves=[],held=[false,false],meekoClock=new WeakMap();
+ const hitTime=.48,impactTime=.42;
+ const punchReach=99,planeHeight=141;
+ const kickSound=new Audio('assets/John_Wick/wick_f_whoosh.mp3');
+ const active=p=>!!p&&(morphs.get(p)?.choice.name==='King Kong'||p._v273Costume?.cfg?.key==='kingKong');
+ const copiedMeeko=p=>window.__CT828__.forms.get(p)?.choice?.key==='meeko703';
+ const center=p=>p.x+p.w/2;
+ const cameraY=()=>S.levelKey==='waterfall'?(S.cameraY||0):0;
+ const floor=p=>p.onGround?window.__CT1002_GEOMETRY__.floorFor(p)+3:p.y+p.h;
+ const playing=()=>S.screen==='play'&&!S.paused&&!S.questionOpen&&!window.__CT611_PIPE__.route.transition;
+ // Use the source sheet's common scale so crouches stay low and standing poses reach higher.
+ const sprite=(name,sourceHeight)=>{
+  const im=new Image();im._nativeAlpha=true;im.src='assets/v1406/kong-'+name+'.webp';
+  return {im,height:Math.round(sourceHeight*.45)};
+ };
+ const idle=sprite('idle',278),jump=sprite('jump',333),punch=sprite('plane-hit',393);
+ const walk=[sprite('walk-0',289),sprite('walk-1',281),sprite('walk-2',284)];
+ const pound=[sprite('pound-up',485),sprite('pound-down',298)];
+ let serial=0;
+ function start(p,special){
+  if(!playing()||p._ct684Out||casts.has(p))return false;
+  const account=special?ledger.account(p):null;
+  const row=p===S.player2?S.selectedHorseRow2:S.selectedHorseRow;
+  if(special?!account?.remaining:!v97SpecialReady(p,row))return false;
+  p.specialAbilitySerial=(p.specialAbilitySerial||0)+1;
+  if(special)ledger.consume(p,account);
+  else v97StartRecharge(p,row);
+  casts.set(p,{t:0,dir:p.facing<0?-1:1,id:'kong:'+ ++serial,special,released:false});
+  if(!special)window.__V494_SPRITE_QA__.flightSound(p,true);
+  return true;
+ }
+ function finish(p){
+  if(!casts.get(p)?.special)window.__V494_SPRITE_QA__.flightSound(p,false);
+  casts.delete(p);
+ }
+ function hit(target,owner,id){
+  const e=target.e;
+  if(e.shieldActive)return false;
+  if(e._ct701Boss)return A.hitBoss(e,owner,id);
+  if(target.boss||e.isBoss||e._v514Boss)return window.__CT639__.bossHit(e,owner,id,'King Kong');
+  window.__CT639__.killRegular(target);
+  return true;
+ }
+ function tick(dt){
+  for(const [p,a] of casts){
+   if(!active(p)||p._ct684Out||(p!==S.player&&p!==S.player2)){finish(p);continue;}
+   a.t+=dt;
+   if(!a.released&&a.t>=(a.special?impactTime:hitTime)&&(!a.special||p.onGround)){
+    a.released=true;
+    const y=floor(p),x=center(p);
+    if(a.special){
+     v409Play('assets/v1029/beetle-rumble.mp3');
+     waves.push({x,y,t:0});
+     const view={x:S.cameraX||0,y:cameraY(),w:canvas.width,h:canvas.height};
+     for(const target of A.targets(p))if(rectsOverlap(view,basicEnemyBox(target.e)))hit(target,p,a.id);
+    }else{
+     window.__V494_SPRITE_QA__.flightSound(p,false);
+     playAudioSafe(kickSound);
+     const origin=x+a.dir*punchReach;
+     wrecks.push({owner:p,id:a.id,x:origin,y:y-planeHeight,vy:0,dir:a.dir,floor:y,t:0});
+    }
+   }
+   if(a.t>(a.special?1.65:.87))finish(p);
+  }
+  for(let i=wrecks.length-1;i>=0;i--){
+   const w=wrecks[i],last=w.x,oldY=w.y;
+   const targets=A.targets(w.owner).filter(q=>!q.e.shieldActive);
+   const target=targets.filter(q=>w.dir*(center(q.e)-w.x)>=-22)
+    .sort((a,b)=>Math.hypot(center(a.e)-w.x,a.e.y+a.e.h*.5-w.y)-
+                  Math.hypot(center(b.e)-w.x,b.e.y+b.e.h*.5-w.y))[0];
+   w.t+=dt;w.x+=w.dir*540*dt;
+   if(target){
+    const e=target.e,arrival=Math.max(.12,Math.abs(center(e)-last)/540);
+    const desired=clamp((e.y+e.h*.5-w.y)/arrival,-180,360);
+    w.vy+=clamp(desired-w.vy,-1000*dt,1000*dt);
+   }else w.vy+=620*dt;
+   w.y+=w.vy*dt;
+   const box={x:Math.min(last,w.x)-24,y:Math.min(oldY,w.y)-20,w:Math.abs(w.x-last)+48,h:Math.abs(w.y-oldY)+40};
+   const matches=targets.filter(q=>rectsOverlap(box,basicEnemyBox(q.e)));
+   matches.sort((a,b)=>w.dir*(center(a.e)-center(b.e)));
+   if(matches.some(q=>hit(q,w.owner,w.id))||w.y>=w.floor||w.t>.75||w.x<0||w.x>S.worldW){
+    const x=clamp(w.x,0,S.worldW);
+    const fireFloor=[...S.platforms||[],...S.movingPlatforms||[]]
+     .filter(p=>!p.hidden&&!p.invisible&&!p.disabled&&!p._v515NonSolid&&p.active!==false&&x>=p.x&&x<=p.x+p.w&&p.y>=w.y-14)
+     .reduce((floor,p)=>Math.min(floor,p.y),w.owner.room?.floor??S.groundY);
+    SFX.boom?.();
+    fires.push({owner:w.owner,id:w.id+':fire',x,blastY:w.y,foot:fireFloor,t:0,size:48,seen:new Set()});
+    wrecks.splice(i,1);
+   }
+  }
+  for(let i=fires.length-1;i>=0;i--){
+   const f=fires[i];f.t+=dt;
+   if(f.t>=1.6){fires.splice(i,1);continue;}
+   const box={x:f.x-25,y:f.foot-44,w:50,h:48};
+   for(const q of A.targets(f.owner))if(!f.seen.has(q.e)&&rectsOverlap(box,basicEnemyBox(q.e))&&hit(q,f.owner,f.id))f.seen.add(q.e);
+  }
+  for(let i=waves.length-1;i>=0;i--)if((waves[i].t+=dt)>=.5)waves.splice(i,1);
+  for(const p of [S.player,S.player2])if(p){
+   if(copiedMeeko(p)&&Math.abs(p.vx||0)>5)meekoClock.set(p,(meekoClock.get(p)||0)+dt);
+   else meekoClock.delete(p);
+  }
+ }
+ function draw(p){
+  if(!active(p))return false;
+  const a=casts.get(p),x=center(p)-(S.cameraX||0),y=floor(p)-cameraY();
+  const airborne=p.onGround===false||Math.abs(p.vy||0)>35;
+  let pose=airborne?jump:Math.abs(p.vx||0)>8?walk[Math.floor((S.time||0)*8)%walk.length]:idle;
+  if(a?.special)pose=a.released?pound[1]:pound[0];
+  if(a&&!a.special&&a.t>=hitTime-.12)pose=punch;
+  return window.__CT579__.drawTrim(pose.im,x,y,pose.height,a?.dir??p.facing);
+ }
+ function drawEffects(){
+  const cx=S.cameraX||0,cy=cameraY();
+  for(const [p,a] of casts)if(!a.special&&!a.released){
+   const x=center(p)+a.dir*(punchReach+(hitTime-a.t)*390)-cx;
+   ctx.save();ctx.translate(x,floor(p)-planeHeight-cy);ctx.scale(-a.dir,1);
+   window.__CT723__.plane(ctx,0,0,390,0);ctx.restore();
+  }
+  for(const w of wrecks){
+   ctx.save();ctx.translate(w.x-cx,w.y-cy);ctx.scale(w.dir,1);
+   window.__CT723__.plane(ctx,0,0,540,w.vy);
+   ctx.restore();
+  }
+  for(const f of fires){
+   window.__CT713__.drawFlame(f,cx,cy);
+   if(f.t>=.24)continue;
+   const u=f.t/.24,r=14+36*u;
+   ctx.save();ctx.translate(f.x-cx,f.blastY-cy);
+   const glow=ctx.createRadialGradient(0,0,0,0,0,r);
+   glow.addColorStop(0,'#fff9ce');
+   glow.addColorStop(.36,'#ffbc3b');
+   glow.addColorStop(1,'#ff401500');
+   ctx.globalAlpha=1-u;ctx.fillStyle=glow;
+   ctx.beginPath();ctx.arc(0,0,r,0,Math.PI*2);ctx.fill();ctx.restore();
+  }
+  const shock=window.__CT828__.art.shock;
+  if(shock.naturalWidth)for(const a of waves)for(const dir of [-1,1]){
+   const u=a.t/.5,end=dir<0?0:canvas.width,x=a.x-cx+(end-(a.x-cx))*u;
+   ctx.save();ctx.globalAlpha=1-u;ctx.translate(x,a.y-cy);ctx.scale(dir,1);
+   ctx.drawImage(shock,Math.min(5,Math.floor(u*6))*192,0,192,96,-72,-69,144,72);ctx.restore();
+  }
+ }
+ ledger.wrapActivate(previous=>function(p){return active(p)?start(p,true):previous.apply(this,arguments);});
+ const oldStep=step;
+ step=function(dt){
+  const k=S.keys||{},saved={f:k.f,o:k.o,v:k.v},on=playing();
+  for(const [i,p] of [S.player,S.playerCount===2?S.player2:null].entries()){
+   const down=!!(i?k.v:k.f||k.o);
+   if(on&&active(p)&&!isV69ContextActionAvailable(p,i+1)&&!window.__CT611_PIPE__.eligible(p)){
+    if(down&&!held[i])start(p,false);
+    if(i)k.v=false;else k.f=k.o=false;
+   }
+   held[i]=down;
+  }
+  let out;try{out=oldStep.apply(this,arguments);}finally{Object.assign(k,saved);}
+  if(on&&playing())tick(Math.min(.1,Math.max(0,dt||0)));
+  return out;
+ };
+ const paint=drawPlay;
+ drawPlay=function(){const out=paint.apply(this,arguments);drawEffects();return out;};
+ const build=buildWorld;
+ buildWorld=function(){
+  for(const p of casts.keys())finish(p);
+  wrecks.length=fires.length=waves.length=0;held.fill(false);
+  return build.apply(this,arguments);
+ };
+ const description='ATTACK: Punch a low-flying plane forward. The plane curves toward the nearest enemy ahead, explodes on impact and leaves a damaging fire. SPECIAL: Ground pound sends a shockwave across the screen.';
+ const catalog=window.__CT586__.catalog;
+ window.__CT586__.catalog=function(){return catalog.apply(this,arguments).map(r=>r.name==='King Kong'&&r.kind==='morph'?{...r,description,special:'Ground Pound'}:r);};
+ const copy=window.__V461_DOSSIER_QA__.readCopy;
+ window.__V461_DOSSIER_QA__.readCopy=function(entry){
+  const result=copy.apply(this,arguments);
+  return entry?.choice?.name==='King Kong'&&entry.choice.kind!=='guest'?[result[0],description]:result;
+ };
+ window.__CT_KONG_PLANE__={draw,casts,wrecks,fires,meekoTime:p=>copiedMeeko(p)?meekoClock.get(p)||0:null};
+})();
+
+
 })();
 
 (()=>{const style=document.createElement('style');style.textContent='.ct589Automatic:disabled{opacity:1!important;border-color:#61da93!important}#ct572PickMorph .ct589Automatic canvas{opacity:1!important}#ct572PickMorph .ct553Grid{grid-template-columns:repeat(7,minmax(0,1fr))!important;grid-template-rows:repeat(7,minmax(0,1fr))!important}';document.head.append(style);document.title='The C-Team — v689'+(window.__CT580_LOCAL__?' · LOCAL TEST (ALL UNLOCKED)':'');document.documentElement.dataset.cteamBuild='688';
@@ -79313,7 +79494,7 @@ for(const unlocked of window.__CT847__.unlockedEntries()){
  window.__CT847__.known.add(unlocked.type==='morph'?
   'm:'+unlocked.choice.engine+':'+unlocked.choice.key:'c:'+unlocked.row);
 }
-(()=>{const label=()=>{document.title="The C-Team — v1404";document.documentElement.dataset.cteamBuild="1404";window.__CTEAM_BUILD__=1404;};label();setTimeout(label,0);})();
+(()=>{const label=()=>{document.title="The C-Team — v1409";document.documentElement.dataset.cteamBuild="1409";window.__CTEAM_BUILD__=1409;};label();setTimeout(label,0);})();
 
 
 
