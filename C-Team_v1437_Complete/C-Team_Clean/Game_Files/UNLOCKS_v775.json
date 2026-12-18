@@ -1,9 +1,0 @@
-{
-  "before": false,
-  "afterCoral": false,
-  "afterPlayplace": true,
-  "level": "playpen",
-  "regular": 80,
-  "morph": 42,
-  "afterReload": true
-}
