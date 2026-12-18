@@ -146,9 +146,9 @@ const unlock=['ct1342TrophyContinue','ct847UnlockContinue','unlockCharacterConti
 if(unlock){
  apply(new Set());
  let confirm=false;
- for(const pad of pads){
+ for(const [i,pad] of pads.entries()){
   const pressed=(pad.buttons||[]).map(b=>typeof b==='number'?b>.5:!!b?.pressed||b?.value>.5);
-  if(tapped(confirmButtons,pressed,previous.get(pad.index)||[]))confirm=true;
+  if(i===0&&tapped(confirmButtons,pressed,previous.get(pad.index)||[]))confirm=true;
   previous.set(pad.index,pressed);
  }
  if(confirm&&!unlock.disabled)unlock.click();
@@ -171,7 +171,7 @@ if(dossierActive&&!survivalMenu()&&i===0){
  const hint=dossier.querySelector('.v461Hint');if(hint)hint.textContent='LT / RT: previous / next character. LB / RB: dossier section. Start: '+(dossierMenu?'select. R3: return to practice':'focus menu')+'. Stick / D-pad: '+(dossierMenu?'menu navigation':'move')+'. A: jump. B: attack. Y: special. View: close. L3: reset target.';
  previous.set(p.index,pressed);continue;
 }
-if(playing&&pressed[9]&&!old[9]){
+if(i===0&&playing&&pressed[9]&&!old[9]){
  pause();previous.set(p.index,pressed);wanted.clear();continue;
 }
 if(playing&&!pausePanel&&(i===0||s.playerCount===2)){
@@ -180,7 +180,7 @@ if(playing&&!pausePanel&&(i===0||s.playerCount===2)){
   if((pressed[4]&&!old[4])||(pressed[6]&&!old[6]))window.__CT763_SWAP__?.back(i+1);
   for(const[a,on]of Object.entries({left,right,up,down,jump:pressed[0],attack:pressed[1],extra:pressed[3],swap:pressed[2]||pressed[5]||pressed[7]}))if(on)wanted.add(map[a]);
 }
-else if((i===0||s.questionOpen)&&(s.screen==='levelSelect'||root||!window.__CT720__?.dialog||document.getElementById('ct847Unlock'))){
+else if(i===0&&(s.screen==='levelSelect'||root||!window.__CT720__?.dialog||document.getElementById('ct847Unlock'))){
   const direction=left?'arrowleft':right?'arrowright':up?'arrowup':down?'arrowdown':'';
   if(direction&&(direction!==lastDirection||now>=nextRepeat)){
     ui(direction);
