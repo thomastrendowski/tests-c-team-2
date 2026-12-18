@@ -1,0 +1,10 @@
+Bluey + Bingo: generated using the built-in image-generation skill, then individual
+sprite cells mechanically extracted and stored losslessly as WebP under assets/v772.
+Prompt: transparent 4-column / 4-row side-scroller atlas; row 1 Bluey's four alternating
+walk poses; row 2 Bingo's four alternating walk poses; row 3 Bluey idle, jumping,
+falling, red-balloon attack; row 4 Bingo idle, jumping, falling, Featherwand attack.
+All face right, recognizable TV animation style, no text, full bodies, aligned feet.
+The game's renderer provides precise four-phase alternating leg articulation and
+crossing, horizontal flips, hurt/switch/dance motions and the granny shopping cart.
+Kermit's supplied walking sheet was mechanically extracted to four transparent WebPs.
+Doc Ock's existing WebPs were cleaned of detached crop fragments. Amy's art is unchanged.

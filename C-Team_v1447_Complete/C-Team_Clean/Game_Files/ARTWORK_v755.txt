@@ -1,0 +1,3 @@
+Dexter assets generated with the built-in image-generation tool; selected bottom-row poses cropped to three RGBA WebP files. Freddy reuses the existing game renderer. No generated Freddy art or full source sheet included.
+Final prompt: Six separate full-body side-view retro cartoon sprites in a 3x2 grid on transparent background. Top: Freddy neutral/reach/crouch. Bottom: Dexter Morgan with short brown hair, olive henley and dark trousers, neutral, walking legs apart, reaching with a small syringe. Wide gutters, no text, ground, victims or blood. Only the three Dexter poses are used.
+Paths: Game/assets/v755/idle.webp, walk.webp, needle.webp.

@@ -1,0 +1,326 @@
+{
+  "new": {
+    "lantern-idle-0.webp": {
+      "box": [
+        150,
+        0,
+        220,
+        138
+      ],
+      "size": [
+        70,
+        138
+      ]
+    },
+    "lantern-walk-0.webp": {
+      "box": [
+        126,
+        148,
+        215,
+        277
+      ],
+      "size": [
+        89,
+        129
+      ]
+    },
+    "lantern-walk-1.webp": {
+      "box": [
+        218,
+        148,
+        304,
+        277
+      ],
+      "size": [
+        86,
+        129
+      ]
+    },
+    "lantern-walk-2.webp": {
+      "box": [
+        300,
+        148,
+        384,
+        279
+      ],
+      "size": [
+        84,
+        131
+      ]
+    },
+    "lantern-walk-3.webp": {
+      "box": [
+        384,
+        148,
+        472,
+        279
+      ],
+      "size": [
+        88,
+        131
+      ]
+    },
+    "lantern-jump-0.webp": {
+      "box": [
+        138,
+        283,
+        245,
+        386
+      ],
+      "size": [
+        107,
+        103
+      ]
+    },
+    "lantern-fire-0.webp": {
+      "box": [
+        30,
+        418,
+        118,
+        541
+      ],
+      "size": [
+        88,
+        123
+      ]
+    },
+    "lantern-fire-1.webp": {
+      "box": [
+        126,
+        418,
+        218,
+        541
+      ],
+      "size": [
+        92,
+        123
+      ]
+    },
+    "lantern-fire-2.webp": {
+      "box": [
+        220,
+        418,
+        326,
+        541
+      ],
+      "size": [
+        106,
+        123
+      ]
+    },
+    "lantern-fire-3.webp": {
+      "box": [
+        326,
+        418,
+        434,
+        541
+      ],
+      "size": [
+        108,
+        123
+      ]
+    },
+    "lantern-fire-4.webp": {
+      "box": [
+        434,
+        418,
+        543,
+        541
+      ],
+      "size": [
+        109,
+        123
+      ]
+    },
+    "lantern-fire-5.webp": {
+      "box": [
+        543,
+        418,
+        660,
+        541
+      ],
+      "size": [
+        117,
+        123
+      ]
+    },
+    "superman-idle-0.webp": {
+      "box": [
+        27,
+        0,
+        102,
+        123
+      ],
+      "size": [
+        75,
+        123
+      ]
+    },
+    "superman-walk-0.webp": {
+      "box": [
+        5,
+        124,
+        100,
+        247
+      ],
+      "size": [
+        95,
+        123
+      ]
+    },
+    "superman-walk-1.webp": {
+      "box": [
+        102,
+        124,
+        193,
+        247
+      ],
+      "size": [
+        91,
+        123
+      ]
+    },
+    "superman-walk-2.webp": {
+      "box": [
+        193,
+        124,
+        288,
+        247
+      ],
+      "size": [
+        95,
+        123
+      ]
+    },
+    "superman-walk-3.webp": {
+      "box": [
+        287,
+        124,
+        380,
+        247
+      ],
+      "size": [
+        93,
+        123
+      ]
+    },
+    "superman-walk-4.webp": {
+      "box": [
+        374,
+        124,
+        465,
+        247
+      ],
+      "size": [
+        91,
+        123
+      ]
+    },
+    "superman-walk-5.webp": {
+      "box": [
+        461,
+        124,
+        553,
+        247
+      ],
+      "size": [
+        92,
+        123
+      ]
+    },
+    "superman-jump-0.webp": {
+      "box": [
+        5,
+        263,
+        102,
+        370
+      ],
+      "size": [
+        97,
+        107
+      ]
+    },
+    "superman-fly-0.webp": {
+      "box": [
+        26,
+        416,
+        192,
+        499
+      ],
+      "size": [
+        166,
+        83
+      ]
+    },
+    "superman-fly-1.webp": {
+      "box": [
+        201,
+        416,
+        375,
+        499
+      ],
+      "size": [
+        174,
+        83
+      ]
+    },
+    "superman-fly-2.webp": {
+      "box": [
+        382,
+        416,
+        558,
+        499
+      ],
+      "size": [
+        176,
+        83
+      ]
+    },
+    "superman-fly-3.webp": {
+      "box": [
+        587,
+        416,
+        734,
+        499
+      ],
+      "size": [
+        147,
+        83
+      ]
+    }
+  },
+  "feet": {
+    "skeletor-fire-0.webp": 305,
+    "sauron-fire-1.webp": 251,
+    "sauron-fire-0.webp": 251,
+    "skeletor-projectile-0.webp": 111,
+    "skeletor-walk-2.webp": 300,
+    "skeletor-jump-0.webp": 283,
+    "sauron-fire-4.webp": 251,
+    "skeletor-fire-1.webp": 305,
+    "skeletor-walk-1.webp": 300,
+    "skeletor-jump-1.webp": 333,
+    "skeletor-jump-2.webp": 240,
+    "sauron-walk-4.webp": 254,
+    "sauron-jump-5.webp": 264,
+    "sauron-jump-1.webp": 259,
+    "sauron-walk-2.webp": 254,
+    "skeletor-fire-3.webp": 304,
+    "skeletor-walk-3.webp": 300,
+    "sauron-fire-5.webp": 251,
+    "sauron-fire-2.webp": 295,
+    "skeletor-jump-3.webp": 282,
+    "sauron-jump-4.webp": 236,
+    "sauron-jump-0.webp": 264,
+    "sauron-jump-2.webp": 200,
+    "skeletor-fire-2.webp": 304,
+    "skeletor-special-0.webp": 301,
+    "skeletor-walk-0.webp": 300,
+    "sauron-walk-5.webp": 254,
+    "sauron-fire-3.webp": 295,
+    "sauron-walk-3.webp": 254,
+    "sauron-jump-3.webp": 173,
+    "sauron-walk-0.webp": 254,
+    "sauron-walk-1.webp": 254
+  }
+}

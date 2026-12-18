@@ -1,0 +1,737 @@
+{
+  "build": "781",
+  "ground": [
+    {
+      "name": "Abraham Lincoln: Vampire Hunter",
+      "aligned": true,
+      "foot": 472,
+      "target": 472
+    },
+    {
+      "name": "Ahsoka Tano",
+      "aligned": true,
+      "foot": 472,
+      "target": 472
+    },
+    {
+      "name": "Awesomeo",
+      "aligned": true,
+      "foot": 472,
+      "target": 472
+    },
+    {
+      "name": "Bluey & Bingo",
+      "aligned": true,
+      "foot": 472,
+      "target": 472
+    },
+    {
+      "name": "Bob Ross",
+      "aligned": true,
+      "foot": 472,
+      "target": 472
+    },
+    {
+      "name": "Browns QBs 99\u201326",
+      "aligned": true,
+      "foot": 472,
+      "target": 472
+    },
+    {
+      "name": "Buddy the Elf",
+      "aligned": true,
+      "foot": 472,
+      "target": 472
+    },
+    {
+      "name": "Butters",
+      "aligned": true,
+      "foot": 472,
+      "target": 472
+    },
+    {
+      "name": "Buzz",
+      "aligned": true,
+      "foot": 472,
+      "target": 472
+    },
+    {
+      "name": "Chuck Norris",
+      "aligned": true,
+      "foot": 472,
+      "target": 472
+    },
+    {
+      "name": "Colonel Sanders",
+      "aligned": true,
+      "foot": 472,
+      "target": 472
+    },
+    {
+      "name": "Cookie Monster",
+      "aligned": true,
+      "foot": 472,
+      "target": 472
+    },
+    {
+      "name": "Cruella de Vil",
+      "aligned": true,
+      "foot": 472,
+      "target": 472
+    },
+    {
+      "name": "Daenerys",
+      "aligned": true,
+      "foot": 472,
+      "target": 472
+    },
+    {
+      "name": "Darth Vader",
+      "aligned": true,
+      "foot": 472,
+      "target": 472
+    },
+    {
+      "name": "Deadpool & Wolverine",
+      "aligned": true,
+      "foot": 472,
+      "target": 472
+    },
+    {
+      "name": "Donkey + Dragon",
+      "aligned": true,
+      "foot": 472,
+      "target": 472
+    },
+    {
+      "name": "Dora",
+      "aligned": true,
+      "foot": 472,
+      "target": 472
+    },
+    {
+      "name": "Dr. Octopus",
+      "aligned": true,
+      "foot": 472,
+      "target": 472
+    },
+    {
+      "name": "Dr. Robotnik",
+      "aligned": true,
+      "foot": 472,
+      "target": 472
+    },
+    {
+      "name": "Dr. Trendowski",
+      "aligned": true,
+      "foot": 472,
+      "target": 472
+    },
+    {
+      "name": "Eeyore",
+      "aligned": true,
+      "foot": 472,
+      "target": 472
+    },
+    {
+      "name": "Forrest Gump",
+      "aligned": true,
+      "foot": 472,
+      "target": 472
+    },
+    {
+      "name": "Ganon",
+      "aligned": false,
+      "target": 472
+    },
+    {
+      "name": "Godzilla",
+      "aligned": true,
+      "foot": 472,
+      "target": 472
+    },
+    {
+      "name": "Granny",
+      "aligned": true,
+      "foot": 472,
+      "target": 472
+    },
+    {
+      "name": "Grimace",
+      "aligned": true,
+      "foot": 472,
+      "target": 472
+    },
+    {
+      "name": "Groundskeeper Willie",
+      "aligned": true,
+      "foot": 472,
+      "target": 472
+    },
+    {
+      "name": "Hank Hill",
+      "aligned": true,
+      "foot": 472,
+      "target": 472
+    },
+    {
+      "name": "Harley Quinn",
+      "aligned": true,
+      "foot": 472,
+      "target": 472
+    },
+    {
+      "name": "Harry Vanderspiegel",
+      "aligned": true,
+      "foot": 472,
+      "target": 472
+    },
+    {
+      "name": "Hermey & Rudolph",
+      "aligned": true,
+      "foot": 472,
+      "target": 472
+    },
+    {
+      "name": "Kanye + Yoshi",
+      "aligned": true,
+      "foot": 472,
+      "target": 472
+    },
+    {
+      "name": "Katniss + My Little Pony",
+      "aligned": true,
+      "foot": 472,
+      "target": 472
+    },
+    {
+      "name": "Lara Croft",
+      "aligned": true,
+      "foot": 472,
+      "target": 472
+    },
+    {
+      "name": "Li'l Sebastian",
+      "aligned": false,
+      "target": 472
+    },
+    {
+      "name": "Little Debbie",
+      "aligned": true,
+      "foot": 472,
+      "target": 472
+    },
+    {
+      "name": "Little Green Man",
+      "aligned": true,
+      "foot": 472,
+      "target": 472
+    },
+    {
+      "name": "Lucky",
+      "aligned": true,
+      "foot": 472,
+      "target": 472
+    },
+    {
+      "name": "Maggie",
+      "aligned": false,
+      "target": 472
+    },
+    {
+      "name": "Meg",
+      "aligned": true,
+      "foot": 472,
+      "target": 472
+    },
+    {
+      "name": "Michael Jackson",
+      "aligned": true,
+      "foot": 472,
+      "target": 472
+    },
+    {
+      "name": "Michael Scott",
+      "aligned": true,
+      "foot": 472,
+      "target": 472
+    },
+    {
+      "name": "Mike Tyson",
+      "aligned": false,
+      "target": 472
+    },
+    {
+      "name": "Minion",
+      "aligned": true,
+      "foot": 472,
+      "target": 472
+    },
+    {
+      "name": "Motaro",
+      "aligned": true,
+      "foot": 472,
+      "target": 472
+    },
+    {
+      "name": "Mr. Freeze",
+      "aligned": true,
+      "foot": 472,
+      "target": 472
+    },
+    {
+      "name": "Mrs. Butterworth",
+      "aligned": true,
+      "foot": 472,
+      "target": 472
+    },
+    {
+      "name": "Ms. Frizzle",
+      "aligned": true,
+      "foot": 472,
+      "target": 472
+    },
+    {
+      "name": "Mulan + Mushu",
+      "aligned": true,
+      "foot": 472,
+      "target": 472
+    },
+    {
+      "name": "Mystique",
+      "aligned": true,
+      "foot": 472,
+      "target": 472
+    },
+    {
+      "name": "Nala",
+      "aligned": true,
+      "foot": 472,
+      "target": 472
+    },
+    {
+      "name": "Nami",
+      "aligned": true,
+      "foot": 472,
+      "target": 472
+    },
+    {
+      "name": "Oompa Loompa",
+      "aligned": true,
+      "foot": 472,
+      "target": 472
+    },
+    {
+      "name": "Oprah",
+      "aligned": true,
+      "foot": 472,
+      "target": 472
+    },
+    {
+      "name": "Optimus Prime",
+      "aligned": true,
+      "foot": 472,
+      "target": 472
+    },
+    {
+      "name": "Patrick",
+      "aligned": true,
+      "foot": 472,
+      "target": 472
+    },
+    {
+      "name": "Pirate Batman",
+      "aligned": true,
+      "foot": 472,
+      "target": 472
+    },
+    {
+      "name": "Pocahontas",
+      "aligned": true,
+      "foot": 472,
+      "target": 472
+    },
+    {
+      "name": "Professor Timothy",
+      "aligned": false,
+      "target": 472
+    },
+    {
+      "name": "Psyduck",
+      "aligned": true,
+      "foot": 472,
+      "target": 472
+    },
+    {
+      "name": "Ralph Wiggum",
+      "aligned": true,
+      "foot": 472,
+      "target": 472
+    },
+    {
+      "name": "Samus",
+      "aligned": true,
+      "foot": 472,
+      "target": 472
+    },
+    {
+      "name": "Sauron",
+      "aligned": true,
+      "foot": 472,
+      "target": 472
+    },
+    {
+      "name": "Scooby",
+      "aligned": true,
+      "foot": 472,
+      "target": 472
+    },
+    {
+      "name": "Shaq(tis)",
+      "aligned": true,
+      "foot": 472,
+      "target": 472
+    },
+    {
+      "name": "Share Bear",
+      "aligned": true,
+      "foot": 472,
+      "target": 472
+    },
+    {
+      "name": "Shredder",
+      "aligned": true,
+      "foot": 472,
+      "target": 472
+    },
+    {
+      "name": "Skeletor",
+      "aligned": false,
+      "target": 472
+    },
+    {
+      "name": "Sketchy Hot Dog",
+      "aligned": false,
+      "target": 472
+    },
+    {
+      "name": "Slimer",
+      "aligned": true,
+      "foot": 472,
+      "target": 472
+    },
+    {
+      "name": "Snape",
+      "aligned": true,
+      "foot": 472,
+      "target": 472
+    },
+    {
+      "name": "Spidey (Fantastic 4)",
+      "aligned": true,
+      "foot": 472,
+      "target": 472
+    },
+    {
+      "name": "Stay Puft",
+      "aligned": true,
+      "foot": 472,
+      "target": 472
+    },
+    {
+      "name": "T-Rex (Jurassic Park)",
+      "aligned": false,
+      "target": 472
+    },
+    {
+      "name": "The Rock",
+      "aligned": true,
+      "foot": 472,
+      "target": 472
+    },
+    {
+      "name": "Wednesday Addams",
+      "aligned": true,
+      "foot": 472,
+      "target": 472
+    },
+    {
+      "name": "Wicked Witch",
+      "aligned": true,
+      "foot": 472,
+      "target": 472
+    },
+    {
+      "name": "Wilma",
+      "aligned": true,
+      "foot": 472,
+      "target": 472
+    },
+    {
+      "name": "Zoidberg",
+      "aligned": true,
+      "foot": 472,
+      "target": 472
+    }
+  ],
+  "boards": [
+    {
+      "key": "pridelands",
+      "stompBosses": 3,
+      "underPlatforms": []
+    },
+    {
+      "key": "gotham",
+      "stompBosses": 2,
+      "underPlatforms": []
+    },
+    {
+      "key": "waterfall",
+      "stompBosses": 3,
+      "underPlatforms": []
+    },
+    {
+      "key": "tokoyo",
+      "stompBosses": 2,
+      "underPlatforms": []
+    },
+    {
+      "key": "goomba",
+      "stompBosses": 2,
+      "underPlatforms": []
+    },
+    {
+      "key": "mountain",
+      "stompBosses": 3,
+      "underPlatforms": []
+    },
+    {
+      "key": "playpen",
+      "stompBosses": 3,
+      "underPlatforms": []
+    },
+    {
+      "key": "wonka",
+      "stompBosses": 3,
+      "underPlatforms": []
+    },
+    {
+      "key": "space",
+      "stompBosses": 2,
+      "underPlatforms": []
+    },
+    {
+      "key": "coral",
+      "stompBosses": 3,
+      "underPlatforms": []
+    },
+    {
+      "key": "jungle",
+      "stompBosses": 2,
+      "underPlatforms": []
+    },
+    {
+      "key": "desert",
+      "stompBosses": 3,
+      "underPlatforms": []
+    },
+    {
+      "key": "dazed",
+      "stompBosses": 1,
+      "underPlatforms": []
+    },
+    {
+      "key": "coonfriends",
+      "stompBosses": 1,
+      "underPlatforms": []
+    },
+    {
+      "key": "andy",
+      "stompBosses": 1,
+      "underPlatforms": []
+    },
+    {
+      "key": "pizza",
+      "stompBosses": 2,
+      "underPlatforms": []
+    },
+    {
+      "key": "spooky",
+      "stompBosses": 1,
+      "underPlatforms": []
+    },
+    {
+      "key": "sentinel",
+      "stompBosses": 2,
+      "underPlatforms": []
+    },
+    {
+      "key": "mills",
+      "stompBosses": 2,
+      "underPlatforms": []
+    },
+    {
+      "key": "meadow",
+      "stompBosses": 1,
+      "underPlatforms": []
+    },
+    {
+      "key": "snow",
+      "stompBosses": 5,
+      "underPlatforms": []
+    },
+    {
+      "key": "evergreen",
+      "stompBosses": 2,
+      "underPlatforms": []
+    },
+    {
+      "key": "lava",
+      "stompBosses": 1,
+      "underPlatforms": []
+    },
+    {
+      "key": "office",
+      "stompBosses": 2,
+      "underPlatforms": []
+    }
+  ],
+  "doc": [
+    "doc-walk-0.webp",
+    "doc-walk-1.webp",
+    "doc-walk-2.webp",
+    "doc-walk-3.webp"
+  ],
+  "truck": {
+    "sequence": [
+      "transform:0",
+      "transform:1",
+      "transform:2",
+      "transform:3",
+      "transform:4",
+      "transform:5",
+      "dash:5",
+      "recover:5",
+      "recover:4",
+      "recover:3",
+      "recover:2",
+      "recover:1",
+      "recover:0"
+    ],
+    "max": 776,
+    "end": 776,
+    "remaining": 2
+  },
+  "tongue": {
+    "visible": true,
+    "alive": false,
+    "events": [
+      {
+        "kind": "tongueInputStarted",
+        "started": true,
+        "player": 1
+      },
+      {
+        "kind": "tongueAttached",
+        "name": "Tongue Test Goomba"
+      },
+      {
+        "kind": "capturedEnemyDrawn",
+        "name": "Tongue Test Goomba"
+      },
+      {
+        "kind": "tongueSwallowed",
+        "name": "Tongue Test Goomba",
+        "length": 0
+      }
+    ]
+  },
+  "chuck": true,
+  "browserErrors": [],
+  "localHtmlGroundChecks": [
+    {
+      "name": "Dr. Octopus",
+      "events": [
+        {
+          "kind": "footAligned",
+          "name": "Dr. Octopus",
+          "delta": 0,
+          "foot": 472
+        }
+      ]
+    },
+    {
+      "name": "Forrest Gump",
+      "events": [
+        {
+          "kind": "footAligned",
+          "name": "Forrest Gump",
+          "delta": 6.850202429149817,
+          "foot": 472
+        }
+      ]
+    },
+    {
+      "name": "Granny",
+      "events": [
+        {
+          "kind": "footAligned",
+          "name": "Granny",
+          "delta": 2.8321428571428555,
+          "foot": 472
+        }
+      ]
+    },
+    {
+      "name": "Kanye + Yoshi",
+      "events": [
+        {
+          "kind": "footAligned",
+          "name": "Kanye + Yoshi",
+          "delta": 4.045454545454561,
+          "foot": 472
+        }
+      ]
+    },
+    {
+      "name": "Katniss + My Little Pony",
+      "events": [
+        {
+          "kind": "footAligned",
+          "name": "Katniss + My Little Pony",
+          "delta": 2.5,
+          "foot": 472
+        }
+      ]
+    },
+    {
+      "name": "Loch Ness Monster",
+      "ground": 472,
+      "events": [
+        {
+          "kind": "footAligned",
+          "name": "Katniss + My Little Pony",
+          "delta": 10,
+          "foot": 482
+        }
+      ]
+    }
+  ],
+  "localHtmlConsole": "ERRORS []",
+  "spriteFootMetadataAssets": 819,
+  "dossierLayouts": [
+    {
+      "width": 1280,
+      "height": 720,
+      "scrollNeeded": false,
+      "fontPx": 11
+    },
+    {
+      "width": 800,
+      "height": 600,
+      "scrollNeeded": false,
+      "fontPx": 10
+    }
+  ],
+  "groundCheckNote": "Alignment records confirm rendered image paths; some legacy characters use other draw paths. Reported hovering characters verified separately in direct local HTML launch."
+}

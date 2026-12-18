@@ -1,0 +1,35 @@
+C-Team v863
+
+Map and profile images
+- Board pointer is drawn from each character's actual gameplay idle renderer, including layered duos and spritesheet crops. Portrait and star fallbacks removed.
+- Pointer uses the active regular team member and has a transparent background. All 80 playable characters checked.
+- Grinch + Max Morph Up header now uses the same valid image shown on its selection card.
+
+Clayface
+- Resolves regular enemies and bosses to their actual playable/supporting forms. Removed Catwoman fallback.
+- Copy range increased to five stars, covering the visible screen.
+- No target, unresolvable target, or failed equip plays the shrink sound and keeps F ready.
+- Borrowing a boss does not require unlocking its playable form and does not unlock it permanently.
+- Successful copied forms retain the existing unlimited borrowed abilities. Returning to Clayface retains the existing F recharge rule.
+
+Temporary Morph Up slot
+- A pickup enters a separate fourth slot rather than borrowing a regular character slot's actor state.
+- Three regular slots remain intact. Morph Up abilities, cooldown identity, special charges, and protection are separate.
+- Switching out returns to the last regular slot. The normal switch cycle includes the temporary fourth slot after the three regular slots.
+- Remaining protection survives switching. Exhausting it removes slot four and restores the last regular character.
+- Player one and player two have independent temporary slots.
+
+Other fixes
+- All six Sauron jump frames use the same visible height as his walking sprite, with feet still anchored correctly.
+- Every valid descending stomp on final Kanye + Yoshi removes one HP, including repeated landings during an old hit timer. Each nonfatal stomp slides him within the fight lane, reversing direction when blocked by the edge.
+
+Validation
+- Clayface normal-enemy copy, boss copy, locked-boss copy, no-target and failed-equip behavior.
+- Pickups while borrowed, real protection loss, slot switching/resume, base-state restoration, and independent co-op slots.
+- Pickup/render and F-action checks for all 42 Morph Ups.
+- All 80 gameplay pointer renders inspected; actual map pointer and Grinch header load checked.
+- Four consecutive Kanye landings through the game update removed HP 4 -> 3 -> 2 -> 1 -> 0; slide verified.
+- Sauron jump-frame visible heights measured against walking height.
+- JavaScript syntax and brief build/update/draw checks across all 24 levels. This is not a full gameplay completion test.
+
+Extract the entire folder and open Start_Game.html.

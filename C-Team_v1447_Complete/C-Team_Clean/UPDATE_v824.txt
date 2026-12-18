@@ -1,0 +1,16 @@
+C-Team v824
+
+Implemented and checked in the browser:
+- Iago uses the TIE fighter crossing speed: (canvas width + 160) / 2.7 pixels per second. Three coconut drops, each with one landing thud. Coconut explosion WebP removed from rendering, manifest and package.
+- Michael Jordan F sprites lowered 3 pixels; standing/walking unchanged.
+- Shang Tsung and Snoopy lowered 3 pixels. T-101 F sprites lowered 3 pixels; walking unchanged.
+- Thanos I Am Inevitable cue plays for the special, not F; selection/pickup cue retained.
+- Bart visually flipped; right-side entrance and leftward attack retained.
+- Marge automatic follow-up and pending shots suppressed during the family special. Normal F remains available afterward.
+- Hank propane flame rendered 3 pixels higher.
+- Little Debbie mascot special uses Share Bear's enemy-burst sound, assets/5ce97f1008d8b2acde35.mp3.
+- Joker/Batmobile renderer uses smooth high-quality scaling instead of nearest-neighbor scaling.
+
+Remaining: a genuinely higher-resolution Batmobile redraw. The built-in image service rejected the redraw, so this build preserves the existing artwork and smooths its rendering. Full end-to-end gameplay playthrough not performed; targeted browser sound, movement, draw-coordinate and helper checks passed.
+
+Extract into a fresh folder and open Start_Local_Test.html.

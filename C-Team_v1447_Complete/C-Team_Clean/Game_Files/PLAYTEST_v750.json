@@ -1,0 +1,328 @@
+{
+  "errors": [],
+  "lift": {
+    "start": {
+      "py": 369.4561680275952,
+      "ly": 425.4561680275952
+    },
+    "end": {
+      "py": 265.12667447239744,
+      "ly": 321.7495856175291,
+      "feet": 321.12667447239744
+    },
+    "carried": true,
+    "movers": 1,
+    "boos": 0
+  },
+  "casper": {
+    "hpBefore": 3,
+    "hpAfter": 2,
+    "patrol": 24.00000000000034,
+    "displacement": 150.96296296296237,
+    "recoil": [
+      {
+        "kind": "stompRecoil",
+        "name": "Casper",
+        "distance": 160.00000000000006
+      }
+    ],
+    "y": 364,
+    "expected": 364,
+    "phase": "ANY ATTACK"
+  },
+  "caves": [
+    {
+      "index": 0,
+      "mode": "underground",
+      "platforms": [
+        {
+          "x": 250,
+          "y": 372,
+          "w": 180
+        },
+        {
+          "x": 510,
+          "y": 317,
+          "w": 180
+        },
+        {
+          "x": 800,
+          "y": 372,
+          "w": 180
+        }
+      ],
+      "end": [
+        {
+          "x": 250,
+          "y": 372,
+          "w": 180,
+          "disabled": false
+        },
+        {
+          "x": 510,
+          "y": 317,
+          "w": 180,
+          "disabled": false
+        },
+        {
+          "x": 800,
+          "y": 372,
+          "w": 180,
+          "disabled": false
+        }
+      ],
+      "lands": [
+        {
+          "feet": 372,
+          "y": 372,
+          "grounded": true
+        },
+        {
+          "feet": 317,
+          "y": 317,
+          "grounded": true
+        },
+        {
+          "feet": 372,
+          "y": 372,
+          "grounded": true
+        }
+      ],
+      "marks": [
+        {
+          "t": 9.000000000000027,
+          "active": false,
+          "surface": 572
+        },
+        {
+          "t": 10.400000000000096,
+          "active": false,
+          "surface": 572
+        },
+        {
+          "t": 11.500000000000151,
+          "active": false,
+          "surface": 572
+        },
+        {
+          "t": 20.400000000000123,
+          "active": false,
+          "surface": 572
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "mode": "underground",
+      "platforms": [
+        {
+          "x": 250,
+          "y": 372,
+          "w": 180
+        },
+        {
+          "x": 510,
+          "y": 317,
+          "w": 180
+        },
+        {
+          "x": 800,
+          "y": 372,
+          "w": 180
+        }
+      ],
+      "end": [
+        {
+          "x": 250,
+          "y": 372,
+          "w": 180,
+          "disabled": false
+        },
+        {
+          "x": 510,
+          "y": 317,
+          "w": 180,
+          "disabled": false
+        },
+        {
+          "x": 800,
+          "y": 372,
+          "w": 180,
+          "disabled": false
+        }
+      ],
+      "lands": [
+        {
+          "feet": 372,
+          "y": 372,
+          "grounded": true
+        },
+        {
+          "feet": 317,
+          "y": 317,
+          "grounded": true
+        },
+        {
+          "feet": 372,
+          "y": 372,
+          "grounded": true
+        }
+      ],
+      "marks": [
+        {
+          "t": 9.000000000000027,
+          "active": false,
+          "warning": true,
+          "surface": 572
+        },
+        {
+          "t": 10.400000000000096,
+          "active": true,
+          "surface": 404,
+          "warning": false
+        },
+        {
+          "t": 11.500000000000151,
+          "active": false,
+          "warning": false,
+          "surface": 572
+        },
+        {
+          "t": 20.400000000000123,
+          "active": true,
+          "surface": 404,
+          "warning": false
+        }
+      ]
+    }
+  ],
+  "fred": {
+    "found": true,
+    "ok": true,
+    "hpBefore": 4,
+    "hp": 3,
+    "move": 182.00000000000728
+  },
+  "hurt": {
+    "played": 1,
+    "events": [
+      {
+        "kind": "shredderHurt"
+      }
+    ],
+    "stats": {
+      "skeletor": {
+        "speed": 3,
+        "jump": 4,
+        "range": 4,
+        "recharge": 5,
+        "power": 4
+      },
+      "shredder": {
+        "speed": 4,
+        "jump": 3,
+        "range": 5,
+        "recharge": 1,
+        "power": 3
+      }
+    }
+  },
+  "boards": [
+    {
+      "level": "pridelands",
+      "story": true
+    },
+    {
+      "level": "gotham",
+      "story": true
+    },
+    {
+      "level": "waterfall",
+      "story": true
+    },
+    {
+      "level": "tokoyo",
+      "story": true
+    },
+    {
+      "level": "goomba",
+      "story": true
+    },
+    {
+      "level": "mountain",
+      "story": true
+    },
+    {
+      "level": "playpen",
+      "story": true
+    },
+    {
+      "level": "wonka",
+      "story": true
+    },
+    {
+      "level": "space",
+      "story": true
+    },
+    {
+      "level": "coral",
+      "story": true
+    },
+    {
+      "level": "jungle",
+      "story": true
+    },
+    {
+      "level": "desert",
+      "story": true
+    },
+    {
+      "level": "dazed",
+      "story": true
+    },
+    {
+      "level": "coonfriends",
+      "story": true
+    },
+    {
+      "level": "andy",
+      "story": true
+    },
+    {
+      "level": "pizza",
+      "story": true
+    },
+    {
+      "level": "spooky",
+      "story": true
+    },
+    {
+      "level": "sentinel",
+      "story": true
+    },
+    {
+      "level": "mills",
+      "story": true
+    },
+    {
+      "level": "meadow",
+      "story": true
+    },
+    {
+      "level": "snow",
+      "story": true
+    },
+    {
+      "level": "evergreen",
+      "story": true
+    },
+    {
+      "level": "lava",
+      "story": true
+    },
+    {
+      "level": "office",
+      "story": true
+    }
+  ]
+}

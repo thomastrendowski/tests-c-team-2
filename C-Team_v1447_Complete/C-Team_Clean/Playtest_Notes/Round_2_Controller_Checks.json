@@ -1,0 +1,139 @@
+{
+  "result": {
+    "start": "select",
+    "selection": {
+      "screen": "select",
+      "phase": {
+        "player": 1,
+        "pick": 3,
+        "ready": true,
+        "label": "TEAM READY"
+      }
+    },
+    "forward": "morphSelect",
+    "back": "select",
+    "forwardAgain": "morphSelect",
+    "afterMorph": "levelSelect",
+    "levelKey": "pridelands",
+    "padBefore": {
+      "screen": "levelSelect",
+      "paused": true,
+      "question": false,
+      "dossier": "none"
+    },
+    "padActions": [
+      {
+        "k": "enter",
+        "screen": "levelSelect"
+      },
+      {
+        "after": "levelFight",
+        "ret": true
+      }
+    ],
+    "launch": {
+      "screen": "play",
+      "audio": [
+        "http://localhost:8765/Game_Files/Game/assets/5c9ffea1ef5e6bf4d16e.mp3",
+        "http://localhost:8765/Game_Files/Game/assets/83a2edea1af65598e1ee.mp3"
+      ],
+      "status": "Awesomeo — The Pride Lands",
+      "save": {
+        "version": 553,
+        "introDone": true,
+        "introStoryDone": true,
+        "setupDone": true,
+        "morphSetupDone": true,
+        "favorites": [
+          "Batman",
+          "Superman",
+          "Wolverine",
+          "Bluey & Bingo",
+          "John Wick",
+          "Oprah"
+        ],
+        "morphFavorites": [
+          "v478:grinch",
+          "extra:bride"
+        ],
+        "completed": {},
+        "stories": {},
+        "draft": [],
+        "morphDraft": [],
+        "harry677": true,
+        "ct774Roster": true,
+        "ct779Roster": true,
+        "powerUp720": {
+          "version": 1,
+          "earned": [],
+          "milestones": {},
+          "morphPowerStages": 0,
+          "morphExtraPowerStages": 0,
+          "morphShieldHP": 1,
+          "morphExtraPowerUses": 3,
+          "redBubbleUnlocked": false,
+          "goldBubbleUnlocked": false
+        },
+        "encounterRewards847": {},
+        "storyboards733": {
+          "introduction": true
+        }
+      },
+      "dialog": false
+    },
+    "leroy": {
+      "started": true,
+      "state": [
+        {
+          "t": 0.6666666666666671,
+          "fired": 2
+        }
+      ],
+      "flames": 2
+    },
+    "gameplayHeld": [
+      "p",
+      "o"
+    ],
+    "busy": {
+      "catActions": true,
+      "leroyActions": true
+    },
+    "mapping": [
+      {
+        "left": "arrowleft",
+        "right": "arrowright",
+        "up": "arrowup",
+        "down": "arrowdown",
+        "jump": "p",
+        "attack": "o",
+        "extra": "[",
+        "swap": "i"
+      },
+      {
+        "left": "a",
+        "right": "d",
+        "up": "w",
+        "down": "s",
+        "jump": "c",
+        "attack": "v",
+        "extra": "x",
+        "swap": "b"
+      }
+    ],
+    "grid": [
+      {
+        "type": "back",
+        "y": 512,
+        "h": 26
+      },
+      {
+        "type": "continue",
+        "y": 512,
+        "h": 26
+      }
+    ]
+  },
+  "errors": [],
+  "missing": []
+}

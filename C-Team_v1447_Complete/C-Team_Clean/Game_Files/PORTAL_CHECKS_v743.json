@@ -1,0 +1,208 @@
+{
+  "twoPlayer": [
+    {
+      "type": "tutorial",
+      "world": 12900,
+      "afterRight": 6642,
+      "side": "right",
+      "bothRight": true,
+      "width": 12900,
+      "returned": true,
+      "afterLeft": 5957,
+      "sameWidth": true,
+      "noBoxes": true
+    },
+    {
+      "type": "cave",
+      "index": 0,
+      "inside": {
+        "mode": "underground",
+        "width": 1200,
+        "wall": {
+          "x": 6610,
+          "w": 150
+        },
+        "cooldown": 0.8166666666666661,
+        "player": {
+          "x": 45,
+          "y": 416,
+          "feet": 472
+        },
+        "bosses": [
+          {
+            "name": "Aladdin on Magic Carpet",
+            "hp": 3,
+            "max": 3,
+            "rule": "ANY ATTACK",
+            "x": 375.0333333333334,
+            "y": 307.97403261303447
+          },
+          {
+            "name": "Iago",
+            "hp": 3,
+            "max": 3,
+            "rule": "JUMP",
+            "x": 713.1333333333337,
+            "y": 278.76680185239843
+          }
+        ]
+      },
+      "bothInside": true,
+      "cleared": true,
+      "outside": {
+        "mode": "outdoor",
+        "width": 12900,
+        "wall": {
+          "x": 6610,
+          "w": 150
+        },
+        "cooldown": 0.8166666666666661,
+        "player": {
+          "x": 6850,
+          "y": 416,
+          "feet": 472
+        },
+        "bosses": []
+      },
+      "bothReturned": true
+    },
+    {
+      "type": "cave",
+      "index": 1,
+      "inside": {
+        "mode": "underground",
+        "width": 1200,
+        "wall": {
+          "x": 10910,
+          "w": 150
+        },
+        "cooldown": 0.8166666666666661,
+        "player": {
+          "x": 45,
+          "y": 416,
+          "feet": 472
+        },
+        "bosses": [
+          {
+            "name": "Aladdin on Magic Carpet",
+            "hp": 3,
+            "max": 3,
+            "rule": "ANY ATTACK",
+            "x": 375.0333333333334,
+            "y": 307.97403261303447
+          },
+          {
+            "name": "Iago",
+            "hp": 3,
+            "max": 3,
+            "rule": "JUMP",
+            "x": 713.1333333333337,
+            "y": 278.76680185239843
+          },
+          {
+            "name": "Jafar",
+            "hp": 3,
+            "max": 3,
+            "rule": "SPECIAL",
+            "x": 914.9166666666671,
+            "y": 367
+          }
+        ]
+      },
+      "bothInside": true,
+      "cleared": true,
+      "outside": {
+        "mode": "outdoor",
+        "width": 12900,
+        "wall": {
+          "x": 10910,
+          "w": 150
+        },
+        "cooldown": 0.8166666666666661,
+        "player": {
+          "x": 11150,
+          "y": 416,
+          "feet": 472
+        },
+        "bosses": []
+      },
+      "bothReturned": true
+    }
+  ],
+  "reverseTrips": [
+    {
+      "world": 12900,
+      "trips": [
+        {
+          "index": 0,
+          "entrySide": "left",
+          "exitSide": "right",
+          "inside": true,
+          "names": [
+            "Aladdin on Magic Carpet",
+            "Iago"
+          ],
+          "hp": [
+            3,
+            3
+          ],
+          "returned": true,
+          "width": 12900
+        },
+        {
+          "index": 1,
+          "entrySide": "left",
+          "exitSide": "right",
+          "inside": true,
+          "names": [
+            "Aladdin on Magic Carpet",
+            "Iago",
+            "Jafar"
+          ],
+          "hp": [
+            3,
+            3,
+            3
+          ],
+          "returned": true,
+          "width": 12900
+        },
+        {
+          "index": 1,
+          "entrySide": "right",
+          "exitSide": "left",
+          "inside": true,
+          "names": [
+            "Aladdin on Magic Carpet",
+            "Iago",
+            "Jafar"
+          ],
+          "hp": [
+            0,
+            0,
+            0
+          ],
+          "returned": true,
+          "width": 12900
+        },
+        {
+          "index": 0,
+          "entrySide": "right",
+          "exitSide": "left",
+          "inside": true,
+          "names": [
+            "Aladdin on Magic Carpet",
+            "Iago"
+          ],
+          "hp": [
+            0,
+            0
+          ],
+          "returned": true,
+          "width": 12900
+        }
+      ]
+    }
+  ],
+  "errors": []
+}

@@ -1,0 +1,20 @@
+{
+  "new_webp_count": 24,
+  "new_webp_bytes": 237048,
+  "retired_assets": [
+    "Game/assets/v731/army-bazooka-sheet.webp",
+    "Game/assets/v731/army-grenade-sheet.webp",
+    "Game/assets/v731/army-radio-sheet.webp",
+    "Game/assets/v731/army-rifle-sheet.webp",
+    "Game/assets/v731/dk-charge-0.webp",
+    "Game/assets/v731/dk-charge-1.webp",
+    "Game/assets/v731/dk-charge-2.webp",
+    "Game/assets/v731/dk-jump-0.webp",
+    "Game/assets/v731/dk-walk-0.webp",
+    "Game/assets/v731/dk-walk-1.webp",
+    "Game/assets/v731/dk-walk-2.webp"
+  ],
+  "retired_asset_bytes": 1077580,
+  "controls_bundle": "controls-v751.js",
+  "retained": "All active shared loaders, sound and character assets"
+}

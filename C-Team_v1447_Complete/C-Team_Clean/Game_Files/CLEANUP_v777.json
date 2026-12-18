@@ -1,0 +1,88 @@
+{
+  "removed": [
+    {
+      "file": "Game/assets/v776/amy-walk-2.webp",
+      "bytes": 4044
+    },
+    {
+      "file": "Game/assets/v776/bowser-walk-0.webp",
+      "bytes": 80580
+    },
+    {
+      "file": "Game/assets/v776/bowser-walk-1.webp",
+      "bytes": 78132
+    },
+    {
+      "file": "Game/assets/v776/bowser-walk-2.webp",
+      "bytes": 80854
+    },
+    {
+      "file": "Game/assets/v776/amy-walk-3.webp",
+      "bytes": 3910
+    },
+    {
+      "file": "Game/assets/v776/bowser-walk-3.webp",
+      "bytes": 77682
+    },
+    {
+      "file": "Game/assets/v776/amy-walk-1.webp",
+      "bytes": 3916
+    },
+    {
+      "file": "Game/assets/v776/amy-walk-0.webp",
+      "bytes": 3996
+    },
+    {
+      "file": "Game/assets/v776/frames.json",
+      "bytes": 1906
+    },
+    {
+      "file": "Game/assets/v774/bowser-walk-0.webp",
+      "bytes": 91576
+    },
+    {
+      "file": "Game/assets/v774/bowser-walk-1.webp",
+      "bytes": 97154
+    },
+    {
+      "file": "Game/assets/v774/bowser-walk-2.webp",
+      "bytes": 90314
+    },
+    {
+      "file": "Game/assets/v774/bowser-walk-3.webp",
+      "bytes": 96234
+    },
+    {
+      "file": "Game/assets/v772/bluey-attack.webp",
+      "bytes": 40658
+    },
+    {
+      "file": "Game/assets/v772/bingo-attack.webp",
+      "bytes": 45088
+    },
+    {
+      "file": "README_v776.txt",
+      "bytes": 1420
+    },
+    {
+      "file": "ARTWORK_v776.txt",
+      "bytes": 1033
+    },
+    {
+      "file": "BUILD_v776.json",
+      "bytes": 2181
+    },
+    {
+      "file": "QA_v776.json",
+      "bytes": 1927
+    },
+    {
+      "file": "Game/assets/v774/bowser-fire.webp",
+      "bytes": 87560
+    }
+  ],
+  "filesRemoved": 20,
+  "uncompressedBytesRemoved": 890165,
+  "retainedWalking": "v775 sprite assets and Amy native DATA498 unchanged",
+  "policy": "Removed rejected v776 walk assets, superseded v774 Bowser walks, superseded v772 single F poses, rejected-version reports. Retained assets needed by dynamic legacy paths."
+}

@@ -1,0 +1,1 @@
+window.__CT638_ART__={"tie": window.__CT648_DATA__[20], "portrait": window.__CT648_DATA__[27]};

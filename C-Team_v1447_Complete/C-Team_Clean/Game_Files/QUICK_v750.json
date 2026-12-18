@@ -1,0 +1,97 @@
+{
+  "errors": [],
+  "support": [
+    {
+      "key": "bee748",
+      "idle": [
+        0
+      ],
+      "moving": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "ok": true,
+      "shots": 3,
+      "cd": 5,
+      "facing": -1,
+      "stats": {
+        "speed": 3,
+        "jump": 3,
+        "range": 3,
+        "recharge": 4,
+        "power": 3,
+        "extraPower": 2
+      }
+    },
+    {
+      "key": "casper749",
+      "idle": [
+        0
+      ],
+      "moving": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "ok": true,
+      "shots": 0,
+      "cd": 5,
+      "facing": 1,
+      "stats": {
+        "speed": 3,
+        "jump": 3,
+        "range": 3,
+        "recharge": 4,
+        "power": 3,
+        "extraPower": 2
+      }
+    },
+    {
+      "key": "apocalypse747",
+      "idle": [
+        1
+      ],
+      "moving": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "ok": true,
+      "shots": 0,
+      "cd": 8.5,
+      "facing": -1,
+      "stats": {
+        "speed": 3,
+        "jump": 3,
+        "range": 3,
+        "recharge": 2,
+        "power": 3,
+        "extraPower": 2
+      }
+    }
+  ],
+  "spooky": {
+    "boos": 0,
+    "lift": [],
+    "stats": {
+      "skeletor": {
+        "speed": 3,
+        "jump": 4,
+        "range": 4,
+        "recharge": 5,
+        "power": 4
+      },
+      "shredder": {
+        "speed": 4,
+        "jump": 3,
+        "range": 5,
+        "recharge": 1,
+        "power": 3
+      }
+    }
+  }
+}

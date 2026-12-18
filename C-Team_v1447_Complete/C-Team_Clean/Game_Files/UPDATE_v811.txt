@@ -1,0 +1,6 @@
+C-TEAM v811
+New transparent Lilo and Stitch jump frames are cropped from the supplied six-pose sheet as WebP. Both characters are drawn together. Lilo and Stitch have three stars except speed, which is two. Their Hawaiian dance freezes targets through the song and for five seconds after it ends.
+Shaq Shaqti's desert backdrop preserves the original Yoshi's Island style composition and adds distant Jafar and cobra statues. Waterfall and Shaq storyboards were updated as WebP.
+Waterfall bosses are Ms. Frizzle, Pocahontas, Lilo & Stitch, and Mulan + Mushu. Pocahontas replaces Olaf as a Morph Up, using Meeko for Action and a screen-wide Colors of the Wind leaf special. Jafar replaces Night King in the desert and becomes a Morph Up. Hobgoblin is Supporting Cast. Night King, Grinch + Max, and The Bride start unlocked as Morph Ups. Doctor Doom joins Hobgoblin in the NYC cave with three HP, vulnerable to any attack; defeating Doom unlocks his Morph Up.
+Moonracer's existing moving dash is retained. Jafar's magic and monster sounds start together. Existing Lilo and Stitch wave and hurt sounds are retained.
+Validation: JavaScript syntax checked and ZIP integrity verified. A full interactive browser and audio playthrough was not completed.

@@ -1,0 +1,23 @@
+{
+  "baseline": "v821",
+  "missing_baseline_files": [],
+  "changed_existing_files": [
+    "Start_Local_Test.html",
+    "Game_Files/Game/index.html",
+    "Game_Files/Game/js/cteam-v664.js",
+    "Game_Files/Game/Local_Test.html",
+    "Game_Files/index.html",
+    "Start_Game.html"
+  ],
+  "baseline_audio_files_preserved": 347,
+  "baseline_audio_files_changed": [],
+  "restored_physical_image_aliases": 24,
+  "restored_portrait_sources": 20,
+  "automatic_portrait_pixel_processing": false,
+  "morph_up_portraits": 42,
+  "browser_sound_metadata_checks": {
+    "total": 42,
+    "failures": 0
+  },
+  "notes": "Every non-temporary v821 file retained. Original legacy portrait scripts remain available but are not loaded. The v823 portrait helper uses fixed alpha images and original character frames."
+}

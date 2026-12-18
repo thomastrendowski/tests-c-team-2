@@ -1,0 +1,14 @@
+INITIALIZED 884
+CATALOG 274
+PASS Local Test has Wonder Woman immediately, with no unlock notification or pause
+PASS Normal Story locks Wonder Woman until Jungle boss defeat or existing Jungle completion
+PASS Wonder Woman selection resolves the supplied MP3, outside attack sounds
+PASS Wonder Woman walks through all seven supplied poses and uses physical WebP frames
+PASS Dash winds into fourth pose, holds it until stopping, and moves at 1800 px/s
+PASS Superman and Green Lantern feet meet the actor ground line for idle, walk and attack poses
+PASS Lantern emits only on his sixth/final F frame and uses Ganon magic sound
+PASS Justice League helpers use cycling Supporting Cast art, grounded run/cast phases and downward lasers
+PASS Standing Superman lasers also travel downward
+PASS Actual movement advances Wonder Woman through all seven walking frames
+PASS Hamburglar cleanup preserves all frame dimensions and removes the stray cape
+TOTAL 11 v884 checks

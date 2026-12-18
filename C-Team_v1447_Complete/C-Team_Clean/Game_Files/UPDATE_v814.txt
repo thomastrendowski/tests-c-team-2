@@ -1,0 +1,13 @@
+C-TEAM v814
+
+Mulan & Mushu is now the displayed duo name throughout the game. Existing saved favorite names migrate to the new spelling. Walking and horse animation use a 7 FPS clock. Jump and attack poses use a common scale based on Mulan's standing sprite, so kneeling poses no longer become oversized. Horse scale is retained.
+
+With Mulan leading, Action uses Dragon Bomb. With Mushu leading, Action reuses Bowser's actual fireball code, art, sound and damage path. Both leaders share the same attack cooldown; switching does not reset it. Mushu's fireball originates at his mouth and continues if the player swaps afterward. Bowser's own behavior is retained.
+
+The avalanche grows wider than the viewport and taller than the screen at full force. Its screen sweep and return-to-start behavior are preserved. Only the existing Technodrome ground rumble plays; the Shredder voice track is removed from this move.
+
+Kanye + Yoshi now unlock after Goomba Gauntlet in normal progression. The usual selected starting favorites and all-unlocked Local Test rules are preserved.
+
+Pocahontas and Jafar are explicitly registered in the Morph Up portrait loader and appear in the alphabetical Morph Up list. Both receive working WebP portraits derived from their existing sprites. Pocahontas also has an explicit player drawing handler, working Meeko Action input, and corrected dossier copy describing Meeko as Action and Colors of the Wind as Special. Jafar remains the desert Morph Up, with his staff magic and Cobra Rush.
+
+Checks: JavaScript syntax; full script initialization; dossier names and portrait registry; Pocahontas drawing and Meeko input; both Morph Up equip paths; Mulan bomb versus Mushu fireball; shared cooldown through swapping; avalanche reset and rumble-only events; normal Kanye/Yoshi unlock before and after Goomba Gauntlet; 7 FPS animation clock; original Bowser fireball smoke test; all seven new WebP files decode with alpha. Rendered frame inspection covered the adjusted Mulan poses, enlarged avalanche, Pocahontas and Jafar. No full manual browser playthrough or live audio listening test was performed.

@@ -1,0 +1,8 @@
+Built-in image generation was used for Bane, Snap, and the Rice Crispy Treat projectile. The final sprites are cropped into independent transparent WebP frames for the game.
+
+Bane: production 2D platform game sprite sheet, transparent background; The Dark Knight Rises Bane with bald head, breathing mask, olive tactical vest, dark cargo trousers and boots; crisp 16-bit pixel art; walking cycle and punching animation; generous gutters, consistent scale and baseline. Only the first three walking frames are used.
+Snap: recognizable Rice Krispies elf, red SNAP cap, white hair, pointed ears, white shirt, blue neckerchief, yellow trousers and brown shoes; crisp 16-bit pixel art; walking cycle plus four throwing frames. Walking revision: four consecutive side-view grounded walk-cycle poses with legs passing and alternating strides, stable size/baseline, Leo-style animation readability, transparent background.
+Rice Crispy Treat: one golden rectangular puffed-rice and marshmallow cereal treat in three-quarter view, crisp 16-bit pixel art, dark outline, transparent background, no wrapper, plate, text, shadow or character.
+
+Meeko: ORIGINAL existing source artwork only. The generated replacement was rejected and is not included or referenced in this build. The original art was exported as WebP; no pose changes.
+Megazord, Xena, Pooh, army men, and storyboards: reuse existing artwork. Newly referenced conversions and storyboard thumbnails are WebP.

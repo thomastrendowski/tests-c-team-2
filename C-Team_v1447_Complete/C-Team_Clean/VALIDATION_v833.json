@@ -1,0 +1,110 @@
+{
+  "combat_and_cave": {
+    "result": {
+      "contact": {
+        "copied": true,
+        "before": "Goomba",
+        "restored": true,
+        "row": 94,
+        "lock": 11.984,
+        "events": [
+          {
+            "kind": "dossierContactRestored"
+          }
+        ]
+      },
+      "joker": {
+        "logs": [
+          "http://localhost:8765/assets/v807/engine-idle.mp3",
+          "http://localhost:8765/assets/v831/riddler-transform.mp3"
+        ],
+        "fire": 0.9
+      },
+      "motaro": [
+        "http://localhost:8765/assets/v833/motaro-select.mp3"
+      ],
+      "clay": [
+        "http://localhost:8765/assets/v831/clayface-hurt.mp3"
+      ],
+      "cave": {
+        "platforms": 2,
+        "samples": [
+          [
+            {
+              "name": "Iago",
+              "x": 657,
+              "y": 254.28276899082834
+            },
+            {
+              "name": "Aladdin on Magic Carpet",
+              "x": 277.90000000000003,
+              "y": 286.47811283745136
+            }
+          ],
+          [
+            {
+              "name": "Iago",
+              "x": 602,
+              "y": 240.90366595741096
+            },
+            {
+              "name": "Aladdin on Magic Carpet",
+              "x": 359.9000000000005,
+              "y": 316.4537051718134
+            }
+          ],
+          [
+            {
+              "name": "Iago",
+              "x": 547,
+              "y": 266.7326397379319
+            },
+            {
+              "name": "Aladdin on Magic Carpet",
+              "x": 441.90000000000094,
+              "y": 319.56671647771685
+            }
+          ],
+          [
+            {
+              "name": "Iago",
+              "x": 492,
+              "y": 283.76588142571444
+            },
+            {
+              "name": "Aladdin on Magic Carpet",
+              "x": 523.9000000000013,
+              "y": 290.031535560434
+            }
+          ]
+        ]
+      },
+      "optimus": "http://localhost:8765/assets/v787/optimus-1.webp",
+      "doc": [
+        "http://localhost:8765/assets/v782/doc-idle-0.webp",
+        "http://localhost:8765/assets/v770/doc-throw-1.webp",
+        "http://localhost:8765/assets/v770/doc-throw-2.webp",
+        "http://localhost:8765/assets/v782/doc-idle-0.webp"
+      ]
+    },
+    "errors": []
+  },
+  "transformation_recharge": {
+    "lock": {
+      "frozen": 12,
+      "returned": true,
+      "remaining": 11.95,
+      "blocked": true,
+      "ready": true
+    },
+    "errors": []
+  },
+  "visual_checks": [
+    "Optimus selection hover shows native robot idle",
+    "Doc Ock windup uses intact native pose with matching body anchor"
+  ],
+  "notes": [
+    "Browser loading optimization was QA-only; shipped loader unchanged.",
+    "Clayface copied form contact tested through the normal simulation step."
+  ]
+}

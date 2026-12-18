@@ -1,0 +1,10 @@
+{
+  "unchanged_existing_art_and_payload_files": 451,
+  "changed_existing_art_files": [],
+  "removed_old_jungle_audio": [
+    "Game_Files/Game/assets/f53b4ba215579c50d9a4.mp3"
+  ],
+  "main_menu_background": "Preserved byte-for-byte with all existing artwork",
+  "new_sheets": "Lossless WebP, unchanged pixel dimensions and RGBA data",
+  "jungle_and_hurt_audio": "Exact supplied MP3 bytes"
+}

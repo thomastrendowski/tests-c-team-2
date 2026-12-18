@@ -1,0 +1,10 @@
+C-Team v858 complete game
+
+Tokyo: removed the timed crossing Yeti. Added Supporting Cast patrols: Megatron at 98px (half his 196px Supporting Cast size), Abominable Snowman, Dennis Rodman, Rex and Troll Moe. Clayface copies their registered identities. Corrected Rex art facing.
+Godzilla: expanded attack hitbox to the complete rendered sprite bounds.
+Timed force fields: two seconds on, two seconds off, including special-only fields.
+Goomba Gauntlet: Flying Koopas patrol in an airborne lane above nearby platforms, blocks and pipes, while remaining attackable. Piranha Plants lowered 10px and excluded from falling-character recovery. Replaced the solo second Larry with Supporting Cast Metroid, retaining the earlier Larry/Peach encounter.
+Waterfall: replaced Duffman patrols with canonical Wonder Woman; enemy Pocahontas reduced from 122.5px to 84px.
+Morph Ups: Clayface no longer intercepts the rendering and controls of a collected foreign Morph Up. Borrowed F attacks can repeat according to Clayface's existing unlimited borrowed-power behavior. Returning to Clayface clears Wonder Woman's action.
+
+Validation: see VALIDATION_v858.json. Targeted browser checks, not a complete playthrough of every level. Existing offline assets, storyboards, audio and previous fixes preserved.
