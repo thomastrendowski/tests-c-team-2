@@ -1,0 +1,8 @@
+v751 artwork preparation
+All new shipped art is selectively cropped from supplied sheets and encoded as transparent WebP. Files are in Game/assets/v751/.
+Diddy + Yoshi: four WALK poses plus the green-shell ITEM HOLD attack pose from the supplied Retro Dinosaur Rider Sprite Sheet.
+Diddy & Dynamo: four WALK poses and one ground attack pose from the supplied Retro Monkey Rider Sprite Sheet, with connected backdrop extraction.
+Orko & Battle Cat: four mounted poses plus one mounted magic attack pose and one purple spell effect from the supplied Orko and Battle Cat Sprite Sheet.
+Donkey Kong & Rambi: recropped the full source donkey_kong_rambi_sprite_sheet(1).webp; four walks, three charge poses and one jump pose. Earlier frame rectangles cut off the face/horn.
+Built-in image editing was attempted for cleanup but did not produce accepted output. None of that generated output is used. Prompt: extract four mounted walk poses and one green-shell hold pose, transparent background, no labels or cropped limbs; separately repair the clipped DK/Rambi crop. Final shipped assets use the supplied source artwork, with deterministic extraction and WebP encoding.
+No new audio. Apocalypse F clip and Mordor quake clip are reused. Shells, feathers and the forcefield are drawn by the game.

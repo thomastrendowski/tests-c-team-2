@@ -1,0 +1,9 @@
+V728 ARTWORK
+
+New imagery is WebP: a grayscale Kansas farm background and six transparent Timon frames shared by the first-level miniboss and Supporting Cast. No extra copy is embedded for the Supporting Cast.
+
+Kansas source: generated farm panorama, 1672 x 941, converted to grayscale and resized to 1280 x 720 WebP. Prompt direction: monochrome Kansas farm side-scrolling game background with open sky, distant farm scenery and a ground horizon fitting the existing platformer.
+
+Timon source: generated transparent 3-column, 2-row character sheet, 1536 x 1024. Three walking frames and ready/kick/recovery frames were separately cropped, resized and encoded as WebP. Prompt direction: consistent pixel-art Timon walking and kick poses with transparent backgrounds and separated frames. Body and foot anchors preserve placement despite the tail extending beyond the body.
+
+The attached C-Team_Mid-Boss_Sting.mp3 is used unchanged (approximately 2.53 seconds). Existing game sounds and portal/tornado art are reused.

@@ -1,0 +1,516 @@
+{
+  "build": "784",
+  "prime": [
+    {
+      "src": "v783/optimus-walk-0.webp",
+      "a": [
+        -86.38636363636364,
+        -210,
+        172.77272727272728,
+        210
+      ],
+      "m": {
+        "a": 1,
+        "d": 1,
+        "e": 228,
+        "f": 472
+      },
+      "h": 220
+    },
+    {
+      "src": "v783/optimus-walk-1.webp",
+      "a": [
+        -62.52272727272727,
+        -210,
+        125.04545454545455,
+        210
+      ],
+      "m": {
+        "a": 1,
+        "d": 1,
+        "e": 228,
+        "f": 472
+      },
+      "h": 220
+    },
+    {
+      "src": "v783/optimus-walk-2.webp",
+      "a": [
+        -85.43181818181819,
+        -210,
+        170.86363636363637,
+        210
+      ],
+      "m": {
+        "a": 1,
+        "d": 1,
+        "e": 228,
+        "f": 472
+      },
+      "h": 220
+    },
+    {
+      "src": "v783/optimus-walk-3.webp",
+      "a": [
+        -61.56818181818182,
+        -210,
+        123.13636363636364,
+        210
+      ],
+      "m": {
+        "a": 1,
+        "d": 1,
+        "e": 228,
+        "f": 472
+      },
+      "h": 220
+    }
+  ],
+  "poca": {
+    "stats": {
+      "speed": 2,
+      "jump": 5,
+      "range": 2,
+      "recharge": 3,
+      "power": 4
+    },
+    "first": [
+      {
+        "src": "embedded",
+        "a": [
+          -34.917040358744394,
+          -85.04932735426009,
+          69.83408071748879,
+          87
+        ],
+        "m": {
+          "a": 1,
+          "d": 1,
+          "e": 228,
+          "f": 472
+        },
+        "h": 223
+      }
+    ],
+    "second": [
+      {
+        "src": "embedded",
+        "a": [
+          -34.917040358744394,
+          -85.04932735426009,
+          69.83408071748879,
+          87
+        ],
+        "m": {
+          "a": 1,
+          "d": 1,
+          "e": 228,
+          "f": 472
+        },
+        "h": 223
+      }
+    ]
+  },
+  "ralph": {
+    "standard": 0,
+    "riddler": 1
+  },
+  "bowser": {
+    "start": 1,
+    "draws": [
+      {
+        "src": "v783/bowser-fireball.webp",
+        "a": [
+          -21,
+          -20,
+          42,
+          40
+        ],
+        "m": {
+          "a": 1,
+          "d": 1,
+          "e": 264,
+          "f": 422
+        },
+        "h": 100
+      },
+      {
+        "src": "v774/bowser-idle.webp",
+        "a": [
+          -63.247058823529414,
+          -108.6078431372549,
+          126.49411764705883,
+          107.6078431372549
+        ],
+        "m": {
+          "a": 1,
+          "d": 1,
+          "e": 228,
+          "f": 477
+        },
+        "h": 245
+      }
+    ]
+  },
+  "crash": {
+    "rise": 258.56,
+    "apexTime": 0.54,
+    "impact": true
+  },
+  "hob": {
+    "lift": 60,
+    "flying": true,
+    "audio": true,
+    "remaining": 3,
+    "portrait": "assets/v783/hobgoblin-portrait.webp"
+  },
+  "mega": {
+    "earlyShots": 0,
+    "charged": []
+  },
+  "iron": {
+    "flyingAudio": true,
+    "landing": [
+      {
+        "src": "embedded",
+        "a": [
+          -49.46666666666666,
+          -89.69230362329728,
+          91.86666666666666,
+          89.69230769230768
+        ],
+        "m": {
+          "a": 1,
+          "d": 1,
+          "e": 228,
+          "f": 500.26666259765625
+        },
+        "foot": 113,
+        "h": 165
+      }
+    ]
+  },
+  "jordan": [
+    {
+      "src": "jordan-walk-0.webp",
+      "loaded": true
+    },
+    {
+      "src": "jordan-walk-1.webp",
+      "loaded": true
+    },
+    {
+      "src": "jordan-walk-2.webp",
+      "loaded": true
+    },
+    {
+      "src": "jordan-walk-3.webp",
+      "loaded": true
+    }
+  ],
+  "morphs": [
+    {
+      "name": "Amy Rose",
+      "equipped": true,
+      "drawn": 1,
+      "aligned": 1,
+      "foot": 472
+    },
+    {
+      "name": "Barbarian Homer + Mage Marge",
+      "equipped": true,
+      "drawn": 2,
+      "aligned": 2,
+      "foot": 472
+    },
+    {
+      "name": "Bowser",
+      "equipped": true,
+      "drawn": 1,
+      "aligned": 1,
+      "foot": 476
+    },
+    {
+      "name": "Charizard",
+      "equipped": true,
+      "drawn": 1,
+      "aligned": 1,
+      "foot": 472
+    },
+    {
+      "name": "Clayface",
+      "equipped": true,
+      "drawn": 1,
+      "aligned": 1,
+      "foot": 472
+    },
+    {
+      "name": "Count Chocula",
+      "equipped": true,
+      "drawn": 1,
+      "aligned": 1,
+      "foot": 472
+    },
+    {
+      "name": "Crash Bandicoot",
+      "equipped": true,
+      "drawn": 1,
+      "aligned": 1,
+      "foot": 472
+    },
+    {
+      "name": "Darth Maul",
+      "equipped": true,
+      "drawn": 1,
+      "aligned": 1,
+      "foot": 472
+    },
+    {
+      "name": "Death Star",
+      "equipped": true,
+      "drawn": 1,
+      "aligned": 1,
+      "foot": 472
+    },
+    {
+      "name": "Dr. Doom",
+      "equipped": true,
+      "drawn": 1,
+      "aligned": 1,
+      "foot": 472
+    },
+    {
+      "name": "Frodo + Gimli",
+      "equipped": true,
+      "drawn": 1,
+      "aligned": 1,
+      "foot": 472
+    },
+    {
+      "name": "Goku",
+      "equipped": true,
+      "drawn": 1,
+      "aligned": 1,
+      "foot": 472
+    },
+    {
+      "name": "Grinch + Max",
+      "equipped": true,
+      "drawn": 1,
+      "aligned": 1,
+      "foot": 472
+    },
+    {
+      "name": "Hobgoblin",
+      "equipped": true,
+      "drawn": 1,
+      "aligned": 1,
+      "foot": 472
+    },
+    {
+      "name": "Iron Man",
+      "equipped": true,
+      "drawn": 1,
+      "aligned": 1,
+      "foot": 472
+    },
+    {
+      "name": "John Wick",
+      "equipped": true,
+      "drawn": 1,
+      "aligned": 1,
+      "foot": 472
+    },
+    {
+      "name": "Joker + Batmobile",
+      "equipped": true,
+      "drawn": 1,
+      "aligned": 1,
+      "foot": 472
+    },
+    {
+      "name": "King Kong",
+      "equipped": true,
+      "drawn": 1,
+      "aligned": 1,
+      "foot": 472
+    },
+    {
+      "name": "Leroy Jenkins",
+      "equipped": true,
+      "drawn": 1,
+      "aligned": 1,
+      "foot": 472
+    },
+    {
+      "name": "Maleficent",
+      "equipped": true,
+      "drawn": 1,
+      "aligned": 1,
+      "foot": 472
+    },
+    {
+      "name": "McFly + DeLorean",
+      "equipped": true,
+      "drawn": 1,
+      "aligned": 1,
+      "foot": 472
+    },
+    {
+      "name": "Mega Man",
+      "equipped": true,
+      "drawn": 1,
+      "aligned": 1,
+      "foot": 472
+    },
+    {
+      "name": "Megazord",
+      "equipped": true,
+      "drawn": 1,
+      "aligned": 1,
+      "foot": 472
+    },
+    {
+      "name": "Michael Jordan",
+      "equipped": true,
+      "drawn": 1,
+      "aligned": 1,
+      "foot": 472
+    },
+    {
+      "name": "Michael Myers",
+      "equipped": true,
+      "drawn": 1,
+      "aligned": 1,
+      "foot": 472
+    },
+    {
+      "name": "Michelangelo",
+      "equipped": true,
+      "drawn": 1,
+      "aligned": 1,
+      "foot": 472
+    },
+    {
+      "name": "Miss Piggy",
+      "equipped": true,
+      "drawn": 1,
+      "aligned": 1,
+      "foot": 472
+    },
+    {
+      "name": "Ms. Pac-Man",
+      "equipped": true,
+      "drawn": 1,
+      "aligned": 1,
+      "foot": 472
+    },
+    {
+      "name": "Night King",
+      "equipped": true,
+      "drawn": 1,
+      "aligned": 1,
+      "foot": 472
+    },
+    {
+      "name": "Olaf",
+      "equipped": true,
+      "drawn": 1,
+      "aligned": 1,
+      "foot": 472
+    },
+    {
+      "name": "Randall",
+      "equipped": true,
+      "drawn": 1,
+      "aligned": 1,
+      "foot": 472
+    },
+    {
+      "name": "Randy Marsh",
+      "equipped": true,
+      "drawn": 1,
+      "aligned": 1,
+      "foot": 472
+    },
+    {
+      "name": "Shaggy + Mystery Machine",
+      "equipped": true,
+      "drawn": 1,
+      "aligned": 1,
+      "foot": 472
+    },
+    {
+      "name": "Shang Tsung",
+      "equipped": true,
+      "drawn": 1,
+      "aligned": 1,
+      "foot": 472
+    },
+    {
+      "name": "Snoopy + Woodstock",
+      "equipped": true,
+      "drawn": 1,
+      "aligned": 1,
+      "foot": 472
+    },
+    {
+      "name": "Storm",
+      "equipped": true,
+      "drawn": 1,
+      "aligned": 1,
+      "foot": 472
+    },
+    {
+      "name": "Supergirl",
+      "equipped": true,
+      "drawn": 1,
+      "aligned": 1,
+      "foot": 472
+    },
+    {
+      "name": "T-101",
+      "equipped": true,
+      "drawn": 1,
+      "aligned": 1,
+      "foot": 472
+    },
+    {
+      "name": "Thanos",
+      "equipped": true,
+      "drawn": 1,
+      "aligned": 1,
+      "foot": 472
+    },
+    {
+      "name": "The Bride",
+      "equipped": true,
+      "drawn": 1,
+      "aligned": 1,
+      "foot": 472
+    },
+    {
+      "name": "Uncle Eddie + RV",
+      "equipped": true,
+      "drawn": 1,
+      "aligned": 1,
+      "foot": 472
+    },
+    {
+      "name": "Woody",
+      "equipped": true,
+      "drawn": 1,
+      "aligned": 1,
+      "foot": 472
+    }
+  ],
+  "vader": {
+    "portrait": "http://cteam.local/Game/assets/v765/vader-portrait.webp"
+  },
+  "dossier": {
+    "gap": 2,
+    "scroll": 685,
+    "client": 685
+  },
+  "errors": []
+}

@@ -1,0 +1,1068 @@
+{
+  "build": 850,
+  "previousBuild": 849,
+  "method": "Deterministic Chromium integration checks and canvas instrumentation. All 42 visible-body checks preceded the final generic-revert cleanup; Bowser, Frodo + Gimli, Grinch + Max and Michael Myers were rechecked after it. The last optimization only caches image-source classification and preserves the original drawing condition. This is not a full manual campaign or target-PC performance certification.",
+  "regression": {
+    "errors": [],
+    "tests": {
+      "sparkles": {
+        "frames": [
+          {
+            "width": 107,
+            "height": 101
+          },
+          {
+            "width": 194,
+            "height": 427
+          },
+          {
+            "width": 247,
+            "height": 473
+          },
+          {
+            "width": 305,
+            "height": 504
+          },
+          {
+            "width": 263,
+            "height": 483
+          },
+          {
+            "width": 263,
+            "height": 483
+          },
+          {
+            "width": 230,
+            "height": 405
+          },
+          {
+            "width": 117,
+            "height": 371
+          }
+        ],
+        "reusesSparkle": true
+      },
+      "myers": {
+        "before": {
+          "final": "sebastian",
+          "baseRow": 76
+        },
+        "after": {
+          "extra": "myers",
+          "transform": false,
+          "shield": 3
+        },
+        "myersDrawn": true,
+        "visiblePixels": 3950,
+        "height": 124
+      },
+      "hurtRevert": {
+        "final": "sebastian",
+        "normalName": "Li'l Sebastian"
+      },
+      "ivy": [
+        {
+          "dir": -1,
+          "index": 0,
+          "draws": [
+            {
+              "frame": 0,
+              "scaleX": 1,
+              "args": [
+                -35.40763358778626,
+                -103.5236641221374,
+                83.993893129771,
+                103.5236641221374
+              ]
+            }
+          ]
+        },
+        {
+          "dir": -1,
+          "index": 1,
+          "draws": [
+            {
+              "frame": 1,
+              "scaleX": 1,
+              "args": [
+                -29.056488549618322,
+                -103.5236641221374,
+                75.26106870229007,
+                103.5236641221374
+              ]
+            }
+          ]
+        },
+        {
+          "dir": -1,
+          "index": 2,
+          "draws": [
+            {
+              "frame": 2,
+              "scaleX": 1,
+              "args": [
+                -35.566412213740456,
+                -103.8412213740458,
+                87.64580152671756,
+                103.8412213740458
+              ]
+            }
+          ]
+        },
+        {
+          "dir": -1,
+          "index": 3,
+          "draws": [
+            {
+              "frame": 3,
+              "scaleX": 1,
+              "args": [
+                -26.03969465648855,
+                -104,
+                65.73435114503818,
+                104
+              ]
+            }
+          ]
+        },
+        {
+          "dir": 1,
+          "index": 0,
+          "draws": [
+            {
+              "frame": 0,
+              "scaleX": -1,
+              "args": [
+                -35.40763358778626,
+                -103.5236641221374,
+                83.993893129771,
+                103.5236641221374
+              ]
+            }
+          ]
+        },
+        {
+          "dir": 1,
+          "index": 1,
+          "draws": [
+            {
+              "frame": 1,
+              "scaleX": -1,
+              "args": [
+                -29.056488549618322,
+                -103.5236641221374,
+                75.26106870229007,
+                103.5236641221374
+              ]
+            }
+          ]
+        },
+        {
+          "dir": 1,
+          "index": 2,
+          "draws": [
+            {
+              "frame": 2,
+              "scaleX": -1,
+              "args": [
+                -35.566412213740456,
+                -103.8412213740458,
+                87.64580152671756,
+                103.8412213740458
+              ]
+            }
+          ]
+        },
+        {
+          "dir": 1,
+          "index": 3,
+          "draws": [
+            {
+              "frame": 3,
+              "scaleX": -1,
+              "args": [
+                -26.03969465648855,
+                -104,
+                65.73435114503818,
+                104
+              ]
+            }
+          ]
+        }
+      ],
+      "fromSebastian": [
+        {
+          "name": "Amy Rose",
+          "equip": true,
+          "pixels": 2245,
+          "state": {
+            "bowser": false,
+            "screen": "play",
+            "question": false,
+            "shield": 3
+          },
+          "baseRestored": true,
+          "baseRow": true
+        },
+        {
+          "name": "Barbarian Homer + Mage Marge",
+          "equip": true,
+          "pixels": 4804,
+          "state": {
+            "extra": "homer",
+            "bowser": false,
+            "screen": "play",
+            "question": false,
+            "shield": 3
+          },
+          "baseRestored": true,
+          "baseRow": true
+        },
+        {
+          "name": "Bowser",
+          "equip": true,
+          "pixels": 10238,
+          "state": {
+            "bowser": true,
+            "screen": "play",
+            "question": false,
+            "shield": 3
+          },
+          "baseRestored": true,
+          "baseRow": true,
+          "clean": true
+        },
+        {
+          "name": "Charizard",
+          "equip": true,
+          "pixels": 9280,
+          "state": {
+            "v440": "charizard",
+            "bowser": false,
+            "screen": "play",
+            "question": false,
+            "shield": 3
+          },
+          "baseRestored": true,
+          "baseRow": true
+        },
+        {
+          "name": "Count Chocula",
+          "equip": true,
+          "pixels": 3259,
+          "state": {
+            "bowser": false,
+            "screen": "play",
+            "question": false,
+            "shield": 3
+          },
+          "baseRestored": true,
+          "baseRow": true
+        },
+        {
+          "name": "Crash Bandicoot",
+          "equip": true,
+          "pixels": 3087,
+          "state": {
+            "npc": "crash623",
+            "bowser": false,
+            "screen": "play",
+            "question": false,
+            "shield": 3
+          },
+          "baseRestored": true,
+          "baseRow": true
+        },
+        {
+          "name": "Darth Maul",
+          "equip": true,
+          "pixels": 4259,
+          "state": {
+            "npc": "maul620",
+            "bowser": false,
+            "screen": "play",
+            "question": false,
+            "shield": 3
+          },
+          "baseRestored": true,
+          "baseRow": true
+        },
+        {
+          "name": "Death Star",
+          "equip": true,
+          "pixels": 45313,
+          "state": {
+            "vehicle": "death",
+            "bowser": false,
+            "screen": "play",
+            "question": false,
+            "shield": 3
+          },
+          "baseRestored": true,
+          "baseRow": true
+        },
+        {
+          "name": "Dr. Doom",
+          "equip": true,
+          "pixels": 4394,
+          "state": {
+            "extra": "doom",
+            "bowser": false,
+            "screen": "play",
+            "question": false,
+            "shield": 3
+          },
+          "baseRestored": true,
+          "baseRow": true
+        },
+        {
+          "name": "Frodo + Gimli",
+          "equip": true,
+          "pixels": 5582,
+          "state": {
+            "duo": "frodo",
+            "bowser": false,
+            "screen": "play",
+            "question": false,
+            "shield": 3
+          },
+          "baseRestored": true,
+          "baseRow": true,
+          "clean": true
+        },
+        {
+          "name": "Goku",
+          "equip": true,
+          "pixels": 2908,
+          "state": {
+            "v440": "goku",
+            "bowser": false,
+            "screen": "play",
+            "question": false,
+            "shield": 3
+          },
+          "baseRestored": true,
+          "baseRow": true
+        },
+        {
+          "name": "Grinch + Max",
+          "equip": true,
+          "pixels": 2998,
+          "state": {
+            "duo": "grinch",
+            "bowser": false,
+            "screen": "play",
+            "question": false,
+            "shield": 3
+          },
+          "baseRestored": true,
+          "baseRow": true,
+          "clean": true
+        },
+        {
+          "name": "Iron Man",
+          "equip": true,
+          "pixels": 2876,
+          "state": {
+            "bowser": false,
+            "screen": "play",
+            "question": false,
+            "shield": 3
+          },
+          "baseRestored": true,
+          "baseRow": true
+        },
+        {
+          "name": "Jafar",
+          "equip": true,
+          "pixels": 4206,
+          "state": {
+            "npc": "jafar743",
+            "bowser": false,
+            "screen": "play",
+            "question": false,
+            "shield": 3
+          },
+          "baseRestored": true,
+          "baseRow": true
+        },
+        {
+          "name": "John Wick",
+          "equip": true,
+          "pixels": 3851,
+          "state": {
+            "extra": "johnWick",
+            "bowser": false,
+            "screen": "play",
+            "question": false,
+            "shield": 3
+          },
+          "baseRestored": true,
+          "baseRow": true
+        },
+        {
+          "name": "Joker + Batmobile",
+          "equip": true,
+          "pixels": 11535,
+          "state": {
+            "vehicle": "joker",
+            "bowser": false,
+            "screen": "play",
+            "question": false,
+            "shield": 3
+          },
+          "baseRestored": true,
+          "baseRow": true
+        },
+        {
+          "name": "King Kong",
+          "equip": true,
+          "pixels": 14003,
+          "state": {
+            "bowser": false,
+            "screen": "play",
+            "question": false,
+            "shield": 3
+          },
+          "baseRestored": true,
+          "baseRow": true
+        },
+        {
+          "name": "Kool-Aid Man",
+          "equip": true,
+          "pixels": 6456,
+          "state": {
+            "npc": "koolaid760",
+            "bowser": false,
+            "screen": "play",
+            "question": false,
+            "shield": 3
+          },
+          "baseRestored": true,
+          "baseRow": true
+        },
+        {
+          "name": "Leroy Jenkins",
+          "equip": true,
+          "pixels": 10187,
+          "state": {
+            "final": "leroy",
+            "bowser": false,
+            "screen": "play",
+            "question": false,
+            "shield": 3
+          },
+          "baseRestored": true,
+          "baseRow": true
+        },
+        {
+          "name": "Maleficent",
+          "equip": true,
+          "pixels": 4247,
+          "state": {
+            "npc": "fairy629",
+            "bowser": false,
+            "screen": "play",
+            "question": false,
+            "shield": 3
+          },
+          "baseRestored": true,
+          "baseRow": true
+        },
+        {
+          "name": "McFly + DeLorean",
+          "equip": true,
+          "pixels": 16748,
+          "state": {
+            "vehicle": "delorean",
+            "bowser": false,
+            "screen": "play",
+            "question": false,
+            "shield": 3
+          },
+          "baseRestored": true,
+          "baseRow": true
+        },
+        {
+          "name": "Mega Man",
+          "equip": true,
+          "pixels": 4239,
+          "state": {
+            "npc": "megaman616",
+            "bowser": false,
+            "screen": "play",
+            "question": false,
+            "shield": 3
+          },
+          "baseRestored": true,
+          "baseRow": true
+        },
+        {
+          "name": "Megazord",
+          "equip": true,
+          "pixels": 11014,
+          "state": {
+            "extra": "mkMega",
+            "bowser": false,
+            "screen": "play",
+            "question": false,
+            "shield": 3
+          },
+          "baseRestored": true,
+          "baseRow": true
+        },
+        {
+          "name": "Michael Jordan",
+          "equip": true,
+          "pixels": 2398,
+          "state": {
+            "extra": "jordan",
+            "bowser": false,
+            "screen": "play",
+            "question": false,
+            "shield": 3
+          },
+          "baseRestored": true,
+          "baseRow": true
+        },
+        {
+          "name": "Michael Myers",
+          "equip": true,
+          "pixels": 3803,
+          "state": {
+            "extra": "myers",
+            "bowser": false,
+            "screen": "play",
+            "question": false,
+            "shield": 3
+          },
+          "baseRestored": true,
+          "baseRow": true,
+          "clean": true
+        },
+        {
+          "name": "Michelangelo",
+          "equip": true,
+          "pixels": 3815,
+          "state": {
+            "bowser": false,
+            "screen": "play",
+            "question": false,
+            "shield": 3
+          },
+          "baseRestored": true,
+          "baseRow": true
+        },
+        {
+          "name": "Miss Piggy",
+          "equip": true,
+          "pixels": 2359,
+          "state": {
+            "bowser": false,
+            "screen": "play",
+            "question": false,
+            "shield": 3
+          },
+          "baseRestored": true,
+          "baseRow": true
+        },
+        {
+          "name": "Ms. Pac-Man",
+          "equip": true,
+          "pixels": 2876,
+          "state": {
+            "v440": "msPacman",
+            "bowser": false,
+            "screen": "play",
+            "question": false,
+            "shield": 3
+          },
+          "baseRestored": true,
+          "baseRow": true
+        },
+        {
+          "name": "Night King",
+          "equip": true,
+          "pixels": 4046,
+          "state": {
+            "bowser": false,
+            "screen": "play",
+            "question": false,
+            "shield": 3
+          },
+          "baseRestored": true,
+          "baseRow": true
+        },
+        {
+          "name": "Pocahontas",
+          "equip": true,
+          "pixels": 3527,
+          "state": {
+            "npc": "pocahontas811",
+            "bowser": false,
+            "screen": "play",
+            "question": false,
+            "shield": 3
+          },
+          "baseRestored": true,
+          "baseRow": true
+        },
+        {
+          "name": "Randall",
+          "equip": true,
+          "pixels": 4290,
+          "state": {
+            "bowser": false,
+            "screen": "play",
+            "question": false,
+            "shield": 3
+          },
+          "baseRestored": true,
+          "baseRow": true
+        },
+        {
+          "name": "Randy Marsh",
+          "equip": true,
+          "pixels": 3096,
+          "state": {
+            "npc": "randy",
+            "bowser": false,
+            "screen": "play",
+            "question": false,
+            "shield": 3
+          },
+          "baseRestored": true,
+          "baseRow": true
+        },
+        {
+          "name": "Shaggy + Mystery Machine",
+          "equip": true,
+          "pixels": 14123,
+          "state": {
+            "vehicle": "mystery",
+            "bowser": false,
+            "screen": "play",
+            "question": false,
+            "shield": 3
+          },
+          "baseRestored": true,
+          "baseRow": true
+        },
+        {
+          "name": "Shang Tsung",
+          "equip": true,
+          "pixels": 1994,
+          "state": {
+            "extra": "mkShang",
+            "bowser": false,
+            "screen": "play",
+            "question": false,
+            "shield": 3
+          },
+          "baseRestored": true,
+          "baseRow": true
+        },
+        {
+          "name": "Snoopy + Woodstock",
+          "equip": true,
+          "pixels": 3992,
+          "state": {
+            "final": "snoopy",
+            "bowser": false,
+            "screen": "play",
+            "question": false,
+            "shield": 3
+          },
+          "baseRestored": true,
+          "baseRow": true
+        },
+        {
+          "name": "Storm",
+          "equip": true,
+          "pixels": 1514,
+          "state": {
+            "v440": "storm",
+            "bowser": false,
+            "screen": "play",
+            "question": false,
+            "shield": 3
+          },
+          "baseRestored": true,
+          "baseRow": true
+        },
+        {
+          "name": "Supergirl",
+          "equip": true,
+          "pixels": 3356,
+          "state": {
+            "npc": "supergirl617",
+            "bowser": false,
+            "screen": "play",
+            "question": false,
+            "shield": 3
+          },
+          "baseRestored": true,
+          "baseRow": true
+        },
+        {
+          "name": "T-101",
+          "equip": true,
+          "pixels": 3273,
+          "state": {
+            "bowser": false,
+            "screen": "play",
+            "question": false,
+            "shield": 3
+          },
+          "baseRestored": true,
+          "baseRow": true
+        },
+        {
+          "name": "Thanos",
+          "equip": true,
+          "pixels": 6285,
+          "state": {
+            "extra": "thanos",
+            "bowser": false,
+            "screen": "play",
+            "question": false,
+            "shield": 3
+          },
+          "baseRestored": true,
+          "baseRow": true
+        },
+        {
+          "name": "The Bride",
+          "equip": true,
+          "pixels": 4802,
+          "state": {
+            "extra": "bride",
+            "bowser": false,
+            "screen": "play",
+            "question": false,
+            "shield": 3
+          },
+          "baseRestored": true,
+          "baseRow": true
+        },
+        {
+          "name": "Uncle Eddie + RV",
+          "equip": true,
+          "pixels": 18323,
+          "state": {
+            "vehicle": "eddie",
+            "bowser": false,
+            "screen": "play",
+            "question": false,
+            "shield": 3
+          },
+          "baseRestored": true,
+          "baseRow": true
+        },
+        {
+          "name": "Woody",
+          "equip": true,
+          "pixels": 10936,
+          "state": {
+            "bowser": false,
+            "screen": "play",
+            "question": false,
+            "shield": 3
+          },
+          "baseRestored": true,
+          "baseRow": true
+        }
+      ]
+    }
+  },
+  "focused": {
+    "errors": [],
+    "tests": {
+      "sparkles": {
+        "frames": [
+          {
+            "width": 107,
+            "height": 101
+          },
+          {
+            "width": 194,
+            "height": 427
+          },
+          {
+            "width": 247,
+            "height": 473
+          },
+          {
+            "width": 305,
+            "height": 504
+          },
+          {
+            "width": 263,
+            "height": 483
+          },
+          {
+            "width": 263,
+            "height": 483
+          },
+          {
+            "width": 230,
+            "height": 405
+          },
+          {
+            "width": 117,
+            "height": 371
+          }
+        ],
+        "reusesSparkle": true
+      },
+      "myers": {
+        "before": {
+          "final": "sebastian",
+          "baseRow": 76
+        },
+        "after": {
+          "extra": "myers",
+          "transform": false,
+          "shield": 3
+        },
+        "myersDrawn": true,
+        "visiblePixels": 3950,
+        "height": 124
+      },
+      "hurtRevert": {
+        "final": "sebastian",
+        "normalName": "Li'l Sebastian"
+      },
+      "ivy": [
+        {
+          "dir": -1,
+          "index": 0,
+          "draws": [
+            {
+              "frame": 0,
+              "scaleX": 1,
+              "args": [
+                -35.40763358778626,
+                -103.5236641221374,
+                83.993893129771,
+                103.5236641221374
+              ]
+            }
+          ]
+        },
+        {
+          "dir": -1,
+          "index": 1,
+          "draws": [
+            {
+              "frame": 1,
+              "scaleX": 1,
+              "args": [
+                -29.056488549618322,
+                -103.5236641221374,
+                75.26106870229007,
+                103.5236641221374
+              ]
+            }
+          ]
+        },
+        {
+          "dir": -1,
+          "index": 2,
+          "draws": [
+            {
+              "frame": 2,
+              "scaleX": 1,
+              "args": [
+                -35.566412213740456,
+                -103.8412213740458,
+                87.64580152671756,
+                103.8412213740458
+              ]
+            }
+          ]
+        },
+        {
+          "dir": -1,
+          "index": 3,
+          "draws": [
+            {
+              "frame": 3,
+              "scaleX": 1,
+              "args": [
+                -26.03969465648855,
+                -104,
+                65.73435114503818,
+                104
+              ]
+            }
+          ]
+        },
+        {
+          "dir": 1,
+          "index": 0,
+          "draws": [
+            {
+              "frame": 0,
+              "scaleX": -1,
+              "args": [
+                -35.40763358778626,
+                -103.5236641221374,
+                83.993893129771,
+                103.5236641221374
+              ]
+            }
+          ]
+        },
+        {
+          "dir": 1,
+          "index": 1,
+          "draws": [
+            {
+              "frame": 1,
+              "scaleX": -1,
+              "args": [
+                -29.056488549618322,
+                -103.5236641221374,
+                75.26106870229007,
+                103.5236641221374
+              ]
+            }
+          ]
+        },
+        {
+          "dir": 1,
+          "index": 2,
+          "draws": [
+            {
+              "frame": 2,
+              "scaleX": -1,
+              "args": [
+                -35.566412213740456,
+                -103.8412213740458,
+                87.64580152671756,
+                103.8412213740458
+              ]
+            }
+          ]
+        },
+        {
+          "dir": 1,
+          "index": 3,
+          "draws": [
+            {
+              "frame": 3,
+              "scaleX": -1,
+              "args": [
+                -26.03969465648855,
+                -104,
+                65.73435114503818,
+                104
+              ]
+            }
+          ]
+        }
+      ],
+      "fromSebastian": [
+        {
+          "name": "Bowser",
+          "equip": true,
+          "pixels": 10238,
+          "state": {
+            "bowser": true,
+            "screen": "play",
+            "question": false,
+            "shield": 3
+          },
+          "baseRestored": true,
+          "baseRow": true,
+          "clean": true
+        },
+        {
+          "name": "Frodo + Gimli",
+          "equip": true,
+          "pixels": 5582,
+          "state": {
+            "duo": "frodo",
+            "bowser": false,
+            "screen": "play",
+            "question": false,
+            "shield": 3
+          },
+          "baseRestored": true,
+          "baseRow": true,
+          "clean": true
+        },
+        {
+          "name": "Grinch + Max",
+          "equip": true,
+          "pixels": 2998,
+          "state": {
+            "duo": "grinch",
+            "bowser": false,
+            "screen": "play",
+            "question": false,
+            "shield": 3
+          },
+          "baseRestored": true,
+          "baseRow": true,
+          "clean": true
+        },
+        {
+          "name": "Michael Myers",
+          "equip": true,
+          "pixels": 3803,
+          "state": {
+            "extra": "myers",
+            "bowser": false,
+            "screen": "play",
+            "question": false,
+            "shield": 3
+          },
+          "baseRestored": true,
+          "baseRow": true,
+          "clean": true
+        }
+      ]
+    }
+  },
+  "performance": {
+    "v849": {
+      "build": 849,
+      "normal": {
+        "median": 23,
+        "p95": 32,
+        "hasMorph500ms": 183.09999999962747
+      },
+      "morphed": {
+        "median": 28,
+        "p95": 38.5,
+        "hasMorph500ms": 165.59999999962747
+      },
+      "reverted": {
+        "median": 22.100000001490116,
+        "p95": 26.40000000037253,
+        "hasMorph500ms": 162.7999999988824
+      }
+    },
+    "v850": {
+      "build": 850,
+      "normal": {
+        "median": 16.90000000037253,
+        "p95": 27.699999999254942,
+        "hasMorph500ms": 0.09999999962747097
+      },
+      "morphed": {
+        "median": 20.200000001117587,
+        "p95": 25.699999999254942,
+        "hasMorph500ms": 0.09999999962747097
+      },
+      "reverted": {
+        "median": 15.400000000372529,
+        "p95": 22.09999999962747,
+        "hasMorph500ms": 0
+      }
+    },
+    "environment": "Headless Chromium, software renderer, 1280x800. One warmed 100-frame sample per state. Values include simulation plus world rendering; no desktop FPS guarantee."
+  }
+}

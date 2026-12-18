@@ -1,0 +1,411 @@
+{
+  "roster": [
+    {
+      "name": "Amy Rose",
+      "key": "wonka",
+      "engine": "native",
+      "special": "Regular attack: Drops her hammer and sends a heart blast along the ground.",
+      "description": "Regular attack: Drops her hammer and sends a heart blast along the ground.\nBonus attack: Dashes forward."
+    },
+    {
+      "name": "Barbarian Homer + Mage Marge",
+      "key": "homerMarge",
+      "engine": "extra",
+      "special": "Regular attack: Homer stuns enemies with a sword wave and Marge finishes them with fire. Marge freezes enemies and Homer finishes them with electricity.",
+      "description": "Regular attack: Homer stuns enemies with a sword wave and Marge finishes them with fire. Marge freezes enemies and Homer finishes them with electricity.\nBonus attack: Dashes through enemies. Jumping again in the air swaps the leader."
+    },
+    {
+      "name": "Charizard",
+      "key": "charizard",
+      "engine": "v440",
+      "special": "Regular attack: Fires a fireball that bursts into smaller flames on impact.",
+      "description": "Regular attack: Fires a fireball that bursts into smaller flames on impact.\nBonus attack: Dashes forward."
+    },
+    {
+      "name": "Clayface",
+      "key": "clayface",
+      "engine": "extra",
+      "special": "Regular attack: Throws three mud projectiles.",
+      "description": "Regular attack: Throws three mud projectiles.\nBonus attack: Dashes forward."
+    },
+    {
+      "name": "Count Chocula",
+      "key": "mills",
+      "engine": "native",
+      "special": "Regular attack: Calls four bats that drop exploding cereal.",
+      "description": "Regular attack: Calls four bats that drop exploding cereal.\nBonus attack: Dashes forward."
+    },
+    {
+      "name": "Crash Bandicoot",
+      "key": "crash623",
+      "engine": "npc",
+      "special": "Regular attack: Spins through enemies for three seconds.",
+      "description": "Regular attack: Spins through enemies for three seconds.\nBonus attack: Jumps and lands with a belly flop."
+    },
+    {
+      "name": "Darth Maul",
+      "key": "maul620",
+      "engine": "npc",
+      "special": "Regular attack: Swings his double-bladed lightsaber.",
+      "description": "Regular attack: Swings his double-bladed lightsaber.\nBonus attack: Pushes enemies away with the Force."
+    },
+    {
+      "name": "Death Star",
+      "key": "death",
+      "engine": "v460",
+      "special": "Regular attack: Fires a charged beam into the ground and leaves ground fire.",
+      "description": "Regular attack: Fires a charged beam into the ground and leaves ground fire.\nBonus attack: A TIE Fighter flies across and fires three lasers."
+    },
+    {
+      "name": "Dixie Kong & Rambi",
+      "key": "dixie732",
+      "engine": "npc",
+      "special": "Rambi Charge",
+      "description": "Charge forward on Rambi, damaging enemies in your path."
+    },
+    {
+      "name": "Dr. Doom",
+      "key": "doom",
+      "engine": "extra",
+      "special": "Regular attack: Fires electricity that lifts an enemy, then strikes it with four bolts.",
+      "description": "Regular attack: Fires electricity that lifts an enemy, then strikes it with four bolts.\nBonus attack: Lands and sends electric beams along the ground."
+    },
+    {
+      "name": "Frodo + Gimli",
+      "key": "frodo",
+      "engine": "v478",
+      "special": "Regular attack: Frodo becomes an untouchable shadow. Gimli throws a returning axe.",
+      "description": "Regular attack: Frodo becomes an untouchable shadow. Gimli throws a returning axe.\nBonus attack: Dashes through enemies. Jumping again in the air swaps the leader."
+    },
+    {
+      "name": "Gandalf",
+      "key": "gandalf620",
+      "engine": "npc",
+      "special": "White Staff Bolt",
+      "description": "Regular attack: Fires a white magic ball from his staff.\nBonus attack: Jumps and lands with a shockwave."
+    },
+    {
+      "name": "Goku",
+      "key": "goku",
+      "engine": "v440",
+      "special": "Regular attack: Charges and fires a beam forward.",
+      "description": "Regular attack: Charges and fires a beam forward.\nBonus attack: Dashes forward."
+    },
+    {
+      "name": "Grinch + Max",
+      "key": "grinch",
+      "engine": "v478",
+      "special": "Regular attack: Sends Max out to stun enemies and return.",
+      "description": "Regular attack: Sends Max out to stun enemies and return.\nBonus attack: Dashes through enemies. Jumping again in the air swaps the leader."
+    },
+    {
+      "name": "Iron Man",
+      "key": "sentinel",
+      "engine": "native",
+      "special": "Regular attack: Charges and fires an electric ball. Landing releases a raccoon that attacks ahead.",
+      "description": "Regular attack: Charges and fires an electric ball. Landing releases a raccoon that attacks ahead.\nBonus attack: Takes flight."
+    },
+    {
+      "name": "John Wick",
+      "key": "greenGoblin",
+      "engine": "extra",
+      "special": "Regular attack: Jumps, kicks, lands and fires four shots at low, medium, high and medium heights.",
+      "description": "Regular attack: Jumps, kicks, lands and fires four shots at low, medium, high and medium heights.\nBonus attack: Dashes forward with a pencil."
+    },
+    {
+      "name": "Joker + Batmobile",
+      "key": "joker",
+      "engine": "v460",
+      "special": "Regular attack: Releases poison gas.",
+      "description": "Regular attack: Releases poison gas.\nBonus attack: Batman grapples and kicks across the screen."
+    },
+    {
+      "name": "Kanye + Yoshi",
+      "key": "diddyyoshi751",
+      "engine": "npc",
+      "special": "Extending Tongue",
+      "description": "Action extends Yoshi’s tongue forward, then retracts it, using Ms. Pac-Man’s sound. Extra Power remains a ground pound. Idle and walk poses alternate only while moving."
+    },
+    {
+      "name": "Katniss & My Little Pony",
+      "key": "katniss752",
+      "engine": "npc",
+      "special": "Arrow Shot",
+      "description": "Movement-driven walking poses. Action fires arrow shot."
+    },
+    {
+      "name": "King Kong",
+      "key": "jungle",
+      "engine": "native",
+      "special": "Regular attack: Slams the ground and releases a shockwave.",
+      "description": "Regular attack: Slams the ground and releases a shockwave.\nBonus attack: Dashes forward."
+    },
+    {
+      "name": "Kool-Aid Man",
+      "key": "koolaid760",
+      "engine": "npc",
+      "special": "Red Hadouken / Kool-Aid Dash",
+      "description": "Action fires a red Hadouken. Extra Power dashes forward with a red Kool-Aid trail. Both attacks play Oh Yeah."
+    },
+    {
+      "name": "Leroy Jenkins",
+      "key": "leroy",
+      "engine": "final",
+      "special": "Regular attack: Charges forward.",
+      "description": "Regular attack: Charges forward.\nBonus attack: His chicken breathes fire ahead."
+    },
+    {
+      "name": "Lord Vader (Before Lava)",
+      "key": "lordvader682",
+      "engine": "npc",
+      "special": "Saber Swing / Force Push",
+      "description": "Power: lightsaber slash. Special / Extra Power: directional Force Push with Darth Vader’s sound."
+    },
+    {
+      "name": "Maleficent",
+      "key": "fairy629",
+      "engine": "npc",
+      "special": "Regular attack: Shoots red staff magic. In dragon form, fires three tracking fireballs.",
+      "description": "Regular attack: Shoots red staff magic. In dragon form, fires three tracking fireballs.\nBonus attack: Transforms into a dragon for ten seconds. Using the same button while transformed fires again without spending another transformation charge."
+    },
+    {
+      "name": "McFly + DeLorean",
+      "key": "delorean",
+      "engine": "v460",
+      "special": "Regular attack: Dashes to the far visible edge.",
+      "description": "Regular attack: Dashes to the far visible edge.\nBonus attack: Toggles flight. Up and down control altitude."
+    },
+    {
+      "name": "Mega Man",
+      "key": "megaman616",
+      "engine": "npc",
+      "special": "Regular attack: Fires a small shot when tapped. Holding and releasing fires a charged piercing blast.",
+      "description": "Regular attack: Fires a small shot when tapped. Holding and releasing fires a charged piercing blast.\nBonus attack: Dashes forward."
+    },
+    {
+      "name": "Megazord",
+      "key": "mkMega",
+      "engine": "extra",
+      "special": "Regular attack: Swings a sword and fires its beam.",
+      "description": "Regular attack: Swings a sword and fires its beam.\nBonus attack: Jumps and lands with a shockwave."
+    },
+    {
+      "name": "Michael Jordan",
+      "key": "jordan",
+      "engine": "extra",
+      "special": "Regular attack: Throws a flaming basketball that splits into four ground flames on impact.",
+      "description": "Regular attack: Throws a flaming basketball that splits into four ground flames on impact.\nBonus attack: Jumps again in the air."
+    },
+    {
+      "name": "Michael Myers",
+      "key": "myers",
+      "engine": "extra",
+      "special": "Regular attack: Stabs forward and knocks enemies back.",
+      "description": "Regular attack: Stabs forward and knocks enemies back.\nBonus attack: Jumps again in the air."
+    },
+    {
+      "name": "Michelangelo",
+      "key": "tokoyo",
+      "engine": "native",
+      "special": "Regular attack: Spins forward and returns.",
+      "description": "Regular attack: Spins forward and returns.\nBonus attack: Performs a jumping kick."
+    },
+    {
+      "name": "Mint-Berry Crunch",
+      "key": "coonfriends",
+      "engine": "native",
+      "special": "Regular attack: Creates orbiting berries that fly forward and burst after two seconds.",
+      "description": "Regular attack: Creates orbiting berries that fly forward and burst after two seconds.\nBonus attack: Takes flight."
+    },
+    {
+      "name": "Ms. Pac-Man",
+      "key": "msPacman",
+      "engine": "v440",
+      "special": "Regular attack: Enters power mode and runs through enemies.",
+      "description": "Regular attack: Enters power mode and runs through enemies.\nBonus attack: Dashes forward."
+    },
+    {
+      "name": "Night King",
+      "key": "goomba",
+      "engine": "native",
+      "special": "Regular attack: An ice dragon flies across, throws ice fireballs and leaves ground fire.",
+      "description": "Regular attack: An ice dragon flies across, throws ice fireballs and leaves ground fire.\nBonus attack: Raises five ice effects from the ground."
+    },
+    {
+      "name": "Olaf",
+      "key": "olaf",
+      "engine": "v437",
+      "special": "Regular attack: Fires a freezing attack and creates a snowstorm that slows enemies.",
+      "description": "Regular attack: Fires a freezing attack and creates a snowstorm that slows enemies.\nBonus attack: Dashes forward."
+    },
+    {
+      "name": "Orko & Battle Cat",
+      "key": "orkocat751",
+      "engine": "npc",
+      "special": "Purple Magic",
+      "description": "Movement-driven walking poses. Action fires purple magic."
+    },
+    {
+      "name": "Princess Peach",
+      "key": "peach",
+      "engine": "final",
+      "special": "Regular attack: Throws one fireball at a time.",
+      "description": "Regular attack: Throws one fireball at a time.\nBonus attack: Dashes forward."
+    },
+    {
+      "name": "Randy Marsh",
+      "key": "randy",
+      "engine": "npc",
+      "special": "Regular attack: Throws a beer.",
+      "description": "Regular attack: Throws a beer.\nBonus attack: Dashes through enemies."
+    },
+    {
+      "name": "Shaggy + Mystery Machine",
+      "key": "mystery",
+      "engine": "v460",
+      "special": "Regular attack: Disappears in an explosion and then reappears.",
+      "description": "Regular attack: Disappears in an explosion and then reappears.\nBonus attack: Dashes forward."
+    },
+    {
+      "name": "Shang Tsung",
+      "key": "mkShang",
+      "engine": "extra",
+      "special": "Regular attack: Drains up to three enemies with soul tethers.",
+      "description": "Regular attack: Drains up to three enemies with soul tethers.\nBonus attack: Performs a flying kick."
+    },
+    {
+      "name": "Snoopy + Woodstock",
+      "key": "snoopy",
+      "engine": "final",
+      "special": "Regular attack: Sends Woodstock out to stun enemies.",
+      "description": "Regular attack: Sends Woodstock out to stun enemies.\nBonus attack: Dashes forward."
+    },
+    {
+      "name": "Storm",
+      "key": "storm",
+      "engine": "v440",
+      "special": "Regular attack: Sends a tornado forward.",
+      "description": "Regular attack: Sends a tornado forward.\nBonus attack: Takes flight. Up and down control altitude."
+    },
+    {
+      "name": "Supergirl",
+      "key": "supergirl617",
+      "engine": "npc",
+      "special": "Regular attack: Fires heat vision from her eyes.",
+      "description": "Regular attack: Fires heat vision from her eyes.\nBonus attack: Flies offscreen and dives down with a shockwave."
+    },
+    {
+      "name": "T-101",
+      "key": "pridelands",
+      "engine": "native",
+      "special": "Regular attack: Fires a laser that splits into three forward shots.",
+      "description": "Regular attack: Fires a laser that splits into three forward shots.\nBonus attack: Dashes forward."
+    },
+    {
+      "name": "Thanos",
+      "key": "thanos",
+      "engine": "extra",
+      "special": "Regular attack: Fires magic that lifts an enemy and bursts into expanding magic balls.",
+      "description": "Regular attack: Fires magic that lifts an enemy and bursts into expanding magic balls.\nBonus attack: Slams the ground and sends a shockwave across the screen."
+    },
+    {
+      "name": "The Bride",
+      "key": "bride",
+      "engine": "extra",
+      "special": "Regular attack: Dashes forward with her sword.",
+      "description": "Regular attack: Dashes forward with her sword.\nBonus attack: Performs a jumping kick, lands and pulls an enemy into a strike."
+    },
+    {
+      "name": "Tommy + Reptar",
+      "key": "tommy",
+      "engine": "extra",
+      "special": "Regular attack: Releases a roar attack.",
+      "description": "Regular attack: Releases a roar attack.\nBonus attack: Dashes forward."
+    },
+    {
+      "name": "Uncle Eddie + RV",
+      "key": "eddie",
+      "engine": "v460",
+      "special": "Regular attack: Drops a poop bomb that bursts on the road.",
+      "description": "Regular attack: Drops a poop bomb that bursts on the road.\nBonus attack: Grows a Christmas tree that falls forward onto enemies."
+    },
+    {
+      "name": "Wonder Woman",
+      "key": "wonderWoman",
+      "engine": "v440",
+      "special": "Regular attack: Lunges forward with a kick.",
+      "description": "Regular attack: Lunges forward with a kick.\nBonus attack: Takes flight."
+    },
+    {
+      "name": "Woody",
+      "key": "desert",
+      "engine": "native",
+      "special": "Regular attack: Ropes enemies toward him and defeats them when they reach him.",
+      "description": "Regular attack: Ropes enemies toward him and defeats them when they reach him.\nBonus attack: Dashes forward."
+    }
+  ],
+  "fixes": {
+    "dash": {
+      "ok": true,
+      "start": 300,
+      "middle": {
+        "x": 435.9999999999998,
+        "trail": 12
+      },
+      "end": 628.6666666666667,
+      "hp": 0,
+      "finished": true
+    },
+    "charge": {
+      "charging": true,
+      "charge": 1.2000000000000006,
+      "shots": 0,
+      "released": [
+        {
+          "charged": true
+        }
+      ]
+    }
+  },
+  "pull": {
+    "fire": true,
+    "start": 495,
+    "pulled": true,
+    "end": 335.27272727272725,
+    "hp": 0
+  },
+  "overlay": {
+    "generic": [],
+    "olaf": [
+      "❄️"
+    ],
+    "grabs": []
+  },
+  "edgeCases": {
+    "left": true,
+    "pause": true,
+    "tap": true,
+    "tapDebug": {
+      "held": false,
+      "charging": false,
+      "charge": 0.05,
+      "cooldown": 2.5,
+      "raw": false,
+      "effects": [
+        {
+          "kind": "buster",
+          "charged": false
+        }
+      ]
+    }
+  },
+  "controls": {
+    "sameClass": true,
+    "border": "1px solid rgba(255, 255, 255, 0.22)",
+    "otherBorder": "1px solid rgba(255, 255, 255, 0.22)",
+    "background": "rgba(255, 255, 255, 0.12)",
+    "otherBackground": "rgba(255, 255, 255, 0.12)",
+    "opened": true
+  },
+  "errors": []
+}

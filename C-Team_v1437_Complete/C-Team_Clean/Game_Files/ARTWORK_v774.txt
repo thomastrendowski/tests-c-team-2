@@ -1,0 +1,16 @@
+Bowser: supplied 1000009164.png mechanically split into transparent lossless WebP
+walk, idle, crouch, jump, fall, landing, spin and flame assets in Game/assets/v774.
+The separate standalone fireball is not exported or used.
+Goomba Gauntlet comic: created with the built-in image-generation skill, matching
+the existing four-panel C-Team style. Prompt: Bowser, Kanye riding Yoshi, Samus
+and Ganon inspect Dr. T's clearance-priced flamingo security; Bowser wanted a
+moat and received a gift shop. Exact dialogue in the final comic:
+'I ordered a moat. Who installed a gift shop?'
+'Yoshi handles catering.'
+'That is not a security system.'
+'It was on clearance.'
+'Why is the flamingo looking at me?'
+'Great. The bird has creative control.'
+A second image-edit pass removed an erroneous Larry-style blue hair tuft from
+Yoshi in panel three. Final artwork: Game/assets/v733/story-goomba.webp and
+Media/Storyboards/goomba/storyboard.png.

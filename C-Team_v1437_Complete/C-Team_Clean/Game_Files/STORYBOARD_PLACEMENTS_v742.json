@@ -1,0 +1,530 @@
+[
+  {
+    "key": "pridelands",
+    "surface": "existing platform",
+    "scene": "outdoor",
+    "start": {
+      "x": 7976,
+      "y": 308
+    },
+    "after": {
+      "x": 7976,
+      "y": 308
+    },
+    "count": 1,
+    "collected": true,
+    "method": "side jump",
+    "minY": 335.3015873015873,
+    "player": {
+      "x": 8003,
+      "y": 335.3015873015873
+    },
+    "onExisting": true
+  },
+  {
+    "key": "gotham",
+    "surface": "existing platform",
+    "scene": "outdoor",
+    "start": {
+      "x": 312,
+      "y": 321
+    },
+    "after": {
+      "x": 312,
+      "y": 321
+    },
+    "count": 1,
+    "collected": true,
+    "method": "side jump",
+    "minY": 347.55555555555554,
+    "player": {
+      "x": 261,
+      "y": 347.55555555555554
+    },
+    "onExisting": true
+  },
+  {
+    "key": "waterfall",
+    "surface": "existing platform",
+    "scene": "outdoor",
+    "start": {
+      "x": 3871.2,
+      "y": 348
+    },
+    "after": {
+      "x": 3871.2,
+      "y": 348
+    },
+    "count": 1,
+    "collected": true,
+    "method": "neighbor platform jump",
+    "minY": 263.98412698412693,
+    "player": {
+      "x": 3900.875,
+      "y": 329.82539682539675
+    },
+    "onExisting": true
+  },
+  {
+    "key": "tokoyo",
+    "surface": "existing platform",
+    "scene": "outdoor",
+    "start": {
+      "x": 3736,
+      "y": 288
+    },
+    "after": {
+      "x": 3736,
+      "y": 288
+    },
+    "count": 1,
+    "collected": true,
+    "method": "side jump",
+    "minY": 316.1269841269841,
+    "player": {
+      "x": 3763,
+      "y": 316.1269841269841
+    },
+    "onExisting": true
+  },
+  {
+    "key": "goomba",
+    "surface": "existing platform",
+    "scene": "outdoor",
+    "start": {
+      "x": 8142,
+      "y": 313
+    },
+    "after": {
+      "x": 8142,
+      "y": 313
+    },
+    "count": 1,
+    "collected": true,
+    "method": "side jump",
+    "minY": 341.2063492063492,
+    "player": {
+      "x": 8091,
+      "y": 341.2063492063492
+    },
+    "onExisting": true
+  },
+  {
+    "key": "mountain",
+    "surface": "existing platform",
+    "scene": "outdoor",
+    "start": {
+      "x": 4446,
+      "y": 313
+    },
+    "after": {
+      "x": 4446,
+      "y": 313
+    },
+    "count": 1,
+    "collected": true,
+    "method": "side jump",
+    "minY": 341.2063492063492,
+    "player": {
+      "x": 4473,
+      "y": 341.2063492063492
+    },
+    "onExisting": true
+  },
+  {
+    "key": "playpen",
+    "surface": "existing platform",
+    "scene": "outdoor",
+    "start": {
+      "x": 9692,
+      "y": 323
+    },
+    "after": {
+      "x": 9692,
+      "y": 323
+    },
+    "count": 1,
+    "collected": true,
+    "method": "side jump",
+    "minY": 354.3492063492063,
+    "player": {
+      "x": 9641,
+      "y": 354.3492063492063
+    },
+    "onExisting": true
+  },
+  {
+    "key": "wonka",
+    "surface": "existing platform",
+    "scene": "outdoor",
+    "start": {
+      "x": 7296,
+      "y": 288
+    },
+    "after": {
+      "x": 7296,
+      "y": 288
+    },
+    "count": 1,
+    "collected": true,
+    "method": "side jump",
+    "minY": 316.1269841269841,
+    "player": {
+      "x": 7323,
+      "y": 316.1269841269841
+    },
+    "onExisting": true
+  },
+  {
+    "key": "space",
+    "surface": "existing platform",
+    "scene": "outdoor",
+    "start": {
+      "x": 4092,
+      "y": 288
+    },
+    "after": {
+      "x": 4092,
+      "y": 288
+    },
+    "count": 1,
+    "collected": true,
+    "method": "side jump",
+    "minY": 316.1269841269841,
+    "player": {
+      "x": 4041,
+      "y": 316.1269841269841
+    },
+    "onExisting": true
+  },
+  {
+    "key": "coral",
+    "surface": "coral cave rock shoulder",
+    "scene": "outdoor",
+    "start": {
+      "x": 5768,
+      "y": 317
+    },
+    "after": {
+      "x": 5768,
+      "y": 317
+    },
+    "count": 1,
+    "collected": true,
+    "method": "side jump",
+    "minY": 341.72222222222234,
+    "player": {
+      "x": 5756,
+      "y": 341.72222222222234
+    },
+    "onExisting": true
+  },
+  {
+    "key": "jungle",
+    "surface": "existing platform",
+    "scene": "outdoor",
+    "start": {
+      "x": 6546,
+      "y": 313
+    },
+    "after": {
+      "x": 6481.751037144613,
+      "y": 313
+    },
+    "count": 1,
+    "collected": true,
+    "method": "side jump",
+    "minY": 304.06349206349205,
+    "player": {
+      "x": 6511.875,
+      "y": 304.06349206349205
+    },
+    "onExisting": true
+  },
+  {
+    "key": "desert",
+    "surface": "existing platform",
+    "scene": "outdoor",
+    "start": {
+      "x": 5042,
+      "y": 313
+    },
+    "after": {
+      "x": 5042,
+      "y": 313
+    },
+    "count": 1,
+    "collected": true,
+    "method": "neighbor platform jump",
+    "minY": 177.2382087012351,
+    "player": {
+      "x": 5032.1,
+      "y": 258.8829464781476
+    },
+    "onExisting": true
+  },
+  {
+    "key": "dazed",
+    "surface": "existing platform",
+    "scene": "outdoor",
+    "start": {
+      "x": 3815,
+      "y": 351
+    },
+    "after": {
+      "x": 3815,
+      "y": 351
+    },
+    "count": 1,
+    "collected": true,
+    "method": "neighbor platform jump",
+    "minY": 305.6666666666667,
+    "player": {
+      "x": 3843.041666666667,
+      "y": 334
+    },
+    "onExisting": true
+  },
+  {
+    "key": "coonfriends",
+    "surface": "existing couch / table",
+    "scene": "lair-room",
+    "start": {
+      "x": 464,
+      "y": 342
+    },
+    "after": {
+      "x": 464,
+      "y": 342
+    },
+    "count": 1,
+    "collected": true,
+    "method": "side jump",
+    "minY": 369.26984126984127,
+    "player": {
+      "x": 452,
+      "y": 369.26984126984127
+    },
+    "onExisting": true
+  },
+  {
+    "key": "andy",
+    "surface": "existing platform",
+    "scene": "outdoor",
+    "start": {
+      "x": 7592,
+      "y": 293
+    },
+    "after": {
+      "x": 7592,
+      "y": 293
+    },
+    "count": 1,
+    "collected": true,
+    "method": "side jump",
+    "minY": 321.28,
+    "player": {
+      "x": 7541,
+      "y": 321.28
+    },
+    "onExisting": true
+  },
+  {
+    "key": "pizza",
+    "surface": "existing platform",
+    "scene": "outdoor",
+    "start": {
+      "x": 10756,
+      "y": 283
+    },
+    "after": {
+      "x": 10756,
+      "y": 283
+    },
+    "count": 1,
+    "collected": true,
+    "method": "side jump",
+    "minY": 312.4444444444444,
+    "player": {
+      "x": 10783,
+      "y": 312.4444444444444
+    },
+    "onExisting": true
+  },
+  {
+    "key": "spooky",
+    "surface": "existing platform",
+    "scene": "outdoor",
+    "start": {
+      "x": 3042,
+      "y": 303
+    },
+    "after": {
+      "x": 3042,
+      "y": 303
+    },
+    "count": 1,
+    "collected": true,
+    "method": "side jump",
+    "minY": 329.8412698412698,
+    "player": {
+      "x": 2991,
+      "y": 329.8412698412698
+    },
+    "onExisting": true
+  },
+  {
+    "key": "sentinel",
+    "surface": "existing platform",
+    "scene": "outdoor",
+    "start": {
+      "x": 4786,
+      "y": 283
+    },
+    "after": {
+      "x": 4786,
+      "y": 283
+    },
+    "count": 1,
+    "collected": true,
+    "method": "side jump",
+    "minY": 312.4444444444444,
+    "player": {
+      "x": 4813,
+      "y": 312.4444444444444
+    },
+    "onExisting": true
+  },
+  {
+    "key": "mills",
+    "surface": "existing platform",
+    "scene": "outdoor",
+    "start": {
+      "x": 9192,
+      "y": 298
+    },
+    "after": {
+      "x": 9192,
+      "y": 298
+    },
+    "count": 1,
+    "collected": true,
+    "method": "side jump",
+    "minY": 329.8412698412698,
+    "player": {
+      "x": 9141,
+      "y": 329.8412698412698
+    },
+    "onExisting": true
+  },
+  {
+    "key": "meadow",
+    "surface": "existing platform",
+    "scene": "outdoor",
+    "start": {
+      "x": 8334.8,
+      "y": 283
+    },
+    "after": {
+      "x": 8334.8,
+      "y": 283
+    },
+    "count": 1,
+    "collected": true,
+    "method": "side jump",
+    "minY": 312.4444444444444,
+    "player": {
+      "x": 8363,
+      "y": 312.4444444444444
+    },
+    "onExisting": true
+  },
+  {
+    "key": "snow",
+    "surface": "existing platform",
+    "scene": "outdoor",
+    "start": {
+      "x": 3292,
+      "y": 313
+    },
+    "after": {
+      "x": 3292,
+      "y": 313
+    },
+    "count": 1,
+    "collected": true,
+    "method": "side jump",
+    "minY": 341.2063492063492,
+    "player": {
+      "x": 3241,
+      "y": 341.2063492063492
+    },
+    "onExisting": true
+  },
+  {
+    "key": "evergreen",
+    "surface": "moving platform",
+    "scene": "outdoor",
+    "start": {
+      "x": 6742,
+      "y": 314
+    },
+    "after": {
+      "x": 6742,
+      "y": 338.6175905058082
+    },
+    "count": 1,
+    "collected": true,
+    "method": "side jump",
+    "minY": 293.8666666666667,
+    "player": {
+      "x": 6773.375,
+      "y": 307.5555555555555
+    },
+    "onExisting": true
+  },
+  {
+    "key": "lava",
+    "surface": "existing platform",
+    "scene": "outdoor",
+    "start": {
+      "x": 2566,
+      "y": 308
+    },
+    "after": {
+      "x": 2566,
+      "y": 308
+    },
+    "count": 1,
+    "collected": true,
+    "method": "neighbor platform jump",
+    "minY": 284.9808300471749,
+    "player": {
+      "x": 2597.5,
+      "y": 284.9808300471749
+    },
+    "onExisting": true
+  },
+  {
+    "key": "office",
+    "surface": "existing platform",
+    "scene": "outdoor",
+    "start": {
+      "x": 642,
+      "y": 298
+    },
+    "after": {
+      "x": 642,
+      "y": 298
+    },
+    "count": 1,
+    "collected": true,
+    "method": "side jump",
+    "minY": 329.8412698412698,
+    "player": {
+      "x": 591,
+      "y": 329.8412698412698
+    },
+    "onExisting": true
+  }
+]

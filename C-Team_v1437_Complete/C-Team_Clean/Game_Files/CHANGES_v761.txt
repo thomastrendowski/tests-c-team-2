@@ -1,0 +1,10 @@
+THE C-TEAM v761
+
+Kool-Aid Man Extra Power: forward dash with a fading red Kool-Aid trail and Oh Yeah audio. Uses Extra Power charges, hits enemies along the path, and respects encounter walls.
+Yoshi: tongue still reels enemies into his mouth. Shared immobilization no longer shows an ice overlay.
+Freddy and Orko: grabs and purple magic retain their behavior without the generic frozen overlay.
+Olaf: freezing overlay retained.
+Mega Man: tap and release Action for a small buster; hold one second and release for a charged piercing projectile using the Thanos energy-orb artwork only. Held input survives legacy cooldown handlers.
+
+All 49 Morph Ups retained. No roster cuts applied.
+Change Controls now uses the Replay Introduction button styling, with the same shared menu focus behavior. Removed its permanent gold border.

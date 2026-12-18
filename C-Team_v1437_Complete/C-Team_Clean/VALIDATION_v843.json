@@ -1,0 +1,61 @@
+{
+  "build": 843,
+  "checks": [
+    {
+      "check": "One alternating end boss per final four levels; TNT preserved; sequence JUMP/SPECIAL/JUMP/SPECIAL; legacy health bypass blocked",
+      "passed": true
+    },
+    {
+      "check": "Landing on JUMP-phase end boss bounces player, damages once, and blocks legacy contact damage",
+      "passed": true
+    },
+    {
+      "check": "Legacy native special damage follows the alternating boss rule",
+      "passed": true
+    },
+    {
+      "check": "Earlier levels retain their existing boss rules",
+      "passed": true
+    },
+    {
+      "check": "Hot Dog F damages special-only boss exactly once per shot, preserves TNT and shields",
+      "passed": true
+    },
+    {
+      "check": "Carnage whip cannot hit player standing on raised platform; same-floor targets remain eligible",
+      "passed": true
+    },
+    {
+      "check": "World labels hidden; HUD health and attack instructions preserved",
+      "passed": true
+    },
+    {
+      "check": "Ordinary heart keeps extra-life sound; storyboard skips it",
+      "passed": true
+    },
+    {
+      "check": "NYC cave regular Doom replaced with Orko & Battle Cat; Doom midboss creator retained",
+      "passed": true
+    },
+    {
+      "check": "Legacy Goblin pickup is neither drawn nor collectible",
+      "passed": true
+    },
+    {
+      "check": "Four Venom patrols in Office Hours and NYC; Super Bear remains NYC-only",
+      "passed": true
+    },
+    {
+      "check": "Carnage walk frames advance at 12fps",
+      "passed": true
+    },
+    {
+      "check": "Carnage whip uses narrow active-frame geometry only",
+      "passed": true
+    },
+    {
+      "check": "Venom damaged idle sprite replaced with existing walk pose",
+      "passed": true
+    }
+  ]
+}

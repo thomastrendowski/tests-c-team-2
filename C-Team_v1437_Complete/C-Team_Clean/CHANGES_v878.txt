@@ -1,0 +1,9 @@
+THE C-TEAM v878
+
+- Swapped Lara Croft into The History Channel Is Lying and Chuck Norris into Action Stars (In Their Mind).
+- Anything Goes now merges the authoritative Morph Up roster so a matching Supporting Cast entry cannot hide a Morph Up.
+- Anything Goes cards and selected slots show names only; portrait elements and image requests were removed from that screen.
+- The text/stats panel has a fixed height. Category buttons, cards, and slots do not scale or change border width when clicked.
+- Search, alphabetical pages, category tabs, and prior gameplay changes are retained.
+
+- Anything Goes and Pick Your Enemies share the same simple names-only card layout. The large Anything Goes preview panel is removed.

@@ -1,0 +1,162 @@
+{
+  "yukon616_walk0": {
+    "cx": 158.0,
+    "by": 418,
+    "unitH": 400
+  },
+  "yukon616_walk1": {
+    "cx": 166.5,
+    "by": 421,
+    "unitH": 400
+  },
+  "yukon616_walk2": {
+    "cx": 176.5,
+    "by": 415,
+    "unitH": 400
+  },
+  "yukon616_walk3": {
+    "cx": 150.5,
+    "by": 417,
+    "unitH": 400
+  },
+  "yukon616_fire0": {
+    "cx": 184.5,
+    "by": 448,
+    "unitH": 400
+  },
+  "yukon616_fire1": {
+    "cx": 143.0,
+    "by": 361,
+    "unitH": 400
+  },
+  "yukon616_fire2": {
+    "cx": 150.5,
+    "by": 368,
+    "unitH": 400
+  },
+  "yukon616_fire3": {
+    "cx": 153.5,
+    "by": 416,
+    "unitH": 400
+  },
+  "megaman616_walk0": {
+    "cx": 179.0,
+    "by": 453,
+    "unitH": 420
+  },
+  "megaman616_walk1": {
+    "cx": 176.0,
+    "by": 446,
+    "unitH": 420
+  },
+  "megaman616_walk2": {
+    "cx": 197.0,
+    "by": 440,
+    "unitH": 420
+  },
+  "megaman616_walk3": {
+    "cx": 170.0,
+    "by": 449,
+    "unitH": 420
+  },
+  "megaman616_fire0": {
+    "cx": 183.0,
+    "by": 462,
+    "unitH": 420
+  },
+  "megaman616_fire1": {
+    "cx": 179.5,
+    "by": 430,
+    "unitH": 420
+  },
+  "megaman616_fire2": {
+    "cx": 212.5,
+    "by": 403,
+    "unitH": 420
+  },
+  "megaman616_fire3": {
+    "cx": 156.0,
+    "by": 453,
+    "unitH": 420
+  },
+  "bebop616_walk0": {
+    "cx": 173.5,
+    "by": 442,
+    "unitH": 425
+  },
+  "bebop616_walk1": {
+    "cx": 191.5,
+    "by": 435,
+    "unitH": 425
+  },
+  "bebop616_walk2": {
+    "cx": 184.0,
+    "by": 432,
+    "unitH": 425
+  },
+  "bebop616_walk3": {
+    "cx": 184.0,
+    "by": 430,
+    "unitH": 425
+  },
+  "bebop616_fire0": {
+    "cx": 168.5,
+    "by": 499,
+    "unitH": 425
+  },
+  "bebop616_fire1": {
+    "cx": 172.0,
+    "by": 397,
+    "unitH": 425
+  },
+  "bebop616_fire2": {
+    "cx": 182.5,
+    "by": 394,
+    "unitH": 425
+  },
+  "bebop616_fire3": {
+    "cx": 175.0,
+    "by": 401,
+    "unitH": 425
+  },
+  "rocksteady616_walk0": {
+    "cx": 162.0,
+    "by": 474,
+    "unitH": 450
+  },
+  "rocksteady616_walk1": {
+    "cx": 186.5,
+    "by": 459,
+    "unitH": 450
+  },
+  "rocksteady616_walk2": {
+    "cx": 177.5,
+    "by": 466,
+    "unitH": 450
+  },
+  "rocksteady616_walk3": {
+    "cx": 188.5,
+    "by": 461,
+    "unitH": 450
+  },
+  "rocksteady616_fire0": {
+    "cx": 170.5,
+    "by": 442,
+    "unitH": 450
+  },
+  "rocksteady616_fire1": {
+    "cx": 183.5,
+    "by": 440,
+    "unitH": 450
+  },
+  "rocksteady616_fire2": {
+    "cx": 189.0,
+    "by": 442,
+    "unitH": 450
+  },
+  "rocksteady616_fire3": {
+    "cx": 187.5,
+    "by": 437,
+    "unitH": 450
+  }
+}

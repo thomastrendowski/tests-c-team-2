@@ -1,0 +1,110 @@
+{
+  "walk-0": {
+    "w": 201,
+    "h": 212,
+    "anchor": 0.49751,
+    "footOffset": 0
+  },
+  "walk-1": {
+    "w": 184,
+    "h": 210,
+    "anchor": 0.47826,
+    "footOffset": 0
+  },
+  "walk-2": {
+    "w": 195,
+    "h": 210,
+    "anchor": 0.49744,
+    "footOffset": 0
+  },
+  "walk-3": {
+    "w": 184,
+    "h": 210,
+    "anchor": 0.47283,
+    "footOffset": 0
+  },
+  "walk-4": {
+    "w": 231,
+    "h": 211,
+    "anchor": 0.48485,
+    "footOffset": 0
+  },
+  "walk-5": {
+    "w": 183,
+    "h": 210,
+    "anchor": 0.48634,
+    "footOffset": 0
+  },
+  "sword-0": {
+    "w": 213,
+    "h": 200,
+    "anchor": 0.49765,
+    "footOffset": 0
+  },
+  "sword-1": {
+    "w": 227,
+    "h": 218,
+    "anchor": 0.48018,
+    "footOffset": 0
+  },
+  "sword-2": {
+    "w": 220,
+    "h": 174,
+    "anchor": 0.42727,
+    "footOffset": 0
+  },
+  "sword-3": {
+    "w": 262,
+    "h": 175,
+    "anchor": 0.41603,
+    "footOffset": 10
+  },
+  "cannon-0": {
+    "w": 200,
+    "h": 188,
+    "anchor": 0.5,
+    "footOffset": 0
+  },
+  "cannon-1": {
+    "w": 213,
+    "h": 185,
+    "anchor": 0.47418,
+    "footOffset": 0
+  },
+  "cannon-2": {
+    "w": 350,
+    "h": 186,
+    "anchor": 0.28286,
+    "footOffset": 0
+  },
+  "cannon-3": {
+    "w": 203,
+    "h": 186,
+    "anchor": 0.50739,
+    "footOffset": 0
+  },
+  "jump-0": {
+    "w": 224,
+    "h": 212,
+    "anchor": 0.48661,
+    "footOffset": 0
+  },
+  "land-0": {
+    "w": 251,
+    "h": 126,
+    "anchor": 0.49801,
+    "footOffset": 0
+  },
+  "cannon-land-0": {
+    "w": 231,
+    "h": 127,
+    "anchor": 0.49784,
+    "footOffset": 0
+  },
+  "ball-0": {
+    "w": 56,
+    "h": 56,
+    "anchor": 0.5,
+    "footOffset": 0
+  }
+}

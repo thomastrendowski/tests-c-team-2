@@ -1,0 +1,11 @@
+v845 debugging refinements
+
+Venom: normal jumping always holds the first jump frame, for both players and enemies. Web swing still cycles into the held swing pose.
+Controller: on board selection, jump/select and D-pad navigation now use the actual highlighted-board handler instead of generic button focus. A held button cannot accidentally auto-confirm; the next press confirms the board.
+Jafar F: each accepted cast fires a compact red charge projectile alongside Iago. The beam has a short 0.18 second charge and an 18px-tall damage area, and uses the shared boss/enemy damage rules.
+Iago: coconuts are half size (23px rather than 46px) with a matching reduced landing area. Generic coconut projectile rendering is also halved.
+Carnage: his body-contact damage now has the same platform protection as his whip. This covers low platforms where his raw body rectangle could overlap a player's feet. First and second NYC Carnage spawns are normalized to identical ground-level physics and clean legacy action state.
+NYC roster: flying Super Bear enemies are replaced by hovering pumpkin-bomb Green Goblins. Post-warp Venom and Carnage patrols remain, with two added flight-only Supergirls. All NYC Supergirl enemies, including the cave actor, use vertical flight and no laser attacks.
+Warp fix: enemy position constraints are now bound to the actor's scene. Entering the smaller cave map no longer drags outdoor patrols away from the post-warp area. Active-scene warp and brick-wall boundaries remain enforced.
+
+Validation: JavaScript syntax and 30 targeted/regression checks passed. Tests include the production F handler, beam and coconut rendering/collision, controller polling through both menu presses, first/second Carnage setup plus real body and whip updates, a cave round trip, and NYC flight-only enemy behavior. A full browser playthrough was unavailable.

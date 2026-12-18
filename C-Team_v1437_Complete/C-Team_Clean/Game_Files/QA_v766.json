@@ -1,0 +1,290 @@
+{
+  "locks": {
+    "locked": true,
+    "buttons": [
+      {
+        "disabled": true,
+        "text": "Anything Goes Mode \u00b7 LOCKED \u2014 Beat the game"
+      },
+      {
+        "disabled": true,
+        "text": "Anything Goes: Rivalry Mode \u00b7 LOCKED \u2014 Beat the game"
+      }
+    ],
+    "open": false,
+    "leroy": "office",
+    "starters": [
+      "grinch",
+      "pridelands",
+      "bride"
+    ]
+  },
+  "office": {
+    "leroy": 2,
+    "yoshi": 0,
+    "coins": {
+      "kind": "coinsReduced",
+      "before": 40,
+      "after": 20
+    }
+  },
+  "coin": [
+    "file:///workspace/scratch/daf1804611be/game/Game/assets/v766/single-coin.mp3"
+  ],
+  "yoshi": {
+    "ok": true,
+    "start": 800,
+    "end": 678,
+    "hp": 1,
+    "alive": true,
+    "reels": [
+      {
+        "kind": "tongueReeledIn",
+        "alive": true,
+        "hp": 1
+      }
+    ]
+  },
+  "sprites": [
+    {
+      "width": 67.8375,
+      "sourceW": 201
+    },
+    {
+      "width": 62.1,
+      "sourceW": 184
+    },
+    {
+      "width": 65.8125,
+      "sourceW": 195
+    },
+    {
+      "width": 62.1,
+      "sourceW": 184
+    },
+    {
+      "width": 77.9625,
+      "sourceW": 231
+    },
+    {
+      "width": 61.7625,
+      "sourceW": 183
+    },
+    {
+      "width": 71.8875,
+      "sourceW": 213
+    },
+    {
+      "width": 76.61250000000001,
+      "sourceW": 227
+    },
+    {
+      "width": 74.25,
+      "sourceW": 220
+    },
+    {
+      "width": 88.42500000000001,
+      "sourceW": 262
+    },
+    {
+      "width": 67.5,
+      "sourceW": 200
+    },
+    {
+      "width": 71.8875,
+      "sourceW": 213
+    },
+    {
+      "width": 118.12500000000001,
+      "sourceW": 350
+    },
+    {
+      "width": 68.5125,
+      "sourceW": 203
+    },
+    {
+      "width": 75.60000000000001,
+      "sourceW": 224
+    },
+    {
+      "width": 84.7125,
+      "sourceW": 251
+    },
+    {
+      "width": 77.9625,
+      "sourceW": 231
+    }
+  ],
+  "unlocked": {
+    "last": "office",
+    "ok": true,
+    "forcedTwo": true,
+    "buttons": [
+      true,
+      true
+    ]
+  },
+  "setup": {
+    "ok": true,
+    "rival": true,
+    "p1": 3,
+    "p2": 3
+  },
+  "score": {
+    "s1": 3000,
+    "s2": 3010,
+    "events": [
+      {
+        "kind": "rivalPickup",
+        "side": 2,
+        "pickup": "coin"
+      }
+    ]
+  },
+  "result": {
+    "screen": "rivalryResult",
+    "title": "PLAYER 2 WINS!",
+    "portraits": 6,
+    "event": {
+      "kind": "rivalResult",
+      "winner": 2,
+      "scores": [
+        3550,
+        4170
+      ],
+      "reason": "Level cleared"
+    }
+  },
+  "levels": [
+    {
+      "key": "pridelands",
+      "coins": 20
+    },
+    {
+      "key": "gotham",
+      "coins": 20
+    },
+    {
+      "key": "waterfall",
+      "coins": 20
+    },
+    {
+      "key": "tokoyo",
+      "coins": 20
+    },
+    {
+      "key": "goomba",
+      "coins": 20
+    },
+    {
+      "key": "mountain",
+      "coins": 20
+    },
+    {
+      "key": "playpen",
+      "coins": 20
+    },
+    {
+      "key": "wonka",
+      "coins": 20
+    },
+    {
+      "key": "space",
+      "coins": 20
+    },
+    {
+      "key": "coral",
+      "coins": 20
+    },
+    {
+      "key": "jungle",
+      "coins": 20
+    },
+    {
+      "key": "desert",
+      "coins": 20
+    },
+    {
+      "key": "dazed",
+      "coins": 20
+    },
+    {
+      "key": "coonfriends",
+      "coins": 0
+    },
+    {
+      "key": "andy",
+      "coins": 20
+    },
+    {
+      "key": "pizza",
+      "coins": 20
+    },
+    {
+      "key": "spooky",
+      "coins": 20
+    },
+    {
+      "key": "sentinel",
+      "coins": 20
+    },
+    {
+      "key": "mills",
+      "coins": 20
+    },
+    {
+      "key": "meadow",
+      "coins": 20
+    },
+    {
+      "key": "snow",
+      "coins": 20
+    },
+    {
+      "key": "evergreen",
+      "coins": 0
+    },
+    {
+      "key": "lava",
+      "coins": 20
+    },
+    {
+      "key": "office",
+      "coins": 20
+    }
+  ],
+  "errors": [],
+  "additional": {
+    "tutorial": {
+      "early": false,
+      "ok": true,
+      "collected": true
+    },
+    "shredder": [
+      {
+        "w": 99.3450980392157,
+        "h": 103.4
+      },
+      {
+        "w": 110,
+        "h": 63.68421052631579
+      },
+      {
+        "w": 110,
+        "h": 62.33333333333333
+      }
+    ],
+    "yoshiStep": {
+      "ok": true,
+      "hp": 1,
+      "alive": true,
+      "x": 678,
+      "pullTimer": 0,
+      "freeze": 0
+    },
+    "ends": {
+      "tie": "IT\u2019S A TIE!"
+    },
+    "errors": []
+  }
+}

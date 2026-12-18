@@ -1,0 +1,24 @@
+{
+  "removed": [
+    {
+      "path": "Game/assets/v746/brick-box.webp",
+      "bytes": 20314
+    },
+    {
+      "path": "Game/assets/v751/diddyyoshi-attack.webp",
+      "bytes": 8160
+    },
+    {
+      "path": "Game/assets/v752/diddyyoshi-walk-0.webp",
+      "bytes": 6776
+    },
+    {
+      "path": "Game/assets/v752/diddyyoshi-walk-1.webp",
+      "bytes": 7020
+    }
+  ],
+  "removed_bytes": 42270,
+  "new_webp_count": 8,
+  "new_webp_bytes": 62104,
+  "policy": "Replaced rider images and verified unused brick texture only. Shared and dynamically loaded assets retained."
+}

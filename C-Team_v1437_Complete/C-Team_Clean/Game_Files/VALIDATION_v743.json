@@ -1,0 +1,106 @@
+{
+  "boardCount": 24,
+  "pageErrors": [],
+  "allBoardsHaveStoryboard": true,
+  "activeDuplicates": 0,
+  "midbossTntBoxes": 0,
+  "midbossRoomBarrels": 0,
+  "targetedRuleChecksPass": true,
+  "nativeBaneStompsPass": true,
+  "nativeCaveStompsPass": true,
+  "webpAssets": [
+    {
+      "key": "brick-wall",
+      "loaded": true,
+      "width": 512,
+      "height": 512
+    },
+    {
+      "key": "jafar-idle",
+      "loaded": true,
+      "width": 20,
+      "height": 55
+    },
+    {
+      "key": "jafar-cast",
+      "loaded": true,
+      "width": 23,
+      "height": 54
+    },
+    {
+      "key": "jafar-walk-0",
+      "loaded": true,
+      "width": 24,
+      "height": 54
+    },
+    {
+      "key": "jafar-walk-1",
+      "loaded": true,
+      "width": 26,
+      "height": 56
+    },
+    {
+      "key": "jafar-walk-2",
+      "loaded": true,
+      "width": 28,
+      "height": 55
+    },
+    {
+      "key": "jafar-walk-3",
+      "loaded": true,
+      "width": 25,
+      "height": 54
+    },
+    {
+      "key": "jafar-walk-4",
+      "loaded": true,
+      "width": 19,
+      "height": 56
+    },
+    {
+      "key": "jafar-walk-5",
+      "loaded": true,
+      "width": 24,
+      "height": 55
+    },
+    {
+      "key": "chuck-walk-0",
+      "loaded": true,
+      "width": 256,
+      "height": 256
+    },
+    {
+      "key": "chuck-walk-1",
+      "loaded": true,
+      "width": 256,
+      "height": 256
+    },
+    {
+      "key": "chuck-walk-2",
+      "loaded": true,
+      "width": 256,
+      "height": 256
+    },
+    {
+      "key": "chuck-walk-3",
+      "loaded": true,
+      "width": 256,
+      "height": 256
+    },
+    {
+      "key": "chuck-walk-4",
+      "loaded": true,
+      "width": 256,
+      "height": 256
+    },
+    {
+      "key": "chuck-walk-5",
+      "loaded": true,
+      "width": 256,
+      "height": 256
+    }
+  ],
+  "syntax": "passed",
+  "htmlScriptPaths": "passed",
+  "scope": "Targeted local gameplay and loading checks; not every campaign, character, controller, or mode."
+}

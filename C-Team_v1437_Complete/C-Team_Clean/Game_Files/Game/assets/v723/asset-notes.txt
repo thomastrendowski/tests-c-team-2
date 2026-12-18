@@ -1,0 +1,5 @@
+v723 image assets
+axe.webp: generated using built-in image generation, matching Abraham Lincoln's held silver chopping axe and brown handle; transparent retro pixel-art projectile. Rendered at 28 pixels tall, half the old 56-pixel axe.
+plane.webp: generated using built-in image generation; isolated silver-gray fighter jet with blue cockpit, facing right, crisp arcade sprite, transparent background. Rotated nose-down by the existing crash simulation.
+hulk-hogan-original.webp: original existing v713/v714 game artwork restored for spinning clothesline poses. No generated replacement.
+Juggernaut uses the existing embedded v718 sprite. No Juggernaut redraw is included.

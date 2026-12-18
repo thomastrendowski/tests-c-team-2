@@ -1,0 +1,19 @@
+C-Team v865: focused Clayface repair and two Supporting Cast additions
+
+Clayface
+- A copied form now routes incoming damage through one return handler before the old Morph Up shield and heart handlers. The first unprotected hit returns him to Clayface and empties F for its 12-second recharge.
+- Copied forms discard inherited Morph Up protection counters.
+- Copying Link + Epona now uses Link's actual body dimensions; returning restores Clayface's dimensions and ground position.
+- Link's shared arrow attack can aim down at nearby short enemies, starts closer to the bow and uses its authored projectile hitbox. This fixes the same attack for both Supporting Cast Link and copied Link.
+- Failed copying still leaves F ready. Boss/enemy identity matching and five-star copy range are retained.
+
+Supporting Cast
+- Added Mario and Shy Guy, using their existing game art as grounded WebP frames.
+- F: dash through enemies. SPECIAL: jump and ground pound, using the existing Supporting Cast charge and impact system.
+- Both remain enemies in Goomba Gauntlet. Clayface resolves them to these same cast entries.
+
+Morph Up behavior and temporary stat restoration are unchanged from v864.
+
+Extract the entire folder and open Start_Game.html.
+
+Validation: Repeated copied-Link attacks defeated short enemies at close and longer range in both directions. Each tested hit returned Clayface with F empty and restored his dimensions. Failed copying preserved F and charges. Mario and Shy Guy dash and charged ground-pound damage passed. All 24 levels passed brief build/update/draw checks with no JavaScript errors. This is not a full playthrough.

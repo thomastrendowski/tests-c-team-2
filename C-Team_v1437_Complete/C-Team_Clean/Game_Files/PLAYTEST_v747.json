@@ -1,0 +1,368 @@
+{
+  "errors": [],
+  "support": [
+    {
+      "key": "iceman747",
+      "ok": true,
+      "frames": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "stopped": true,
+      "xChange": 27.5,
+      "events": [
+        {
+          "kind": "iceSpikes",
+          "count": 3,
+          "hostile": false
+        }
+      ],
+      "active": false
+    },
+    {
+      "key": "apocalypse747",
+      "ok": true,
+      "frames": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "stopped": true,
+      "xChange": 27.5,
+      "events": [],
+      "active": false
+    },
+    {
+      "key": "nightcrawler747",
+      "ok": true,
+      "frames": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "stopped": true,
+      "xChange": 491.99186991869965,
+      "events": [],
+      "active": false
+    },
+    {
+      "key": "gambit747",
+      "ok": true,
+      "frames": [
+        4,
+        5,
+        0,
+        1,
+        2,
+        3
+      ],
+      "stopped": true,
+      "xChange": 27.5,
+      "events": [],
+      "active": false
+    }
+  ],
+  "enemy": [
+    {
+      "kind": "iceman",
+      "ok": true,
+      "x": 65.10000000000423,
+      "y": 0,
+      "events": [
+        {
+          "kind": "iceSpikes",
+          "count": 3,
+          "hostile": true
+        },
+        {
+          "kind": "iceSpikes",
+          "count": 3,
+          "hostile": true
+        }
+      ],
+      "casts": 0
+    },
+    {
+      "kind": "apocalypse",
+      "ok": true,
+      "x": -90,
+      "y": 0,
+      "events": [],
+      "casts": 1
+    },
+    {
+      "kind": "nightcrawler",
+      "ok": true,
+      "x": 398.37398373983797,
+      "y": 0,
+      "events": [],
+      "casts": 0
+    },
+    {
+      "kind": "gambit",
+      "ok": true,
+      "x": -87.49999999997726,
+      "y": 0,
+      "events": [],
+      "casts": 0
+    }
+  ],
+  "boards": [
+    {
+      "key": "pridelands",
+      "story": true,
+      "boxes": 5
+    },
+    {
+      "key": "gotham",
+      "story": true,
+      "boxes": 5
+    },
+    {
+      "key": "waterfall",
+      "story": true,
+      "boxes": 5
+    },
+    {
+      "key": "tokoyo",
+      "story": true,
+      "boxes": 5
+    },
+    {
+      "key": "goomba",
+      "story": true,
+      "boxes": 5
+    },
+    {
+      "key": "mountain",
+      "story": true,
+      "boxes": 5
+    },
+    {
+      "key": "playpen",
+      "story": true,
+      "boxes": 5
+    },
+    {
+      "key": "wonka",
+      "story": true,
+      "boxes": 5
+    },
+    {
+      "key": "space",
+      "story": true,
+      "boxes": 5
+    },
+    {
+      "key": "coral",
+      "story": true,
+      "boxes": 5
+    },
+    {
+      "key": "jungle",
+      "story": true,
+      "boxes": 5
+    },
+    {
+      "key": "desert",
+      "story": true,
+      "boxes": 5
+    },
+    {
+      "key": "dazed",
+      "story": true,
+      "boxes": 5
+    },
+    {
+      "key": "coonfriends",
+      "story": true,
+      "boxes": 5
+    },
+    {
+      "key": "andy",
+      "story": true,
+      "boxes": 5
+    },
+    {
+      "key": "pizza",
+      "story": true,
+      "boxes": 5
+    },
+    {
+      "key": "spooky",
+      "story": true,
+      "boxes": 5
+    },
+    {
+      "key": "sentinel",
+      "story": true,
+      "boxes": 5
+    },
+    {
+      "key": "mills",
+      "story": true,
+      "boxes": 5
+    },
+    {
+      "key": "meadow",
+      "story": true,
+      "boxes": 5
+    },
+    {
+      "key": "snow",
+      "story": true,
+      "boxes": 5
+    },
+    {
+      "key": "evergreen",
+      "story": true,
+      "boxes": 5
+    },
+    {
+      "key": "lava",
+      "story": true,
+      "boxes": 5
+    },
+    {
+      "key": "office",
+      "story": true,
+      "boxes": 3
+    }
+  ],
+  "roster": {
+    "enemies": [
+      {
+        "name": "Iceman",
+        "x": 901.4000000000001,
+        "kind": "iceman"
+      },
+      {
+        "name": "Apocalypse",
+        "x": 2322.6000000000004,
+        "kind": "apocalypse"
+      },
+      {
+        "name": "Nightcrawler",
+        "x": 3749.3999999999996,
+        "kind": "nightcrawler"
+      },
+      {
+        "name": "Gambit",
+        "x": 5170.6,
+        "kind": "gambit"
+      },
+      {
+        "name": "Iceman",
+        "x": 6597.4,
+        "kind": "iceman"
+      },
+      {
+        "name": "Apocalypse",
+        "x": 8018.6,
+        "kind": "apocalypse"
+      },
+      {
+        "name": "Nightcrawler",
+        "x": 8581.400000000001,
+        "kind": "nightcrawler"
+      },
+      {
+        "name": "Gambit",
+        "x": 10866.599999999999,
+        "kind": "gambit"
+      }
+    ],
+    "support": [
+      {
+        "name": "Apocalypse",
+        "key": "apocalypse747"
+      },
+      {
+        "name": "Gambit",
+        "key": "gambit747"
+      },
+      {
+        "name": "Iceman",
+        "key": "iceman747"
+      },
+      {
+        "name": "Nightcrawler",
+        "key": "nightcrawler747"
+      }
+    ],
+    "artLoaded": true
+  },
+  "evil": {
+    "monster": "file:///workspace/scratch/45cbd2fad4a1/game/Game/assets/v747/pizza-creature-0.webp",
+    "phase": 0.9166666666666679
+  },
+  "portals": [
+    {
+      "key": "dazed",
+      "mode": "underground",
+      "players": [
+        85,
+        109
+      ],
+      "ports": 2
+    },
+    {
+      "key": "evergreen",
+      "mode": "underground",
+      "players": [
+        95,
+        119
+      ],
+      "ports": 2
+    },
+    {
+      "key": "andy",
+      "mode": "underground",
+      "players": [
+        85,
+        109
+      ],
+      "ports": 2
+    },
+    {
+      "key": "spooky",
+      "mode": "underground",
+      "players": [
+        85,
+        109
+      ],
+      "ports": 2
+    },
+    {
+      "key": "coonfriends",
+      "mode": "underground",
+      "players": [
+        85,
+        109
+      ],
+      "ports": 2
+    },
+    {
+      "key": "desert",
+      "mode": "underground",
+      "players": [
+        45,
+        69
+      ],
+      "ports": 2
+    },
+    {
+      "key": "jungle",
+      "mode": "underground",
+      "players": [
+        85,
+        109
+      ],
+      "ports": 2
+    }
+  ]
+}

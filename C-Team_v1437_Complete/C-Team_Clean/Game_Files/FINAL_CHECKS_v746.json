@@ -1,0 +1,34 @@
+{
+  "errors": [],
+  "ghosts": {
+    "count": 2,
+    "frozenX": true,
+    "frozenY": true,
+    "moved": true,
+    "damage": {
+      "before": 1,
+      "after": 0
+    },
+    "crouchAsset": false
+  },
+  "rewards": {
+    "morph": {
+      "collected": true,
+      "shield": true
+    },
+    "heartCollected": true
+  },
+  "finalBoss": {
+    "before": 3,
+    "after": 2,
+    "max": 3,
+    "time": 15
+  },
+  "springfield": {
+    "names": [
+      "Bartman",
+      "Lisa Simpson"
+    ],
+    "shotDrawPassed": true
+  }
+}

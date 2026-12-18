@@ -1,0 +1,48 @@
+THE C-TEAM v825
+Extract into a NEW folder. Open Start_Local_Test.html for all-unlocked testing,
+or Start_Game.html for normal progression.
+
+NEW DEBUGGING PASS
+- Sketchy Hot Dog uses Willie's rise, pickup, dash, retreat, damage and vehicle
+  sound. All four supplied Wienermobile frames are lossless WebP.
+- Starting character cards play their existing F sound. Clicking another card
+  cuts off the previous clip. All 42 Morph Up sounds remain mapped.
+- Michael Jordan and Maleficent selection sounds boosted 2x with peak limiting.
+- Removed the obsolete fixed two-hit transformation statement.
+- Dr. Doom unlocks after NYC Rooftop completion; previous unlocks stay valid.
+- The first-level portal crosses directly outdoors. Timon's cue cannot sound
+  before crossing. After the fade finishes, one midboss lesson explains the
+  cue, health HUD and attack rules. No lesson can interrupt portal travel.
+- Exit activation extends 96 pixels either side and accepts F/O.
+- Bane accepts any damaging attack while his force field is open. His second
+  encounter extends 355 pixels left to allow the moving-platform approach.
+- Mr. Freeze accepts damaging F/Power and Special attacks while his field is
+  open. The HUD states the rule.
+- Bluey and Bingo reduced to 2/3 size. Removed the procedural legs that were
+  distorting their original walking artwork and the persistent bottom message.
+- Controls legend updates when bindings change instead of rebuilding every
+  frame. Gameplay time stops during pause/questions/loading; the paused scene
+  renders once. Level loading decodes more cast art before gameplay.
+- Ending pages reject rapid repeated input to avoid accidental skips.
+
+INCLUDED v824 FIXES
+- Iago at TIE fighter speed, three coconut drops and landing thuds. Coconut
+  explosion WebP removed.
+- Jordan F, Shang Tsung, Snoopy and T-101 F grounding corrections.
+- Thanos voice on Special only, plus selection/pickup.
+- Bart faces left, entering from the right. No Marge shots during the family
+  special. Full Maggie/dog stun retained.
+- Hank flame up 3 pixels. Little Debbie uses Share Bear's enemy-burst sound.
+- Batmobile rendering smoothed using existing artwork.
+
+VALIDATION
+JavaScript syntax, native special activation, shared vehicle timing/sound,
+card-click sound and cutoff, all 42 Morph sound mappings, Freeze damage/field
+blocking, Bane rules/approach geometry, portal arrival/one cue/lesson timing,
+pause clock, sprite size, and the prior v824 fixes checked in Chromium.
+
+STILL TO PLAYTEST
+Frame pacing and level exits need a normal Windows playthrough. This was a
+targeted debugging pass, not a full game completion playthrough. A true HD
+Batmobile redraw was blocked by the image service; smoother original art is
+included. No bulk removal of sounds, portraits or storyboards was made.

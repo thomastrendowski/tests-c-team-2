@@ -1,0 +1,15 @@
+C-Team v830: Clayface polish and Bane shockwave
+
+Clayface F: copy the nearest available enemy on screen without spending a Special charge. Copy lasts until a hit or a second jump in the air. Copied abilities retain unlimited Special uses.
+Clayface Special: cycle Batman, Joker and Bane for 10 seconds. Costs one Special charge to enter; abilities have unlimited Special uses during the form.
+Joker transformation: uses the supplied joker-laugh audio instead of the Batmobile voice clip.
+Joker + Batmobile voice clip: amplified by four (+12 dB), retaining peak headroom.
+
+Sprite cleanup: recropped Batman and Joker movement and jump frames from the original supplied atlases. Isolated actor components remove neighboring hands, feet and label fragments. Shared pixel scale and foot baselines keep movement and jumping consistent. Removed tiny lone Clayface segmentation specks; old Clayface assets remain preserved.
+
+Bane retains his existing punch frames and full-strength melee hit. Each punch produces a 2.5-character-width forward ground shockwave. The wave deals 70 percent of a normal hit and shares the punch hit list to avoid hitting the same target twice. Integer-health bosses accumulate fractional wave damage. Removed the airborne clay projectile. Applies to Clayface's Bane form and Supporting Cast Bane; enemy Clayface's Bane form uses the same ground visual.
+
+Art: assets/v830/bane-shockwave.webp is a transparent six-frame sheet, cleanly cropped and packed in 192 by 96 cells.
+Image generation prompt: Six isolated side-view 16-bit arcade VFX frames in one row. Brown and gray ground dust, cracked concrete, small stone chips, moving right; impact, ridge, rolling dust and fade. Transparent background, common baseline, no characters, no text, no ground strip or shadows. Built-in image generation used for the shockwave. Original supplied Batman/Joker atlas pixels were extracted directly.
+
+Validation: actual game runtime checks passed for the F/Special swap, free mimic, hit and double-jump returns, no mimic timer after 12 seconds, all three 10-second Special timers, one entry charge, unlimited transformed specials, fixed sprite scale, full punch damage, 70 percent traveling wave damage and left/right direction. All edited/new WebP images decode and load. No page errors during targeted checks.

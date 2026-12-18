@@ -1,0 +1,11 @@
+Grease: generated with the built-in image tool, cropped to its alpha bounds and
+converted to transparent WebP at Game/assets/v765/grease.webp.
+Prompt: A single side-view 2D platformer hazard: a low, irregular amber cooking-grease
+puddle with glossy highlights and small droplets; crisp cartoon outline; no floor,
+container, writing or scene; transparent background.
+
+Vader: the user's supplied storyboard crop, not a new drawing. A native canvas
+silhouette mask removes the scene; the resulting transparent WebP is used across
+portrait consumers. Original attachment is unchanged.
+Timon: code crops the neighboring fragment from the last kick pose while retaining
+the original pose anchor. Existing Supporting Cast art supplies all Chain Chomps.

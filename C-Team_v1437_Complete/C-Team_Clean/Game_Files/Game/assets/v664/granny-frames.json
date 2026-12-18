@@ -1,0 +1,19 @@
+{
+  "cell": [
+    560,
+    560
+  ],
+  "walk": [
+    0,
+    1,
+    2
+  ],
+  "jump": [
+    3
+  ],
+  "cast": [
+    4,
+    5
+  ],
+  "generation": "Built-in image generation; Looney Tunes Granny with gray bun, glasses, lavender blouse and blue skirt; transparent 3x2 full-body sprite sheet."
+}

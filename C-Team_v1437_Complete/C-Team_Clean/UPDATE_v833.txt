@@ -1,0 +1,11 @@
+C-Team playtest v833
+
+- Clayface copied forms now return on enemy body contact in the dossier, where normal damage is suppressed. Transformation recharge is shown accurately: paused while transformed, then 12 seconds after returning. Borrowed attacks retain unlimited cooldowns.
+- Regular selection voices use hurt sounds. Motaro alone uses the supplied Mortal Kombat announcer clip. Morph-up selection voices remain intact.
+- Joker + Batmobile F attack plays the attached Riddle sound.
+- Optimus Prime hover/idle preview uses the current robot art instead of the obsolete sprite set; current gameplay locomotion, axe and truck art retained.
+- Doc Ock throw windup and recovery use the complete native idle pose instead of clipped first/last images. Middle throw poses and final rock release retained, with matching body-scale anchors.
+- Cave of Wonders retains only the first two platforms. Iago and Aladdin patrol horizontally and bob vertically, with attack and freeze behavior preserved.
+- Removed a verified incomplete 24 MB intro download and two unloaded portrait helper scripts. Active intro video, all Clayface/Gotham art and dynamically loaded assets retained.
+
+Extract the complete ZIP, then open Start_Local_Test.html for all-unlocked playtesting or Start_Game.html for regular play.

@@ -1,0 +1,1329 @@
+[
+  {
+    "kind": "guest",
+    "engine": "npc",
+    "key": "dino",
+    "name": "Abominable Snowman",
+    "stats": {
+      "speed": 3,
+      "jump": 3,
+      "range": 3,
+      "recharge": 3
+    },
+    "special": "Ground Thud",
+    "id": "guest:npc:dino",
+    "origin": "Rudolph the Red-Nosed Reindeer",
+    "quote": "I asked for a dentist. They sent a boss fight.",
+    "instructions": "Press Action for a heavy ground thud. Land to send a shockwave along the floor."
+  },
+  {
+    "num": 31,
+    "name": "Bartman",
+    "emoji": "🦇",
+    "origin": "Springfield · The Simpsons",
+    "location": "Unassigned • Special Power #31",
+    "special": "Triple Batarang",
+    "description": "Bartman throws three supplied batarangs in a spread. Springfield finally has a superhero whose entire budget appears to be purple fabric and confidence.",
+    "stats": {
+      "speed": 4,
+      "jump": 4,
+      "range": 4,
+      "recharge": 4
+    },
+    "kind": "guest",
+    "engine": "final",
+    "key": "bartman",
+    "id": "guest:final:bartman",
+    "quote": "Eat my cape. Actually, don't. It's my only one.",
+    "instructions": "Bartman throws three supplied batarangs in a spread. Springfield finally has a superhero whose entire budget appears to be purple fabric and confidence."
+  },
+  {
+    "kind": "guest",
+    "engine": "npc",
+    "key": "bebop616",
+    "name": "Bebop",
+    "stats": {
+      "speed": 3,
+      "jump": 3,
+      "range": 3,
+      "recharge": 3,
+      "power": 3
+    },
+    "special": "Blaster Shot",
+    "id": "guest:npc:bebop616",
+    "origin": "New York · Teenage Mutant Ninja Turtles",
+    "quote": "We had a plan. Rocksteady was supposed to remember it.",
+    "instructions": "Press Action to use Blaster Shot. Move and jump to line up the Goomba and test its reach and recharge."
+  },
+  {
+    "kind": "guest",
+    "engine": "npc",
+    "key": "boo",
+    "name": "Boo",
+    "special": "Ghost Charge",
+    "stats": {
+      "speed": 3,
+      "jump": 3,
+      "range": 3,
+      "recharge": 3,
+      "power": 3
+    },
+    "id": "guest:npc:boo",
+    "origin": "Mushroom Kingdom",
+    "quote": "Boo! Wait, you're supposed to turn around first.",
+    "instructions": "Press Action to use Ghost Charge. Move and jump to line up the Goomba and test its reach and recharge."
+  },
+  {
+    "kind": "guest",
+    "engine": "npc",
+    "key": "crunch",
+    "name": "Captain Crunch",
+    "special": "Cereal Toss",
+    "stats": {
+      "speed": 3,
+      "jump": 3,
+      "range": 3,
+      "recharge": 3,
+      "power": 3
+    },
+    "id": "guest:npc:crunch",
+    "origin": "The cereal aisle",
+    "quote": "The roof of your mouth was only the beginning.",
+    "instructions": "Press Action to use Cereal Toss. Move and jump to line up the Goomba and test its reach and recharge."
+  },
+  {
+    "kind": "guest",
+    "engine": "npc",
+    "key": "catwoman611",
+    "name": "Catwoman",
+    "stats": {
+      "speed": 3,
+      "jump": 3,
+      "range": 3,
+      "recharge": 3,
+      "power": 3
+    },
+    "special": "Cat Dash",
+    "id": "guest:npc:catwoman611",
+    "origin": "Gotham City",
+    "quote": "Nine lives, zero intention of sharing.",
+    "instructions": "Press Action to use Cat Dash. Move and jump to line up the Goomba and test its reach and recharge."
+  },
+  {
+    "kind": "guest",
+    "engine": "npc",
+    "key": "chomp619",
+    "name": "Chain Chomp",
+    "special": "Snap Lunge",
+    "stats": {
+      "speed": 3,
+      "jump": 3,
+      "range": 3,
+      "recharge": 3,
+      "power": 3
+    },
+    "id": "guest:npc:chomp619",
+    "origin": "Mushroom Kingdom",
+    "quote": "They said break the chain. I may have overcommitted.",
+    "instructions": "Press Action for a fast, snapping lunge. The bite can defeat the Goomba in front of you. Move and jump normally; the attack recharges in 6.5 seconds."
+  },
+  {
+    "kind": "guest",
+    "engine": "npc",
+    "key": "crash623",
+    "name": "Crash Bandicoot",
+    "special": "Spin Attack / Belly Flop",
+    "origin": "Wumpa Islands · Crash Bandicoot",
+    "description": "Press Action to spin through nearby enemies. Press Jump again in the air to leap, then belly flop onto enemies with a ground impact. Range: one star. Speed, jump, power and recharge: five stars.",
+    "stats": {
+      "speed": 5,
+      "jump": 5,
+      "range": 1,
+      "recharge": 5,
+      "power": 5
+    },
+    "id": "guest:npc:crash623",
+    "quote": "I brought a spin move to a paperwork fight.",
+    "instructions": "Press Action for a spinning attack. Press Jump again while airborne to leap, then belly flop. The impact hits nearby grounded enemies. Range: one star. Action recharge: 2.5 seconds."
+  },
+  {
+    "kind": "guest",
+    "engine": "guestrow",
+    "row": -999,
+    "key": "-999",
+    "name": "Crazy Cat Lady",
+    "special": "Cat Toss",
+    "stats": {
+      "speed": 3,
+      "jump": 3,
+      "range": 3,
+      "recharge": 3,
+      "power": 3
+    },
+    "id": "guest:-999",
+    "origin": "Springfield · The Simpsons",
+    "quote": "My lawyers all have whiskers.",
+    "instructions": "Press Action to use Cat Toss. Move and jump to line up the Goomba and test its reach and recharge."
+  },
+  {
+    "kind": "guest",
+    "engine": "npc",
+    "key": "maul620",
+    "name": "Darth Maul",
+    "special": "Double-Bladed Saber / Force Push",
+    "origin": "Dathomir · Star Wars",
+    "stats": {
+      "speed": 5,
+      "jump": 5,
+      "range": 5,
+      "recharge": 5,
+      "power": 5
+    },
+    "description": "Press Action for Ahsoka’s lightsaber slash. Double jump for Force Push with Darth Vader’s sound. Face the Goomba before attacking.",
+    "id": "guest:npc:maul620",
+    "quote": "Two blades. Still only one employee discount.",
+    "instructions": "Press Action for the dual lightsaber slash. Press Jump again in the air for a second leap; Force Push activates when you land."
+  },
+  {
+    "kind": "guest",
+    "engine": "npc",
+    "key": "diloph619",
+    "name": "Dilophosaurus",
+    "special": "Venom Spit",
+    "stats": {
+      "speed": 3,
+      "jump": 3,
+      "range": 3,
+      "recharge": 3,
+      "power": 3
+    },
+    "id": "guest:npc:diloph619",
+    "origin": "Isla Nublar · Jurassic Park",
+    "quote": "I said it, then I sprayed it. My apologies to your windshield.",
+    "instructions": "Press Action to flare your frill and spit venom forward. Face the Goomba and line up your mouth before firing. Move and jump normally; the attack recharges in 6.5 seconds."
+  },
+  {
+    "kind": "guest",
+    "engine": "npc",
+    "key": "dory611",
+    "name": "Dory",
+    "stats": {
+      "speed": 3,
+      "jump": 3,
+      "range": 3,
+      "recharge": 3,
+      "power": 3
+    },
+    "special": "Swimming Charge",
+    "id": "guest:npc:dory611",
+    "origin": "The Great Barrier Reef · Finding Nemo",
+    "quote": "I had a battle plan. It was excellent. What were we doing?",
+    "instructions": "Press Action to use Swimming Charge. Move and jump to line up the Goomba and test its reach and recharge."
+  },
+  {
+    "levelKey": "office",
+    "name": "Duffman",
+    "emoji": "🍺",
+    "origin": "Springfield · The Simpsons",
+    "location": "Available from Start",
+    "description": "Throw one beer at a time with no recharge. Double jump toggles flight.",
+    "special": "OH YEAH! Beer Toss",
+    "number": 8,
+    "engine": "native",
+    "key": "office",
+    "stats": {
+      "speed": 3,
+      "jump": 5,
+      "range": 3,
+      "recharge": 0,
+      "power": 5
+    },
+    "noRecharge": true,
+    "unlockLevel": null,
+    "starter": true,
+    "unlockLabel": "Available from Start",
+    "kind": "guest",
+    "id": "guest:native:office",
+    "quote": "My cape has pockets. My judgment does not.",
+    "instructions": "Throw one beer at a time with no recharge. Double jump toggles flight."
+  },
+  {
+    "kind": "guest",
+    "engine": "npc",
+    "key": "fastpass",
+    "name": "Fastpass",
+    "special": "Speed Blitz — charge forward",
+    "stats": {
+      "speed": 3,
+      "jump": 3,
+      "range": 3,
+      "recharge": 3,
+      "power": 3
+    },
+    "id": "guest:npc:fastpass",
+    "origin": "South Park",
+    "quote": "I can cross a whole screen and still miss the meeting.",
+    "instructions": "Press Action to use Speed Blitz — charge forward. Move and jump to line up the Goomba and test its reach and recharge."
+  },
+  {
+    "kind": "guest",
+    "engine": "npc",
+    "key": "freddy611",
+    "name": "Freddy Krueger",
+    "stats": {
+      "speed": 3,
+      "jump": 3,
+      "range": 3,
+      "recharge": 3,
+      "power": 3
+    },
+    "special": "Claw Slash",
+    "id": "guest:npc:freddy611",
+    "origin": "Elm Street",
+    "quote": "A bedtime routine? How thoughtful of you.",
+    "instructions": "Press Action to use Claw Slash. Move and jump to line up the Goomba and test its reach and recharge."
+  },
+  {
+    "kind": "guest",
+    "engine": "npc",
+    "key": "frosty",
+    "name": "Frosty the Snowman",
+    "stats": {
+      "speed": 3,
+      "jump": 3,
+      "range": 3,
+      "recharge": 3
+    },
+    "special": "Boomerang Hat — throw the hat, then wait for it to return.",
+    "id": "guest:npc:frosty",
+    "origin": "North Pole",
+    "quote": "I'm on borrowed time and room temperature.",
+    "instructions": "Press Action to use Boomerang Hat — throw the hat, then wait for it to return.. Move and jump to line up the Goomba and test its reach and recharge."
+  },
+  {
+    "name": "Gambit",
+    "emoji": "🃏",
+    "origin": "Marvel",
+    "location": "Wherever Psyduck Lives",
+    "special": "Charged Card",
+    "description": "Gambit moves from the playable roster into the Morph Up lineup and keeps his original kinetic-card attack.",
+    "stats": {
+      "speed": 4,
+      "jump": 3,
+      "range": 4,
+      "recharge": 2,
+      "power": 4
+    },
+    "kind": "guest",
+    "engine": "final",
+    "key": "gambit",
+    "id": "guest:final:gambit",
+    "quote": "I brought a full deck. It just keeps exploding.",
+    "instructions": "Gambit moves from the playable roster into the Morph Up lineup and keeps his original kinetic-card attack."
+  },
+  {
+    "kind": "guest",
+    "engine": "npc",
+    "key": "gandalf620",
+    "name": "Gandalf",
+    "special": "White Staff Bolt",
+    "origin": "Middle-earth",
+    "stats": {
+      "speed": 5,
+      "jump": 5,
+      "range": 5,
+      "recharge": 5,
+      "power": 5
+    },
+    "description": "Press Action to fire a white magic ball from the tip of the staff. Face and line up the Goomba.",
+    "id": "guest:npc:gandalf620",
+    "quote": "You shall not pass. Unless you remembered the syllabus.",
+    "instructions": "Press Action to fire a white magic ball from the tip of the staff. Face and line up the Goomba."
+  },
+  {
+    "kind": "guest",
+    "engine": "npc",
+    "key": "goomba619",
+    "name": "Goomba",
+    "special": "Headlong Charge",
+    "stats": {
+      "speed": 3,
+      "jump": 3,
+      "range": 3,
+      "recharge": 3,
+      "power": 3
+    },
+    "id": "guest:npc:goomba619",
+    "origin": "Mushroom Kingdom",
+    "quote": "No arms, no problem. No brakes, several problems.",
+    "instructions": "Press Action to rush forward and bonk enemies. Move or jump into position, then charge through the Goomba. The attack recharges in 6.5 seconds."
+  },
+  {
+    "kind": "guest",
+    "engine": "npc",
+    "key": "greenGoblin",
+    "name": "Green Goblin",
+    "stats": {
+      "speed": 3,
+      "jump": 3,
+      "range": 3,
+      "recharge": 3
+    },
+    "special": "Pumpkin Bomb",
+    "id": "guest:npc:greenGoblin",
+    "origin": "Marvel",
+    "quote": "Pumpkin spice season got out of hand.",
+    "instructions": "Press Action to use Pumpkin Bomb. Move and jump to line up the Goomba and test its reach and recharge."
+  },
+  {
+    "kind": "guest",
+    "engine": "npc",
+    "key": "grim",
+    "name": "Grim Reaper",
+    "stats": {
+      "speed": 3,
+      "jump": 3,
+      "range": 3,
+      "recharge": 3
+    },
+    "special": "Death Door",
+    "id": "guest:npc:grim",
+    "origin": "The underworld",
+    "quote": "This could have been an email. A final one.",
+    "instructions": "Press Action to open Death’s Door, draw enemies close, and slash."
+  },
+  {
+    "kind": "guest",
+    "engine": "npc",
+    "key": "hamburglar",
+    "name": "Hamburglar",
+    "stats": {
+      "speed": 3,
+      "jump": 3,
+      "range": 3,
+      "recharge": 3,
+      "power": 3
+    },
+    "special": "Burger Toss — throw a burger in the direction you face.",
+    "id": "guest:npc:hamburglar",
+    "origin": "McDonaldland",
+    "quote": "Robble robble is a complete legal defense.",
+    "instructions": "Press Action to use Burger Toss — throw a burger in the direction you face.. Move and jump to line up the Goomba and test its reach and recharge."
+  },
+  {
+    "kind": "guest",
+    "engine": "npc",
+    "key": "kite",
+    "name": "Human Kite",
+    "special": "Air Charge",
+    "stats": {
+      "speed": 3,
+      "jump": 3,
+      "range": 3,
+      "recharge": 3,
+      "power": 3
+    },
+    "id": "guest:npc:kite",
+    "origin": "South Park",
+    "quote": "My superpower is ignoring the wind advisory.",
+    "instructions": "Press Action to use Air Charge. Move and jump to line up the Goomba and test its reach and recharge."
+  },
+  {
+    "kind": "guest",
+    "engine": "npc",
+    "key": "iago",
+    "name": "Iago",
+    "special": "Cracker Toss — hover and throw crackers",
+    "stats": {
+      "speed": 3,
+      "jump": 3,
+      "range": 3,
+      "recharge": 3,
+      "power": 3
+    },
+    "id": "guest:npc:iago",
+    "origin": "Agrabah · Aladdin",
+    "quote": "I wasn't yelling. That was my indoor treason.",
+    "instructions": "Press Action to use Cracker Toss — hover and throw crackers. Move and jump to line up the Goomba and test its reach and recharge."
+  },
+  {
+    "name": "Jax",
+    "origin": "Mortal Kombat",
+    "emoji": "⚔️",
+    "special": "Uppercut / Air kick",
+    "description": "Action: uppercut enemies in front. Double jump: air kick.",
+    "desc": "Action: uppercut enemies in front. Double jump: air kick.",
+    "stats": {
+      "speed": 3,
+      "jump": 3,
+      "range": 1,
+      "recharge": 5,
+      "power": 3
+    },
+    "location": "Available from Start",
+    "kind": "guest",
+    "engine": "extra",
+    "key": "mkJax",
+    "id": "guest:extra:mkJax",
+    "quote": "These arms cost more than your entire evil plan.",
+    "instructions": "Action: uppercut enemies in front. Double jump: air kick."
+  },
+  {
+    "kind": "guest",
+    "engine": "npc",
+    "key": "jovie614",
+    "name": "Jovie",
+    "stats": {
+      "speed": 5,
+      "jump": 5,
+      "range": 5,
+      "recharge": 5,
+      "power": 5
+    },
+    "special": "Gift Toss",
+    "id": "guest:npc:jovie614",
+    "origin": "North Pole · Elf",
+    "quote": "I survived retail Christmas. This cave is relaxing.",
+    "instructions": "Press Action to use Gift Toss. Move and jump to line up the Goomba and test its reach and recharge."
+  },
+  {
+    "name": "Kano",
+    "origin": "Mortal Kombat",
+    "emoji": "⚔️",
+    "special": "Knife throw / Cannonball",
+    "description": "Action: throw a knife. Double jump: cannonball charge.",
+    "desc": "Action: throw a knife. Double jump: cannonball charge.",
+    "stats": {
+      "speed": 3,
+      "jump": 3,
+      "range": 3,
+      "recharge": 3,
+      "power": 3
+    },
+    "location": "Available from Start",
+    "kind": "guest",
+    "engine": "extra",
+    "key": "mkKano",
+    "id": "guest:extra:mkKano",
+    "quote": "That knife's a rental. I'll need it back.",
+    "instructions": "Action: throw a knife. Double jump: cannonball charge."
+  },
+  {
+    "name": "Kitana",
+    "origin": "Mortal Kombat",
+    "emoji": "⚔️",
+    "special": "Fan throw / Air fan dash",
+    "description": "Action: throw a steel fan. Double jump: air fan dash.",
+    "desc": "Action: throw a steel fan. Double jump: air fan dash.",
+    "stats": {
+      "speed": 3,
+      "jump": 3,
+      "range": 3,
+      "recharge": 3,
+      "power": 3
+    },
+    "location": "Available from Start",
+    "kind": "guest",
+    "engine": "extra",
+    "key": "mkKitana",
+    "id": "guest:extra:mkKitana",
+    "quote": "I'm your biggest fan. Both of them.",
+    "instructions": "Action: throw a steel fan. Double jump: air fan dash."
+  },
+  {
+    "kind": "guest",
+    "engine": "npc",
+    "key": "alien",
+    "name": "Kodos",
+    "stats": {
+      "speed": 3,
+      "jump": 3,
+      "range": 3,
+      "recharge": 3
+    },
+    "special": "Alien Orb",
+    "id": "guest:npc:alien",
+    "origin": "The C-Team multiverse",
+    "quote": "Take me to your leader. Preferably with fries.",
+    "instructions": "Press Action to use Alien Orb. Move and jump to line up the Goomba and test its reach and recharge."
+  },
+  {
+    "kind": "guest",
+    "engine": "npc",
+    "key": "legolas",
+    "name": "Legolas",
+    "stats": {
+      "speed": 5,
+      "jump": 5,
+      "range": 5,
+      "recharge": 5,
+      "power": 5
+    },
+    "special": "Arrow Shot",
+    "id": "guest:npc:legolas",
+    "origin": "Middle-earth",
+    "quote": "Still only counts as one. Yes, even that guy.",
+    "instructions": "Press Action to use Arrow Shot. Move and jump to line up the Goomba and test its reach and recharge."
+  },
+  {
+    "kind": "guest",
+    "engine": "npc",
+    "key": "turtle",
+    "name": "Leo",
+    "stats": {
+      "speed": 3,
+      "jump": 3,
+      "range": 3,
+      "recharge": 3
+    },
+    "special": "Triple Ninja Stars",
+    "id": "guest:npc:turtle",
+    "origin": "New York · Teenage Mutant Ninja Turtles",
+    "quote": "Teamwork starts with everyone doing what I said.",
+    "instructions": "Press Action to use Triple Ninja Stars. Move and jump to line up the Goomba and test its reach and recharge."
+  },
+  {
+    "num": 32,
+    "name": "Lisa Simpson",
+    "emoji": "🎷",
+    "origin": "Springfield · The Simpsons",
+    "location": "Unassigned • Special Power #32",
+    "special": "Cartwheel Blitz",
+    "description": "Lisa cartwheels out through the problem and then cartwheels right back. The Rudolph boost sound makes this somehow more academically rigorous.",
+    "stats": {
+      "speed": 5,
+      "jump": 4,
+      "range": 4,
+      "recharge": 4
+    },
+    "kind": "guest",
+    "engine": "final",
+    "key": "lisa",
+    "id": "guest:final:lisa",
+    "quote": "I brought a saxophone to a boss fight. Still the best prepared.",
+    "instructions": "Lisa cartwheels out through the problem and then cartwheels right back. The Rudolph boost sound makes this somehow more academically rigorous."
+  },
+  {
+    "name": "Liu Kang",
+    "origin": "Mortal Kombat",
+    "emoji": "⚔️",
+    "special": "Fireball / Bicycle kick",
+    "description": "Action: throw Charizard’s fireball. Double jump: bicycle kick.",
+    "desc": "Action: throw Charizard’s fireball. Double jump: bicycle kick.",
+    "stats": {
+      "speed": 3,
+      "jump": 3,
+      "range": 3,
+      "recharge": 3,
+      "power": 3
+    },
+    "location": "Available from Start",
+    "kind": "guest",
+    "engine": "extra",
+    "key": "mkLiu",
+    "id": "guest:extra:mkLiu",
+    "quote": "I trained for years. You brought a mushroom.",
+    "instructions": "Action: throw Charizard’s fireball. Double jump: bicycle kick."
+  },
+  {
+    "kind": "guest",
+    "engine": "npc",
+    "key": "luigi",
+    "name": "Luigi",
+    "stats": {
+      "speed": 3,
+      "jump": 3,
+      "range": 3,
+      "recharge": 3
+    },
+    "special": "Parachute Pizza",
+    "id": "guest:npc:luigi",
+    "origin": "Mushroom Kingdom",
+    "quote": "Mario gets the castle. I get another unpaid shift.",
+    "instructions": "Press Action to lob a parachute pizza. It rises and drops nearby, so get close to the Goomba before throwing. Move or jump to position the landing."
+  },
+  {
+    "kind": "guest",
+    "engine": "npc",
+    "key": "mace620",
+    "name": "Mace Windu",
+    "special": "Purple Saber / Force Push",
+    "origin": "Coruscant · Star Wars",
+    "stats": {
+      "speed": 5,
+      "jump": 5,
+      "range": 5,
+      "recharge": 5,
+      "power": 5
+    },
+    "description": "Press Action for Ahsoka’s lightsaber slash. Double jump for Force Push with Darth Vader’s sound. Face the Goomba before attacking.",
+    "id": "guest:npc:mace620",
+    "quote": "This meeting is over. I brought the purple highlighter.",
+    "instructions": "Press Action for the purple lightsaber slash. Press Jump again in the air for a second leap; Force Push activates when you land."
+  },
+  {
+    "num": 28,
+    "name": "Mage Marge",
+    "emoji": "🔮",
+    "origin": "Springfield · The Simpsons",
+    "location": "Unassigned • Special Power #28",
+    "special": "Mystical Bubble Blast",
+    "desc": "Marge discovered magic and immediately made Springfield’s insurance premiums everybody else’s problem.",
+    "stats": {
+      "speed": 5,
+      "jump": 4,
+      "range": 5,
+      "recharge": 4,
+      "power": 4
+    },
+    "kind": "guest",
+    "engine": "extra",
+    "key": "marge",
+    "id": "guest:extra:marge",
+    "quote": "Do not make me turn this spell around.",
+    "instructions": "Marge discovered magic and immediately made Springfield’s insurance premiums everybody else’s problem."
+  },
+  {
+    "kind": "guest",
+    "engine": "npc",
+    "key": "mcdFries",
+    "name": "McDonald's Fries",
+    "stats": {
+      "speed": 3,
+      "jump": 3,
+      "range": 3,
+      "recharge": 3,
+      "power": 3
+    },
+    "special": "Fry Throw — toss three golden fries forward.",
+    "id": "guest:npc:mcdFries",
+    "origin": "McDonaldland",
+    "quote": "I came with the combo. The violence was extra.",
+    "instructions": "Press Action to use Fry Throw — toss three golden fries forward.. Move and jump to line up the Goomba and test its reach and recharge."
+  },
+  {
+    "kind": "guest",
+    "engine": "npc",
+    "key": "megaman616",
+    "name": "Mega Man",
+    "stats": {
+      "speed": 5,
+      "jump": 5,
+      "range": 5,
+      "recharge": 5,
+      "power": 5
+    },
+    "special": "Energy Ball",
+    "id": "guest:npc:megaman616",
+    "origin": "Capcom · Mega Man",
+    "quote": "I copied a weapon and somehow inherited the paperwork.",
+    "instructions": "Press Action to fire an energy ball forward, with the T-101 laser sound."
+  },
+  {
+    "kind": "guest",
+    "engine": "npc",
+    "key": "metroid623",
+    "name": "Metroid",
+    "special": "Hovering Charge",
+    "origin": "SR388 · Metroid",
+    "description": "Press Action to charge forward. Move and jump to line up the Goomba, then charge through it. Action recharges in 6.5 seconds.",
+    "stats": {
+      "speed": 3,
+      "jump": 3,
+      "range": 3,
+      "recharge": 3,
+      "power": 3
+    },
+    "id": "guest:npc:metroid623",
+    "quote": "I came for your energy. The office coffee was a disappointment.",
+    "instructions": "Press Action to charge forward through enemies. Walk or jump to line up the target. Action recharge: 6.5 seconds."
+  },
+  {
+    "kind": "guest",
+    "engine": "npc",
+    "key": "orc620",
+    "name": "Mordor Orc",
+    "special": "Sword Slash",
+    "origin": "Mordor · Middle-earth",
+    "stats": {
+      "speed": 3,
+      "jump": 3,
+      "range": 3,
+      "recharge": 3,
+      "power": 3
+    },
+    "description": "Press Action to slash forward with your sword. Get close enough to reach the Goomba.",
+    "id": "guest:npc:orc620",
+    "quote": "Looks like extra credit is back on the menu.",
+    "instructions": "Press Action to slash forward with your sword. Get close enough to reach the Goomba."
+  },
+  {
+    "kind": "guest",
+    "engine": "npc",
+    "key": "mosquito",
+    "name": "Mosquito",
+    "special": "Dive Charge",
+    "stats": {
+      "speed": 3,
+      "jump": 3,
+      "range": 3,
+      "recharge": 3,
+      "power": 3
+    },
+    "id": "guest:npc:mosquito",
+    "origin": "South Park",
+    "quote": "I'm not annoying. I'm applying pressure.",
+    "instructions": "Press Action to use Dive Charge. Move and jump to line up the Goomba and test its reach and recharge."
+  },
+  {
+    "kind": "guest",
+    "engine": "npc",
+    "key": "mummy",
+    "name": "Mummy",
+    "stats": {
+      "speed": 3,
+      "jump": 3,
+      "range": 3,
+      "recharge": 3
+    },
+    "special": "Mummy Dash",
+    "id": "guest:npc:mummy",
+    "origin": "Ancient Egypt",
+    "quote": "Five thousand years of sleep, and this is my wake-up call?",
+    "instructions": "Press Action to dash through enemies in front of you."
+  },
+  {
+    "kind": "guest",
+    "engine": "npc",
+    "key": "mysterion",
+    "name": "Mysterion",
+    "special": "Shadow Charge",
+    "stats": {
+      "speed": 3,
+      "jump": 3,
+      "range": 3,
+      "recharge": 3,
+      "power": 3
+    },
+    "id": "guest:npc:mysterion",
+    "origin": "South Park",
+    "quote": "My identity is a secret. My insurance premiums aren't.",
+    "instructions": "Press Action to use Shadow Charge. Move and jump to line up the Goomba and test its reach and recharge."
+  },
+  {
+    "kind": "guest",
+    "engine": "npc",
+    "key": "nemo611",
+    "name": "Nemo",
+    "stats": {
+      "speed": 3,
+      "jump": 3,
+      "range": 3,
+      "recharge": 3,
+      "power": 3
+    },
+    "special": "Swimming Charge",
+    "id": "guest:npc:nemo611",
+    "origin": "The Great Barrier Reef · Finding Nemo",
+    "quote": "One small fin. Absolutely no small ambitions.",
+    "instructions": "Press Action to use Swimming Charge. Move and jump to line up the Goomba and test its reach and recharge."
+  },
+  {
+    "kind": "guest",
+    "engine": "npc",
+    "key": "otto",
+    "name": "Otto the Orange",
+    "stats": {
+      "speed": 3,
+      "jump": 3,
+      "range": 3,
+      "recharge": 3
+    },
+    "special": "Orange Launch — toss an orange forward in a short arc.",
+    "id": "guest:npc:otto",
+    "origin": "The C-Team",
+    "quote": "Orange you glad I learned to throw?",
+    "instructions": "Press Action to use Orange Launch — toss an orange forward in a short arc.. Move and jump to line up the Goomba and test its reach and recharge."
+  },
+  {
+    "kind": "guest",
+    "engine": "npc",
+    "key": "chef",
+    "name": "Pizza Chef",
+    "stats": {
+      "speed": 3,
+      "jump": 3,
+      "range": 3,
+      "recharge": 3
+    },
+    "special": "Pizza Throw",
+    "id": "guest:npc:chef",
+    "origin": "The C-Team",
+    "quote": "Your order's ready. Delivery may cause knockback.",
+    "instructions": "Press Action to use Pizza Throw. Move and jump to line up the Goomba and test its reach and recharge."
+  },
+  {
+    "num": 24,
+    "name": "Poison Ivy",
+    "emoji": "🌿",
+    "origin": "Gotham City",
+    "location": "Harley Quinn exclusive • Special Power #24",
+    "special": "Vine Rush",
+    "desc": "Harley-exclusive Morph Up. Poison Ivy sprints in, lashes a vine through the lane, and turns crowd control into aggressive gardening.",
+    "kind": "guest",
+    "engine": "extra",
+    "key": "ivy",
+    "stats": {
+      "speed": 3,
+      "jump": 3,
+      "range": 3,
+      "recharge": 3,
+      "power": 3
+    },
+    "id": "guest:extra:ivy",
+    "quote": "I talk to my plants. They want you off their lawn.",
+    "instructions": "Harley-exclusive Morph Up. Poison Ivy sprints in, lashes a vine through the lane, and turns crowd control into aggressive gardening."
+  },
+  {
+    "kind": "guest",
+    "engine": "npc",
+    "key": "skinner",
+    "name": "Principal Skinner",
+    "special": "Detention Shot",
+    "stats": {
+      "speed": 3,
+      "jump": 3,
+      "range": 3,
+      "recharge": 3,
+      "power": 3
+    },
+    "id": "guest:npc:skinner",
+    "origin": "Springfield · The Simpsons",
+    "quote": "Detention is now a ranged attack.",
+    "instructions": "Press Action to use Detention Shot. Move and jump to line up the Goomba and test its reach and recharge."
+  },
+  {
+    "kind": "guest",
+    "engine": "npc",
+    "key": "gorilla",
+    "name": "Rampage",
+    "stats": {
+      "speed": 3,
+      "jump": 3,
+      "range": 3,
+      "recharge": 3
+    },
+    "special": "Ground Slam",
+    "id": "guest:npc:gorilla",
+    "origin": "Rampage",
+    "quote": "I was aiming for the door. The building moved.",
+    "instructions": "Press Action to slam the ground with a damaging shockwave."
+  },
+  {
+    "kind": "guest",
+    "engine": "npc",
+    "key": "randy",
+    "name": "Randy Marsh",
+    "special": "Beer Throw",
+    "stats": {
+      "speed": 3,
+      "jump": 3,
+      "range": 3,
+      "recharge": 3,
+      "power": 3
+    },
+    "id": "guest:npc:randy",
+    "origin": "South Park",
+    "quote": "This is not a problem. This is character development.",
+    "instructions": "Press Action to use Beer Throw. Move and jump to line up the Goomba and test its reach and recharge."
+  },
+  {
+    "kind": "guest",
+    "engine": "npc",
+    "key": "rocksteady616",
+    "name": "Rocksteady",
+    "stats": {
+      "speed": 3,
+      "jump": 3,
+      "range": 3,
+      "recharge": 3,
+      "power": 3
+    },
+    "special": "Blaster Shot",
+    "id": "guest:npc:rocksteady616",
+    "origin": "New York · Teenage Mutant Ninja Turtles",
+    "quote": "Bebop said there'd be a strategy. I brought the heavy option.",
+    "instructions": "Press Action to use Blaster Shot. Move and jump to line up the Goomba and test its reach and recharge."
+  },
+  {
+    "kind": "guest",
+    "engine": "npc",
+    "key": "ronald",
+    "name": "Ronald McDonald",
+    "stats": {
+      "speed": 3,
+      "jump": 3,
+      "range": 3,
+      "recharge": 3
+    },
+    "special": "Magic Orb",
+    "id": "guest:npc:ronald",
+    "origin": "McDonaldland",
+    "quote": "Would you like a magical orb with that?",
+    "instructions": "Press Action to use Magic Orb. Move and jump to line up the Goomba and test its reach and recharge."
+  },
+  {
+    "num": 27,
+    "name": "Santa with Bazooka",
+    "emoji": "🎅",
+    "origin": "North Pole",
+    "location": "Unassigned • Special Power #27",
+    "special": "Jack-in-the-Box Bazooka",
+    "desc": "Santa aims the launcher and fires a jack-in-the-box. It lands, pulls nearby enemies toward it, then explodes. Coal felt too subtle.",
+    "kind": "guest",
+    "engine": "extra",
+    "key": "santa",
+    "stats": {
+      "speed": 3,
+      "jump": 3,
+      "range": 3,
+      "recharge": 3,
+      "power": 3
+    },
+    "id": "guest:extra:santa",
+    "quote": "I've checked the list. You're definitely in splash range.",
+    "instructions": "Santa aims the launcher and fires a jack-in-the-box. It lands, pulls nearby enemies toward it, then explodes. Coal felt too subtle."
+  },
+  {
+    "kind": "guest",
+    "engine": "npc",
+    "key": "scar",
+    "name": "Scar",
+    "special": "Lion Charge — rush forward and knock enemies aside.",
+    "stats": {
+      "speed": 3,
+      "jump": 3,
+      "range": 3,
+      "recharge": 3,
+      "power": 3
+    },
+    "id": "guest:npc:scar",
+    "origin": "The Pride Lands · The Lion King",
+    "quote": "I prepared a speech. You can hear it while I charge.",
+    "instructions": "Press Action to use Lion Charge — rush forward and knock enemies aside.. Move and jump to line up the Goomba and test its reach and recharge."
+  },
+  {
+    "kind": "guest",
+    "engine": "npc",
+    "key": "scorpion620",
+    "name": "Scorpion",
+    "special": "Spear Pull",
+    "origin": "Shirai Ryu · Mortal Kombat",
+    "stats": {
+      "speed": 3,
+      "jump": 3,
+      "range": 3,
+      "recharge": 3,
+      "power": 3
+    },
+    "description": "Press Action to launch the tethered spear. It catches the first enemy ahead and pulls it toward you before finishing it. Bosses take a hit without being dragged.",
+    "id": "guest:npc:scorpion620",
+    "quote": "Get over here! We still need your signature on the syllabus.",
+    "instructions": "Press Action to launch the tethered spear. It catches the first enemy ahead and pulls it toward you before finishing it. Bosses take a hit without being dragged."
+  },
+  {
+    "kind": "guest",
+    "engine": "npc",
+    "key": "sentinel",
+    "name": "Sentinel",
+    "stats": {
+      "speed": 3,
+      "jump": 3,
+      "range": 3,
+      "recharge": 3
+    },
+    "special": "Laser Shot",
+    "id": "guest:npc:sentinel",
+    "origin": "Marvel",
+    "quote": "Mutant detected. Customer service unavailable.",
+    "instructions": "Press Action to use Laser Shot. Move and jump to line up the Goomba and test its reach and recharge."
+  },
+  {
+    "name": "Shao Kahn",
+    "origin": "Mortal Kombat",
+    "emoji": "⚔️",
+    "special": "Ground hammer slam / Shoulder charge",
+    "description": "Action: hammer the ground and send a shockwave. Double jump: shoulder charge.",
+    "desc": "Action: hammer the ground and send a shockwave. Double jump: shoulder charge.",
+    "stats": {
+      "speed": 3,
+      "jump": 3,
+      "range": 3,
+      "recharge": 3,
+      "power": 3
+    },
+    "location": "Available from Start",
+    "kind": "guest",
+    "engine": "extra",
+    "key": "mkShao",
+    "id": "guest:extra:mkShao",
+    "quote": "You may address me as Your Hammer.",
+    "instructions": "Action: hammer the ground and send a shockwave. Double jump: shoulder charge."
+  },
+  {
+    "kind": "guest",
+    "engine": "npc",
+    "key": "sonya620",
+    "name": "Sonya Blade",
+    "special": "Purple Energy Ball",
+    "origin": "Special Forces · Mortal Kombat",
+    "stats": {
+      "speed": 3,
+      "jump": 3,
+      "range": 3,
+      "recharge": 3,
+      "power": 3
+    },
+    "description": "Press Action to fire a purple energy ball forward. Face and line up the Goomba before shooting.",
+    "id": "guest:npc:sonya620",
+    "quote": "Special Forces. Extremely ordinary meeting fatigue.",
+    "instructions": "Press Action to fire a purple energy ball forward. Face and line up the Goomba before shooting."
+  },
+  {
+    "kind": "guest",
+    "engine": "npc",
+    "key": "subzero620",
+    "name": "Sub-Zero",
+    "special": "Ice Blast",
+    "origin": "Lin Kuei · Mortal Kombat",
+    "stats": {
+      "speed": 3,
+      "jump": 3,
+      "range": 3,
+      "recharge": 3,
+      "power": 3
+    },
+    "description": "Press Action to throw an ice blast. It freezes a regular enemy for two seconds. Jump on the frozen Goomba or hit it again to finish it.",
+    "id": "guest:npc:subzero620",
+    "quote": "I brought icebreakers. HR says that was too literal.",
+    "instructions": "Press Action to throw an ice blast. It freezes a regular enemy for two seconds. Jump on the frozen Goomba or hit it again to finish it."
+  },
+  {
+    "num": 32,
+    "name": "Supergirl",
+    "emoji": "☄️",
+    "origin": "Krypton",
+    "location": "Unassigned • Special Power #32",
+    "special": "Heat Vision",
+    "desc": "Fires the existing Supergirl heat-vision beam.",
+    "kind": "guest",
+    "engine": "extra",
+    "key": "supergirl",
+    "stats": {
+      "speed": 3,
+      "jump": 3,
+      "range": 3,
+      "recharge": 3,
+      "power": 3
+    },
+    "id": "guest:extra:supergirl",
+    "quote": "I can hear your evil plan from orbit. It needs work.",
+    "instructions": "Press Action for heat vision from her eyes. Face the Goomba and fire; move or jump to line up the beam."
+  },
+  {
+    "kind": "guest",
+    "engine": "npc",
+    "key": "coon",
+    "name": "The Coon",
+    "special": "Claw Charge",
+    "stats": {
+      "speed": 3,
+      "jump": 3,
+      "range": 3,
+      "recharge": 3,
+      "power": 3
+    },
+    "id": "guest:npc:coon",
+    "origin": "South Park",
+    "quote": "I founded this franchise. Please ignore the paperwork.",
+    "instructions": "Press Action to charge forward with your claws extended."
+  },
+  {
+    "kind": "guest",
+    "engine": "npc",
+    "key": "tony",
+    "name": "Tony the Tiger",
+    "special": "Tiger Charge",
+    "stats": {
+      "speed": 3,
+      "jump": 3,
+      "range": 3,
+      "recharge": 3,
+      "power": 3
+    },
+    "id": "guest:npc:tony",
+    "origin": "The cereal aisle",
+    "quote": "They're grrr-eat! Your survival odds, less so.",
+    "instructions": "Press Action to use Tiger Charge. Move and jump to line up the Goomba and test its reach and recharge."
+  },
+  {
+    "kind": "guest",
+    "engine": "npc",
+    "key": "toolshedGuest",
+    "name": "Toolshed",
+    "special": "Tool Throw",
+    "stats": {
+      "speed": 3,
+      "jump": 3,
+      "range": 3,
+      "recharge": 3,
+      "power": 3
+    },
+    "id": "guest:npc:toolshedGuest",
+    "origin": "South Park",
+    "quote": "Every problem is a nail if the toolbox is large enough.",
+    "instructions": "Press Action to use Tool Throw. Move and jump to line up the Goomba and test its reach and recharge."
+  },
+  {
+    "kind": "guest",
+    "engine": "npc",
+    "key": "toucan",
+    "name": "Toucan Sam",
+    "special": "Cereal Toss — hover and throw cereal",
+    "stats": {
+      "speed": 3,
+      "jump": 3,
+      "range": 3,
+      "recharge": 3,
+      "power": 3
+    },
+    "id": "guest:npc:toucan",
+    "origin": "The cereal aisle",
+    "quote": "Follow my nose. Please ignore the cereal projectiles.",
+    "instructions": "Press Action to use Cereal Toss — hover and throw cereal. Move and jump to line up the Goomba and test its reach and recharge."
+  },
+  {
+    "kind": "guest",
+    "engine": "npc",
+    "key": "trix611",
+    "name": "Trix Rabbit",
+    "stats": {
+      "speed": 3,
+      "jump": 3,
+      "range": 3,
+      "recharge": 3,
+      "power": 3
+    },
+    "special": "Trix Toss",
+    "id": "guest:npc:trix611",
+    "origin": "The cereal aisle",
+    "quote": "Silly rabbit? I prefer aggressively motivated.",
+    "instructions": "Press Action to use Trix Toss. Move and jump to line up the Goomba and test its reach and recharge."
+  },
+  {
+    "kind": "guest",
+    "engine": "npc",
+    "key": "troll",
+    "name": "Troll",
+    "special": "Club Slash",
+    "stats": {
+      "speed": 3,
+      "jump": 3,
+      "range": 1,
+      "recharge": 3,
+      "power": 3
+    },
+    "id": "guest:npc:troll",
+    "origin": "Middle-earth",
+    "quote": "I understood the assignment. It said hit things.",
+    "instructions": "Press Action for a close club slash. Range: one star."
+  },
+  {
+    "kind": "guest",
+    "engine": "npc",
+    "key": "trollMoe",
+    "name": "Troll Moe",
+    "stats": {
+      "speed": 3,
+      "jump": 3,
+      "range": 1,
+      "recharge": 3
+    },
+    "special": "Club Slash",
+    "id": "guest:npc:trollMoe",
+    "origin": "Springfield · The Simpsons",
+    "quote": "Last call. The club has already been raised.",
+    "instructions": "Press Action for a close club slash. Range: one star."
+  },
+  {
+    "kind": "guest",
+    "engine": "npc",
+    "key": "tupperware",
+    "name": "Tupperware",
+    "special": "Container Cannon",
+    "stats": {
+      "speed": 3,
+      "jump": 3,
+      "range": 3,
+      "recharge": 3,
+      "power": 3
+    },
+    "id": "guest:npc:tupperware",
+    "origin": "South Park",
+    "quote": "Your defeat stays fresh for up to three days.",
+    "instructions": "Press Action to use Container Cannon. Move and jump to line up the Goomba and test its reach and recharge."
+  },
+  {
+    "kind": "guest",
+    "engine": "npc",
+    "key": "warg",
+    "name": "Warg",
+    "stats": {
+      "speed": 3,
+      "jump": 3,
+      "range": 3,
+      "recharge": 3
+    },
+    "special": "Warg Dash",
+    "id": "guest:npc:warg",
+    "origin": "Middle-earth",
+    "quote": "Who's a good boy? Terrible question to ask right now.",
+    "instructions": "Press Action to use Warg Dash. Move and jump to line up the Goomba and test its reach and recharge."
+  },
+  {
+    "kind": "guest",
+    "engine": "npc",
+    "key": "xena617",
+    "name": "Xena",
+    "stats": {
+      "speed": 5,
+      "jump": 5,
+      "range": 5,
+      "recharge": 5,
+      "power": 5
+    },
+    "special": "Returning Chakram",
+    "id": "guest:npc:xena617",
+    "origin": "Ancient Greece · Xena: Warrior Princess",
+    "quote": "I throw one accessory and everyone calls it an arsenal.",
+    "instructions": "Press Action to throw the chakram. It travels forward and returns to Xena, hitting enemies along its path. She uses an empty-hand pose while it is away."
+  },
+  {
+    "kind": "guest",
+    "engine": "npc",
+    "key": "yukon616",
+    "name": "Yukon Cornelius",
+    "stats": {
+      "speed": 5,
+      "jump": 5,
+      "range": 5,
+      "recharge": 5,
+      "power": 5
+    },
+    "special": "Pickaxe Toss",
+    "id": "guest:npc:yukon616",
+    "origin": "Rudolph the Red-Nosed Reindeer",
+    "quote": "Silver and gold! Mostly gold. And property damage.",
+    "instructions": "Press Action to throw a spinning pickaxe forward in an arc. Walk and jump to position your throw."
+  }
+]

@@ -1,0 +1,37 @@
+THE C-TEAM v832
+
+CLAYFACE
+- A hit while using his F copy returns him directly to Clayface. The copied body absorbs the hit, with brief return protection.
+- The full 12 second recharge starts on return, as before.
+- Cleaned jump artwork removes detached fragments and neighboring sprite leakage.
+- Jump rendering is 1.3 times its previous height: 55.9 instead of 43 game pixels.
+- Idle and walking rendering moves down 2 game pixels without changing the collision box.
+
+GOTHAM SPRITES AND AUDIO
+- Replaced Riddler's clipped walk pose with the matching intact stride from his existing cycle, including Clayface's borrowed version.
+- Mr. Freeze's Frosty voice is the transformation cue. His attack fires with the beam sound; freeze contact uses the impact sound.
+- Joker's crouched gift throw and pistol poses now share the walking sprites' body scale.
+- Batmobile driving, attack, and jump render with a consistent chassis. The upper character animation and poison gas render separately.
+
+ROSTER AND PORTRAITS
+- Pig Pen is supporting cast, retaining his Dirty Bomb and Dust Cloud Dash.
+- His four Special Charges remain distinct from other cast members' ratings.
+- Selection cards use portrait art. Hover headers show the actual idle game sprite.
+- Missing or empty supporting portraits fall back to the cast member's idle sprite.
+- Portrait assignment creates independent image objects, protecting gameplay frames from portrait changes.
+- Restored Optimus Prime's native game frame after finding a shared image reference displaying the Batmobile.
+
+SPECIAL CHARGES AND KOOL-AID MAN
+- Added Special Charges to the character selection header, preserving each character's rating.
+- Updated the label in character profiles, Morph Ups, and Anything Goes.
+- Kool-Aid Man's description explicitly says his running Special breaks brick walls and can skip portions of some boards.
+- Oh Yeah plays when Kool-Aid Man is clicked in Morph Ups. Fixed the audio lookup for names added after initial setup.
+- Wall breaking remains attached to the running Special.
+
+VALIDATION
+- Syntax checks passed for both changed JavaScript files.
+- Runtime checks passed for copied-form hit return, Pig Pen's roster role, charge ratings, audio routing, the selection voice, supporting portraits, the full recharge lock, and wall breakthrough.
+- Supporting portrait audit found no missing images.
+- Visual checks covered the selection header and grid, Clayface's jump, Kool-Aid Man's description, and Batmobile rendering.
+
+Extract the full ZIP first. Open Start_Game.html for normal play or Start_Local_Test.html for unlocked testing.

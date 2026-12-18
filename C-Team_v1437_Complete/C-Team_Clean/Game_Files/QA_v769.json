@@ -1,0 +1,1131 @@
+{
+  "roster": {
+    "chars": [
+      {
+        "row": 69,
+        "name": "Abraham Lincoln: Vampire Hunter"
+      },
+      {
+        "row": 16,
+        "name": "Ahsoka Tano"
+      },
+      {
+        "row": 8,
+        "name": "Awesomeo"
+      },
+      {
+        "row": 19,
+        "name": "Bob Ross"
+      },
+      {
+        "row": 40,
+        "name": "Browns QBs 99–26"
+      },
+      {
+        "row": 80,
+        "name": "Buddy the Elf"
+      },
+      {
+        "row": 49,
+        "name": "Butters"
+      },
+      {
+        "row": 10,
+        "name": "Buzz"
+      },
+      {
+        "row": 39,
+        "name": "Chuck Norris"
+      },
+      {
+        "row": 79,
+        "name": "Colonel Sanders"
+      },
+      {
+        "row": 60,
+        "name": "Cookie Monster"
+      },
+      {
+        "row": 82,
+        "name": "Cruella de Vil"
+      },
+      {
+        "row": 45,
+        "name": "Daenerys"
+      },
+      {
+        "row": 62,
+        "name": "Darth Vader"
+      },
+      {
+        "row": 4,
+        "name": "Deadpool & Wolverine"
+      },
+      {
+        "row": 36,
+        "name": "Donkey + Dragon"
+      },
+      {
+        "row": 22,
+        "name": "Dora"
+      },
+      {
+        "row": 61,
+        "name": "Dr. Robotnik"
+      },
+      {
+        "row": 46,
+        "name": "Dr. Trendowski"
+      },
+      {
+        "row": 11,
+        "name": "Eeyore"
+      },
+      {
+        "row": 86,
+        "name": "Forrest Gump"
+      },
+      {
+        "row": 64,
+        "name": "Ganon"
+      },
+      {
+        "row": 21,
+        "name": "Godzilla"
+      },
+      {
+        "row": 54,
+        "name": "Granny"
+      },
+      {
+        "row": 20,
+        "name": "Grimace"
+      },
+      {
+        "row": 52,
+        "name": "Groundskeeper Willie"
+      },
+      {
+        "row": 18,
+        "name": "Hank Hill"
+      },
+      {
+        "row": 66,
+        "name": "Harley Quinn"
+      },
+      {
+        "row": 28,
+        "name": "Harry Vanderspiegel"
+      },
+      {
+        "row": 44,
+        "name": "Hermey & Rudolph"
+      },
+      {
+        "row": 32,
+        "name": "Hobgoblin"
+      },
+      {
+        "row": 87,
+        "name": "Kanye + Yoshi"
+      },
+      {
+        "row": 88,
+        "name": "Katniss + My Little Pony"
+      },
+      {
+        "row": 78,
+        "name": "Lara Croft"
+      },
+      {
+        "row": 76,
+        "name": "Li'l Sebastian"
+      },
+      {
+        "row": 55,
+        "name": "Little Debbie"
+      },
+      {
+        "row": 24,
+        "name": "Little Green Man"
+      },
+      {
+        "row": 33,
+        "name": "Lucky"
+      },
+      {
+        "row": 53,
+        "name": "Maggie"
+      },
+      {
+        "row": 12,
+        "name": "Meg"
+      },
+      {
+        "row": 9,
+        "name": "Michael Jackson"
+      },
+      {
+        "row": 0,
+        "name": "Michael Scott"
+      },
+      {
+        "row": 71,
+        "name": "Mike Tyson"
+      },
+      {
+        "row": 6,
+        "name": "Minion"
+      },
+      {
+        "row": 43,
+        "name": "Miss Piggy"
+      },
+      {
+        "row": 70,
+        "name": "Motaro"
+      },
+      {
+        "row": 31,
+        "name": "Mr. Freeze"
+      },
+      {
+        "row": 57,
+        "name": "Mrs. Butterworth"
+      },
+      {
+        "row": 17,
+        "name": "Ms. Frizzle"
+      },
+      {
+        "row": 72,
+        "name": "Mulan + Mushu"
+      },
+      {
+        "row": 34,
+        "name": "Mystique"
+      },
+      {
+        "row": 26,
+        "name": "Nala"
+      },
+      {
+        "row": 83,
+        "name": "Nami"
+      },
+      {
+        "row": 27,
+        "name": "Oompa Loompa"
+      },
+      {
+        "row": 85,
+        "name": "Oprah"
+      },
+      {
+        "row": 65,
+        "name": "Optimus Prime"
+      },
+      {
+        "row": 2,
+        "name": "Patrick"
+      },
+      {
+        "row": 81,
+        "name": "Pirate Batman"
+      },
+      {
+        "row": 25,
+        "name": "Pocahontas"
+      },
+      {
+        "row": 73,
+        "name": "Professor Timothy"
+      },
+      {
+        "row": 14,
+        "name": "Psyduck"
+      },
+      {
+        "row": 50,
+        "name": "Ralph Wiggum"
+      },
+      {
+        "row": 63,
+        "name": "Samus"
+      },
+      {
+        "row": 29,
+        "name": "Sauron"
+      },
+      {
+        "row": 13,
+        "name": "Scooby"
+      },
+      {
+        "row": 23,
+        "name": "Shaq(tis)"
+      },
+      {
+        "row": 47,
+        "name": "Share Bear"
+      },
+      {
+        "row": 77,
+        "name": "Shredder"
+      },
+      {
+        "row": 67,
+        "name": "Skeletor"
+      },
+      {
+        "row": 74,
+        "name": "Sketchy Hot Dog"
+      },
+      {
+        "row": 48,
+        "name": "Slimer"
+      },
+      {
+        "row": 38,
+        "name": "Snape"
+      },
+      {
+        "row": 42,
+        "name": "Spidey (Fantastic 4)"
+      },
+      {
+        "row": 58,
+        "name": "Stay Puft"
+      },
+      {
+        "row": 35,
+        "name": "T-Rex (Jurassic Park)"
+      },
+      {
+        "row": 51,
+        "name": "The Rock"
+      },
+      {
+        "row": 75,
+        "name": "Wednesday Addams"
+      },
+      {
+        "row": 37,
+        "name": "Wicked Witch"
+      },
+      {
+        "row": 41,
+        "name": "Wilma"
+      },
+      {
+        "row": 15,
+        "name": "Zoidberg"
+      }
+    ],
+    "powers": [
+      {
+        "name": "Amy Rose",
+        "key": "wonka",
+        "stats": {
+          "speed": 4,
+          "jump": 4,
+          "range": 4,
+          "recharge": 4,
+          "power": 4
+        },
+        "level": "coral"
+      },
+      {
+        "name": "Barbarian Homer + Mage Marge",
+        "key": "homerMarge",
+        "stats": {
+          "speed": 5,
+          "jump": 4,
+          "range": 5,
+          "recharge": 4,
+          "power": 4
+        },
+        "level": "evergreen"
+      },
+      {
+        "name": "Charizard",
+        "key": "charizard",
+        "stats": {
+          "speed": 5,
+          "jump": 4,
+          "range": 5,
+          "recharge": 4,
+          "power": 4
+        },
+        "level": "dazed"
+      },
+      {
+        "name": "Clayface",
+        "key": "clayface",
+        "stats": {
+          "speed": 4,
+          "jump": 4,
+          "range": 4,
+          "recharge": 4,
+          "power": 4
+        },
+        "level": "gotham"
+      },
+      {
+        "name": "Count Chocula",
+        "key": "mills",
+        "stats": {
+          "speed": 5,
+          "jump": 4,
+          "range": 5,
+          "recharge": 4,
+          "power": 4
+        },
+        "level": "mills"
+      },
+      {
+        "name": "Crash Bandicoot",
+        "key": "crash623",
+        "stats": {
+          "speed": 5,
+          "jump": 5,
+          "range": 1,
+          "recharge": 5,
+          "power": 5
+        },
+        "level": "mountain"
+      },
+      {
+        "name": "Darth Maul",
+        "key": "maul620",
+        "stats": {
+          "speed": 5,
+          "jump": 5,
+          "range": 5,
+          "recharge": 5,
+          "power": 5
+        },
+        "level": "lava"
+      },
+      {
+        "name": "Death Star",
+        "key": "death",
+        "stats": {
+          "speed": 4,
+          "jump": 4,
+          "range": 5,
+          "recharge": 4
+        },
+        "level": "lava"
+      },
+      {
+        "name": "Dr. Doom",
+        "key": "doom",
+        "stats": {
+          "speed": 5,
+          "jump": 5,
+          "range": 3,
+          "recharge": 3,
+          "power": 3
+        },
+        "level": "office"
+      },
+      {
+        "name": "Frodo + Gimli",
+        "key": "frodo",
+        "stats": {
+          "speed": 4,
+          "jump": 4,
+          "range": 4,
+          "recharge": 4
+        },
+        "level": "mountain"
+      },
+      {
+        "name": "Goku",
+        "key": "goku",
+        "stats": {
+          "speed": 4,
+          "jump": 4,
+          "range": 5,
+          "recharge": 4
+        },
+        "level": "pridelands"
+      },
+      {
+        "name": "Grinch + Max",
+        "key": "grinch",
+        "stats": {
+          "speed": 4,
+          "jump": 4,
+          "range": 5,
+          "recharge": 4
+        },
+        "level": null
+      },
+      {
+        "name": "Iron Man",
+        "key": "sentinel",
+        "stats": {
+          "speed": 4,
+          "jump": 4,
+          "range": 5,
+          "recharge": 4,
+          "power": 4
+        },
+        "level": "meadow"
+      },
+      {
+        "name": "John Wick",
+        "key": "greenGoblin",
+        "stats": {
+          "speed": 4,
+          "jump": 4,
+          "range": 4,
+          "recharge": 4,
+          "power": 4
+        },
+        "level": "space"
+      },
+      {
+        "name": "Joker + Batmobile",
+        "key": "joker",
+        "stats": {
+          "speed": 4,
+          "jump": 4,
+          "range": 5,
+          "recharge": 4,
+          "power": 4
+        },
+        "level": "office"
+      },
+      {
+        "name": "King Kong",
+        "key": "jungle",
+        "stats": {
+          "speed": 4,
+          "jump": 4,
+          "range": 3,
+          "recharge": 4,
+          "power": 4
+        },
+        "level": "tokoyo"
+      },
+      {
+        "name": "Larry",
+        "key": "larry769",
+        "stats": {
+          "speed": 4,
+          "jump": 4,
+          "range": 4,
+          "recharge": 4,
+          "power": 4,
+          "extraPower": 4
+        },
+        "level": "goomba"
+      },
+      {
+        "name": "Leroy Jenkins",
+        "key": "leroy",
+        "stats": {
+          "speed": 5,
+          "jump": 3,
+          "range": 4,
+          "recharge": 4
+        },
+        "level": "office"
+      },
+      {
+        "name": "Maleficent",
+        "key": "fairy629",
+        "stats": {
+          "speed": 5,
+          "jump": 5,
+          "range": 5,
+          "recharge": 5,
+          "power": 5
+        },
+        "level": "office"
+      },
+      {
+        "name": "McFly + DeLorean",
+        "key": "delorean",
+        "stats": {
+          "speed": 4,
+          "jump": 4,
+          "range": 5,
+          "recharge": 4
+        },
+        "level": "space"
+      },
+      {
+        "name": "Mega Man",
+        "key": "megaman616",
+        "stats": {
+          "speed": 5,
+          "jump": 5,
+          "range": 5,
+          "recharge": 5,
+          "power": 5
+        },
+        "level": "sentinel"
+      },
+      {
+        "name": "Megazord",
+        "key": "mkMega",
+        "stats": {
+          "speed": 4,
+          "jump": 4,
+          "range": 4,
+          "recharge": 4,
+          "power": 4
+        },
+        "level": "tokoyo"
+      },
+      {
+        "name": "Michael Jordan",
+        "key": "jordan",
+        "stats": {
+          "speed": 4,
+          "jump": 4,
+          "range": 4,
+          "recharge": 4,
+          "power": 4
+        },
+        "level": "dazed"
+      },
+      {
+        "name": "Michael Myers",
+        "key": "myers",
+        "stats": {
+          "speed": 3,
+          "jump": 5,
+          "range": 5,
+          "recharge": 3,
+          "power": 3
+        },
+        "level": "spooky"
+      },
+      {
+        "name": "Michelangelo",
+        "key": "tokoyo",
+        "stats": {
+          "speed": 5,
+          "jump": 5,
+          "range": 5,
+          "recharge": 4,
+          "power": 5
+        },
+        "level": "pizza"
+      },
+      {
+        "name": "Ms. Pac-Man",
+        "key": "msPacman",
+        "stats": {
+          "speed": 5,
+          "jump": 5,
+          "range": 1,
+          "recharge": 3,
+          "power": 5
+        },
+        "level": "wonka"
+      },
+      {
+        "name": "Night King",
+        "key": "goomba",
+        "stats": {
+          "speed": 3,
+          "jump": 3,
+          "range": 5,
+          "recharge": 5,
+          "power": 5
+        },
+        "level": "desert"
+      },
+      {
+        "name": "Olaf",
+        "key": "olaf",
+        "stats": {
+          "speed": 4,
+          "jump": 4,
+          "range": 5,
+          "recharge": 4,
+          "power": 4
+        },
+        "level": "waterfall"
+      },
+      {
+        "name": "Princess Peach",
+        "key": "peach",
+        "stats": {
+          "speed": 3,
+          "jump": 5,
+          "range": 3,
+          "recharge": 0,
+          "power": 5
+        },
+        "level": "goomba"
+      },
+      {
+        "name": "Randall",
+        "key": "randall769",
+        "stats": {
+          "speed": 5,
+          "jump": 5,
+          "range": 5,
+          "recharge": 5,
+          "power": 5,
+          "extraPower": 5
+        },
+        "level": "office"
+      },
+      {
+        "name": "Randy Marsh",
+        "key": "randy",
+        "stats": {
+          "speed": 4,
+          "jump": 5,
+          "range": 5,
+          "recharge": 5,
+          "power": 5
+        },
+        "level": "coonfriends"
+      },
+      {
+        "name": "Shaggy + Mystery Machine",
+        "key": "mystery",
+        "stats": {
+          "speed": 4,
+          "jump": 4,
+          "range": 3,
+          "recharge": 4,
+          "power": 4
+        },
+        "level": "spooky"
+      },
+      {
+        "name": "Shang Tsung",
+        "key": "mkShang",
+        "stats": {
+          "speed": 4,
+          "jump": 4,
+          "range": 3,
+          "recharge": 4,
+          "power": 4
+        },
+        "level": "office"
+      },
+      {
+        "name": "Snoopy + Woodstock",
+        "key": "snoopy",
+        "stats": {
+          "speed": 4,
+          "jump": 4,
+          "range": 5,
+          "recharge": 4
+        },
+        "level": "playpen"
+      },
+      {
+        "name": "Storm",
+        "key": "storm",
+        "stats": {
+          "speed": 4,
+          "jump": 5,
+          "range": 5,
+          "recharge": 4
+        },
+        "level": "sentinel"
+      },
+      {
+        "name": "Supergirl",
+        "key": "supergirl617",
+        "stats": {
+          "speed": 5,
+          "jump": 5,
+          "range": 5,
+          "recharge": 3,
+          "power": 4
+        },
+        "level": "meadow"
+      },
+      {
+        "name": "T-101",
+        "key": "pridelands",
+        "stats": {
+          "speed": 5,
+          "jump": 5,
+          "range": 5,
+          "recharge": 0,
+          "power": 5
+        },
+        "level": null
+      },
+      {
+        "name": "Thanos",
+        "key": "thanos",
+        "stats": {
+          "speed": 5,
+          "jump": 4,
+          "range": 5,
+          "recharge": 4,
+          "power": 5
+        },
+        "level": "office"
+      },
+      {
+        "name": "The Bride",
+        "key": "bride",
+        "stats": {
+          "speed": 4,
+          "jump": 4,
+          "range": 4,
+          "recharge": 4,
+          "power": 4
+        },
+        "level": null
+      },
+      {
+        "name": "Uncle Eddie + RV",
+        "key": "eddie",
+        "stats": {
+          "speed": 5,
+          "jump": 2,
+          "range": 5,
+          "recharge": 5,
+          "power": 5
+        },
+        "level": "snow"
+      },
+      {
+        "name": "Wonder Woman",
+        "key": "wonderWoman",
+        "stats": {
+          "speed": 5,
+          "jump": 5,
+          "range": 4,
+          "recharge": 5,
+          "power": 5
+        },
+        "level": "jungle"
+      },
+      {
+        "name": "Woody",
+        "key": "desert",
+        "stats": {
+          "speed": 5,
+          "jump": 5,
+          "range": 5,
+          "recharge": 5,
+          "power": 5
+        },
+        "level": "andy"
+      }
+    ],
+    "ratings": [
+      {
+        "name": "Kanye + Yoshi",
+        "max": {
+          "speed": 2,
+          "jump": 3,
+          "range": 2,
+          "recharge": 5,
+          "power": 2,
+          "extraPower": 2
+        }
+      },
+      {
+        "name": "Katniss + My Little Pony",
+        "max": {
+          "speed": 2,
+          "jump": 2,
+          "range": 3,
+          "recharge": 5,
+          "power": 2,
+          "extraPower": 2
+        }
+      }
+    ],
+    "boxes": [
+      "Abraham Lincoln: Vampire Hunter",
+      "Ahsoka Tano",
+      "Awesomeo",
+      "Bob Ross",
+      "Browns QBs 99–26",
+      "Buddy the Elf",
+      "Butters",
+      "Buzz",
+      "Chuck Norris",
+      "Colonel Sanders",
+      "Cookie Monster",
+      "Cruella de Vil",
+      "Daenerys",
+      "Darth Vader",
+      "Deadpool & Wolverine",
+      "Donkey + Dragon",
+      "Dora",
+      "Dr. Robotnik",
+      "Dr. Trendowski",
+      "Eeyore",
+      "Forrest Gump",
+      "Ganon",
+      "Godzilla",
+      "Granny",
+      "Grimace",
+      "Groundskeeper Willie",
+      "Hank Hill",
+      "Harley Quinn",
+      "Harry Vanderspiegel",
+      "Hermey & Rudolph",
+      "Hobgoblin",
+      "Kanye + Yoshi",
+      "Katniss + My Little Pony",
+      "Lara Croft",
+      "Li'l Sebastian",
+      "Little Debbie",
+      "Little Green Man",
+      "Lucky",
+      "Maggie",
+      "Meg",
+      "Michael Jackson",
+      "Michael Scott",
+      "Mike Tyson",
+      "Minion",
+      "Miss Piggy",
+      "Motaro",
+      "Mr. Freeze",
+      "Mrs. Butterworth",
+      "Ms. Frizzle",
+      "Mulan + Mushu",
+      "Mystique",
+      "Nala",
+      "Nami",
+      "Oompa Loompa",
+      "Oprah",
+      "Optimus Prime",
+      "Patrick",
+      "Pirate Batman",
+      "Pocahontas",
+      "Professor Timothy",
+      "Psyduck",
+      "Ralph Wiggum",
+      "Samus",
+      "Sauron",
+      "Scooby",
+      "Shaq(tis)",
+      "Share Bear",
+      "Shredder",
+      "Skeletor",
+      "Sketchy Hot Dog",
+      "Slimer",
+      "Snape",
+      "Spidey (Fantastic 4)",
+      "Stay Puft",
+      "T-Rex (Jurassic Park)",
+      "The Rock",
+      "Wednesday Addams",
+      "Wicked Witch",
+      "Wilma",
+      "Zoidberg"
+    ],
+    "allUnlocked": true
+  },
+  "enemies": {
+    "larry": [
+      {
+        "name": "Larry",
+        "hp": 3,
+        "kind": "larry769Boss"
+      }
+    ],
+    "bad": []
+  },
+  "native": {
+    "p1": "diddyyoshi751",
+    "p2": "katniss752",
+    "hp1": {
+      "key": "character:87",
+      "max": 2,
+      "name": "Kanye + Yoshi",
+      "remaining": 2,
+      "entry": {
+        "used": 0
+      }
+    },
+    "hp2": {
+      "key": "character:88",
+      "max": 2,
+      "name": "Katniss + My Little Pony",
+      "remaining": 2,
+      "entry": {
+        "used": 0
+      }
+    },
+    "morph1": false
+  },
+  "tongue": {
+    "latched": true,
+    "eaten": true,
+    "uses": 2
+  },
+  "riderExtra": {
+    "one": true,
+    "two": true,
+    "slams": 1,
+    "p1": 1,
+    "p2": 1
+  },
+  "larry": {
+    "ok": true,
+    "fired": true,
+    "goomba": true,
+    "extra": true,
+    "count": 3,
+    "stats": {
+      "speed": 4,
+      "jump": 4,
+      "range": 4,
+      "recharge": 4,
+      "power": 4,
+      "extraPower": 4
+    },
+    "uses": 4
+  },
+  "randall": {
+    "ok": true,
+    "fired": true,
+    "pulled": true,
+    "killed": true,
+    "extra": true,
+    "explosions": 1,
+    "stats": {
+      "speed": 5,
+      "jump": 5,
+      "range": 5,
+      "recharge": 5,
+      "power": 5,
+      "extraPower": 5
+    },
+    "uses": 5,
+    "beam": 1
+  },
+  "midboss": {
+    "initial": {
+      "pair": [
+        "Dr. Doom",
+        "Thanos"
+      ],
+      "hp": 3,
+      "max": 3,
+      "mode": "JUMP"
+    },
+    "special": false,
+    "hpAfterSpecial": 3,
+    "hits": [
+      true,
+      true,
+      true
+    ],
+    "dead": true,
+    "hp": 0
+  },
+  "levels": [
+    {
+      "key": "pridelands",
+      "yoshi": 0
+    },
+    {
+      "key": "gotham",
+      "yoshi": 0
+    },
+    {
+      "key": "waterfall",
+      "yoshi": 0
+    },
+    {
+      "key": "tokoyo",
+      "yoshi": 0
+    },
+    {
+      "key": "goomba",
+      "yoshi": 0
+    },
+    {
+      "key": "mountain",
+      "yoshi": 0
+    },
+    {
+      "key": "playpen",
+      "yoshi": 0
+    },
+    {
+      "key": "wonka",
+      "yoshi": 0
+    },
+    {
+      "key": "space",
+      "yoshi": 0
+    },
+    {
+      "key": "coral",
+      "yoshi": 0
+    },
+    {
+      "key": "jungle",
+      "yoshi": 0
+    },
+    {
+      "key": "desert",
+      "yoshi": 0
+    },
+    {
+      "key": "dazed",
+      "yoshi": 0
+    },
+    {
+      "key": "coonfriends",
+      "yoshi": 0
+    },
+    {
+      "key": "andy",
+      "yoshi": 0
+    },
+    {
+      "key": "pizza",
+      "yoshi": 0
+    },
+    {
+      "key": "spooky",
+      "yoshi": 0
+    },
+    {
+      "key": "sentinel",
+      "yoshi": 0
+    },
+    {
+      "key": "mills",
+      "yoshi": 0
+    },
+    {
+      "key": "meadow",
+      "yoshi": 0
+    },
+    {
+      "key": "snow",
+      "yoshi": 0
+    },
+    {
+      "key": "evergreen",
+      "yoshi": 0
+    },
+    {
+      "key": "lava",
+      "yoshi": 0
+    },
+    {
+      "key": "office",
+      "yoshi": 0
+    }
+  ],
+  "errors": []
+}

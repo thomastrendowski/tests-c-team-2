@@ -1,0 +1,1741 @@
+{
+  "focused": {
+    "r": {
+      "harley": {
+        "hammer": true,
+        "frame": "fire0",
+        "helpers": 0,
+        "mid": "fire1",
+        "finished": true
+      },
+      "frizzle": {
+        "sun": true,
+        "busOnF": 0,
+        "chargesAfterF": 4,
+        "charges": 4,
+        "stats": {
+          "speed": 3,
+          "jump": 2,
+          "range": 2,
+          "recharge": 4,
+          "power": 4,
+          "extraPower": 4
+        },
+        "frames": [
+          [
+            405,
+            486
+          ],
+          [
+            268,
+            478
+          ],
+          [
+            435,
+            491
+          ],
+          [
+            268,
+            478
+          ]
+        ],
+        "special": true,
+        "busOnSpecial": 2.35,
+        "chargesAfterSpecial": 3,
+        "hint": "none"
+      },
+      "sketch": {
+        "uses": 3,
+        "stats": {
+          "speed": 3,
+          "jump": 3,
+          "range": 2,
+          "recharge": 5,
+          "power": 3,
+          "extraPower": 3
+        }
+      },
+      "harry": {
+        "throwT": 0.19837500000000002,
+        "otherT": 0.13225,
+        "ratio": 1.5
+      },
+      "free": {
+        "Awesomeo": {
+          "activated": true,
+          "formed": "Adam Sandler",
+          "removed": true,
+          "bonus": 9.98,
+          "count": 3,
+          "ready": true,
+          "remaining": 0,
+          "expired": true
+        },
+        "Zoidberg": {
+          "activated": true,
+          "formed": "Bender",
+          "removed": true,
+          "bonus": 9.98,
+          "count": 3,
+          "ready": true,
+          "remaining": 0,
+          "expired": true
+        }
+      },
+      "clay": {
+        "before": 2,
+        "attack1": true,
+        "serial1": 3,
+        "hit1": true,
+        "attack2": true,
+        "serial2": 4,
+        "hit2": true,
+        "hp": 1
+      },
+      "morph": {
+        "equip": true,
+        "initial": "grinch",
+        "shield": 3,
+        "away": {
+          "index": 1,
+          "row": 17,
+          "morph": null
+        },
+        "back": {
+          "index": 0,
+          "row": 16,
+          "morph": "grinch",
+          "shield": 3
+        },
+        "hit": {
+          "morph": null,
+          "has": false
+        },
+        "afterHitBack": {
+          "morph": null,
+          "row": 16
+        }
+      },
+      "art": {
+        "docPunch": "http://localhost:8765/assets/v782/doc-idle-0.webp",
+        "riddler": "http://localhost:8765/assets/riddler-v679/walk0.webp",
+        "dino": "http://localhost:8765/assets/v835/diloph-0.webp"
+      }
+    },
+    "errors": []
+  },
+  "roster": {
+    "r": [
+      {
+        "row": 69,
+        "name": "Abraham Lincoln: Vampire Hunter",
+        "cars": [],
+        "error": null
+      },
+      {
+        "row": 16,
+        "name": "Ahsoka Tano",
+        "cars": [],
+        "error": null
+      },
+      {
+        "row": 8,
+        "name": "Awesomeo",
+        "cars": [],
+        "error": null
+      },
+      {
+        "row": 91,
+        "name": "Bluey & Bingo",
+        "cars": [],
+        "error": null
+      },
+      {
+        "row": 19,
+        "name": "Bob Ross",
+        "cars": [],
+        "error": null
+      },
+      {
+        "row": 40,
+        "name": "Browns QBs 99\u201326",
+        "cars": [],
+        "error": null
+      },
+      {
+        "row": 80,
+        "name": "Buddy the Elf",
+        "cars": [],
+        "error": null
+      },
+      {
+        "row": 49,
+        "name": "Butters",
+        "cars": [],
+        "error": null
+      },
+      {
+        "row": 10,
+        "name": "Buzz",
+        "cars": [],
+        "error": null
+      },
+      {
+        "row": 39,
+        "name": "Chuck Norris",
+        "cars": [],
+        "error": null
+      },
+      {
+        "row": 94,
+        "name": "Clayface",
+        "cars": [],
+        "error": null
+      },
+      {
+        "row": 79,
+        "name": "Colonel Sanders",
+        "cars": [],
+        "error": null
+      },
+      {
+        "row": 60,
+        "name": "Cookie Monster",
+        "cars": [],
+        "error": null
+      },
+      {
+        "row": 82,
+        "name": "Cruella de Vil",
+        "cars": [],
+        "error": null
+      },
+      {
+        "row": 45,
+        "name": "Daenerys",
+        "cars": [],
+        "error": null
+      },
+      {
+        "row": 62,
+        "name": "Darth Vader",
+        "cars": [],
+        "error": null
+      },
+      {
+        "row": 4,
+        "name": "Deadpool & Wolverine",
+        "cars": [],
+        "error": null
+      },
+      {
+        "row": 36,
+        "name": "Donkey + Dragon",
+        "cars": [],
+        "error": null
+      },
+      {
+        "row": 22,
+        "name": "Dora",
+        "cars": [],
+        "error": null
+      },
+      {
+        "row": 89,
+        "name": "Dr. Octopus",
+        "cars": [],
+        "error": null
+      },
+      {
+        "row": 61,
+        "name": "Dr. Robotnik",
+        "cars": [],
+        "error": null
+      },
+      {
+        "row": 46,
+        "name": "Dr. Trendowski",
+        "cars": [],
+        "error": null
+      },
+      {
+        "row": 11,
+        "name": "Eeyore",
+        "cars": [],
+        "error": null
+      },
+      {
+        "row": 86,
+        "name": "Forrest Gump",
+        "cars": [],
+        "error": null
+      },
+      {
+        "row": 64,
+        "name": "Ganon",
+        "cars": [],
+        "error": null
+      },
+      {
+        "row": 21,
+        "name": "Godzilla",
+        "cars": [],
+        "error": null
+      },
+      {
+        "row": 54,
+        "name": "Granny",
+        "cars": [],
+        "error": null
+      },
+      {
+        "row": 20,
+        "name": "Grimace",
+        "cars": [],
+        "error": null
+      },
+      {
+        "row": 52,
+        "name": "Groundskeeper Willie",
+        "cars": [],
+        "error": null
+      },
+      {
+        "row": 18,
+        "name": "Hank Hill",
+        "cars": [],
+        "error": null
+      },
+      {
+        "row": 66,
+        "name": "Harley Quinn",
+        "cars": [],
+        "error": null
+      },
+      {
+        "row": 28,
+        "name": "Harry Vanderspiegel",
+        "cars": [],
+        "error": null
+      },
+      {
+        "row": 44,
+        "name": "Hermey & Rudolph",
+        "cars": [],
+        "error": null
+      },
+      {
+        "row": 87,
+        "name": "Kanye + Yoshi",
+        "cars": [],
+        "error": null
+      },
+      {
+        "row": 88,
+        "name": "Katniss + My Little Pony",
+        "cars": [],
+        "error": null
+      },
+      {
+        "row": 78,
+        "name": "Lara Croft",
+        "cars": [],
+        "error": null
+      },
+      {
+        "row": 76,
+        "name": "Li'l Sebastian",
+        "cars": [],
+        "error": null
+      },
+      {
+        "row": 92,
+        "name": "Lilo & Stitch",
+        "cars": [],
+        "error": null
+      },
+      {
+        "row": 55,
+        "name": "Little Debbie",
+        "cars": [],
+        "error": null
+      },
+      {
+        "row": 24,
+        "name": "Little Green Man",
+        "cars": [],
+        "error": null
+      },
+      {
+        "row": 33,
+        "name": "Lucky",
+        "cars": [],
+        "error": null
+      },
+      {
+        "row": 53,
+        "name": "Maggie",
+        "cars": [],
+        "error": null
+      },
+      {
+        "row": 12,
+        "name": "Meg",
+        "cars": [],
+        "error": null
+      },
+      {
+        "row": 9,
+        "name": "Michael Jackson",
+        "cars": [],
+        "error": null
+      },
+      {
+        "row": 0,
+        "name": "Michael Scott",
+        "cars": [],
+        "error": null
+      },
+      {
+        "row": 71,
+        "name": "Mike Tyson",
+        "cars": [],
+        "error": null
+      },
+      {
+        "row": 6,
+        "name": "Minion",
+        "cars": [],
+        "error": null
+      },
+      {
+        "row": 70,
+        "name": "Motaro",
+        "cars": [],
+        "error": null
+      },
+      {
+        "row": 57,
+        "name": "Mrs. Butterworth",
+        "cars": [],
+        "error": null
+      },
+      {
+        "row": 17,
+        "name": "Ms. Frizzle",
+        "cars": [],
+        "error": null
+      },
+      {
+        "row": 72,
+        "name": "Mulan & Mushu",
+        "cars": [],
+        "error": null
+      },
+      {
+        "row": 34,
+        "name": "Mystique",
+        "cars": [],
+        "error": null
+      },
+      {
+        "row": 26,
+        "name": "Nala",
+        "cars": [],
+        "error": null
+      },
+      {
+        "row": 83,
+        "name": "Nami",
+        "cars": [],
+        "error": null
+      },
+      {
+        "row": 27,
+        "name": "Oompa Loompa",
+        "cars": [],
+        "error": null
+      },
+      {
+        "row": 85,
+        "name": "Oprah",
+        "cars": [],
+        "error": null
+      },
+      {
+        "row": 65,
+        "name": "Optimus Prime",
+        "cars": [],
+        "error": null
+      },
+      {
+        "row": 2,
+        "name": "Patrick",
+        "cars": [],
+        "error": null
+      },
+      {
+        "row": 81,
+        "name": "Pirate Batman",
+        "cars": [],
+        "error": null
+      },
+      {
+        "row": 73,
+        "name": "Professor Timothy",
+        "cars": [],
+        "error": null
+      },
+      {
+        "row": 14,
+        "name": "Psyduck",
+        "cars": [],
+        "error": null
+      },
+      {
+        "row": 50,
+        "name": "Ralph Wiggum",
+        "cars": [],
+        "error": null
+      },
+      {
+        "row": 63,
+        "name": "Samus",
+        "cars": [],
+        "error": null
+      },
+      {
+        "row": 29,
+        "name": "Sauron",
+        "cars": [],
+        "error": null
+      },
+      {
+        "row": 13,
+        "name": "Scooby",
+        "cars": [],
+        "error": null
+      },
+      {
+        "row": 23,
+        "name": "Shaq(tis)",
+        "cars": [],
+        "error": null
+      },
+      {
+        "row": 47,
+        "name": "Share Bear",
+        "cars": [],
+        "error": null
+      },
+      {
+        "row": 77,
+        "name": "Shredder",
+        "cars": [],
+        "error": null
+      },
+      {
+        "row": 67,
+        "name": "Skeletor",
+        "cars": [],
+        "error": null
+      },
+      {
+        "row": 74,
+        "name": "Sketchy Hot Dog",
+        "cars": [],
+        "error": null
+      },
+      {
+        "row": 48,
+        "name": "Slimer",
+        "cars": [],
+        "error": null
+      },
+      {
+        "row": 38,
+        "name": "Snape",
+        "cars": [],
+        "error": null
+      },
+      {
+        "row": 42,
+        "name": "Spidey (Fantastic 4)",
+        "cars": [],
+        "error": null
+      },
+      {
+        "row": 58,
+        "name": "Stay Puft",
+        "cars": [],
+        "error": null
+      },
+      {
+        "row": 35,
+        "name": "T-Rex (Jurassic Park)",
+        "cars": [],
+        "error": null
+      },
+      {
+        "row": 51,
+        "name": "The Rock",
+        "cars": [],
+        "error": null
+      },
+      {
+        "row": 75,
+        "name": "Wednesday Addams",
+        "cars": [],
+        "error": null
+      },
+      {
+        "row": 37,
+        "name": "Wicked Witch",
+        "cars": [],
+        "error": null
+      },
+      {
+        "row": 41,
+        "name": "Wilma",
+        "cars": [],
+        "error": null
+      },
+      {
+        "row": 15,
+        "name": "Zoidberg",
+        "cars": [],
+        "error": null
+      }
+    ],
+    "errors": []
+  },
+  "morphs": {
+    "r": [
+      {
+        "name": "Amy Rose",
+        "key": "wonka",
+        "equip": true,
+        "before": [
+          "amy",
+          null,
+          null,
+          false,
+          false,
+          false
+        ],
+        "away": false,
+        "after": [
+          "amy",
+          null,
+          null,
+          false,
+          false,
+          false
+        ],
+        "shield": 2,
+        "restored": true
+      },
+      {
+        "name": "Barbarian Homer + Mage Marge",
+        "key": "homerMarge",
+        "equip": true,
+        "before": [
+          "homer",
+          null,
+          null,
+          false,
+          false,
+          false
+        ],
+        "away": false,
+        "after": [
+          "homer",
+          null,
+          null,
+          false,
+          false,
+          false
+        ],
+        "shield": 2,
+        "restored": true
+      },
+      {
+        "name": "Bowser",
+        "key": "bowser774",
+        "equip": true,
+        "before": [
+          "",
+          null,
+          null,
+          false,
+          false,
+          false
+        ],
+        "away": false,
+        "after": [
+          "",
+          null,
+          null,
+          false,
+          false,
+          false
+        ],
+        "shield": 2,
+        "restored": true
+      },
+      {
+        "name": "Charizard",
+        "key": "charizard",
+        "equip": true,
+        "before": [
+          "charizard",
+          null,
+          null,
+          false,
+          false,
+          false
+        ],
+        "away": false,
+        "after": [
+          "charizard",
+          null,
+          null,
+          false,
+          false,
+          false
+        ],
+        "shield": 2,
+        "restored": true
+      },
+      {
+        "name": "Count Chocula",
+        "key": "mills",
+        "equip": true,
+        "before": [
+          "chocula",
+          null,
+          null,
+          false,
+          false,
+          false
+        ],
+        "away": false,
+        "after": [
+          "chocula",
+          null,
+          null,
+          false,
+          false,
+          false
+        ],
+        "shield": 2,
+        "restored": true
+      },
+      {
+        "name": "Crash Bandicoot",
+        "key": "crash623",
+        "equip": true,
+        "before": [
+          "",
+          "crash623",
+          null,
+          false,
+          false,
+          false
+        ],
+        "away": false,
+        "after": [
+          "",
+          "crash623",
+          null,
+          false,
+          false,
+          false
+        ],
+        "shield": 2,
+        "restored": true
+      },
+      {
+        "name": "Darth Maul",
+        "key": "maul620",
+        "equip": true,
+        "before": [
+          "",
+          "maul620",
+          null,
+          false,
+          false,
+          false
+        ],
+        "away": false,
+        "after": [
+          "",
+          "maul620",
+          null,
+          false,
+          false,
+          false
+        ],
+        "shield": 2,
+        "restored": true
+      },
+      {
+        "name": "Death Star",
+        "key": "death",
+        "equip": true,
+        "before": [
+          "death",
+          null,
+          null,
+          false,
+          false,
+          false
+        ],
+        "away": false,
+        "after": [
+          "death",
+          null,
+          null,
+          false,
+          false,
+          false
+        ],
+        "shield": 2,
+        "restored": true
+      },
+      {
+        "name": "Dr. Doom",
+        "key": "doom",
+        "equip": true,
+        "before": [
+          "doom",
+          null,
+          null,
+          false,
+          false,
+          false
+        ],
+        "away": false,
+        "after": [
+          "doom",
+          null,
+          null,
+          false,
+          false,
+          false
+        ],
+        "shield": 2,
+        "restored": true
+      },
+      {
+        "name": "Frodo + Gimli",
+        "key": "frodo",
+        "equip": true,
+        "before": [
+          "frodo",
+          null,
+          null,
+          false,
+          false,
+          false
+        ],
+        "away": false,
+        "after": [
+          "frodo",
+          null,
+          null,
+          false,
+          false,
+          false
+        ],
+        "shield": 2,
+        "restored": true
+      },
+      {
+        "name": "Goku",
+        "key": "goku",
+        "equip": true,
+        "before": [
+          "goku",
+          null,
+          null,
+          false,
+          false,
+          false
+        ],
+        "away": false,
+        "after": [
+          "goku",
+          null,
+          null,
+          false,
+          false,
+          false
+        ],
+        "shield": 2,
+        "restored": true
+      },
+      {
+        "name": "Grinch + Max",
+        "key": "grinch",
+        "equip": true,
+        "before": [
+          "grinch",
+          null,
+          null,
+          false,
+          false,
+          false
+        ],
+        "away": false,
+        "after": [
+          "grinch",
+          null,
+          null,
+          false,
+          false,
+          false
+        ],
+        "shield": 2,
+        "restored": true
+      },
+      {
+        "name": "Iron Man",
+        "key": "sentinel",
+        "equip": true,
+        "before": [
+          "ironman",
+          null,
+          null,
+          false,
+          false,
+          false
+        ],
+        "away": false,
+        "after": [
+          "ironman",
+          null,
+          null,
+          false,
+          false,
+          false
+        ],
+        "shield": 2,
+        "restored": true
+      },
+      {
+        "name": "Jafar",
+        "key": "jafar743",
+        "equip": true,
+        "before": [
+          "",
+          "jafar743",
+          null,
+          false,
+          false,
+          false
+        ],
+        "away": false,
+        "after": [
+          "",
+          "jafar743",
+          null,
+          false,
+          false,
+          false
+        ],
+        "shield": 2,
+        "restored": true
+      },
+      {
+        "name": "John Wick",
+        "key": "greenGoblin",
+        "equip": true,
+        "before": [
+          "johnWick",
+          null,
+          null,
+          false,
+          false,
+          false
+        ],
+        "away": false,
+        "after": [
+          "johnWick",
+          null,
+          null,
+          false,
+          false,
+          false
+        ],
+        "shield": 2,
+        "restored": true
+      },
+      {
+        "name": "Joker + Batmobile",
+        "key": "joker",
+        "equip": true,
+        "before": [
+          "joker",
+          null,
+          null,
+          false,
+          false,
+          false
+        ],
+        "away": false,
+        "after": [
+          "joker",
+          null,
+          null,
+          false,
+          false,
+          false
+        ],
+        "shield": 2,
+        "restored": true
+      },
+      {
+        "name": "King Kong",
+        "key": "jungle",
+        "equip": true,
+        "before": [
+          "kingKong",
+          null,
+          null,
+          false,
+          false,
+          false
+        ],
+        "away": false,
+        "after": [
+          "kingKong",
+          null,
+          null,
+          false,
+          false,
+          false
+        ],
+        "shield": 2,
+        "restored": true
+      },
+      {
+        "name": "Kool-Aid Man",
+        "key": "koolaid760",
+        "equip": true,
+        "before": [
+          "",
+          "koolaid760",
+          null,
+          false,
+          false,
+          false
+        ],
+        "away": false,
+        "after": [
+          "",
+          "koolaid760",
+          null,
+          false,
+          false,
+          false
+        ],
+        "shield": 2,
+        "restored": true
+      },
+      {
+        "name": "Leroy Jenkins",
+        "key": "leroy",
+        "equip": true,
+        "before": [
+          "leroy",
+          null,
+          null,
+          false,
+          false,
+          false
+        ],
+        "away": false,
+        "after": [
+          "leroy",
+          null,
+          null,
+          false,
+          false,
+          false
+        ],
+        "shield": 2,
+        "restored": true
+      },
+      {
+        "name": "Maleficent",
+        "key": "fairy629",
+        "equip": true,
+        "before": [
+          "",
+          "fairy629",
+          null,
+          false,
+          false,
+          false
+        ],
+        "away": false,
+        "after": [
+          "",
+          "fairy629",
+          null,
+          false,
+          false,
+          false
+        ],
+        "shield": 2,
+        "restored": true
+      },
+      {
+        "name": "McFly + DeLorean",
+        "key": "delorean",
+        "equip": true,
+        "before": [
+          "delorean",
+          null,
+          null,
+          false,
+          false,
+          false
+        ],
+        "away": false,
+        "after": [
+          "delorean",
+          null,
+          null,
+          false,
+          false,
+          false
+        ],
+        "shield": 2,
+        "restored": true
+      },
+      {
+        "name": "Mega Man",
+        "key": "megaman616",
+        "equip": true,
+        "before": [
+          "",
+          "megaman616",
+          null,
+          false,
+          false,
+          false
+        ],
+        "away": false,
+        "after": [
+          "",
+          "megaman616",
+          null,
+          false,
+          false,
+          false
+        ],
+        "shield": 2,
+        "restored": true
+      },
+      {
+        "name": "Megazord",
+        "key": "mkMega",
+        "equip": true,
+        "before": [
+          "mkMega",
+          null,
+          null,
+          false,
+          false,
+          false
+        ],
+        "away": false,
+        "after": [
+          "mkMega",
+          null,
+          null,
+          false,
+          false,
+          false
+        ],
+        "shield": 2,
+        "restored": true
+      },
+      {
+        "name": "Michael Jordan",
+        "key": "jordan",
+        "equip": true,
+        "before": [
+          "jordan",
+          null,
+          null,
+          false,
+          false,
+          false
+        ],
+        "away": false,
+        "after": [
+          "jordan",
+          null,
+          null,
+          false,
+          false,
+          false
+        ],
+        "shield": 2,
+        "restored": true
+      },
+      {
+        "name": "Michael Myers",
+        "key": "myers",
+        "equip": true,
+        "before": [
+          "myers",
+          null,
+          null,
+          false,
+          false,
+          false
+        ],
+        "away": false,
+        "after": [
+          "myers",
+          null,
+          null,
+          false,
+          false,
+          false
+        ],
+        "shield": 2,
+        "restored": true
+      },
+      {
+        "name": "Michelangelo",
+        "key": "tokoyo",
+        "equip": true,
+        "before": [
+          "leo",
+          null,
+          null,
+          false,
+          false,
+          false
+        ],
+        "away": false,
+        "after": [
+          "leo",
+          null,
+          null,
+          false,
+          false,
+          false
+        ],
+        "shield": 2,
+        "restored": true
+      },
+      {
+        "name": "Miss Piggy",
+        "key": "piggy779",
+        "equip": true,
+        "before": [
+          "",
+          null,
+          "piggy779",
+          false,
+          false,
+          false
+        ],
+        "away": false,
+        "after": [
+          "",
+          null,
+          "piggy779",
+          false,
+          false,
+          false
+        ],
+        "shield": 2,
+        "restored": true
+      },
+      {
+        "name": "Ms. Pac-Man",
+        "key": "msPacman",
+        "equip": true,
+        "before": [
+          "msPacman",
+          null,
+          null,
+          false,
+          false,
+          false
+        ],
+        "away": false,
+        "after": [
+          "msPacman",
+          null,
+          null,
+          false,
+          false,
+          false
+        ],
+        "shield": 2,
+        "restored": true
+      },
+      {
+        "name": "Night King",
+        "key": "goomba",
+        "equip": true,
+        "before": [
+          "iceWalker",
+          null,
+          null,
+          false,
+          false,
+          false
+        ],
+        "away": false,
+        "after": [
+          "iceWalker",
+          null,
+          null,
+          false,
+          false,
+          false
+        ],
+        "shield": 2,
+        "restored": true
+      },
+      {
+        "name": "Pocahontas",
+        "key": "pocahontas811",
+        "equip": true,
+        "before": [
+          "",
+          "pocahontas811",
+          null,
+          false,
+          false,
+          false
+        ],
+        "away": false,
+        "after": [
+          "",
+          "pocahontas811",
+          null,
+          false,
+          false,
+          false
+        ],
+        "shield": 2,
+        "restored": true
+      },
+      {
+        "name": "Randall",
+        "key": "randall769",
+        "equip": true,
+        "before": [
+          "",
+          null,
+          "randall769",
+          false,
+          false,
+          false
+        ],
+        "away": false,
+        "after": [
+          "",
+          null,
+          "randall769",
+          false,
+          false,
+          false
+        ],
+        "shield": 2,
+        "restored": true
+      },
+      {
+        "name": "Randy Marsh",
+        "key": "randy",
+        "equip": true,
+        "before": [
+          "",
+          "randy",
+          null,
+          false,
+          false,
+          false
+        ],
+        "away": false,
+        "after": [
+          "",
+          "randy",
+          null,
+          false,
+          false,
+          false
+        ],
+        "shield": 2,
+        "restored": true
+      },
+      {
+        "name": "Shaggy + Mystery Machine",
+        "key": "mystery",
+        "equip": true,
+        "before": [
+          "mystery",
+          null,
+          null,
+          false,
+          false,
+          false
+        ],
+        "away": false,
+        "after": [
+          "mystery",
+          null,
+          null,
+          false,
+          false,
+          false
+        ],
+        "shield": 2,
+        "restored": true
+      },
+      {
+        "name": "Shang Tsung",
+        "key": "mkShang",
+        "equip": true,
+        "before": [
+          "mkShang",
+          null,
+          null,
+          false,
+          false,
+          false
+        ],
+        "away": false,
+        "after": [
+          "mkShang",
+          null,
+          null,
+          false,
+          false,
+          false
+        ],
+        "shield": 2,
+        "restored": true
+      },
+      {
+        "name": "Snoopy + Woodstock",
+        "key": "snoopy",
+        "equip": true,
+        "before": [
+          "snoopy",
+          null,
+          null,
+          false,
+          false,
+          false
+        ],
+        "away": false,
+        "after": [
+          "snoopy",
+          null,
+          null,
+          false,
+          false,
+          false
+        ],
+        "shield": 2,
+        "restored": true
+      },
+      {
+        "name": "Storm",
+        "key": "storm",
+        "equip": true,
+        "before": [
+          "storm",
+          null,
+          null,
+          false,
+          false,
+          false
+        ],
+        "away": false,
+        "after": [
+          "storm",
+          null,
+          null,
+          false,
+          false,
+          false
+        ],
+        "shield": 2,
+        "restored": true
+      },
+      {
+        "name": "Supergirl",
+        "key": "supergirl617",
+        "equip": true,
+        "before": [
+          "",
+          "supergirl617",
+          null,
+          false,
+          false,
+          false
+        ],
+        "away": false,
+        "after": [
+          "",
+          "supergirl617",
+          null,
+          false,
+          false,
+          false
+        ],
+        "shield": 2,
+        "restored": true
+      },
+      {
+        "name": "T-101",
+        "key": "pridelands",
+        "equip": true,
+        "before": [
+          "toolshed",
+          null,
+          null,
+          false,
+          false,
+          false
+        ],
+        "away": false,
+        "after": [
+          "toolshed",
+          null,
+          null,
+          false,
+          false,
+          false
+        ],
+        "shield": 2,
+        "restored": true
+      },
+      {
+        "name": "Thanos",
+        "key": "thanos",
+        "equip": true,
+        "before": [
+          "thanos",
+          null,
+          null,
+          false,
+          false,
+          false
+        ],
+        "away": false,
+        "after": [
+          "thanos",
+          null,
+          null,
+          false,
+          false,
+          false
+        ],
+        "shield": 2,
+        "restored": true
+      },
+      {
+        "name": "The Bride",
+        "key": "bride",
+        "equip": true,
+        "before": [
+          "bride",
+          null,
+          null,
+          false,
+          false,
+          false
+        ],
+        "away": false,
+        "after": [
+          "bride",
+          null,
+          null,
+          false,
+          false,
+          false
+        ],
+        "shield": 2,
+        "restored": true
+      },
+      {
+        "name": "Uncle Eddie + RV",
+        "key": "eddie",
+        "equip": true,
+        "before": [
+          "eddie",
+          null,
+          null,
+          false,
+          false,
+          false
+        ],
+        "away": false,
+        "after": [
+          "eddie",
+          null,
+          null,
+          false,
+          false,
+          false
+        ],
+        "shield": 2,
+        "restored": true
+      },
+      {
+        "name": "Woody",
+        "key": "desert",
+        "equip": true,
+        "before": [
+          "woody",
+          null,
+          null,
+          false,
+          false,
+          false
+        ],
+        "away": false,
+        "after": [
+          "woody",
+          null,
+          null,
+          false,
+          false,
+          false
+        ],
+        "shield": 2,
+        "restored": true
+      }
+    ],
+    "errors": []
+  },
+  "twoPlayer": {
+    "r": {
+      "ok": true,
+      "away": {
+        "index": 1,
+        "morph": null
+      },
+      "back": {
+        "index": 0,
+        "morph": "grinch",
+        "shield": 3
+      },
+      "p1Unchanged": true
+    },
+    "errors": []
+  },
+  "assetRecovery": {
+    "restored_images": [
+      {
+        "index": 1219,
+        "size": [
+          420,
+          440
+        ],
+        "bbox": [
+          29,
+          50,
+          391,
+          422
+        ],
+        "file": "image-data-v624-07.js"
+      },
+      {
+        "index": 1387,
+        "size": [
+          118,
+          169
+        ],
+        "bbox": [
+          1,
+          2,
+          117,
+          168
+        ],
+        "file": "image-data-v624-08.js"
+      }
+    ],
+    "restored_aliases": 4,
+    "other_image_changes_preserved": 0
+  },
+  "dinosaurArt": [
+    {
+      "frame": 0,
+      "size": [
+        258,
+        226
+      ],
+      "source_component_pixels": 75377
+    },
+    {
+      "frame": 1,
+      "size": [
+        286,
+        211
+      ],
+      "source_component_pixels": 81820
+    },
+    {
+      "frame": 2,
+      "size": [
+        267,
+        226
+      ],
+      "source_component_pixels": 74916
+    },
+    {
+      "frame": 3,
+      "size": [
+        282,
+        226
+      ],
+      "source_component_pixels": 74821
+    },
+    {
+      "frame": 4,
+      "size": [
+        286,
+        148
+      ],
+      "source_component_pixels": 58809
+    },
+    {
+      "frame": 5,
+      "size": [
+        286,
+        154
+      ],
+      "source_component_pixels": 60625
+    },
+    {
+      "frame": 6,
+      "size": [
+        286,
+        193
+      ],
+      "source_component_pixels": 65983
+    },
+    {
+      "frame": 7,
+      "size": [
+        286,
+        194
+      ],
+      "source_component_pixels": 66695
+    }
+  ]
+}

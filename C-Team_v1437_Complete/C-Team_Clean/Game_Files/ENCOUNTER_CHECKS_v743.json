@@ -1,0 +1,363 @@
+{
+  "finalTargetedRules": [
+    {
+      "key": "wonka",
+      "tests": [
+        {
+          "name": "Willy Wonka",
+          "mode": "JUMP",
+          "rejected": true,
+          "accepted": true,
+          "before": 3,
+          "after": 2
+        },
+        {
+          "name": "Willy Wonka",
+          "mode": "SPECIAL",
+          "rejected": true,
+          "accepted": true,
+          "before": 3,
+          "after": 2
+        },
+        {
+          "name": "Willy Wonka",
+          "mode": "ANY ATTACK",
+          "rejected": true,
+          "accepted": true,
+          "before": 3,
+          "after": 2
+        }
+      ]
+    },
+    {
+      "key": "evergreen",
+      "tests": [
+        {
+          "name": "Bartman",
+          "mode": "JUMP",
+          "rejected": true,
+          "accepted": true,
+          "before": 3,
+          "after": 2
+        },
+        {
+          "name": "Lisa Simpson",
+          "mode": "SPECIAL",
+          "rejected": true,
+          "accepted": true,
+          "before": 3,
+          "after": 2
+        },
+        {
+          "name": "Troll Moe",
+          "mode": "ANY ATTACK",
+          "rejected": true,
+          "accepted": true,
+          "before": 3,
+          "after": 2
+        }
+      ]
+    },
+    {
+      "key": "lava",
+      "tests": [
+        {
+          "name": "Lord Vader (Before Lava)",
+          "mode": "JUMP",
+          "rejected": true,
+          "accepted": true,
+          "before": 3,
+          "after": 2
+        }
+      ]
+    },
+    {
+      "key": "pizza",
+      "tests": [
+        {
+          "name": "Xena",
+          "mode": "SPECIAL",
+          "rejected": true,
+          "accepted": true,
+          "before": 3,
+          "after": 2
+        }
+      ]
+    },
+    {
+      "key": "snow",
+      "tests": [
+        {
+          "name": "Santa",
+          "mode": "JUMP",
+          "rejected": true,
+          "accepted": true,
+          "before": 3,
+          "after": 2
+        },
+        {
+          "name": "Jovie",
+          "mode": "SPECIAL",
+          "rejected": true,
+          "accepted": true,
+          "before": 3,
+          "after": 2
+        },
+        {
+          "name": "Santa",
+          "mode": "ANY ATTACK",
+          "rejected": true,
+          "accepted": true,
+          "before": 3,
+          "after": 2
+        },
+        {
+          "name": "Jovie",
+          "mode": "JUMP",
+          "rejected": true,
+          "accepted": true,
+          "before": 3,
+          "after": 2
+        },
+        {
+          "name": "Santa",
+          "mode": "SPECIAL",
+          "rejected": true,
+          "accepted": true,
+          "before": 3,
+          "after": 2
+        },
+        {
+          "name": "Jovie",
+          "mode": "ANY ATTACK",
+          "rejected": true,
+          "accepted": true,
+          "before": 3,
+          "after": 2
+        }
+      ]
+    },
+    {
+      "key": "gotham",
+      "tests": [
+        {
+          "name": "Bane",
+          "mode": "SPECIAL",
+          "rejected": true,
+          "accepted": true,
+          "before": 3,
+          "after": 2
+        },
+        {
+          "name": "Bane",
+          "mode": "JUMP",
+          "rejected": true,
+          "accepted": true,
+          "before": 3,
+          "after": 2
+        }
+      ]
+    }
+  ],
+  "unshieldedBaneStomps": [
+    {
+      "name": "Bane",
+      "rule": "SPECIAL",
+      "shield": false,
+      "before": 3,
+      "after": 3,
+      "correct": true
+    },
+    {
+      "name": "Bane",
+      "rule": "JUMP",
+      "shield": false,
+      "before": 3,
+      "after": 2,
+      "correct": true
+    }
+  ],
+  "secondCaveStomps": [
+    {
+      "name": "Aladdin on Magic Carpet",
+      "rule": "ANY ATTACK",
+      "before": 3,
+      "after": 2,
+      "correct": true
+    },
+    {
+      "name": "Iago",
+      "rule": "JUMP",
+      "before": 3,
+      "after": 2,
+      "correct": true
+    },
+    {
+      "name": "Jafar",
+      "rule": "SPECIAL",
+      "before": 3,
+      "after": 3,
+      "correct": true
+    }
+  ],
+  "fredAndNamiStomps": [
+    {
+      "level": "desert",
+      "tests": [
+        {
+          "name": "Fred Flintstone",
+          "rule": "ANY ATTACK",
+          "before": 4,
+          "after": 3,
+          "vy": -109.99999999999999,
+          "foot": 347.5,
+          "top": 382,
+          "accepted": true
+        },
+        {
+          "name": "Fred Flintstone",
+          "rule": "ANY ATTACK",
+          "before": 4,
+          "after": 3,
+          "vy": -109.99999999999999,
+          "foot": 347.5,
+          "top": 382,
+          "accepted": true
+        }
+      ]
+    },
+    {
+      "level": "coral",
+      "tests": [
+        {
+          "name": "Nami",
+          "rule": "JUMP",
+          "before": 3,
+          "after": 2,
+          "vy": -254.6666666666665,
+          "foot": 319.36666666666684,
+          "top": 376,
+          "accepted": true
+        },
+        {
+          "name": "Nami",
+          "rule": "SPECIAL",
+          "before": 3,
+          "after": 3,
+          "vy": -227.3333333333332,
+          "foot": 295.47777777777765,
+          "top": 376,
+          "accepted": false
+        },
+        {
+          "name": "Nami",
+          "rule": "ANY ATTACK",
+          "before": 3,
+          "after": 2,
+          "vy": -254.6666666666665,
+          "foot": 319.36666666666684,
+          "top": 376,
+          "accepted": true
+        }
+      ]
+    }
+  ],
+  "tweekSequence": [
+    {
+      "phase": "JUMP",
+      "hp": 3
+    },
+    {
+      "phase": "SPECIAL",
+      "hp": 2
+    },
+    {
+      "phase": "JUMP",
+      "hp": 1
+    },
+    {
+      "phase": "SPECIAL",
+      "hp": 0
+    }
+  ],
+  "jafarEnemy": {
+    "bolts": 1,
+    "sounds": 1
+  },
+  "jafarSupporting": {
+    "ok": true,
+    "shots": [
+      {
+        "vx": 560,
+        "hostile": false
+      }
+    ],
+    "sounds": [
+      {
+        "kind": "sound",
+        "sound": "ironMan"
+      }
+    ],
+    "cooldown": 2.2333333333333343
+  },
+  "chuckVolley": {
+    "events": [
+      {
+        "kind": "pizzaSlice",
+        "hostile": false,
+        "id": "pizza742:1:0"
+      },
+      {
+        "kind": "pizzaSlice",
+        "hostile": false,
+        "id": "pizza742:1:1"
+      },
+      {
+        "kind": "pizzaSlice",
+        "hostile": false,
+        "id": "pizza742:1:2"
+      }
+    ],
+    "x": 713.5,
+    "cd": 5.850000000000002
+  },
+  "werewolfPatrol": {
+    "x": 1486,
+    "after": 1424.0000000000018,
+    "moved": true,
+    "lanes": [
+      {
+        "x": 1424.0000000000018,
+        "min": 1376,
+        "max": 1596
+      },
+      {
+        "x": 4723.9999999999745,
+        "min": 4676,
+        "max": 4896
+      },
+      {
+        "x": 8324.00000000003,
+        "min": 8276,
+        "max": 8496
+      }
+    ]
+  },
+  "stats": {
+    "butters": {
+      "speed": 3,
+      "jump": 1,
+      "range": 5,
+      "recharge": 1,
+      "power": 1
+    },
+    "pirate": {
+      "speed": 3,
+      "jump": 3,
+      "range": 1,
+      "recharge": 5,
+      "power": 3
+    }
+  },
+  "errors": []
+}

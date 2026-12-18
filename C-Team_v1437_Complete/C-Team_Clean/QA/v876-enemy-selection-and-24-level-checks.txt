@@ -1,0 +1,31 @@
+PASS actual character buttons, enemy picker, back, maximum ten, confirm
+PASS real level start uses selected rotation
+PASS 50% enemy opacity, full-opacity boss/player, alpha restored
+ADAPTERS []
+LEVEL_PASS pridelands 37
+LEVEL_PASS gotham 15
+LEVEL_PASS waterfall 6
+LEVEL_PASS tokoyo 28
+LEVEL_PASS goomba 25
+LEVEL_PASS mountain 19
+LEVEL_PASS playpen 27
+LEVEL_PASS wonka 29
+LEVEL_PASS space 14
+LEVEL_PASS coral 12
+LEVEL_PASS jungle 21
+LEVEL_PASS desert 10
+LEVEL_PASS dazed 22
+LEVEL_PASS coonfriends 36
+LEVEL_PASS andy 11
+LEVEL_PASS pizza 28
+LEVEL_PASS spooky 31
+LEVEL_PASS sentinel 36
+LEVEL_PASS mills 22
+LEVEL_PASS meadow 38
+LEVEL_PASS snow 41
+LEVEL_PASS evergreen 49
+LEVEL_PASS lava 39
+LEVEL_PASS office 27
+PASS ten confirmed enemies repeat in exact selected order
+PASS modifiers off restore authored roster
+ALL_FLOW_AND_24_LEVEL_CHECKS_PASS
