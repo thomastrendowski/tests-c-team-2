@@ -1,0 +1,63 @@
+{
+  "build": 774,
+  "regularCharacters": 80,
+  "morphUps": 42,
+  "bossesGoomba": [
+    [
+      "Bowser",
+      "Kanye + Yoshi"
+    ],
+    [
+      "Samus",
+      "Ganon"
+    ]
+  ],
+  "midbossesGoomba": [
+    {
+      "name": "Donkey Kong & Rambi",
+      "hp": 2
+    },
+    {
+      "name": "Princess Peach",
+      "hp": 2
+    },
+    {
+      "name": "Larry",
+      "hp": 3
+    }
+  ],
+  "morphChanges": {
+    "Larry": "Amy Rose",
+    "Princess Peach": "Bowser"
+  },
+  "supporting": [
+    "Larry",
+    "Princess Peach"
+  ],
+  "BowserMaximum": {
+    "speed": 3,
+    "jump": 5,
+    "range": 3,
+    "recharge": 5,
+    "extraPower": 5
+  },
+  "unlock": {
+    "Amy Rose": "coral",
+    "Bowser": "goomba"
+  },
+  "validation": {
+    "scriptSyntax": "passed",
+    "flameDamageAndRange": "passed",
+    "spinDamageTravelAndAudioStop": "passed",
+    "twoHitMidbossTransactions": "passed",
+    "actualCaveTransition": "passed",
+    "morphFavoritesReload": "passed",
+    "supportingEquipAndCharges": "passed"
+  },
+  "sha256": {
+    "Game/js/cteam-v664.js": "d1b6b9dea15e90dfc08e6d2969abd9a615c7ae3477455eb34a18ec7c337c10e0",
+    "Game/assets/v733/story-goomba.webp": "479275b1c8e1e771f469603c5d022ff48da2c16d36e1f9b2201ec898d9393a3d",
+    "Media/Storyboards/goomba/storyboard.png": "fae5042df2e4a65d88ca86a145cbe3a347fbe7fa9ea83e2ed72fd481478a2f6d",
+    "Game/assets/v774/bowser-frames.json": "e3261d4ea64abe1f1566ed497f1ea615d295af9b43eadfb5b613c508eb45a239"
+  }
+}

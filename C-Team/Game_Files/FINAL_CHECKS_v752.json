@@ -1,0 +1,47 @@
+{
+  "errors": [],
+  "walk": {
+    "moving": [
+      "diddyyoshi-walk-0",
+      "diddyyoshi-walk-1"
+    ],
+    "idle": [
+      "diddyyoshi-walk-0"
+    ],
+    "end": {
+      "x": 1293.5,
+      "vx": 360,
+      "npc": "diddyyoshi751",
+      "transition": null,
+      "wall": {
+        "x": 6141,
+        "w": 220
+      },
+      "screen": "test"
+    }
+  },
+  "sound": {
+    "calls": 2,
+    "sameClip": true
+  },
+  "boards": [
+    {
+      "key": "office"
+    },
+    {
+      "key": "lava"
+    },
+    {
+      "key": "jungle"
+    },
+    {
+      "key": "goomba"
+    },
+    {
+      "key": "mountain"
+    },
+    {
+      "key": "desert"
+    }
+  ]
+}

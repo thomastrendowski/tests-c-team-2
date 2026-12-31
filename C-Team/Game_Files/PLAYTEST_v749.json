@@ -1,0 +1,162 @@
+{
+  "errors": [],
+  "support": {
+    "frames": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "dashFrames": [
+      0,
+      1,
+      5,
+      6,
+      7,
+      4,
+      3
+    ],
+    "ok": true,
+    "killed": true,
+    "distance": 307.9999999999975,
+    "ended": true
+  },
+  "wall": {
+    "wall": 6141,
+    "playerRight": 6141,
+    "blocked": true
+  },
+  "crypt": {
+    "names": [
+      "Peter Venkman",
+      "Ray Stantz",
+      "Boo Ghost",
+      "Boo Ghost",
+      "Casper"
+    ],
+    "frozen": true,
+    "moved": true,
+    "enemyDash": true,
+    "health": [
+      3,
+      3,
+      2,
+      1,
+      0
+    ]
+  },
+  "powers": [
+    {
+      "key": "bee748",
+      "ok": true
+    },
+    {
+      "key": "casper749",
+      "ok": true
+    }
+  ],
+  "boards": [
+    {
+      "level": "pridelands",
+      "story": true
+    },
+    {
+      "level": "gotham",
+      "story": true
+    },
+    {
+      "level": "waterfall",
+      "story": true
+    },
+    {
+      "level": "tokoyo",
+      "story": true
+    },
+    {
+      "level": "goomba",
+      "story": true
+    },
+    {
+      "level": "mountain",
+      "story": true
+    },
+    {
+      "level": "playpen",
+      "story": true
+    },
+    {
+      "level": "wonka",
+      "story": true
+    },
+    {
+      "level": "space",
+      "story": true
+    },
+    {
+      "level": "coral",
+      "story": true
+    },
+    {
+      "level": "jungle",
+      "story": true
+    },
+    {
+      "level": "desert",
+      "story": true
+    },
+    {
+      "level": "dazed",
+      "story": true
+    },
+    {
+      "level": "coonfriends",
+      "story": true
+    },
+    {
+      "level": "andy",
+      "story": true
+    },
+    {
+      "level": "pizza",
+      "story": true
+    },
+    {
+      "level": "spooky",
+      "story": true
+    },
+    {
+      "level": "sentinel",
+      "story": true
+    },
+    {
+      "level": "mills",
+      "story": true
+    },
+    {
+      "level": "meadow",
+      "story": true
+    },
+    {
+      "level": "snow",
+      "story": true
+    },
+    {
+      "level": "evergreen",
+      "story": true
+    },
+    {
+      "level": "lava",
+      "story": true
+    },
+    {
+      "level": "office",
+      "story": true
+    }
+  ],
+  "catalog": [
+    {
+      "name": "Casper the Friendly Ghost",
+      "key": "casper749"
+    }
+  ]
+}

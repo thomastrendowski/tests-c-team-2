@@ -1,0 +1,129 @@
+{
+  "source_zip_bytes": 398132962,
+  "removed": [
+    {
+      "path": "C-Team_Clean/Game_Files/Game/js/.cteam-v664.js.Cg9N5X",
+      "bytes": 9699328,
+      "compressed": 5035103,
+      "reason": "Unreferenced temporary copy of a canonical runtime bundle; not loaded by any launcher or runtime source."
+    },
+    {
+      "path": "C-Team_Clean/Game_Files/Game/js/.cteam-v664.js.kcJioe",
+      "bytes": 11534336,
+      "compressed": 6421918,
+      "reason": "Unreferenced temporary copy of a canonical runtime bundle; not loaded by any launcher or runtime source."
+    },
+    {
+      "path": "C-Team_Clean/Game_Files/Game/js/.image-data-v624-04.js.0lydrg",
+      "bytes": 1310720,
+      "compressed": 992238,
+      "reason": "Unreferenced temporary copy of a canonical runtime bundle; not loaded by any launcher or runtime source."
+    },
+    {
+      "path": "C-Team_Clean/Game_Files/Game/js/.image-data-v624-10.js.Pbdju1",
+      "bytes": 4980736,
+      "compressed": 3770062,
+      "reason": "Unreferenced temporary copy of a canonical runtime bundle; not loaded by any launcher or runtime source."
+    },
+    {
+      "path": "C-Team_Clean/Game_Files/Game/js/.image-data-v624-12.js.JUkvBa",
+      "bytes": 2097152,
+      "compressed": 1587557,
+      "reason": "Unreferenced temporary copy of a canonical runtime bundle; not loaded by any launcher or runtime source."
+    },
+    {
+      "path": "C-Team_Clean/Game_Files/Game/js/.image-data-v624-13.js.MO9xam",
+      "bytes": 2359296,
+      "compressed": 1786330,
+      "reason": "Unreferenced temporary copy of a canonical runtime bundle; not loaded by any launcher or runtime source."
+    },
+    {
+      "path": "C-Team_Clean/Game_Files/Game/js/.image-data-v624-18.js.C731Z5",
+      "bytes": 6029312,
+      "compressed": 4561640,
+      "reason": "Unreferenced temporary copy of a canonical runtime bundle; not loaded by any launcher or runtime source."
+    },
+    {
+      "path": "C-Team_Clean/Game_Files/Game/js/.shared-data-v648.js.fecttM",
+      "bytes": 262144,
+      "compressed": 193929,
+      "reason": "Unreferenced temporary copy of a canonical runtime bundle; not loaded by any launcher or runtime source."
+    }
+  ],
+  "removed_raw_bytes": 38273024,
+  "removed_zip_payload_bytes": 24348777,
+  "exact_duplicate_groups_retained": [
+    [
+      "Game_Files/READ_ME_FIRST.txt",
+      "Game_Files/README_v778.txt"
+    ],
+    [
+      "Game_Files/Game/assets/character-switch-v764.mp3",
+      "Game_Files/Game/assets/v792/dossier-switch.mp3"
+    ],
+    [
+      "Game_Files/Game/assets/v769/kanye-select.mp3",
+      "Game_Files/Game/assets/v805/kanye-hurt.mp3"
+    ],
+    [
+      "Game_Files/Game/assets/v769/katniss-select.mp3",
+      "Game_Files/Game/assets/v805/katniss-hurt.mp3"
+    ],
+    [
+      "Game_Files/Game/assets/v836/frizzle-walk-3.webp",
+      "Game_Files/Game/assets/v836/frizzle-walk-1.webp"
+    ],
+    [
+      "Game_Files/Game/assets/v823/randall-portrait.webp",
+      "Game_Files/Game/assets/v783/randall-walk-0.webp"
+    ],
+    [
+      "Game_Files/Game/assets/v823/morph-29.webp",
+      "Game_Files/Game/assets/v817/night-king-profile.webp"
+    ],
+    [
+      "Game_Files/Game/assets/v823/grinch-pair-source.webp",
+      "Game_Files/Game/assets/v788/grinch-0.webp"
+    ],
+    [
+      "Game_Files/Game/assets/v823/lilo-stitch-portrait.webp",
+      "Game_Files/Game/assets/v810/surf-0.webp"
+    ],
+    [
+      "Game_Files/Game/assets/v823/max-pair-source.webp",
+      "Game_Files/Game/assets/v788/max-0.webp"
+    ],
+    [
+      "Game_Files/Game/assets/v823/morph-03.webp",
+      "Game_Files/Game/assets/v774/bowser-idle.webp"
+    ],
+    [
+      "Game_Files/Game/assets/v770/doc-punch-2.webp",
+      "Game_Files/Game/assets/v770/doc-throw-2.webp"
+    ],
+    [
+      "Game_Files/Game/assets/v770/doc-punch-0.webp",
+      "Game_Files/Game/assets/v770/doc-throw-0.webp"
+    ],
+    [
+      "Game_Files/Game/assets/v783/jordan-walk-0.webp",
+      "Game_Files/Game/assets/v783/jordan-walk-2.webp"
+    ],
+    [
+      "Game_Files/Game/assets/v782/doc-walk-0.webp",
+      "Game_Files/Game/assets/v782/doc-idle-0.webp"
+    ],
+    [
+      "Game_Files/Game/assets/v782/scooby-special-0.webp",
+      "Game_Files/Game/assets/v782/scooby-jump-9.webp",
+      "Game_Files/Game/assets/v782/scooby-jump-0.webp"
+    ],
+    [
+      "Game_Files/Game/assets/v792/storyboard-pickup.mp3",
+      "Game_Files/Game/assets/v765/storyboard-pickup.mp3"
+    ]
+  ],
+  "duplicate_policy": "Referenced sprite/audio paths retained. Identical bytes alone do not prove a path unused.",
+  "catwoman": "The 18 v847 crops remain. Old Catwoman alias indices resolve to these crops; obsolete backup copies removed.",
+  "yeti": "Dedicated cast-v689 Yeti files and logic were already absent; backups containing earlier versions removed. Active Abominable Snowman is a separate used character."
+}

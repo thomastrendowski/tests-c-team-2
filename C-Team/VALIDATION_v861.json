@@ -1,0 +1,245 @@
+{
+  "metroidOnPlatform": {
+    "pass": true,
+    "data": {
+      "x": 7438.499999999985,
+      "y": 286,
+      "floor": 352,
+      "platform": {
+        "x": 7200,
+        "y": 352,
+        "w": 500,
+        "h": 18,
+        "_v113PlatformKey": "v113s4",
+        "disabled": false,
+        "_envErased": false,
+        "_ghostPlatform": false,
+        "_flowerPlatform": false,
+        "_removed": false,
+        "_v92Eliminated": false
+      }
+    }
+  },
+  "midbossSeparated": {
+    "pass": true,
+    "data": {
+      "metroid": 7438.499999999985,
+      "diddy": 7735.449999999999
+    }
+  },
+  "finalKanyeJumpHud": {
+    "pass": true,
+    "data": "JUMP ONLY"
+  },
+  "kanyeRejectsPower": {
+    "pass": true,
+    "data": {
+      "hp": 4,
+      "before": 4,
+      "after": 4
+    }
+  },
+  "kanyeAcceptsStomp": {
+    "pass": true,
+    "data": {
+      "hit": true,
+      "hp": 3
+    }
+  },
+  "firstLarryAndPeach": {
+    "pass": true,
+    "data": [
+      {
+        "name": "Larry",
+        "kind": "larry861"
+      },
+      {
+        "name": "Princess Peach",
+        "kind": "peach774"
+      }
+    ]
+  },
+  "larryGoombaAttack": {
+    "pass": true,
+    "data": 1
+  },
+  "midbossPersists": {
+    "pass": true
+  },
+  "footballDeflatesAndExplodes": {
+    "pass": true,
+    "data": {
+      "stages": [
+        "flying",
+        "drop",
+        "flat"
+      ],
+      "events": [
+        {
+          "kind": "footballThrow"
+        },
+        {
+          "kind": "sound",
+          "sound": "throw"
+        },
+        {
+          "kind": "footballReleased"
+        },
+        {
+          "kind": "footballStopped"
+        },
+        {
+          "kind": "footballDeflated"
+        },
+        {
+          "kind": "sound",
+          "sound": "explode"
+        },
+        {
+          "kind": "footballExplosion",
+          "x": 499
+        },
+        {
+          "kind": "touchdownStart"
+        },
+        {
+          "kind": "sound",
+          "sound": "throw"
+        },
+        {
+          "kind": "passOffscreen"
+        },
+        {
+          "kind": "sound",
+          "sound": "catch"
+        },
+        {
+          "kind": "catchCueEarly"
+        },
+        {
+          "kind": "gronkCatchOffscreen",
+          "from": "right"
+        },
+        {
+          "kind": "gronkTouchdown",
+          "x": 480
+        },
+        {
+          "kind": "sound",
+          "sound": "explode"
+        },
+        {
+          "kind": "gronkSpikeExplosion",
+          "x": 480
+        }
+      ]
+    }
+  },
+  "earlyCatchBeforeGronk": {
+    "pass": true
+  },
+  "brideFourForwardFrames": {
+    "pass": true
+  },
+  "brideAllSharedCanvas": {
+    "pass": true
+  },
+  "levels": [
+    {
+      "key": "pridelands",
+      "pass": true
+    },
+    {
+      "key": "gotham",
+      "pass": true
+    },
+    {
+      "key": "waterfall",
+      "pass": true
+    },
+    {
+      "key": "tokoyo",
+      "pass": true
+    },
+    {
+      "key": "goomba",
+      "pass": true
+    },
+    {
+      "key": "mountain",
+      "pass": true
+    },
+    {
+      "key": "playpen",
+      "pass": true
+    },
+    {
+      "key": "wonka",
+      "pass": true
+    },
+    {
+      "key": "space",
+      "pass": true
+    },
+    {
+      "key": "coral",
+      "pass": true
+    },
+    {
+      "key": "jungle",
+      "pass": true
+    },
+    {
+      "key": "desert",
+      "pass": true
+    },
+    {
+      "key": "dazed",
+      "pass": true
+    },
+    {
+      "key": "coonfriends",
+      "pass": true
+    },
+    {
+      "key": "andy",
+      "pass": true
+    },
+    {
+      "key": "pizza",
+      "pass": true
+    },
+    {
+      "key": "spooky",
+      "pass": true
+    },
+    {
+      "key": "sentinel",
+      "pass": true
+    },
+    {
+      "key": "mills",
+      "pass": true
+    },
+    {
+      "key": "meadow",
+      "pass": true
+    },
+    {
+      "key": "snow",
+      "pass": true
+    },
+    {
+      "key": "evergreen",
+      "pass": true
+    },
+    {
+      "key": "lava",
+      "pass": true
+    },
+    {
+      "key": "office",
+      "pass": true
+    }
+  ]
+}

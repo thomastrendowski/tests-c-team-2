@@ -1,0 +1,16 @@
+{
+  "new_images": 5,
+  "new_image_bytes": 201820,
+  "new_formats": [
+    "WEBP"
+  ],
+  "new_images_transparent": true,
+  "repaired_xmen_frames": 12,
+  "reused_art": [
+    "Boo",
+    "Mordor Orc",
+    "Troll",
+    "honey pot"
+  ],
+  "controls_bundle": "controls-v748.js"
+}

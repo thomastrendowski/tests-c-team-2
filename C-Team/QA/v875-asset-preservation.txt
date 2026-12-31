@@ -1,0 +1,1 @@
+Every existing non-hidden v874 file was compared. Only the main game JavaScript and four HTML launcher queries changed. No existing files were removed. All image, sprite, storyboard, music and sound payloads are byte-identical.

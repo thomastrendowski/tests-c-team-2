@@ -1,0 +1,16 @@
+INITIALIZED 1607
+CATALOG 426
+PASS Tokyo replacement roster and two Iron Giant patrols
+PASS Haunted Hollow one small patrol-only Sully
+PASS Iron Giant punch release, range, one-shot shockwave, jump and landing
+PASS shared raw Action and Down inputs
+PASS asteroid switch with 852 roster/player combinations (shared handler)
+PASS hostile Tigger toss is ballistic and player movement cannot change it
+painting boss assignment [ 'Share Bear', 'The Cat in the Hat', 'Bob Ross', 'Eeyore' ]
+PASS both Thing bosses visible, shared regular damage, stomp, wave gate and no respawn
+PASS Cat fish only
+PASS exact approved Bowser frames and single enlarged jump, shared projectile retained
+PASS Things do not appear in other final wave
+PASS four Tigger walking frames reversed, shared Symbiote scale and correct Bowser idle source
+Catalog portrait resolver exercised for 426 rows, selectable 390
+PASS Tigger idle-only frame separated; Bowser restored long stride and four distinct looping poses

@@ -1,0 +1,85 @@
+{
+  "errors": [],
+  "attacks": [
+    {
+      "key": "iceman747",
+      "ok": true,
+      "killed": true,
+      "frames": [
+        1
+      ],
+      "castEnded": true
+    },
+    {
+      "key": "apocalypse747",
+      "ok": true,
+      "killed": true,
+      "frames": [
+        0
+      ],
+      "castEnded": true
+    },
+    {
+      "key": "nightcrawler747",
+      "ok": true,
+      "killed": true,
+      "frames": [
+        1
+      ],
+      "castEnded": true
+    },
+    {
+      "key": "gambit747",
+      "ok": true,
+      "killed": true,
+      "frames": [
+        1
+      ],
+      "castEnded": true
+    }
+  ],
+  "portals": [
+    {
+      "key": "evergreen",
+      "entry": "underground",
+      "exit": "outdoor",
+      "names": [
+        "Brian Griffin",
+        "Stewie Griffin",
+        "Troll Moe"
+      ],
+      "moe": {
+        "hp": [
+          3,
+          2,
+          1,
+          0
+        ],
+        "defeated": true
+      },
+      "noNextText": true
+    },
+    {
+      "key": "dazed",
+      "entry": "underground",
+      "exit": "outdoor",
+      "names": [
+        "Bobby Hill",
+        "Michael Jordan"
+      ],
+      "moe": null,
+      "noNextText": true
+    },
+    {
+      "key": "spooky",
+      "entry": "underground",
+      "exit": "outdoor",
+      "names": [
+        "Peter Venkman",
+        "Ray Stantz"
+      ],
+      "moe": null,
+      "noNextText": true
+    }
+  ]
+}

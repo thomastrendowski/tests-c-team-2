@@ -1,0 +1,10 @@
+v731 artwork preparation
+Built-in image generation was used for the new room-background atlas, Kremling/army art, and four distinct army walking rows. Sprite slicing and WebP encoding were done locally, preserving alpha.
+
+Final generation prompt set:
+1. Four side-on platform-game room panels: hollow jungle tree, under Andy’s blue/yellow-star bed, Coon and Friends basement lair, cozy riverside Brian/Stewie cottage. No characters; open playable foreground; floor near bottom.
+2. Two-row sprite atlas: four marching glossy olive-green toy soldiers, and four green/yellow Kremling crocodile walking poses with red shorts. Right-facing, isolated sprites; transparent background. Background extraction followed for the initial studio-background output.
+3. Four-row army sheet: rifleman, bazooka soldier, radio operator with antenna, grenade thrower. Four distinct walking strides per row; consistent equipment, right-facing, genuine alpha, no ground/shadows/labels. Reference: generated two-column four-type army sheet. Final 16-pose source produced from that reference.
+
+Supplied assets: Donkey Kong/Rambi art pack, Dixie/Rambi sheet, Wonder Tweek sheet, Call Girl sheet. Existing cast art is reused for Coon and Friends, Timothy, Brian, Stewie, Nami, Nemo and Dory.
+Diddy/Expresso generation failed; the supplied Dixie/Rambi fallback was used.

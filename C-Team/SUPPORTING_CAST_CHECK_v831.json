@@ -1,0 +1,29 @@
+{
+  "result": {
+    "local": false,
+    "unlocked": false,
+    "previews": [
+      {
+        "name": "Mr. Freeze",
+        "row": 31,
+        "choice": "Mr. Freeze",
+        "error": null
+      },
+      {
+        "name": "Army Man · Radio",
+        "row": 69,
+        "key": "armyradio733",
+        "choice": "Army Man · Radio",
+        "error": null
+      },
+      {
+        "name": "Riddler",
+        "row": 69,
+        "key": "riddler679",
+        "choice": "Riddler",
+        "error": null
+      }
+    ]
+  },
+  "errors": []
+}

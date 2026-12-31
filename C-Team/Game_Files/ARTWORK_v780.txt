@@ -1,0 +1,3 @@
+New game WebP assets were made with the built-in image-generation tool.
+Game/assets/v780/bluey-bingo-portrait.webp: Bluey and Bingo together, recognizable cartoon styling, smiling full-body poses, clear faces at thumbnail size, transparent background, no text.
+Game/assets/v780/pony-release.webp: edit of the supplied Katniss/pony attack pose; preserve pony/rider identity and placement, remove the arrow and flame, hold an empty bow after release. Fitted to the existing 256x180 canvas and foot baseline.

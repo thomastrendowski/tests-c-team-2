@@ -1,0 +1,25 @@
+THE C-TEAM v877
+
+- One shared portrait selector for Anything Goes and Pick Your Enemies.
+- Master List and Supporting Cast use pages of 80 cards (10 columns x 8 rows).
+- Main Roster has its own page; Morph Ups retain a 7 x 6 grid.
+- Search, category tabs, Previous/Next and selection order are retained.
+- Duplicate Katniss + My Little Pony entry removed. One canonical entry per name.
+- Supporting Cast cards use idle art, including Lisa. Broken portrait requests fall back to idle art.
+- Army Man is one roster entry. Hold Jump after a double jump for 0.45 seconds to cycle Rifle, Bazooka, Radio, Grenade. Release before cycling again.
+- Team equip and revert operations guard against recursive synchronization during death/switching.
+- Original SkiFree-style Yeti spawn, collision, rendering, capture renderer and embedded image payload removed.
+- Pick Your Enemies routes authored hostile attacks through their existing controllers, including Kevin's car, Walter's throw, Christmas cast, riders, Army Men and platform cast.
+- Starter-only enemies use their F attacks: Awesome-O summons Adam Sandler, Li'l Sebastian dashes, Little Debbie throws an exploding snack.
+- Achievements and Modifiers now share one home-menu button: The Prize Room.
+- Prize Room uses a gold-lit display and trophy progress meter.
+- Boot screen stays up for at least four seconds and waits briefly for initial image decoding.
+- Restored the missing loading poster as a local asset.
+
+VALIDATION
+11 focused automated logic checks passed, plus JavaScript syntax and embedded-image alias audits.
+Browser launch was blocked in the test environment, so a full visual/gameplay playthrough was not completed.
+
+HOW TO OPEN
+Extract the entire ZIP before opening Start_Game.html or Start_Local_Test.html.
+Keep the complete C-Team_Clean folder together.

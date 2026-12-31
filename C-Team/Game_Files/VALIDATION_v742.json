@@ -1,0 +1,64 @@
+{
+  "checks": {
+    "storyboardBoards": 24,
+    "uniquePickupsPerBoard": 1,
+    "storyboardsCollectedInLocalGameplay": 24,
+    "storyboardsUseExistingPlatformsOrScenery": 24,
+    "transportBoards": 9,
+    "transportTrips": 10,
+    "twoPlayerTransportBoards": 9,
+    "midbossGroups": 14,
+    "midbossDefeats": 29,
+    "allThreeCoralNamiStompsVerified": true,
+    "chuck": {
+      "ok": true,
+      "name": "Chuck E. Cheese",
+      "oldMascotInCatalog": false,
+      "spawned": 3,
+      "moved": 0,
+      "targetHp": 2,
+      "artLoaded": true
+    },
+    "heldActionTNT": {
+      "held": {
+        "hp": 1,
+        "spawned": 0,
+        "used": true
+      },
+      "afterNewPressHp": 0,
+      "threeSlices": 3
+    },
+    "brickWallRenderSamples": [
+      {
+        "key": "desert",
+        "wallPixel": [
+          84,
+          54,
+          51,
+          255
+        ]
+      },
+      {
+        "key": "evergreen",
+        "wallPixel": [
+          84,
+          54,
+          51,
+          255
+        ]
+      },
+      {
+        "key": "andy",
+        "wallPixel": [
+          105,
+          63,
+          54,
+          255
+        ]
+      }
+    ],
+    "javascriptSyntax": "passed",
+    "pageErrors": []
+  },
+  "limitations": "Targeted local gameplay checks; not a complete campaign playthrough with every character, mode and input device."
+}

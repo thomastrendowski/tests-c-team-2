@@ -1,0 +1,16 @@
+C-Team v823 repair
+
+Extract this ZIP into a new folder, then open Start_Local_Test.html.
+
+- Iago uses the existing Supporting Cast flying art. Jafar calls a seven-second overhead pass with three falling coconuts and impact bursts. Supporting/enemy Iago also uses the coconut art; cave Iago moves more slowly.
+- Jafar uses his original staff-magic sound in gameplay. The uploaded Jafar voice remains a selection cue.
+- Morph Up selection cues play directly on card clicks and cut off when another box is clicked. All 42 audio files loaded in the browser.
+- DeLorean F uses the original dash sound. Special/flight activation uses the uploaded twinkle cue. All airborne slots share the repaired clean hover frame.
+- Freddy's extended claw frame is repaired in both Supporting Cast and Michael Myers's summon. The recovery frame remains intact.
+- Automatic portrait background removal is disabled. All 42 Morph Ups have explicit transparent portrait sources. The reported regular portraits are repaired. Homer/Marge and Grinch/Max keep both characters. Lilo and Stitch are together on the original surfboard portrait.
+- Removed the floating attack-guide text.
+- Homer family special, Maggie and Santa's Little Helper, Bart's right-side entrance, Bluey/Bingo PlayPlace boss, Little Debbie starter status, and Woodstock joke retained.
+
+File audit: every non-temporary v821 file is retained. All 347 original audio files are byte-for-byte unchanged. Restored 24 physical image aliases and the 20 portrait-source files. No gameplay assets were deleted in this repair. See ASSET_AUDIT_v823.json.
+
+Checks: actual browser card playback and cutoff; all 42 sound metadata loads; all 42 portrait sources; native Iago renderer; DeLorean F/special sound routing; JavaScript syntax; archive integrity.

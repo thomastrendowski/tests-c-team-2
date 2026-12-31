@@ -1,0 +1,143 @@
+{
+  "build": 845,
+  "syntax": "passed",
+  "reports": [
+    {
+      "build": 843,
+      "checks": [
+        {
+          "check": "One alternating end boss per final four levels; TNT preserved; sequence JUMP/SPECIAL/JUMP/SPECIAL; legacy health bypass blocked",
+          "passed": true
+        },
+        {
+          "check": "Landing on JUMP-phase end boss bounces player, damages once, and blocks legacy contact damage",
+          "passed": true
+        },
+        {
+          "check": "Legacy native special damage follows the alternating boss rule",
+          "passed": true
+        },
+        {
+          "check": "Earlier levels retain their existing boss rules",
+          "passed": true
+        },
+        {
+          "check": "Hot Dog F damages special-only boss exactly once per shot, preserves TNT and shields",
+          "passed": true
+        },
+        {
+          "check": "Carnage whip cannot hit player standing on raised platform; same-floor targets remain eligible",
+          "passed": true
+        },
+        {
+          "check": "World labels hidden; HUD health and attack instructions preserved",
+          "passed": true
+        },
+        {
+          "check": "Ordinary heart keeps extra-life sound; storyboard skips it",
+          "passed": true
+        },
+        {
+          "check": "NYC cave regular Doom replaced with Orko & Battle Cat; Doom midboss creator retained",
+          "passed": true
+        },
+        {
+          "check": "Legacy Goblin pickup is neither drawn nor collectible",
+          "passed": true
+        },
+        {
+          "check": "Four Venom patrols in Office Hours and NYC; Super Bear remains NYC-only",
+          "passed": true
+        },
+        {
+          "check": "Carnage walk frames advance at 12fps",
+          "passed": true
+        },
+        {
+          "check": "Carnage whip uses narrow active-frame geometry only",
+          "passed": true
+        },
+        {
+          "check": "Venom damaged idle sprite replaced with existing walk pose",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "build": 844,
+      "checks": [
+        {
+          "check": "Pocahontas consumes one charge but does no startup damage; distant enemy dies only when moving leaf pixels arrive; one hit per cast",
+          "passed": true,
+          "contactTime": 1.2
+        },
+        {
+          "check": "Leaf collision uses actual alpha pixels; transparent parts of the effect do not cause hits",
+          "passed": true
+        },
+        {
+          "check": "Moving leaves render from the same world geometry used for collision",
+          "passed": true
+        },
+        {
+          "check": "Leo enemy fires one straight ninja star per throw and cannot fire offscreen",
+          "passed": true
+        },
+        {
+          "check": "Orko & Battle Cat renderer draws nontransparent pixels from all existing real WebP assets",
+          "passed": true
+        },
+        {
+          "check": "Cave rider cannot attack while artwork is unavailable; becomes active after artwork is ready",
+          "passed": true
+        },
+        {
+          "check": "Post-warp NYC has two Venoms, two Carnages and one hovering Goblin; spawns are idempotent and obey universal warp boundaries",
+          "passed": true
+        },
+        {
+          "check": "Carnage, Wonder Woman, Venom and Super Bear use a 3-pixel lower authored baseline without legacy anchor override",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "build": 845,
+      "checks": [
+        {
+          "check": "Accepted Jafar F creates both Iago and one red staff beam; cooldown blocks repeats",
+          "passed": true
+        },
+        {
+          "check": "Compact charged red beam has 18px damage height, travels before hitting, hits each target once, renders red, and blocks offscreen hostile shots",
+          "passed": true
+        },
+        {
+          "check": "Actual coconut rendering is at most 23px wide/high and its reduced landing hitbox excludes the old outer blast area",
+          "passed": true
+        },
+        {
+          "check": "Venom player and enemy jumps hold frame zero; the requested swing pose sequence remains intact",
+          "passed": true
+        },
+        {
+          "check": "First and second Carnage share clean floor/hitbox settings; production body and whip collision both block low-platform hits while preserving same-floor damage",
+          "passed": true
+        },
+        {
+          "check": "NYC converts Super Bears to flying pumpkin Goblins and adds two post-warp Supergirls using vertical flight art/behavior only",
+          "passed": true
+        },
+        {
+          "check": "Outdoor patrol positions survive a cave round trip; warp/wall crossing remains blocked in the active scene",
+          "passed": true
+        },
+        {
+          "check": "Controller jump/select enters the board menu, requires release, then confirms the highlighted board on the next press; D-pad updates highlight",
+          "passed": true
+        }
+      ]
+    }
+  ],
+  "full_browser_playthrough": "unavailable"
+}

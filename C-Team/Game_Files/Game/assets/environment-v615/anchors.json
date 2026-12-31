@@ -1,0 +1,42 @@
+{
+  "buddy614_fire0": {
+    "cx": 149.0,
+    "by": 425,
+    "unitH": 460
+  },
+  "buddy614_fire1": {
+    "cx": 171.5,
+    "by": 457,
+    "unitH": 460
+  },
+  "buddy614_fire2": {
+    "cx": 164.0,
+    "by": 401,
+    "unitH": 460
+  },
+  "buddy614_fire3": {
+    "cx": 142.5,
+    "by": 330,
+    "unitH": 460
+  },
+  "buddy615_jump0": {
+    "cx": 169.0,
+    "by": 351,
+    "unitH": 460
+  },
+  "buddy615_jump1": {
+    "cx": 239.5,
+    "by": 322,
+    "unitH": 460
+  },
+  "buddy615_jump2": {
+    "cx": 115.0,
+    "by": 330,
+    "unitH": 460
+  },
+  "buddy615_jump3": {
+    "cx": 165.0,
+    "by": 374,
+    "unitH": 460
+  }
+}

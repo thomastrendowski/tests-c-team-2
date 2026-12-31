@@ -1,0 +1,26 @@
+THE C-TEAM v879
+
+PICK YOUR ENEMIES
+- Enemy count comes from the current board's normal ordinary-enemy population, independent of whether 1 or 10 characters are selected.
+- Chosen identities repeat through evenly spaced safe positions across the playable board.
+- Scripted boss rooms, hazards, and the final arena are excluded from placement.
+- Removed below-board source positions from the replacement population.
+- Replacements use a private registry and one drawing pass, keeping legacy enemy controllers from drawing or updating them again.
+- Original enemies are removed from their arrays in place, retaining correct references in older controllers.
+- Late respawning original enemies are retired without increasing the replacement count.
+- Outdoor and underground scenes keep separate populations.
+
+CHARACTERS
+- Sauron's idle, walk, jump and regular-attack frames use the same visible-height normalization.
+- Skeletor's staff attack matches his regular body's scale. Added two transparent jump sprites based on his in-game appearance.
+- Painting-level Lakitu supports a downward swept stomp, including the damage path that previously could run before the stomp check.
+- Eeyore is special-only: regular attacks and Extra Powers damage him; stomps do not. Removed conflicting TNT/shield/alternating flags on his boss instance.
+
+PRIZE ROOM
+- Modifier descriptions say regular attacks instead of F attacks.
+
+VALIDATION
+25 focused logic checks passed, plus JavaScript syntax checks and generated-asset checks.
+A full visual gameplay playthrough could not be completed because browser launch is blocked in this environment.
+
+Extract the complete archive before opening Start_Game.html or Start_Local_Test.html.

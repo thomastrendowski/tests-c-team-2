@@ -1,0 +1,9 @@
+C-Team v1516
+- Starter Morph Up save IDs are validated against the complete roster, never a partially registered roster.
+- Exactly three starter favorites are required. Incomplete saves reopen the starter picker with their surviving choices.
+- Per-level Morph Up screen clarifies that one unlocked Morph Up is chosen for that level.
+- Simba skips a wholly transparent walk frame.
+- Playable legacy kits no longer count as Morph Ups in the progression adapter; Doom's regular attack uses current playable range and recharge.
+- Standard playable jumps use the current rating instead of raw maximum rating. Stamina is playable-only.
+- All dossier copy uses ATTACK and SPECIAL labels; dedicated Deadpool & Wolverine portrait restored.
+- Gambit uses his dedicated portrait; walking, jumping and attacks align to character feet rather than the old +13px offset.

@@ -1,0 +1,1 @@
+PASS Optimus swept attack defeats a registered Goomba and returns.

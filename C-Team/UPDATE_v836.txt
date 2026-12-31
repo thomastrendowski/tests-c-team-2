@@ -1,0 +1,15 @@
+C-Team Playtest v836
+
+NYC: Removed bee emoji enemies and old Green Goblin variants. Added four larger moving Green Goblins using Supporting Cast art, two Wonder Women, two Supergirls, four Raphaels, two King Kongs and six Carnages. Wonder Woman and Supergirl occupy rooftops. Carnage swings low through wide patrols, turns only offscreen and returns facing the other way. Web swing and punch collision sounds are included.
+
+Carnage is Supporting Cast. Speed 5, jump 5, range 3, recharge 5, special charges 5. F grabs the first enemy ahead and pulls it in. Press Attack again within two seconds to use his melee throw. Thrown enemies damage others and knock surviving targets back. Waiting two seconds releases the captive. Bosses take a direct hit instead of being grabbed. Grab uses Motaro tail whip audio; throw uses Cleveland Browns F audio. Special is a low forward web swing.
+
+NYC tunnel: Hobgoblin and Dr. Doom each have four hits and alternate jump and special requirements. The health bar shows the current requirement. Both Bebop and Rocksteady appear. Updated outdated cave instructions and added tutorial guidance for changing midboss vulnerabilities. Wonder Tweek intentionally alternates electric shots and jumping ground slams.
+
+Animation and sound: Frizzle walking uses consistent image dimensions, head position, baseline and pixel scale. Replaced Mosquito's empty frame. Enlarged Skeletor player poses by 1.3x. Added transparent margin to Dr. T idle while retaining his body size and foot position. Harley F heart wave starts at the hammer impact and waits for landing when activated in the air. The Rock's first F uses his voice plus rewind; the voice repeats every third use. Replaced Maggie's menu and gameplay hurt audio and deleted the old file.
+
+Sprites are transparent lossless WebP extracted from the supplied sheets. Wonder Woman uses run, jump and shield poses. Carnage uses the idle, run, jump, tendril, melee throw and swing poses needed for his moves.
+
+Validation: all 80 playable character F animation smoke checks passed without runtime errors. All 20 new patrols render. Both NYC midbosses accept four alternating required hits. Carnage raw input grab and throw, collision damage, two-second release and five-charge limit passed. Checked Harley airborne timing, uniform Frizzle frame placement, Maggie audio path and first Rock voice. Visual checks covered NYC, tunnel, Frizzle, Skeletor and Carnage. Full level playtesting remains useful for difficulty tuning.
+
+Extract the ZIP before opening Start_Local_Test.html.

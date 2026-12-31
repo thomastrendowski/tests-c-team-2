@@ -1,0 +1,957 @@
+{
+  "errors": [],
+  "king": {},
+  "beeDamage": {
+    "ok": true,
+    "killed": true
+  },
+  "support": [
+    {
+      "key": "kingboo748",
+      "name": "King Boo",
+      "fire": true
+    },
+    {
+      "key": "thing744",
+      "name": "Creature from the Black Lagoon",
+      "fire": true
+    }
+  ],
+  "labels": [
+    {
+      "t": "Wolverine · 2/2",
+      "x": 811.75,
+      "y": 360
+    },
+    {
+      "t": "Wolverine · ANY ATTACK",
+      "x": 480,
+      "y": 151
+    },
+    {
+      "t": "15 SECOND CHAIN · Wolverine · 2/2 · FIRST HIT STARTS THE TIMER",
+      "x": 480,
+      "y": 183
+    }
+  ],
+  "allWaves": [
+    {
+      "level": "pridelands",
+      "wave": 0,
+      "bosses": [
+        {
+          "name": "Donkey + Dragon",
+          "hp": 4,
+          "maxHp": 4,
+          "rule": "FIELD 1s ON / 1s OFF"
+        },
+        {
+          "name": "Goku",
+          "hp": 4,
+          "maxHp": 4,
+          "rule": "JUMPS EVERY 2s · 4 HITS"
+        }
+      ]
+    },
+    {
+      "level": "pridelands",
+      "wave": 1,
+      "bosses": [
+        {
+          "name": "Nala",
+          "hp": 4,
+          "maxHp": 4,
+          "rule": "TNT ONLY · 3 BLASTS"
+        },
+        {
+          "name": "Mike Tyson",
+          "hp": 4,
+          "maxHp": 4,
+          "rule": "SPECIAL ONLY · 4 HITS"
+        }
+      ]
+    },
+    {
+      "level": "gotham",
+      "wave": 0,
+      "bosses": [
+        {
+          "name": "Pirate Batman",
+          "hp": 4,
+          "maxHp": 4,
+          "rule": "TNT ONLY · 3 BLASTS"
+        },
+        {
+          "name": "Mr. Freeze",
+          "hp": 4,
+          "maxHp": 4,
+          "rule": "FIELD 1s ON / 1s OFF"
+        }
+      ]
+    },
+    {
+      "level": "gotham",
+      "wave": 1,
+      "bosses": [
+        {
+          "name": "Harley Quinn",
+          "hp": 4,
+          "maxHp": 4,
+          "rule": "JUMPS EVERY 2s · 4 HITS"
+        },
+        {
+          "name": "Clayface",
+          "hp": 4,
+          "maxHp": 4,
+          "rule": "SPECIAL ONLY · 4 HITS"
+        }
+      ]
+    },
+    {
+      "level": "waterfall",
+      "wave": 0,
+      "bosses": [
+        {
+          "name": "Ms. Frizzle",
+          "hp": 4,
+          "maxHp": 4,
+          "rule": "FIELD 1s ON / 1s OFF"
+        },
+        {
+          "name": "Olaf",
+          "hp": 4,
+          "maxHp": 4,
+          "rule": "JUMPS EVERY 2s · 4 HITS"
+        }
+      ]
+    },
+    {
+      "level": "waterfall",
+      "wave": 1,
+      "bosses": [
+        {
+          "name": "Pocahontas",
+          "hp": 4,
+          "maxHp": 4,
+          "rule": "TNT ONLY · 3 BLASTS"
+        },
+        {
+          "name": "Mulan + Mushu",
+          "hp": 4,
+          "maxHp": 4,
+          "rule": "SPECIAL ONLY · 4 HITS"
+        }
+      ]
+    },
+    {
+      "level": "tokoyo",
+      "wave": 0,
+      "bosses": [
+        {
+          "name": "T-Rex",
+          "hp": 4,
+          "maxHp": 4,
+          "rule": "TNT ONLY · 3 BLASTS"
+        },
+        {
+          "name": "Stay Puft",
+          "hp": 4,
+          "maxHp": 4,
+          "rule": "FIELD 1s ON / 1s OFF"
+        }
+      ]
+    },
+    {
+      "level": "tokoyo",
+      "wave": 1,
+      "bosses": [
+        {
+          "name": "Godzilla",
+          "hp": 4,
+          "maxHp": 4,
+          "rule": "JUMPS EVERY 2s · 4 HITS"
+        },
+        {
+          "name": "King Kong",
+          "hp": 4,
+          "maxHp": 4,
+          "rule": "SPECIAL ONLY · 4 HITS"
+        }
+      ]
+    },
+    {
+      "level": "goomba",
+      "wave": 0,
+      "bosses": [
+        {
+          "name": "Samus",
+          "hp": 4,
+          "maxHp": 4,
+          "rule": "TNT ONLY · 3 BLASTS"
+        },
+        {
+          "name": "Ganon",
+          "hp": 4,
+          "maxHp": 4,
+          "rule": "SPECIAL ATTACKS ONLY · 4 HITS"
+        }
+      ]
+    },
+    {
+      "level": "goomba",
+      "wave": 1,
+      "bosses": [
+        {
+          "name": "Larry",
+          "hp": 4,
+          "maxHp": 4,
+          "rule": "JUMPS EVERY 2s · 4 HITS"
+        },
+        {
+          "name": "Princess Peach",
+          "hp": 4,
+          "maxHp": 4,
+          "rule": "SPECIAL ONLY · 4 HITS"
+        }
+      ]
+    },
+    {
+      "level": "mountain",
+      "wave": 0,
+      "bosses": [
+        {
+          "name": "Share Bear",
+          "hp": 4,
+          "maxHp": 4,
+          "rule": "TNT ONLY · 3 BLASTS"
+        },
+        {
+          "name": "Frodo + Gimli",
+          "hp": 4,
+          "maxHp": 4,
+          "rule": "FIELD 1s ON / 1s OFF"
+        }
+      ]
+    },
+    {
+      "level": "mountain",
+      "wave": 1,
+      "bosses": [
+        {
+          "name": "Bob Ross",
+          "hp": 4,
+          "maxHp": 4,
+          "rule": "JUMPS EVERY 2s · 4 HITS"
+        },
+        {
+          "name": "Eeyore",
+          "hp": 4,
+          "maxHp": 4,
+          "rule": "SPECIAL ONLY · 4 HITS"
+        }
+      ]
+    },
+    {
+      "level": "playpen",
+      "wave": 0,
+      "bosses": [
+        {
+          "name": "Little Debbie",
+          "hp": 4,
+          "maxHp": 4,
+          "rule": "TNT ONLY · 3 BLASTS"
+        },
+        {
+          "name": "Tommy + Reptar",
+          "hp": 4,
+          "maxHp": 4,
+          "rule": "FIELD 1s ON / 1s OFF"
+        }
+      ]
+    },
+    {
+      "level": "playpen",
+      "wave": 1,
+      "bosses": [
+        {
+          "name": "Grimace",
+          "hp": 4,
+          "maxHp": 4,
+          "rule": "JUMPS EVERY 2s · 4 HITS"
+        },
+        {
+          "name": "Cookie Monster",
+          "hp": 4,
+          "maxHp": 4,
+          "rule": "SPECIAL ONLY · 4 HITS"
+        }
+      ]
+    },
+    {
+      "level": "wonka",
+      "wave": 0,
+      "bosses": [
+        {
+          "name": "Mrs. Butterworth",
+          "hp": 4,
+          "maxHp": 4,
+          "rule": "TNT ONLY · 3 BLASTS"
+        },
+        {
+          "name": "Ms. Pac-Man",
+          "hp": 4,
+          "maxHp": 4,
+          "rule": "FIELD 1s ON / 1s OFF"
+        }
+      ]
+    },
+    {
+      "level": "wonka",
+      "wave": 1,
+      "bosses": [
+        {
+          "name": "Oompa Loompa",
+          "hp": 4,
+          "maxHp": 4,
+          "rule": "JUMPS EVERY 2s · 4 HITS"
+        },
+        {
+          "name": "Sketchy Hot Dog",
+          "hp": 4,
+          "maxHp": 4,
+          "rule": "SPECIAL ONLY · 4 HITS"
+        }
+      ]
+    },
+    {
+      "level": "space",
+      "wave": 0,
+      "bosses": [
+        {
+          "name": "Wednesday Addams",
+          "hp": 4,
+          "maxHp": 4,
+          "rule": "TNT ONLY · 3 BLASTS"
+        },
+        {
+          "name": "McFly + DeLorean",
+          "hp": 4,
+          "maxHp": 4,
+          "rule": "FIELD 1s ON / 1s OFF"
+        }
+      ]
+    },
+    {
+      "level": "space",
+      "wave": 1,
+      "bosses": [
+        {
+          "name": "Wicked Witch",
+          "hp": 4,
+          "maxHp": 4,
+          "rule": "JUMPS EVERY 2s · 4 HITS"
+        },
+        {
+          "name": "Snape",
+          "hp": 4,
+          "maxHp": 4,
+          "rule": "SPECIAL ONLY · 4 HITS"
+        }
+      ]
+    },
+    {
+      "level": "coral",
+      "wave": 0,
+      "bosses": [
+        {
+          "name": "The Rock",
+          "hp": 4,
+          "maxHp": 4,
+          "rule": "TNT ONLY · 3 BLASTS"
+        },
+        {
+          "name": "Amy Rose",
+          "hp": 4,
+          "maxHp": 4,
+          "rule": "FIELD 1s ON / 1s OFF"
+        }
+      ]
+    },
+    {
+      "level": "coral",
+      "wave": 1,
+      "bosses": [
+        {
+          "name": "Patrick",
+          "hp": 4,
+          "maxHp": 4,
+          "rule": "JUMPS EVERY 2s · 4 HITS"
+        },
+        {
+          "name": "Zoidberg",
+          "hp": 4,
+          "maxHp": 4,
+          "rule": "SPECIAL ONLY · 4 HITS"
+        }
+      ]
+    },
+    {
+      "level": "jungle",
+      "wave": 0,
+      "bosses": [
+        {
+          "name": "Motaro",
+          "hp": 4,
+          "maxHp": 4,
+          "rule": "FIELD 1s ON / 1s OFF"
+        },
+        {
+          "name": "Wonder Woman",
+          "hp": 4,
+          "maxHp": 4,
+          "rule": "JUMPS EVERY 2s · 4 HITS"
+        }
+      ]
+    },
+    {
+      "level": "jungle",
+      "wave": 1,
+      "bosses": [
+        {
+          "name": "Dora",
+          "hp": 4,
+          "maxHp": 4,
+          "rule": "TNT ONLY · 3 BLASTS"
+        },
+        {
+          "name": "Lara Croft",
+          "hp": 4,
+          "maxHp": 4,
+          "rule": "SPECIAL ONLY · 4 HITS"
+        }
+      ]
+    },
+    {
+      "level": "desert",
+      "wave": 0,
+      "bosses": [
+        {
+          "name": "Browns QBs 99-26",
+          "hp": 4,
+          "maxHp": 4,
+          "rule": "TNT ONLY · 3 BLASTS"
+        },
+        {
+          "name": "Night King",
+          "hp": 4,
+          "maxHp": 4,
+          "rule": "FIELD 1s ON / 1s OFF"
+        }
+      ]
+    },
+    {
+      "level": "desert",
+      "wave": 1,
+      "bosses": [
+        {
+          "name": "Shaq(dis)",
+          "hp": 4,
+          "maxHp": 4,
+          "rule": "JUMPS EVERY 2s · 4 HITS"
+        },
+        {
+          "name": "Michael Scott",
+          "hp": 4,
+          "maxHp": 4,
+          "rule": "SPECIAL ONLY · 4 HITS"
+        }
+      ]
+    },
+    {
+      "level": "dazed",
+      "wave": 0,
+      "bosses": [
+        {
+          "name": "Granny",
+          "hp": 4,
+          "maxHp": 4,
+          "rule": "TNT ONLY · 3 BLASTS"
+        },
+        {
+          "name": "Wilma",
+          "hp": 4,
+          "maxHp": 4,
+          "rule": "FIELD 1s ON / 1s OFF"
+        }
+      ]
+    },
+    {
+      "level": "dazed",
+      "wave": 1,
+      "bosses": [
+        {
+          "name": "Psyduck",
+          "hp": 4,
+          "maxHp": 4,
+          "rule": "JUMPS EVERY 2s · 4 HITS"
+        },
+        {
+          "name": "Charizard",
+          "hp": 4,
+          "maxHp": 4,
+          "rule": "SPECIAL ONLY · 4 HITS"
+        }
+      ]
+    },
+    {
+      "level": "coonfriends",
+      "wave": 0,
+      "bosses": [
+        {
+          "name": "Hank Hill",
+          "hp": 4,
+          "maxHp": 4,
+          "rule": "FIELD 1s ON / 1s OFF"
+        },
+        {
+          "name": "Meg",
+          "hp": 4,
+          "maxHp": 4,
+          "rule": "SPECIAL ONLY · 4 HITS"
+        }
+      ]
+    },
+    {
+      "level": "coonfriends",
+      "wave": 1,
+      "bosses": [
+        {
+          "name": "Butters",
+          "hp": 4,
+          "maxHp": 4,
+          "rule": "TNT ONLY · 3 BLASTS"
+        },
+        {
+          "name": "Mint-Berry Crunch",
+          "hp": 4,
+          "maxHp": 4,
+          "rule": "JUMPS EVERY 2s · 4 HITS"
+        }
+      ]
+    },
+    {
+      "level": "andy",
+      "wave": 0,
+      "bosses": [
+        {
+          "name": "Little Green Man",
+          "hp": 4,
+          "maxHp": 4,
+          "rule": "TNT ONLY · 3 BLASTS"
+        },
+        {
+          "name": "Ahsoka Tano",
+          "hp": 4,
+          "maxHp": 4,
+          "rule": "FIELD 1s ON / 1s OFF"
+        }
+      ]
+    },
+    {
+      "level": "andy",
+      "wave": 1,
+      "bosses": [
+        {
+          "name": "Buzz",
+          "hp": 4,
+          "maxHp": 4,
+          "rule": "JUMPS EVERY 2s · 4 HITS"
+        },
+        {
+          "name": "Woody",
+          "hp": 4,
+          "maxHp": 4,
+          "rule": "SPECIAL ONLY · 4 HITS"
+        }
+      ]
+    },
+    {
+      "level": "pizza",
+      "wave": 0,
+      "bosses": [
+        {
+          "name": "Minion",
+          "hp": 4,
+          "maxHp": 4,
+          "rule": "TNT ONLY · 3 BLASTS"
+        },
+        {
+          "name": "Michelangelo",
+          "hp": 4,
+          "maxHp": 4,
+          "rule": "FIELD 1s ON / 1s OFF"
+        }
+      ]
+    },
+    {
+      "level": "pizza",
+      "wave": 1,
+      "bosses": [
+        {
+          "name": "Harry Vanderspiegel",
+          "hp": 4,
+          "maxHp": 4,
+          "rule": "JUMPS EVERY 2s · 4 HITS"
+        },
+        {
+          "name": "Colonel Sanders",
+          "hp": 4,
+          "maxHp": 4,
+          "rule": "SPECIAL ONLY · 4 HITS"
+        }
+      ]
+    },
+    {
+      "level": "spooky",
+      "wave": 0,
+      "bosses": [
+        {
+          "name": "Slimer",
+          "hp": 4,
+          "maxHp": 4,
+          "rule": "TNT ONLY · 3 BLASTS"
+        },
+        {
+          "name": "Abraham Lincoln: Vampire Hunter",
+          "hp": 4,
+          "maxHp": 4,
+          "rule": "FIELD 1s ON / 1s OFF"
+        }
+      ]
+    },
+    {
+      "level": "spooky",
+      "wave": 1,
+      "bosses": [
+        {
+          "name": "Scooby",
+          "hp": 4,
+          "maxHp": 4,
+          "rule": "JUMPS EVERY 2s · 4 HITS"
+        },
+        {
+          "name": "Shaggy + Mystery Machine",
+          "hp": 4,
+          "maxHp": 4,
+          "rule": "SPECIAL ONLY · 4 HITS"
+        }
+      ]
+    },
+    {
+      "level": "sentinel",
+      "wave": 0,
+      "bosses": [
+        {
+          "name": "Professor Timothy",
+          "hp": 3,
+          "maxHp": 3,
+          "rule": "FIELD 1s ON / 1s OFF"
+        },
+        {
+          "name": "Optimus Prime",
+          "hp": 4,
+          "maxHp": 4,
+          "rule": "SPECIAL ONLY · 4 HITS"
+        }
+      ]
+    },
+    {
+      "level": "sentinel",
+      "wave": 1,
+      "bosses": [
+        {
+          "name": "Mystique",
+          "hp": 3,
+          "maxHp": 3,
+          "rule": "TNT ONLY · 3 BLASTS"
+        },
+        {
+          "name": "Storm",
+          "hp": 4,
+          "maxHp": 4,
+          "rule": "JUMPS EVERY 2s · 4 HITS"
+        }
+      ]
+    },
+    {
+      "level": "mills",
+      "wave": 0,
+      "bosses": [
+        {
+          "name": "Michael Jackson",
+          "hp": 4,
+          "maxHp": 4,
+          "rule": "TNT ONLY · 3 BLASTS"
+        },
+        {
+          "name": "Dr. Robotnik",
+          "hp": 4,
+          "maxHp": 4,
+          "rule": "FIELD 1s ON / 1s OFF"
+        }
+      ]
+    },
+    {
+      "level": "mills",
+      "wave": 1,
+      "bosses": [
+        {
+          "name": "Lucky",
+          "hp": 4,
+          "maxHp": 4,
+          "rule": "JUMPS EVERY 2s · 4 HITS"
+        },
+        {
+          "name": "Count Chocula",
+          "hp": 4,
+          "maxHp": 4,
+          "rule": "SPECIAL ONLY · 4 HITS"
+        }
+      ]
+    },
+    {
+      "level": "meadow",
+      "wave": 0,
+      "bosses": [
+        {
+          "name": "Spidey (Fantastic 4)",
+          "hp": 4,
+          "maxHp": 4,
+          "rule": "TNT ONLY · 3 BLASTS"
+        },
+        {
+          "name": "Hobgoblin",
+          "hp": 4,
+          "maxHp": 4,
+          "rule": "FIELD 1s ON / 1s OFF"
+        }
+      ]
+    },
+    {
+      "level": "meadow",
+      "wave": 1,
+      "bosses": [
+        {
+          "name": "Shredder",
+          "hp": 4,
+          "maxHp": 4,
+          "rule": "SPECIAL ATTACKS ONLY · 4 HITS"
+        },
+        {
+          "name": "Iron Man",
+          "hp": 4,
+          "maxHp": 4,
+          "rule": "SPECIAL ONLY · 4 HITS"
+        }
+      ]
+    },
+    {
+      "level": "snow",
+      "wave": 0,
+      "bosses": [
+        {
+          "name": "Skeletor",
+          "hp": 4,
+          "maxHp": 4,
+          "rule": "SPECIAL ATTACKS ONLY · 4 HITS"
+        },
+        {
+          "name": "Uncle Eddie + RV",
+          "hp": 4,
+          "maxHp": 4,
+          "rule": "FIELD 1s ON / 1s OFF"
+        }
+      ]
+    },
+    {
+      "level": "snow",
+      "wave": 1,
+      "bosses": [
+        {
+          "name": "Hermey & Rudolph",
+          "hp": 4,
+          "maxHp": 4,
+          "rule": "JUMPS EVERY 2s · 4 HITS"
+        },
+        {
+          "name": "Buddy the Elf",
+          "hp": 4,
+          "maxHp": 4,
+          "rule": "SPECIAL ONLY · 4 HITS"
+        }
+      ]
+    },
+    {
+      "level": "evergreen",
+      "wave": 0,
+      "bosses": [
+        {
+          "name": "Groundskeeper Willie",
+          "hp": 3,
+          "maxHp": 3,
+          "rule": "TNT ONLY · 3 BLASTS"
+        },
+        {
+          "name": "Ralph Wiggum",
+          "hp": 4,
+          "maxHp": 4,
+          "rule": "FIELD 1s ON / 1s OFF"
+        }
+      ]
+    },
+    {
+      "level": "evergreen",
+      "wave": 1,
+      "bosses": [
+        {
+          "name": "Maggie",
+          "hp": 3,
+          "maxHp": 3,
+          "rule": "JUMPS EVERY 2s · 4 HITS"
+        },
+        {
+          "name": "Barbarian Homer + Mage Marge",
+          "hp": 4,
+          "maxHp": 4,
+          "rule": "SPECIAL ONLY · 4 HITS"
+        }
+      ]
+    },
+    {
+      "level": "lava",
+      "wave": 0,
+      "bosses": [
+        {
+          "name": "Gandalf",
+          "hp": 3,
+          "maxHp": 3,
+          "rule": "SPECIAL ONLY · 4 HITS"
+        },
+        {
+          "name": "Mace Windu",
+          "hp": 4,
+          "maxHp": 4,
+          "rule": "TNT ONLY · 3 BLASTS"
+        }
+      ]
+    },
+    {
+      "level": "lava",
+      "wave": 1,
+      "bosses": [
+        {
+          "name": "Sauron",
+          "hp": 3,
+          "maxHp": 3,
+          "rule": "FORCEFIELD + SPECIAL ATTACKS · 1s ON / 1s OFF"
+        },
+        {
+          "name": "Daenerys",
+          "hp": 4,
+          "maxHp": 4,
+          "rule": "SPECIAL ONLY · 4 HITS"
+        }
+      ]
+    },
+    {
+      "level": "lava",
+      "wave": 2,
+      "bosses": [
+        {
+          "name": "Darth Vader",
+          "hp": 3,
+          "maxHp": 3,
+          "rule": "FIELD 1s ON / 1s OFF · SPECIAL ATTACKS"
+        },
+        {
+          "name": "Death Star",
+          "hp": 4,
+          "maxHp": 4,
+          "rule": "TNT ONLY · 3 BLASTS"
+        }
+      ]
+    },
+    {
+      "level": "office",
+      "wave": 0,
+      "bosses": [
+        {
+          "name": "Shao Kahn",
+          "hp": 2,
+          "maxHp": 2,
+          "rule": "SPECIAL ONLY · 2 HITS"
+        },
+        {
+          "name": "Shang Tsung",
+          "hp": 2,
+          "maxHp": 2,
+          "rule": "SHIELD · 1s ON / 1s OFF"
+        }
+      ]
+    },
+    {
+      "level": "office",
+      "wave": 1,
+      "bosses": [
+        {
+          "name": "Dr. Doom",
+          "hp": 3,
+          "maxHp": 3,
+          "rule": "SPECIAL ATTACKS ONLY · 3 HITS"
+        },
+        {
+          "name": "Thanos",
+          "hp": 3,
+          "maxHp": 3,
+          "rule": "SHIELD · 1s ON / 1s OFF"
+        }
+      ]
+    },
+    {
+      "level": "office",
+      "wave": 2,
+      "bosses": [
+        {
+          "name": "Deadpool & Wolverine",
+          "hp": 4,
+          "maxHp": 4,
+          "rule": "SPECIAL ONLY · 4 HITS"
+        },
+        {
+          "name": "Joker + Batmobile",
+          "hp": 4,
+          "maxHp": 4,
+          "rule": "SHIELD · 1s ON / 1s OFF"
+        }
+      ]
+    },
+    {
+      "level": "office",
+      "wave": 3,
+      "bosses": [
+        {
+          "name": "Chuck Norris",
+          "hp": 4,
+          "maxHp": 4,
+          "rule": "TNT ONLY · 3 BLASTS"
+        },
+        {
+          "name": "Dr. Trendowski",
+          "hp": 4,
+          "maxHp": 4,
+          "rule": "SPECIAL ATTACKS ONLY · 4 HITS"
+        }
+      ]
+    }
+  ]
+}

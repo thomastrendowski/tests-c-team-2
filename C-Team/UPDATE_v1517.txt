@@ -1,0 +1,7 @@
+C-Team v1517 (based on v1516)
+- Dagobah is two screens wide. Removed Smurf, retained Poppy and two Force switches; Luke Skywalker appears on the middle bank (3 HP, any attack) and Yoda remains on the final bank (4 HP). Luke must be defeated to proceed to the final bank. Entry and exit artwork remain on their banks.
+- Luke uses the supplied four-frame walk art and the supplied idle, jump, 2-frame Force and 6-frame uppercut art as individual transparent WebP files. Uppercut frame 5 rises to the one-star jump height and frame 6 returns to ground. Reuses the existing MP3 Jedi swing and Force effects.
+- Millennium Falcon crash activates Han Solo and Luke Skywalker. Luke has 3 HP, any attack.
+- Yoda's Force special now summons Obi-Wan and Mace Windu for 10 seconds.
+- Luke has a Supporting Cast dossier available after Dagobah clears (existing completed-board saves also qualify). Dossier fallback preserves explicit Attack and Special text.
+- Validation: JS syntax, extracted geometry/combat/label tests, sprite contact sheet, archive integrity. Browser executable unavailable in build environment; full gameplay smoke test remains necessary.

@@ -1,0 +1,9 @@
+C-Team v1508
+- Amy Rose is back in Supporting Cast with her prior kit and Painting-board location.
+- Obi-Wan Kenobi fills her Morph Up slot; unlock on Epic Penultimate Lava Level (same board as Link).
+- Obi-Wan: existing lightsaber swing has no recharge; swing again after animation. Force Push has range 4 and uses one of four special charges; damage and knockback. Existing lava encounter retains original behavior.
+- Supplied Hello There MP3 for Obi-Wan selection.
+- Link and Obi-Wan have new sprite-based WebP profile cards with fallback to their original sprite assets.
+- Corrected old inline six-by-five selection grid overrides and six/seven-column navigation. Eight-by-four layout applies to campaign and Survival morph menus.
+- Link's Fire Temple and Level 5 Bowser encounter remain unchanged.
+- JS syntax and mock regression checks passed: roster/actual selection element generation, ability logic, profile assets, Fire Temple and previous Cat/Link changes. Full visual browser playtest still required.

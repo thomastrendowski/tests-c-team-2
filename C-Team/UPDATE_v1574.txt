@@ -1,0 +1,9 @@
+The C-Team v1574
+- Rename T-Rex (Jurassic Park) to Rexy (Jurassic Park); keep native move and progression lookups.
+- Move Rexy̶ & Woody from Woody to Rexy; preserve original ground slam. Slinky Dog is a ten-second returning melee assist. Both select and hurt use existing Woody voice.
+- Woody's lasso stays. New special: Bo Peep staff swing and five sheep stampeding across the screen.
+- Count Chocula (Career Change) inherits base stats. Number 1, 2 and 3 upward volley with Riddler cue; special holds 1 while nine numbers fall and explode. Number storm uses one damage event per enemy.
+- Mando & Grogu inherits Lilo & Stitch stats. Darksaber slash plus two laser shots; Grogu eats pizza, performs a screen-clearing Force push, then Razor Crest flies across and fires six lasers. Existing art reused and composed at fixed scale.
+- Knuckles and King Boo moved to Supporting Cast, gated by pizza and spooky board completion. Previously spent costume credits transfer to Count/Mando; old equipment is cleared. Rexy & Woody equipment transfers to Rexy.
+- 54 Wardrobe Malfunctions maintained. 42 new WebP sprites, including the numbered projectiles and generic four-frame sheep.
+- Syntax, WebP format, and isolated attack sequence simulations passed. Live browser executable unavailable; portal and dossier integration not live-playtested.

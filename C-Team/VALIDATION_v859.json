@@ -1,0 +1,392 @@
+{
+  "build": 859,
+  "browser_errors": [],
+  "level_checks": [
+    {
+      "level": "pridelands",
+      "pass": true,
+      "finals": [
+        "Donkey + Dragon",
+        "Goku"
+      ]
+    },
+    {
+      "level": "gotham",
+      "pass": true,
+      "finals": [
+        "Clayface",
+        "Harley Quinn"
+      ]
+    },
+    {
+      "level": "waterfall",
+      "pass": true,
+      "finals": [
+        "Ms. Frizzle",
+        "Pocahontas"
+      ]
+    },
+    {
+      "level": "tokoyo",
+      "pass": true,
+      "finals": [
+        "T-Rex",
+        "Stay Puft"
+      ]
+    },
+    {
+      "level": "goomba",
+      "pass": true,
+      "finals": [
+        "Bowser",
+        "Kanye + Yoshi"
+      ]
+    },
+    {
+      "level": "mountain",
+      "pass": true,
+      "finals": [
+        "Share Bear",
+        "Frodo + Gimli"
+      ]
+    },
+    {
+      "level": "playpen",
+      "pass": true,
+      "finals": [
+        "Bluey & Bingo",
+        "Snoopy + Woodstock"
+      ]
+    },
+    {
+      "level": "wonka",
+      "pass": true,
+      "finals": [
+        "Mrs. Butterworth",
+        "Ms. Pac-Man"
+      ]
+    },
+    {
+      "level": "space",
+      "pass": true,
+      "finals": [
+        "Wednesday Addams",
+        "McFly + DeLorean"
+      ]
+    },
+    {
+      "level": "coral",
+      "pass": true,
+      "finals": [
+        "The Rock",
+        "Amy Rose"
+      ]
+    },
+    {
+      "level": "jungle",
+      "pass": true,
+      "finals": [
+        "Motaro",
+        "Wonder Woman"
+      ]
+    },
+    {
+      "level": "desert",
+      "pass": true,
+      "finals": [
+        "Browns QBs 99-26",
+        "Jafar"
+      ]
+    },
+    {
+      "level": "dazed",
+      "pass": true,
+      "finals": [
+        "Granny",
+        "Wilma"
+      ]
+    },
+    {
+      "level": "coonfriends",
+      "pass": true,
+      "finals": [
+        "Hank Hill",
+        "Meg"
+      ]
+    },
+    {
+      "level": "andy",
+      "pass": true,
+      "finals": [
+        "Little Green Man",
+        "Ahsoka Tano"
+      ]
+    },
+    {
+      "level": "pizza",
+      "pass": true,
+      "finals": [
+        "Minion",
+        "Michelangelo"
+      ]
+    },
+    {
+      "level": "spooky",
+      "pass": true,
+      "finals": [
+        "Slimer",
+        "Abraham Lincoln: Vampire Hunter"
+      ]
+    },
+    {
+      "level": "sentinel",
+      "pass": true,
+      "finals": [
+        "Professor Timothy",
+        "Optimus Prime"
+      ]
+    },
+    {
+      "level": "mills",
+      "pass": true,
+      "finals": [
+        "Michael Jackson",
+        "Dr. Robotnik"
+      ]
+    },
+    {
+      "level": "meadow",
+      "pass": true,
+      "finals": [
+        "Spidey (Fantastic 4)",
+        "Dr. Octopus"
+      ]
+    },
+    {
+      "level": "snow",
+      "pass": true,
+      "finals": [
+        "Skeletor",
+        "Uncle Eddie + RV"
+      ]
+    },
+    {
+      "level": "evergreen",
+      "pass": true,
+      "finals": [
+        "Groundskeeper Willie",
+        "Ralph Wiggum"
+      ]
+    },
+    {
+      "level": "lava",
+      "pass": true,
+      "finals": [
+        "Gandalf",
+        "Mace Windu"
+      ]
+    },
+    {
+      "level": "office",
+      "pass": true,
+      "finals": [
+        "Shao Kahn",
+        "Shang Tsung"
+      ]
+    }
+  ],
+  "checks": {
+    "allPlayableNativePreviews": {
+      "pass": true,
+      "data": []
+    },
+    "clayIdle": {
+      "pass": true
+    },
+    "drTIdle": {
+      "pass": true
+    },
+    "sauronRatings": {
+      "pass": true,
+      "data": {
+        "stats": {
+          "speed": 2,
+          "jump": 2,
+          "range": 2,
+          "recharge": 5,
+          "power": 4
+        },
+        "max": {
+          "speed": 2,
+          "jump": 2,
+          "range": 2,
+          "recharge": 5,
+          "power": 4
+        },
+        "range": 172.79999999999998
+      }
+    },
+    "legolasNoCat": {
+      "pass": true
+    },
+    "metroidDynamoPair": {
+      "pass": true,
+      "data": [
+        {
+          "n": "Metroid",
+          "phase": "ANY ATTACK"
+        },
+        {
+          "n": "Diddy Kong & Dynamo",
+          "phase": "ANY ATTACK"
+        }
+      ]
+    },
+    "onePlant": {
+      "pass": true
+    },
+    "airTapsDoNotSwap": {
+      "pass": true,
+      "data": {
+        "before": "lilo",
+        "after": "lilo"
+      }
+    },
+    "twoSecondHoldSwaps": {
+      "pass": true,
+      "data": {
+        "before": "lilo",
+        "after": "stitch"
+      }
+    },
+    "oneSwapPerHold": {
+      "pass": true
+    },
+    "copiedMeterFull": {
+      "pass": true
+    },
+    "holdRestoresClay": {
+      "pass": true,
+      "data": {
+        "name": "Clayface",
+        "cooldown": 12
+      }
+    },
+    "atomicHurtsSpecialBoss": {
+      "pass": true,
+      "data": {
+        "before": 4,
+        "after": 3
+      }
+    },
+    "kanyeStompOnly": {
+      "pass": true,
+      "data": {
+        "special": false,
+        "stomp": true,
+        "hp": 2,
+        "phase": "JUMP"
+      }
+    },
+    "katnissCopyClean": {
+      "pass": true
+    },
+    "godzillaExtraPlanesHurtSpecialBoss": {
+      "pass": true,
+      "data": {
+        "extra": true,
+        "planes": 4,
+        "before": 4,
+        "after": 3
+      }
+    },
+    "clayKeepsOtherMeters": {
+      "pass": true
+    },
+    "possessionAirTapBlocked": {
+      "pass": true
+    },
+    "flightSteeringPreserved": {
+      "pass": true
+    },
+    "normalJumpStillWorks": {
+      "pass": true,
+      "data": {
+        "vy": 0,
+        "y": 387.1,
+        "ground": 416
+      }
+    },
+    "actualAirTapNoSwap": {
+      "pass": true
+    },
+    "actualHeldJumpSwaps": {
+      "pass": true,
+      "data": {
+        "before": "lilo",
+        "after": "stitch",
+        "events": [
+          {
+            "kind": "holdJump",
+            "player": 1,
+            "seconds": 2.000000000000001
+          }
+        ]
+      }
+    },
+    "actualHeldJumpOnlyOnce": {
+      "pass": true
+    },
+    "sauronMaceRangeTwo": {
+      "pass": true,
+      "data": [
+        {
+          "max": 172.79999999999998,
+          "travel": 99
+        }
+      ]
+    },
+    "sauronAttackFramesUsed": {
+      "pass": true
+    },
+    "bobTwoOutwardWaves": {
+      "pass": true,
+      "data": [
+        {
+          "dir": -1,
+          "range": 172.79999999999998
+        },
+        {
+          "dir": 1,
+          "range": 172.79999999999998
+        }
+      ]
+    },
+    "tokyoCarnageWhips": {
+      "pass": true
+    },
+    "tokyoJuggernautSlams": {
+      "pass": true
+    },
+    "removedTokyoActors": {
+      "pass": true
+    },
+    "onePlantFireball": {
+      "pass": true,
+      "data": 1
+    },
+    "plantUsesSupportingCast": {
+      "pass": true
+    },
+    "unlockShown": {
+      "pass": true
+    },
+    "jumpConfirmsUnlock": {
+      "pass": true
+    },
+    "controllerConfirmsUnlock": {
+      "pass": true
+    }
+  },
+  "limits": "Automated smoke and targeted behavior checks, not a full human playthrough."
+}

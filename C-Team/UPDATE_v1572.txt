@@ -1,0 +1,5 @@
+The C-Team v1572
+- Six Wardrobe Malfunctions: Eeyore (Tutu), Snape (Cabbage Patch), Ms. Frizzle & Liz, Patrick & SpongeBob, Super Sonic (Seattle SuperSonics outfit), King Boo.
+- Eeyore and Snape retain their original combat kits. Frizzle uses a short lance dash and longer purple lance dash. Patrick keeps his kit with SpongeBob as a periodic punch-assist companion. Sonic uses the existing spin audio and new walking/jumping/spin frames. King Boo reuses his existing purple flame kit.
+- Trophy credits: trophies 25 through 30 grant an extra credit, bringing the maximum to 54 for 54 forms.
+- Local build and game entrypoints updated. Verified JS syntax, all new costume frame paths, registry count, and isolated dash movement/damage deduplication. Full interactive gameplay not verified because Chromium executable was unavailable.

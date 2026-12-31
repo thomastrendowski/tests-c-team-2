@@ -1,0 +1,7 @@
+C-Team v1523 | Fire Temple expansion
+- Three large combat platforms with one stone switch per platform; the later three stepping stones are narrower and farther apart. All use existing lava platform artwork. Removed instructional match-switch caption.
+- First: Darunia and Zelda (regular, one HP each). Second: Darunia, Zelda, Link (Link 3 HP). Third: Darunia, Zelda (purple magic), Link & Epona (3 HP). Only Link forms use boss HUD. Clear each platform before moving onward. Link select sound plays at each Link entrance.
+- Replaced the outdoor Mustafar Yoda patrols with Darunia and Zelda. Normal enemy contacts and attacks retained.
+- Both supporting cast entries unlock after Mustafar, use supplied cropped WebP animation frames, rate 3 speed/jump/recharge, 1 range and 5 special charges. Darunia's hammer impact expands into a short ground shockwave; Zelda's sword uses claw sound, and frame 3 launches purple magic at 4-star range with Riddler sound.
+- Droids anchor to the central platform after they land.
+- Runtime test in QA/runtime_v1523.cjs. Simulated browser canvas/audio and direct damage calls, not a human playthrough.

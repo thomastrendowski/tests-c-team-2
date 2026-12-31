@@ -1,0 +1,8 @@
+C-Team v1525
+Supporting Cast: Amy Rose, Motaro, Mushu, Night King and Call Girl use explicit character identity rather than falling through to the selected base fighter. Call Girl's six existing WebP frames are now also shipped as standalone assets, and the undefined frame index that interrupted the renderer has been corrected.
+Ground alignment: Jack Sparrow uses the actual opaque bounds of each existing sprite; Gru's measured sole positions and practice ground alignment are corrected; Jax's idle/walk/attack soles align without the previous idle rotation.
+Lord Vader (Before Lava): Execute Order 66 preserves the directional Force Push, then summons exactly three friendly Stormtroopers behind him. Each fires a blaster shot. Allies and shots are temporary and cleared across world/portal changes; playable Darth Vader and enemy versions are not modified.
+Evil-Lyn: transformation contact damages a target once from the transformation wind-up through recovery, in addition to the original staff bolt.
+Fire Temple: all enemies patrol their individual combat-deck lanes before the gates open. Active enemies update once per tick, remain grounded and patrol except while attacking or disabled. All three gates extend to the top of the screen. Stones can be landed on before and after activating their switches.
+All v1524 Temple and Tokyo/Sully changes retained.
+Engine regression: QA/runtime_v1525.cjs. Order 66: QA/order66_v1525.cjs.

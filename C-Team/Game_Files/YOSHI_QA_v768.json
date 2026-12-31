@@ -1,0 +1,859 @@
+{
+  "cases": [
+    {
+      "spec": {
+        "side": 1,
+        "h": 16,
+        "dy": 0,
+        "dir": 1
+      },
+      "latched": true,
+      "pulled": true,
+      "aliveDuringPull": true,
+      "eaten": true,
+      "events": [
+        {
+          "kind": "tongueLatch",
+          "name": "Ground target 16"
+        },
+        {
+          "kind": "tongueEaten",
+          "name": "Ground target 16",
+          "alive": false
+        }
+      ],
+      "sound": true,
+      "trace": [
+        {
+          "i": 0,
+          "x": 820,
+          "y": 456,
+          "alive": true,
+          "latched": false,
+          "paused": false,
+          "screen": "play",
+          "px": 600,
+          "py": 416
+        },
+        {
+          "i": 8,
+          "x": 820,
+          "y": 456,
+          "alive": true,
+          "latched": false,
+          "paused": false,
+          "screen": "play",
+          "px": 600,
+          "py": 416
+        },
+        {
+          "i": 16,
+          "x": 755.8705000455211,
+          "y": 445.39777214032256,
+          "alive": true,
+          "latched": true,
+          "paused": false,
+          "screen": "play",
+          "px": 600,
+          "py": 416
+        },
+        {
+          "i": 24,
+          "x": 670.3645001062159,
+          "y": 431.2614683274193,
+          "alive": true,
+          "latched": true,
+          "paused": false,
+          "screen": "play",
+          "px": 600,
+          "py": 416
+        },
+        {
+          "i": 32,
+          "x": 639.2727272727273,
+          "y": 426.1212121212121,
+          "alive": false,
+          "latched": false,
+          "paused": false,
+          "screen": "play",
+          "px": 600,
+          "py": 416
+        },
+        {
+          "i": 40,
+          "x": 639.2727272727273,
+          "y": 426.1212121212121,
+          "alive": false,
+          "latched": false,
+          "paused": false,
+          "screen": "play",
+          "px": 600,
+          "py": 416
+        },
+        {
+          "i": 48,
+          "x": 639.2727272727273,
+          "y": 426.1212121212121,
+          "alive": false,
+          "latched": false,
+          "paused": false,
+          "screen": "play",
+          "px": 600,
+          "py": 416
+        },
+        {
+          "i": 56,
+          "x": 639.2727272727273,
+          "y": 426.1212121212121,
+          "alive": false,
+          "latched": false,
+          "paused": false,
+          "screen": "play",
+          "px": 600,
+          "py": 416
+        },
+        {
+          "i": 64,
+          "x": 639.2727272727273,
+          "y": 426.1212121212121,
+          "alive": false,
+          "latched": false,
+          "paused": false,
+          "screen": "play",
+          "px": 600,
+          "py": 416
+        },
+        {
+          "i": 72,
+          "x": 639.2727272727273,
+          "y": 426.1212121212121,
+          "alive": false,
+          "latched": false,
+          "paused": false,
+          "screen": "play",
+          "px": 600,
+          "py": 416
+        },
+        {
+          "i": 80,
+          "x": 639.2727272727273,
+          "y": 426.1212121212121,
+          "alive": false,
+          "latched": false,
+          "paused": false,
+          "screen": "play",
+          "px": 600,
+          "py": 416
+        },
+        {
+          "i": 88,
+          "x": 639.2727272727273,
+          "y": 426.1212121212121,
+          "alive": false,
+          "latched": false,
+          "paused": false,
+          "screen": "play",
+          "px": 600,
+          "py": 416
+        },
+        {
+          "i": 96,
+          "x": 639.2727272727273,
+          "y": 426.1212121212121,
+          "alive": false,
+          "latched": false,
+          "paused": false,
+          "screen": "play",
+          "px": 600,
+          "py": 416
+        },
+        {
+          "i": 104,
+          "x": 639.2727272727273,
+          "y": 426.1212121212121,
+          "alive": false,
+          "latched": false,
+          "paused": false,
+          "screen": "play",
+          "px": 600,
+          "py": 416
+        },
+        {
+          "i": 112,
+          "x": 639.2727272727273,
+          "y": 426.1212121212121,
+          "alive": false,
+          "latched": false,
+          "paused": false,
+          "screen": "play",
+          "px": 600,
+          "py": 416
+        },
+        {
+          "i": 120,
+          "x": 639.2727272727273,
+          "y": 426.1212121212121,
+          "alive": false,
+          "latched": false,
+          "paused": false,
+          "screen": "play",
+          "px": 600,
+          "py": 416
+        },
+        {
+          "i": 128,
+          "x": 639.2727272727273,
+          "y": 426.1212121212121,
+          "alive": false,
+          "latched": false,
+          "paused": false,
+          "screen": "play",
+          "px": 600,
+          "py": 416
+        }
+      ]
+    },
+    {
+      "spec": {
+        "side": 1,
+        "h": 48,
+        "dy": -85,
+        "dir": 1
+      },
+      "latched": true,
+      "pulled": true,
+      "aliveDuringPull": true,
+      "eaten": true,
+      "events": [
+        {
+          "kind": "tongueLatch",
+          "name": "Ground target 48"
+        },
+        {
+          "kind": "tongueEaten",
+          "name": "Ground target 48",
+          "alive": false
+        }
+      ],
+      "sound": true,
+      "trace": [
+        {
+          "i": 0,
+          "x": 804,
+          "y": 304,
+          "alive": true,
+          "latched": false,
+          "paused": false,
+          "screen": "play",
+          "px": 600,
+          "py": 416
+        },
+        {
+          "i": 8,
+          "x": 804,
+          "y": 304,
+          "alive": true,
+          "latched": false,
+          "paused": false,
+          "screen": "play",
+          "px": 600,
+          "py": 416
+        },
+        {
+          "i": 16,
+          "x": 758.4644924295341,
+          "y": 333.3350528903187,
+          "alive": true,
+          "latched": true,
+          "paused": false,
+          "screen": "play",
+          "px": 600,
+          "py": 416
+        },
+        {
+          "i": 24,
+          "x": 685.6076803167882,
+          "y": 380.27113751482864,
+          "alive": true,
+          "latched": true,
+          "paused": false,
+          "screen": "play",
+          "px": 600,
+          "py": 416
+        },
+        {
+          "i": 32,
+          "x": 639.2727272727273,
+          "y": 410.1212121212121,
+          "alive": false,
+          "latched": false,
+          "paused": false,
+          "screen": "play",
+          "px": 600,
+          "py": 416
+        },
+        {
+          "i": 40,
+          "x": 639.2727272727273,
+          "y": 410.1212121212121,
+          "alive": false,
+          "latched": false,
+          "paused": false,
+          "screen": "play",
+          "px": 600,
+          "py": 416
+        },
+        {
+          "i": 48,
+          "x": 639.2727272727273,
+          "y": 410.1212121212121,
+          "alive": false,
+          "latched": false,
+          "paused": false,
+          "screen": "play",
+          "px": 600,
+          "py": 416
+        },
+        {
+          "i": 56,
+          "x": 639.2727272727273,
+          "y": 410.1212121212121,
+          "alive": false,
+          "latched": false,
+          "paused": false,
+          "screen": "play",
+          "px": 600,
+          "py": 416
+        },
+        {
+          "i": 64,
+          "x": 639.2727272727273,
+          "y": 410.1212121212121,
+          "alive": false,
+          "latched": false,
+          "paused": false,
+          "screen": "play",
+          "px": 600,
+          "py": 416
+        },
+        {
+          "i": 72,
+          "x": 639.2727272727273,
+          "y": 410.1212121212121,
+          "alive": false,
+          "latched": false,
+          "paused": false,
+          "screen": "play",
+          "px": 600,
+          "py": 416
+        },
+        {
+          "i": 80,
+          "x": 639.2727272727273,
+          "y": 410.1212121212121,
+          "alive": false,
+          "latched": false,
+          "paused": false,
+          "screen": "play",
+          "px": 600,
+          "py": 416
+        },
+        {
+          "i": 88,
+          "x": 639.2727272727273,
+          "y": 410.1212121212121,
+          "alive": false,
+          "latched": false,
+          "paused": false,
+          "screen": "play",
+          "px": 600,
+          "py": 416
+        },
+        {
+          "i": 96,
+          "x": 639.2727272727273,
+          "y": 410.1212121212121,
+          "alive": false,
+          "latched": false,
+          "paused": false,
+          "screen": "play",
+          "px": 600,
+          "py": 416
+        },
+        {
+          "i": 104,
+          "x": 639.2727272727273,
+          "y": 410.1212121212121,
+          "alive": false,
+          "latched": false,
+          "paused": false,
+          "screen": "play",
+          "px": 600,
+          "py": 416
+        },
+        {
+          "i": 112,
+          "x": 639.2727272727273,
+          "y": 410.1212121212121,
+          "alive": false,
+          "latched": false,
+          "paused": false,
+          "screen": "play",
+          "px": 600,
+          "py": 416
+        },
+        {
+          "i": 120,
+          "x": 639.2727272727273,
+          "y": 410.1212121212121,
+          "alive": false,
+          "latched": false,
+          "paused": false,
+          "screen": "play",
+          "px": 600,
+          "py": 416
+        },
+        {
+          "i": 128,
+          "x": 639.2727272727273,
+          "y": 410.1212121212121,
+          "alive": false,
+          "latched": false,
+          "paused": false,
+          "screen": "play",
+          "px": 600,
+          "py": 416
+        }
+      ]
+    },
+    {
+      "spec": {
+        "side": 2,
+        "h": 24,
+        "dy": 0,
+        "dir": -1
+      },
+      "latched": true,
+      "pulled": true,
+      "aliveDuringPull": true,
+      "eaten": true,
+      "events": [
+        {
+          "kind": "tongueLatch",
+          "name": "Ground target 24"
+        },
+        {
+          "kind": "tongueEaten",
+          "name": "Ground target 24",
+          "alive": false
+        }
+      ],
+      "sound": true,
+      "trace": [
+        {
+          "i": 0,
+          "x": 680,
+          "y": 448,
+          "alive": true,
+          "latched": false,
+          "paused": false,
+          "screen": "play",
+          "px": 900,
+          "py": 416
+        },
+        {
+          "i": 8,
+          "x": 680,
+          "y": 448,
+          "alive": true,
+          "latched": false,
+          "paused": false,
+          "screen": "play",
+          "px": 900,
+          "py": 416
+        },
+        {
+          "i": 16,
+          "x": 733.7390331165813,
+          "y": 441.20705531652453,
+          "alive": true,
+          "latched": true,
+          "paused": false,
+          "screen": "play",
+          "px": 900,
+          "py": 416
+        },
+        {
+          "i": 24,
+          "x": 819.7214861031113,
+          "y": 430.33834382296374,
+          "alive": true,
+          "latched": true,
+          "paused": false,
+          "screen": "play",
+          "px": 900,
+          "py": 416
+        },
+        {
+          "i": 32,
+          "x": 884.7272727272727,
+          "y": 422.1212121212121,
+          "alive": false,
+          "latched": false,
+          "paused": false,
+          "screen": "play",
+          "px": 900,
+          "py": 416
+        },
+        {
+          "i": 40,
+          "x": 884.7272727272727,
+          "y": 422.1212121212121,
+          "alive": false,
+          "latched": false,
+          "paused": false,
+          "screen": "play",
+          "px": 900,
+          "py": 416
+        },
+        {
+          "i": 48,
+          "x": 884.7272727272727,
+          "y": 422.1212121212121,
+          "alive": false,
+          "latched": false,
+          "paused": false,
+          "screen": "play",
+          "px": 900,
+          "py": 416
+        },
+        {
+          "i": 56,
+          "x": 884.7272727272727,
+          "y": 422.1212121212121,
+          "alive": false,
+          "latched": false,
+          "paused": false,
+          "screen": "play",
+          "px": 900,
+          "py": 416
+        },
+        {
+          "i": 64,
+          "x": 884.7272727272727,
+          "y": 422.1212121212121,
+          "alive": false,
+          "latched": false,
+          "paused": false,
+          "screen": "play",
+          "px": 900,
+          "py": 416
+        },
+        {
+          "i": 72,
+          "x": 884.7272727272727,
+          "y": 422.1212121212121,
+          "alive": false,
+          "latched": false,
+          "paused": false,
+          "screen": "play",
+          "px": 900,
+          "py": 416
+        },
+        {
+          "i": 80,
+          "x": 884.7272727272727,
+          "y": 422.1212121212121,
+          "alive": false,
+          "latched": false,
+          "paused": false,
+          "screen": "play",
+          "px": 900,
+          "py": 416
+        },
+        {
+          "i": 88,
+          "x": 884.7272727272727,
+          "y": 422.1212121212121,
+          "alive": false,
+          "latched": false,
+          "paused": false,
+          "screen": "play",
+          "px": 900,
+          "py": 416
+        },
+        {
+          "i": 96,
+          "x": 884.7272727272727,
+          "y": 422.1212121212121,
+          "alive": false,
+          "latched": false,
+          "paused": false,
+          "screen": "play",
+          "px": 900,
+          "py": 416
+        },
+        {
+          "i": 104,
+          "x": 884.7272727272727,
+          "y": 422.1212121212121,
+          "alive": false,
+          "latched": false,
+          "paused": false,
+          "screen": "play",
+          "px": 900,
+          "py": 416
+        },
+        {
+          "i": 112,
+          "x": 884.7272727272727,
+          "y": 422.1212121212121,
+          "alive": false,
+          "latched": false,
+          "paused": false,
+          "screen": "play",
+          "px": 900,
+          "py": 416
+        },
+        {
+          "i": 120,
+          "x": 884.7272727272727,
+          "y": 422.1212121212121,
+          "alive": false,
+          "latched": false,
+          "paused": false,
+          "screen": "play",
+          "px": 900,
+          "py": 416
+        },
+        {
+          "i": 128,
+          "x": 884.7272727272727,
+          "y": 422.1212121212121,
+          "alive": false,
+          "latched": false,
+          "paused": false,
+          "screen": "play",
+          "px": 900,
+          "py": 416
+        }
+      ]
+    },
+    {
+      "spec": {
+        "side": 1,
+        "h": 80,
+        "dy": 0,
+        "dir": 1,
+        "custom": true
+      },
+      "latched": true,
+      "pulled": true,
+      "aliveDuringPull": true,
+      "eaten": true,
+      "events": [
+        {
+          "kind": "tongueLatch",
+          "name": "Native custom target"
+        },
+        {
+          "kind": "tongueEaten",
+          "name": "Native custom target",
+          "alive": false,
+          "hp": 0
+        }
+      ],
+      "sound": true,
+      "trace": [
+        {
+          "i": 0,
+          "x": 862.75,
+          "y": 392,
+          "alive": true,
+          "latched": false,
+          "paused": false,
+          "screen": "play",
+          "px": 600,
+          "py": 416
+        },
+        {
+          "i": 8,
+          "x": 868.75,
+          "y": 392,
+          "alive": true,
+          "latched": false,
+          "paused": false,
+          "screen": "play",
+          "px": 600,
+          "py": 416
+        },
+        {
+          "i": 16,
+          "x": 840.7512486691472,
+          "y": 392.2848893388634,
+          "alive": true,
+          "latched": true,
+          "paused": false,
+          "screen": "play",
+          "px": 600,
+          "py": 416
+        },
+        {
+          "i": 24,
+          "x": 754.0879117868732,
+          "y": 393.0445942424994,
+          "alive": true,
+          "latched": true,
+          "paused": false,
+          "screen": "play",
+          "px": 600,
+          "py": 416
+        },
+        {
+          "i": 32,
+          "x": 667.4245749045991,
+          "y": 393.8042991461354,
+          "alive": true,
+          "latched": true,
+          "paused": false,
+          "screen": "play",
+          "px": 600,
+          "py": 416
+        },
+        {
+          "i": 40,
+          "x": 631.2727272727273,
+          "y": 394.1212121212121,
+          "alive": false,
+          "latched": false,
+          "paused": false,
+          "screen": "play",
+          "px": 600,
+          "py": 416
+        },
+        {
+          "i": 48,
+          "x": 631.2727272727273,
+          "y": 394.1212121212121,
+          "alive": false,
+          "latched": false,
+          "paused": false,
+          "screen": "play",
+          "px": 600,
+          "py": 416
+        },
+        {
+          "i": 56,
+          "x": 631.2727272727273,
+          "y": 394.1212121212121,
+          "alive": false,
+          "latched": false,
+          "paused": false,
+          "screen": "play",
+          "px": 600,
+          "py": 416
+        },
+        {
+          "i": 64,
+          "x": 631.2727272727273,
+          "y": 394.1212121212121,
+          "alive": false,
+          "latched": false,
+          "paused": false,
+          "screen": "play",
+          "px": 600,
+          "py": 416
+        },
+        {
+          "i": 72,
+          "x": 631.2727272727273,
+          "y": 394.1212121212121,
+          "alive": false,
+          "latched": false,
+          "paused": false,
+          "screen": "play",
+          "px": 600,
+          "py": 416
+        },
+        {
+          "i": 80,
+          "x": 631.2727272727273,
+          "y": 394.1212121212121,
+          "alive": false,
+          "latched": false,
+          "paused": false,
+          "screen": "play",
+          "px": 600,
+          "py": 416
+        },
+        {
+          "i": 88,
+          "x": 631.2727272727273,
+          "y": 394.1212121212121,
+          "alive": false,
+          "latched": false,
+          "paused": false,
+          "screen": "play",
+          "px": 600,
+          "py": 416
+        },
+        {
+          "i": 96,
+          "x": 631.2727272727273,
+          "y": 394.1212121212121,
+          "alive": false,
+          "latched": false,
+          "paused": false,
+          "screen": "play",
+          "px": 600,
+          "py": 416
+        },
+        {
+          "i": 104,
+          "x": 631.2727272727273,
+          "y": 394.1212121212121,
+          "alive": false,
+          "latched": false,
+          "paused": false,
+          "screen": "play",
+          "px": 600,
+          "py": 416
+        },
+        {
+          "i": 112,
+          "x": 631.2727272727273,
+          "y": 394.1212121212121,
+          "alive": false,
+          "latched": false,
+          "paused": false,
+          "screen": "play",
+          "px": 600,
+          "py": 416
+        },
+        {
+          "i": 120,
+          "x": 631.2727272727273,
+          "y": 394.1212121212121,
+          "alive": false,
+          "latched": false,
+          "paused": false,
+          "screen": "play",
+          "px": 600,
+          "py": 416
+        },
+        {
+          "i": 128,
+          "x": 631.2727272727273,
+          "y": 394.1212121212121,
+          "alive": false,
+          "latched": false,
+          "paused": false,
+          "screen": "play",
+          "px": 600,
+          "py": 416
+        }
+      ]
+    }
+  ],
+  "errors": []
+}

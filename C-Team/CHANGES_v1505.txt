@@ -1,0 +1,6 @@
+v1505 — Correct engine scope for late character code
+- The v1504 console error (STATE is not defined) was caused by the late Cat and Link modules being appended after the main engine IIFE had closed.
+- Moved the entire late registration block inside the existing engine IIFE, so it can access STATE, step, drawPlayer, v412PowerRows, buildWorld and the other actual engine bindings.
+- Retains all v1504 changes: distinct Link and Link & Epona supporting-cast entries, 7 FPS mounting animation, Cat in the Hat Morph Up with Fish Toss and Umbrella Backup, horizontal Captain America shield spin, and cropped Pride Lands storyboard.
+- Added runtime roster status in the console and explicit v1505 startup-incomplete label if checks fail.
+- Validated actual source scope with an AST parser and audited late-block identifiers against enclosing declarations; no missing identifiers were found. Isolated actual menu generation, attack and summon tests passed. Full graphical playtest remains unavailable locally.

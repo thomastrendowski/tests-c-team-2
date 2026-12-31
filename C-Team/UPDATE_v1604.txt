@@ -1,0 +1,13 @@
+C-Team v1604: shared gameplay fixes and encounter updates
+- Centralized Action/Down routing before character input consumption. Shared asteroid interaction supports both players and all roster identities.
+- Unified tier room sprite sizing, including newer draw paths that reset the canvas transform. Applies to selectable forms, walk, jump, attack and special.
+- Clayface copied identity persists instead of expiring after four seconds; copied attack routing follows the form.
+- Symbiote Spidey uses consistently scaled, foot-aligned poses and white webs; retained triple fire and six-web somersault with three hits per boss.
+- Palpatine summons Maul first and Dooku second; allies alternate on a lone enemy and separate targets when possible. Yoda uses the same targeting pattern.
+- Stay Puft effects use shared gameplay scene updates and rendering. Tokyo has two crashing planes.
+- Both Bowser walk renderers use v779 frames; obsolete v775 walk payloads removed.
+- The Iron Giant added using supplied sprites, short punch shockwave, throw and impact sounds, jump/landing shockwave. Tokyo patrols replace Sully, one smaller patrol-only Sully in Haunted Hollow.
+- Tigger enemy uses all five walking frames and a dodgeable non-homing honey throw.
+- Painting board: separate Thing 1 and Thing 2 patrols, 2 HP each, any attack; enemy Cat in the Hat only throws fish. Playable Cat retains umbrella special.
+Validation: JavaScript syntax checks; mocked engine initialization and scoped tests in QA/runtime_v1604.cjs (426 roster identities x 2 players for shared asteroid switch; patrols; Iron Giant shockwaves; Tigger arc; Thing 1/2 HP damage; hostile Cat umbrella rejection).
+Limitations: no full browser/controller playthrough or exhaustive visual regression test.

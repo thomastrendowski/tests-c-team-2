@@ -1,0 +1,1 @@
+v738: Restored the gray chest garment removed by the previous background mask. Cleaned the enlarged screenshot to a 136x343 transparent lossless WebP with antialiased edges. The selected pose remains walking frames 2 and 4; original frames 1 and 3 and the approved Force Push are unchanged.

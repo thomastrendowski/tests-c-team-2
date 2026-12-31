@@ -1,0 +1,53 @@
+{
+  "errors": [],
+  "result": [
+    {
+      "key": "jungle",
+      "ok": true,
+      "camera": 0,
+      "w": 960
+    },
+    {
+      "key": "dazed",
+      "ok": true,
+      "camera": 0,
+      "w": 960
+    },
+    {
+      "key": "coonfriends",
+      "ok": true,
+      "camera": 0,
+      "w": 960
+    },
+    {
+      "key": "andy",
+      "ok": true,
+      "camera": 0,
+      "w": 960
+    },
+    {
+      "key": "spooky",
+      "ok": true,
+      "camera": 0,
+      "w": 960
+    },
+    {
+      "key": "evergreen",
+      "ok": true,
+      "camera": 0,
+      "w": 12900
+    },
+    {
+      "key": "desert",
+      "ok": true,
+      "camera": 0,
+      "w": 12900
+    },
+    {
+      "key": "wonka",
+      "ok": true,
+      "camera": 0,
+      "w": 12900
+    }
+  ]
+}

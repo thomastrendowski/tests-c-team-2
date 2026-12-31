@@ -1,0 +1,10 @@
+C-Team v1506
+- Cat: supplied updated art, four walking frames, grounded opaque-foot anchor, larger fish projectile, refreshed portrait. Existing umbrella and Thing 1 / Thing 2 mechanics retained.
+- Link: supplied updated art, five walk frames, crouch, jump, eight sword-spin frames. Link and Link & Epona remain separate Supporting Cast entries. Mounted 7 FPS, five arrows and existing Perry sound remain unchanged.
+- Level 4 GODZILLA!!!
+- Level 8 Wonka's Golden Ticket
+- Level 10 My Leg!!!
+- Level 18 Some Assembly Required
+- Level 20 Along Came a Spider
+- All new extracted frames are transparent WebP.
+- JS syntax, scope, mocked roster and gameplay checks passed. Live in-browser gameplay not tested in this workspace.

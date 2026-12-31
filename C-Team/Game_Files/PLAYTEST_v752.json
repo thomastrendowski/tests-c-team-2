@@ -1,0 +1,137 @@
+{
+  "errors": [],
+  "catalog": [
+    {
+      "name": "Diddy Kong & Dynamo",
+      "key": "dynamo751",
+      "kind": "guest",
+      "sprite": "assets/v751/dynamo-walk-0.webp"
+    },
+    {
+      "name": "Diddy + Yoshi",
+      "key": "diddyyoshi751",
+      "kind": "guest",
+      "sprite": "assets/v752/diddyyoshi-walk-0.webp"
+    },
+    {
+      "name": "Katniss & My Little Pony",
+      "key": "katniss752",
+      "kind": "guest",
+      "sprite": "assets/v752/pony-walk-0.webp"
+    },
+    {
+      "name": "Orko & Battle Cat",
+      "key": "orkocat751",
+      "kind": "guest",
+      "sprite": "assets/v751/orko-walk-0.webp"
+    }
+  ],
+  "attacks": [
+    {
+      "key": "diddyyoshi751",
+      "ok": true,
+      "release": {
+        "kind": "release",
+        "rider": "diddyyoshi",
+        "x": 693.625,
+        "y": 400.75,
+        "dir": 1
+      },
+      "projectile": {
+        "kind": "shell",
+        "x": 705.2916666666667,
+        "y": 400.75,
+        "start": {
+          "x": 693.625,
+          "y": 400.75
+        },
+        "vx": 350
+      },
+      "magicAsset": "shared native Ganon bolt",
+      "heard": 1
+    },
+    {
+      "key": "orkocat751",
+      "ok": true,
+      "release": {
+        "kind": "release",
+        "rider": "orko",
+        "x": 701.125,
+        "y": 402,
+        "dir": 1
+      },
+      "projectile": {
+        "kind": "purple",
+        "x": 717.7916666666667,
+        "y": 402,
+        "start": {
+          "x": 701.125,
+          "y": 402
+        },
+        "vx": 500
+      },
+      "magicAsset": "shared native Ganon bolt",
+      "heard": 1
+    },
+    {
+      "key": "katniss752",
+      "ok": true,
+      "release": {
+        "kind": "release",
+        "rider": "pony",
+        "x": 706.75,
+        "y": 398.875,
+        "dir": 1
+      },
+      "projectile": {
+        "kind": "arrow",
+        "x": 724.0833333333333,
+        "y": 398.875,
+        "start": {
+          "x": 706.75,
+          "y": 398.875
+        },
+        "vx": 520
+      },
+      "magicAsset": "shared native Ganon bolt",
+      "heard": 1
+    }
+  ],
+  "magic": {
+    "infected": true,
+    "lifted": true,
+    "dead": true,
+    "rain": [
+      {
+        "kind": "magicRain",
+        "count": 3
+      }
+    ],
+    "shards": 3
+  },
+  "mordor": {
+    "count": 4,
+    "active": 1,
+    "start": 1017,
+    "end": 927,
+    "vx": -90,
+    "facing": -1,
+    "arrows": 1
+  },
+  "office": {
+    "patrols": [
+      {
+        "name": "Diddy + Yoshi",
+        "x": 500,
+        "min": 494,
+        "max": 570
+      },
+      {
+        "name": "Diddy + Yoshi",
+        "x": 5392.75,
+        "min": 5262.75,
+        "max": 5522.75
+      }
+    ]
+  }
+}

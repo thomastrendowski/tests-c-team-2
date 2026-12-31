@@ -1,0 +1,106 @@
+[
+  {
+    "frame": "hamb-burger.webp",
+    "size": [
+      102,
+      122
+    ],
+    "changed_pixels": 0
+  },
+  {
+    "frame": "hamb-crouch-0.webp",
+    "size": [
+      703,
+      676
+    ],
+    "changed_pixels": 0
+  },
+  {
+    "frame": "hamb-crouch-1.webp",
+    "size": [
+      693,
+      585
+    ],
+    "changed_pixels": 0
+  },
+  {
+    "frame": "hamb-crouch-2.webp",
+    "size": [
+      651,
+      653
+    ],
+    "changed_pixels": 0
+  },
+  {
+    "frame": "hamb-fire-0.webp",
+    "size": [
+      492,
+      338
+    ],
+    "changed_pixels": 0
+  },
+  {
+    "frame": "hamb-fire-1.webp",
+    "size": [
+      464,
+      329
+    ],
+    "changed_pixels": 3168
+  },
+  {
+    "frame": "hamb-fire-2.webp",
+    "size": [
+      381,
+      328
+    ],
+    "changed_pixels": 0
+  },
+  {
+    "frame": "hamb-walk-0.webp",
+    "size": [
+      441,
+      328
+    ],
+    "changed_pixels": 0
+  },
+  {
+    "frame": "hamb-walk-1.webp",
+    "size": [
+      471,
+      330
+    ],
+    "changed_pixels": 0
+  },
+  {
+    "frame": "hamb-walk-2.webp",
+    "size": [
+      491,
+      328
+    ],
+    "changed_pixels": 0
+  },
+  {
+    "frame": "hamb-walk-3.webp",
+    "size": [
+      456,
+      342
+    ],
+    "changed_pixels": 0
+  },
+  {
+    "frame": "hamb-walk-4.webp",
+    "size": [
+      497,
+      336
+    ],
+    "changed_pixels": 0
+  },
+  {
+    "frame": "hamb-walk-5.webp",
+    "size": [
+      496,
+      340
+    ],
+    "changed_pixels": 0
+  }
+]

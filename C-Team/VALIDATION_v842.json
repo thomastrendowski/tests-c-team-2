@@ -1,0 +1,8 @@
+{
+  "leftCrossingBlocked": true,
+  "rightCrossingBlocked": true,
+  "spawnRelocated": true,
+  "flightBlocked": true,
+  "bossExcluded": true,
+  "syntax": "passed"
+}

@@ -1,0 +1,165 @@
+{
+  "errors": [],
+  "result": [
+    {
+      "key": "pridelands",
+      "ok": true
+    },
+    {
+      "key": "gotham",
+      "ok": true
+    },
+    {
+      "key": "waterfall",
+      "ok": true
+    },
+    {
+      "key": "tokoyo",
+      "ok": true
+    },
+    {
+      "key": "goomba",
+      "ok": true
+    },
+    {
+      "key": "mountain",
+      "ok": true
+    },
+    {
+      "key": "playpen",
+      "ok": true
+    },
+    {
+      "key": "wonka",
+      "ok": true
+    },
+    {
+      "key": "space",
+      "ok": true
+    },
+    {
+      "key": "coral",
+      "ok": true
+    },
+    {
+      "key": "jungle",
+      "ok": true
+    },
+    {
+      "key": "desert",
+      "ok": true
+    },
+    {
+      "key": "dazed",
+      "ok": true
+    },
+    {
+      "key": "coonfriends",
+      "ok": true
+    },
+    {
+      "key": "andy",
+      "ok": true
+    },
+    {
+      "key": "pizza",
+      "ok": true
+    },
+    {
+      "key": "spooky",
+      "ok": true
+    },
+    {
+      "key": "sentinel",
+      "ok": true
+    },
+    {
+      "key": "mills",
+      "ok": true
+    },
+    {
+      "key": "meadow",
+      "ok": true
+    },
+    {
+      "key": "snow",
+      "ok": true
+    },
+    {
+      "key": "evergreen",
+      "ok": true
+    },
+    {
+      "key": "lava",
+      "ok": true
+    },
+    {
+      "key": "office",
+      "ok": true
+    },
+    {
+      "room": "coonfriends",
+      "ok": true,
+      "width": 960
+    },
+    {
+      "room": "spooky",
+      "ok": true,
+      "width": 960
+    },
+    {
+      "room": "andy",
+      "ok": true,
+      "width": 960
+    },
+    {
+      "room": "jungle",
+      "ok": true,
+      "width": 960
+    },
+    {
+      "room": "dazed",
+      "ok": true,
+      "width": 960
+    },
+    {
+      "room": "evergreen",
+      "ok": true,
+      "width": 1200
+    },
+    {
+      "mixedSequence": [
+        {
+          "src": "special",
+          "ok": false,
+          "hp": 4,
+          "next": "JUMP"
+        },
+        {
+          "src": "stomp",
+          "ok": true,
+          "hp": 3,
+          "next": "SPECIAL"
+        },
+        {
+          "src": "special",
+          "ok": true,
+          "hp": 2,
+          "next": "TNT"
+        },
+        {
+          "src": "dynamite",
+          "ok": true,
+          "hp": 1,
+          "next": "ANY ATTACK"
+        },
+        {
+          "src": "special",
+          "ok": true,
+          "hp": 0,
+          "next": "ANY ATTACK"
+        }
+      ]
+    }
+  ]
+}

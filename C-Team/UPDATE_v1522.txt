@@ -1,0 +1,7 @@
+C-Team v1522: Fire Temple correction
+- Fire Temple uses its own native combat room key and the standard player/combat/HUD pipeline; outdoor Yoda and Steve actors are neither rendered nor ticked in it.
+- Room-owned geometry no longer gets discarded by the main-board platform lock, Goomba cave cleanup, or compact portal floor reset.
+- Two differently sized pushable stones have matching pressure plates and gates, one on each large solid stone deck. The first gate unlocks Link on foot (3 HP, any attack); the second unlocks Link & Epona (3 HP, any attack).
+- Three alternating vertical lava platforms separate the fighting areas. Platform collisions and drawing share the exact same geometry. The final exit opens only after both bosses are defeated.
+- Preserves original Link/Link & Epona sprites, prior outdoor placement of Gandalf/Legolas, and the v1521 changes elsewhere.
+- QA/runtime_v1522.cjs checks the actual portal entrance, push input, standing and landing, inverse platform movement, both boss cards and sprite draw calls, damage and exit. Uses a simulated DOM/canvas, not a full browser. QA/runtime_v1521.cjs regression also run.

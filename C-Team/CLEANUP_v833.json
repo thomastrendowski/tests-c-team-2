@@ -1,0 +1,22 @@
+{
+  "removed": [
+    {
+      "path": "Game_Files/Media/Intro_Video/.intro_v588.mp4.GuDqk1",
+      "bytes": 24117248,
+      "reason": "Incomplete intro video download; complete active intro_v588.mp4 retained"
+    },
+    {
+      "path": "Game_Files/Game/js/portraits-v821.js",
+      "bytes": 5152,
+      "reason": "Retired portrait helper, no remaining entry point references"
+    },
+    {
+      "path": "Game_Files/Game/js/portraits-v822.js",
+      "bytes": 6168,
+      "reason": "Retired portrait helper, no remaining entry point references"
+    }
+  ],
+  "bytes_saved": 24128568,
+  "clayface_assets": "All retained, including Gotham enemy forms",
+  "policy": "Only verified unused incomplete media removed; dynamically loaded art and sounds retained"
+}

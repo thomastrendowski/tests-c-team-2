@@ -1,0 +1,947 @@
+{
+  "starterCount": 73,
+  "morphCount": 36,
+  "chosen": {
+    "favorites": [
+      "Abraham Lincoln: Vampire Hunter",
+      "Ahsoka Tano",
+      "Bob Ross",
+      "Browns QBs 99\u201326",
+      "Buddy the Elf",
+      "Butters"
+    ],
+    "morphs": [
+      "native:wonka",
+      "extra:homerMarge",
+      "v440:charizard"
+    ]
+  },
+  "reload": {
+    "chars": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "morphs": [
+      true,
+      true,
+      true
+    ]
+  },
+  "controls": {
+    "tabs": [
+      "1. Keyboard",
+      "2. Controller"
+    ],
+    "reverse": [
+      "u",
+      "z"
+    ],
+    "guide": "Controller guide \u2014 the same button layout works for Player 1 and Player 2.\n\nLT\nRT\nLB\nRB\nY\nB\nX\nA\nSTART\nPREVIOUS CHARACTER\nLB/L1 \u00b7 LT/L2\nNEXT CHARACTER\nRB/R1 \u00b7 RT/R2\nMOVE\nMOVE / PIPES\nEXTRA POWER\nATTACK\nJUMP / SELECT\nSTART / OPTIONS: PAUSE\nX / SQUARE: NEXT CHARACTER\nLeft stick / D-pad\nMove / navigate menus\nA / Cross\nJump / select\nB / Circle\nAttack\nY / Triangle\nExtra Power\nLB / L1 or LT / L2\nPrevious character\nRB / R1 or RT / R2\nNext character\nX / Square\nNext-character shortcut\nStart / Options\nPause\nMorph Up\nHit a Morph Up box, then collect its pickup to transform automatically. No separate controller button.\nRight stick / stick clicks / View / Share\nNo gameplay action assigned.\n\nIn two-player Content Review, both players discuss each question and either player can submit the team's one answer.\n\nClose controls"
+  },
+  "teams": {
+    "p1": [
+      69,
+      16,
+      19
+    ],
+    "p2": [
+      40,
+      80,
+      49
+    ],
+    "hp1": [
+      20,
+      20,
+      20
+    ],
+    "hp2": [
+      20,
+      20,
+      20
+    ]
+  },
+  "rotation": {
+    "cycles": [
+      {
+        "mode": "noq",
+        "side": 1,
+        "forward": [
+          1,
+          2,
+          0
+        ],
+        "back": [
+          2,
+          1,
+          0
+        ],
+        "player": true,
+        "count": 2
+      },
+      {
+        "mode": "noq",
+        "side": 2,
+        "forward": [
+          1,
+          2,
+          0
+        ],
+        "back": [
+          2,
+          1,
+          0
+        ],
+        "player": true,
+        "count": 2
+      },
+      {
+        "mode": "standard",
+        "side": 1,
+        "forward": [
+          1,
+          2,
+          0
+        ],
+        "back": [
+          2,
+          1,
+          0
+        ],
+        "player": true,
+        "count": 2
+      },
+      {
+        "mode": "standard",
+        "side": 2,
+        "forward": [
+          1,
+          2,
+          0
+        ],
+        "back": [
+          2,
+          1,
+          0
+        ],
+        "player": true,
+        "count": 2
+      }
+    ],
+    "sounds": [
+      "file:///workspace/scratch/daf1804611be/game/Game/assets/character-switch-v764.mp3",
+      "file:///workspace/scratch/daf1804611be/game/Game/assets/character-switch-v764.mp3",
+      "file:///workspace/scratch/daf1804611be/game/Game/assets/character-switch-v764.mp3",
+      "file:///workspace/scratch/daf1804611be/game/Game/assets/character-switch-v764.mp3",
+      "file:///workspace/scratch/daf1804611be/game/Game/assets/character-switch-v764.mp3",
+      "file:///workspace/scratch/daf1804611be/game/Game/assets/character-switch-v764.mp3",
+      "file:///workspace/scratch/daf1804611be/game/Game/assets/character-switch-v764.mp3",
+      "file:///workspace/scratch/daf1804611be/game/Game/assets/character-switch-v764.mp3",
+      "file:///workspace/scratch/daf1804611be/game/Game/assets/character-switch-v764.mp3",
+      "file:///workspace/scratch/daf1804611be/game/Game/assets/character-switch-v764.mp3",
+      "file:///workspace/scratch/daf1804611be/game/Game/assets/character-switch-v764.mp3",
+      "file:///workspace/scratch/daf1804611be/game/Game/assets/character-switch-v764.mp3",
+      "file:///workspace/scratch/daf1804611be/game/Game/assets/character-switch-v764.mp3",
+      "file:///workspace/scratch/daf1804611be/game/Game/assets/character-switch-v764.mp3",
+      "file:///workspace/scratch/daf1804611be/game/Game/assets/character-switch-v764.mp3",
+      "file:///workspace/scratch/daf1804611be/game/Game/assets/character-switch-v764.mp3",
+      "file:///workspace/scratch/daf1804611be/game/Game/assets/character-switch-v764.mp3",
+      "file:///workspace/scratch/daf1804611be/game/Game/assets/character-switch-v764.mp3",
+      "file:///workspace/scratch/daf1804611be/game/Game/assets/character-switch-v764.mp3",
+      "file:///workspace/scratch/daf1804611be/game/Game/assets/character-switch-v764.mp3",
+      "file:///workspace/scratch/daf1804611be/game/Game/assets/character-switch-v764.mp3",
+      "file:///workspace/scratch/daf1804611be/game/Game/assets/character-switch-v764.mp3",
+      "file:///workspace/scratch/daf1804611be/game/Game/assets/character-switch-v764.mp3",
+      "file:///workspace/scratch/daf1804611be/game/Game/assets/character-switch-v764.mp3"
+    ]
+  },
+  "keyboard": [
+    2,
+    2
+  ],
+  "pad": [
+    2,
+    0,
+    2,
+    0
+  ],
+  "render": {
+    "frames": {
+      "chef": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "caesar": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "noid": [
+        0,
+        1,
+        2,
+        3
+      ]
+    }
+  },
+  "errors": [],
+  "failed": [],
+  "footAlignment": [
+    {
+      "name": "Michelangelo (Mikey)",
+      "feet": 354,
+      "floor": 354
+    },
+    {
+      "name": "Pizza Chef",
+      "feet": 472,
+      "floor": 472
+    },
+    {
+      "name": "Little Caesar",
+      "feet": 472,
+      "floor": 472
+    },
+    {
+      "name": "Leonardo (Leo)",
+      "feet": 472,
+      "floor": 472
+    },
+    {
+      "name": "The Noid",
+      "feet": 472,
+      "floor": 472
+    },
+    {
+      "name": "Chuck E. Cheese",
+      "feet": 322,
+      "floor": 322
+    },
+    {
+      "name": "Raphael",
+      "feet": 472
+    },
+    {
+      "name": "Pizza Chef",
+      "feet": 472,
+      "floor": 472
+    },
+    {
+      "name": "Little Caesar",
+      "feet": 472,
+      "floor": 472
+    },
+    {
+      "name": "Donatello",
+      "feet": 472,
+      "floor": 472
+    },
+    {
+      "name": "The Noid",
+      "feet": 472,
+      "floor": 472
+    },
+    {
+      "name": "Chuck E. Cheese",
+      "feet": 472,
+      "floor": 472
+    },
+    {
+      "name": "Michelangelo (Mikey)",
+      "feet": 472,
+      "floor": 472
+    },
+    {
+      "name": "Pizza Chef",
+      "feet": 472,
+      "floor": 472
+    },
+    {
+      "name": "Little Caesar",
+      "feet": 472,
+      "floor": 472
+    },
+    {
+      "name": "Leonardo (Leo)",
+      "feet": 472,
+      "floor": 472
+    },
+    {
+      "name": "The Noid",
+      "feet": 304,
+      "floor": 304
+    },
+    {
+      "name": "Chuck E. Cheese",
+      "feet": 472
+    },
+    {
+      "name": "Raphael",
+      "feet": 472,
+      "floor": 472
+    },
+    {
+      "name": "Pizza Chef",
+      "feet": 472,
+      "floor": 472
+    },
+    {
+      "name": "Little Caesar",
+      "feet": 472,
+      "floor": 472
+    },
+    {
+      "name": "Donatello",
+      "feet": 472,
+      "floor": 472
+    },
+    {
+      "name": "The Noid",
+      "feet": 472,
+      "floor": 472
+    },
+    {
+      "name": "Chuck E. Cheese",
+      "feet": 472,
+      "floor": 472
+    },
+    {
+      "name": "Michelangelo (Mikey)",
+      "feet": 472,
+      "floor": 472
+    },
+    {
+      "name": "Pizza Chef",
+      "feet": 472,
+      "floor": 472
+    },
+    {
+      "name": "Little Caesar",
+      "feet": 472,
+      "floor": 472
+    },
+    {
+      "name": "Leonardo (Leo)",
+      "feet": 472,
+      "floor": 472
+    },
+    {
+      "name": "The Noid",
+      "feet": 472,
+      "floor": 472
+    },
+    {
+      "name": "Chuck E. Cheese",
+      "feet": 322,
+      "floor": 322
+    },
+    {
+      "name": "Raphael",
+      "feet": 472
+    },
+    {
+      "name": "Pizza Chef",
+      "feet": 472,
+      "floor": 472
+    },
+    {
+      "name": "Little Caesar",
+      "feet": 472,
+      "floor": 472
+    },
+    {
+      "name": "Donatello",
+      "feet": 472,
+      "floor": 472
+    },
+    {
+      "name": "The Noid",
+      "feet": 472,
+      "floor": 472
+    },
+    {
+      "name": "Chuck E. Cheese",
+      "feet": 472,
+      "floor": 472
+    }
+  ],
+  "patrolSimulation": {
+    "flags": {
+      "ready": true,
+      "paused": false,
+      "question": false,
+      "route": "outdoor"
+    },
+    "now": {
+      "paused": false,
+      "question": false,
+      "route": "outdoor"
+    },
+    "actors": [
+      {
+        "name": "Michelangelo (Mikey)",
+        "dx": 82.49999999999659,
+        "vx": 55,
+        "phase": 5.892857142856902,
+        "moving": true,
+        "active": true
+      },
+      {
+        "name": "Pizza Chef",
+        "dx": -47.58333333333405,
+        "vx": 55,
+        "phase": 5.886904761904713,
+        "moving": true,
+        "active": true
+      },
+      {
+        "name": "Little Caesar",
+        "dx": 47.58333333333189,
+        "vx": -55,
+        "phase": 5.886904761904872,
+        "moving": true,
+        "active": true
+      },
+      {
+        "name": "Leonardo (Leo)",
+        "dx": -47.58333333333189,
+        "vx": 55,
+        "phase": 5.886904761904871,
+        "moving": true,
+        "active": true
+      },
+      {
+        "name": "The Noid",
+        "dx": 47.58333333333189,
+        "vx": -55,
+        "phase": 5.886904761904871,
+        "moving": true,
+        "active": true
+      },
+      {
+        "name": "Chuck E. Cheese",
+        "dx": 82.50000000000682,
+        "vx": 55,
+        "phase": 5.892857142857636,
+        "moving": true,
+        "active": true
+      },
+      {
+        "name": "Raphael",
+        "dx": 82.49999999999818,
+        "vx": 55,
+        "phase": 5.892857142857024,
+        "moving": true,
+        "active": true
+      },
+      {
+        "name": "Pizza Chef",
+        "dx": -47.58333333333621,
+        "vx": 55,
+        "phase": 5.886904761904565,
+        "moving": true,
+        "active": true
+      },
+      {
+        "name": "Little Caesar",
+        "dx": 47.58333333333621,
+        "vx": -55,
+        "phase": 5.886904761904565,
+        "moving": true,
+        "active": true
+      },
+      {
+        "name": "Donatello",
+        "dx": -47.58333333332757,
+        "vx": 55,
+        "phase": 5.886904761905168,
+        "moving": true,
+        "active": true
+      },
+      {
+        "name": "The Noid",
+        "dx": 47.58333333332757,
+        "vx": -55,
+        "phase": 5.886904761905168,
+        "moving": true,
+        "active": true
+      },
+      {
+        "name": "Chuck E. Cheese",
+        "dx": -47.58333333332757,
+        "vx": 55,
+        "phase": 5.886904761905168,
+        "moving": true,
+        "active": true
+      },
+      {
+        "name": "Michelangelo (Mikey)",
+        "dx": 47.58333333332757,
+        "vx": -55,
+        "phase": 5.886904761905168,
+        "moving": true,
+        "active": true
+      },
+      {
+        "name": "Pizza Chef",
+        "dx": -47.58333333332757,
+        "vx": 55,
+        "phase": 5.886904761905168,
+        "moving": true,
+        "active": true
+      },
+      {
+        "name": "Little Caesar",
+        "dx": 47.58333333332757,
+        "vx": -55,
+        "phase": 5.886904761905168,
+        "moving": true,
+        "active": true
+      },
+      {
+        "name": "Leonardo (Leo)",
+        "dx": -47.58333333332757,
+        "vx": 55,
+        "phase": 5.886904761905168,
+        "moving": true,
+        "active": true
+      },
+      {
+        "name": "The Noid",
+        "dx": 82.50000000002728,
+        "vx": 55,
+        "phase": 5.892857142859086,
+        "moving": true,
+        "active": true
+      },
+      {
+        "name": "Chuck E. Cheese",
+        "dx": 0,
+        "vx": -55,
+        "moving": false,
+        "active": false
+      },
+      {
+        "name": "Raphael",
+        "dx": 0,
+        "vx": 55,
+        "moving": false,
+        "active": false
+      },
+      {
+        "name": "Pizza Chef",
+        "dx": 0,
+        "vx": -55,
+        "moving": false,
+        "active": false
+      },
+      {
+        "name": "Little Caesar",
+        "dx": 0,
+        "vx": 55,
+        "moving": false,
+        "active": false
+      },
+      {
+        "name": "Donatello",
+        "dx": -47.58333333332757,
+        "vx": 55,
+        "phase": 5.886904761905168,
+        "moving": true,
+        "active": true
+      },
+      {
+        "name": "The Noid",
+        "dx": 0,
+        "vx": 55,
+        "moving": false,
+        "active": false
+      },
+      {
+        "name": "Chuck E. Cheese",
+        "dx": 0,
+        "vx": -55,
+        "moving": false,
+        "active": false
+      },
+      {
+        "name": "Michelangelo (Mikey)",
+        "dx": 0,
+        "vx": 55,
+        "moving": false,
+        "active": false
+      },
+      {
+        "name": "Pizza Chef",
+        "dx": 0,
+        "vx": -55,
+        "moving": false,
+        "active": false
+      },
+      {
+        "name": "Little Caesar",
+        "dx": 47.583333333344854,
+        "vx": -55,
+        "phase": 5.886904761903939,
+        "moving": true,
+        "active": true
+      },
+      {
+        "name": "Leonardo (Leo)",
+        "dx": -47.583333333344854,
+        "vx": 55,
+        "phase": 5.886904761903939,
+        "moving": true,
+        "active": true
+      },
+      {
+        "name": "The Noid",
+        "dx": 47.583333333344854,
+        "vx": -55,
+        "phase": 5.886904761903939,
+        "moving": true,
+        "active": true
+      },
+      {
+        "name": "Chuck E. Cheese",
+        "dx": 82.49999999994543,
+        "vx": 55,
+        "phase": 5.892857142853245,
+        "moving": true,
+        "active": true
+      },
+      {
+        "name": "Raphael",
+        "dx": 82.49999999994543,
+        "vx": 55,
+        "phase": 5.892857142853245,
+        "moving": true,
+        "active": true
+      },
+      {
+        "name": "Pizza Chef",
+        "dx": -47.583333333344854,
+        "vx": 55,
+        "phase": 5.886904761903939,
+        "moving": true,
+        "active": true
+      },
+      {
+        "name": "Little Caesar",
+        "dx": 47.583333333344854,
+        "vx": -55,
+        "phase": 5.886904761903939,
+        "moving": true,
+        "active": true
+      },
+      {
+        "name": "Donatello",
+        "dx": -47.583333333344854,
+        "vx": 55,
+        "phase": 5.886904761903939,
+        "moving": true,
+        "active": true
+      },
+      {
+        "name": "The Noid",
+        "dx": 47.583333333344854,
+        "vx": -55,
+        "phase": 5.886904761903939,
+        "moving": true,
+        "active": true
+      },
+      {
+        "name": "Chuck E. Cheese",
+        "dx": -47.583333333344854,
+        "vx": 55,
+        "phase": 5.886904761903939,
+        "moving": true,
+        "active": true
+      }
+    ],
+    "activeMovingCount": 28
+  },
+  "additionalChecks": {
+    "migration": [
+      {
+        "left": "g",
+        "right": "arrowright",
+        "up": "arrowup",
+        "down": "arrowdown",
+        "jump": "p",
+        "power": "o",
+        "special": "[",
+        "swap": "i",
+        "swapBack": "u"
+      },
+      {
+        "left": "a",
+        "right": "d",
+        "up": "w",
+        "down": "s",
+        "jump": "c",
+        "power": "v",
+        "special": "x",
+        "swap": "b",
+        "swapBack": "z"
+      }
+    ],
+    "batman": [
+      {
+        "group": "walk",
+        "sourceW": 201,
+        "width": 54.27,
+        "height": 57.24
+      },
+      {
+        "group": "walk",
+        "sourceW": 184,
+        "width": 49.68000000000001,
+        "height": 56.7
+      },
+      {
+        "group": "walk",
+        "sourceW": 195,
+        "width": 52.650000000000006,
+        "height": 56.7
+      },
+      {
+        "group": "walk",
+        "sourceW": 184,
+        "width": 49.68000000000001,
+        "height": 56.7
+      },
+      {
+        "group": "walk",
+        "sourceW": 231,
+        "width": 62.370000000000005,
+        "height": 56.970000000000006
+      },
+      {
+        "group": "walk",
+        "sourceW": 183,
+        "width": 49.410000000000004,
+        "height": 56.7
+      },
+      {
+        "group": "other",
+        "sourceW": 213,
+        "width": 57.510000000000005,
+        "height": 54
+      },
+      {
+        "group": "other",
+        "sourceW": 227,
+        "width": 61.290000000000006,
+        "height": 58.86000000000001
+      },
+      {
+        "group": "other",
+        "sourceW": 220,
+        "width": 59.400000000000006,
+        "height": 46.980000000000004
+      },
+      {
+        "group": "other",
+        "sourceW": 262,
+        "width": 70.74000000000001,
+        "height": 47.25
+      },
+      {
+        "group": "other",
+        "sourceW": 200,
+        "width": 54,
+        "height": 50.760000000000005
+      },
+      {
+        "group": "other",
+        "sourceW": 213,
+        "width": 57.510000000000005,
+        "height": 49.95
+      },
+      {
+        "group": "other",
+        "sourceW": 350,
+        "width": 94.5,
+        "height": 50.220000000000006
+      },
+      {
+        "group": "other",
+        "sourceW": 203,
+        "width": 54.81,
+        "height": 50.220000000000006
+      },
+      {
+        "group": "other",
+        "sourceW": 224,
+        "width": 60.480000000000004,
+        "height": 57.24
+      },
+      {
+        "group": "other",
+        "sourceW": 251,
+        "width": 67.77000000000001,
+        "height": 34.02
+      },
+      {
+        "group": "other",
+        "sourceW": 231,
+        "width": 62.370000000000005,
+        "height": 34.29
+      }
+    ],
+    "levels": [
+      {
+        "key": "pridelands",
+        "worldW": 12900,
+        "chefs": 0,
+        "noids": 0
+      },
+      {
+        "key": "gotham",
+        "worldW": 12900,
+        "chefs": 0,
+        "noids": 0
+      },
+      {
+        "key": "waterfall",
+        "worldW": 11700,
+        "chefs": 0,
+        "noids": 0
+      },
+      {
+        "key": "tokoyo",
+        "worldW": 12900,
+        "chefs": 0,
+        "noids": 0
+      },
+      {
+        "key": "goomba",
+        "worldW": 12900,
+        "chefs": 0,
+        "noids": 0
+      },
+      {
+        "key": "mountain",
+        "worldW": 12900,
+        "chefs": 0,
+        "noids": 0
+      },
+      {
+        "key": "playpen",
+        "worldW": 12900,
+        "chefs": 0,
+        "noids": 0
+      },
+      {
+        "key": "wonka",
+        "worldW": 12900,
+        "chefs": 0,
+        "noids": 0
+      },
+      {
+        "key": "space",
+        "worldW": 12900,
+        "chefs": 0,
+        "noids": 0
+      },
+      {
+        "key": "coral",
+        "worldW": 12900,
+        "chefs": 0,
+        "noids": 0
+      },
+      {
+        "key": "jungle",
+        "worldW": 12900,
+        "chefs": 0,
+        "noids": 0
+      },
+      {
+        "key": "desert",
+        "worldW": 12900,
+        "chefs": 0,
+        "noids": 0
+      },
+      {
+        "key": "dazed",
+        "worldW": 11700,
+        "chefs": 0,
+        "noids": 0
+      },
+      {
+        "key": "coonfriends",
+        "worldW": 13177,
+        "chefs": 0,
+        "noids": 0
+      },
+      {
+        "key": "andy",
+        "worldW": 12900,
+        "chefs": 0,
+        "noids": 0
+      },
+      {
+        "key": "pizza",
+        "worldW": 12900,
+        "chefs": 6,
+        "noids": 6
+      },
+      {
+        "key": "spooky",
+        "worldW": 12900,
+        "chefs": 0,
+        "noids": 0
+      },
+      {
+        "key": "sentinel",
+        "worldW": 12900,
+        "chefs": 0,
+        "noids": 0
+      },
+      {
+        "key": "mills",
+        "worldW": 12900,
+        "chefs": 0,
+        "noids": 0
+      },
+      {
+        "key": "meadow",
+        "worldW": 12900,
+        "chefs": 0,
+        "noids": 0
+      },
+      {
+        "key": "snow",
+        "worldW": 18000,
+        "chefs": 0,
+        "noids": 0
+      },
+      {
+        "key": "evergreen",
+        "worldW": 12900,
+        "chefs": 0,
+        "noids": 0
+      },
+      {
+        "key": "lava",
+        "worldW": 12900,
+        "chefs": 0,
+        "noids": 0
+      },
+      {
+        "key": "office",
+        "worldW": 12900,
+        "chefs": 0,
+        "noids": 0
+      }
+    ],
+    "errors": []
+  }
+}

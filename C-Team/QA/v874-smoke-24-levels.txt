@@ -1,0 +1,26 @@
+LEVEL_PASS {"level":"pridelands","base":10,"expected":13,"added":3,"total":13,"bossCount":4}
+LEVEL_PASS {"level":"gotham","base":15,"expected":19,"added":4,"total":19,"bossCount":4}
+LEVEL_PASS {"level":"waterfall","base":6,"expected":8,"added":2,"total":8,"bossCount":4}
+LEVEL_PASS {"level":"tokoyo","base":28,"expected":35,"added":7,"total":35,"bossCount":4}
+LEVEL_PASS {"level":"goomba","base":25,"expected":32,"added":7,"total":32,"bossCount":4}
+LEVEL_PASS {"level":"mountain","base":19,"expected":24,"added":5,"total":24,"bossCount":5}
+LEVEL_PASS {"level":"playpen","base":27,"expected":34,"added":7,"total":34,"bossCount":4}
+LEVEL_PASS {"level":"wonka","base":29,"expected":37,"added":8,"total":37,"bossCount":5}
+LEVEL_PASS {"level":"space","base":14,"expected":18,"added":4,"total":18,"bossCount":4}
+LEVEL_PASS {"level":"coral","base":18,"expected":23,"added":5,"total":23,"bossCount":5}
+LEVEL_PASS {"level":"jungle","base":21,"expected":27,"added":6,"total":27,"bossCount":2}
+LEVEL_PASS {"level":"desert","base":10,"expected":13,"added":3,"total":13,"bossCount":4}
+LEVEL_PASS {"level":"dazed","base":22,"expected":28,"added":6,"total":28,"bossCount":2}
+LEVEL_PASS {"level":"coonfriends","base":36,"expected":45,"added":9,"total":45,"bossCount":2}
+LEVEL_PASS {"level":"andy","base":11,"expected":14,"added":3,"total":14,"bossCount":2}
+LEVEL_PASS {"level":"pizza","base":28,"expected":35,"added":7,"total":35,"bossCount":6}
+LEVEL_PASS {"level":"spooky","base":31,"expected":39,"added":8,"total":39,"bossCount":2}
+LEVEL_PASS {"level":"sentinel","base":36,"expected":45,"added":9,"total":45,"bossCount":8}
+LEVEL_PASS {"level":"mills","base":22,"expected":28,"added":6,"total":28,"bossCount":4}
+LEVEL_PASS {"level":"meadow","base":38,"expected":48,"added":10,"total":48,"bossCount":2}
+LEVEL_PASS {"level":"snow","base":41,"expected":52,"added":11,"total":52,"bossCount":15}
+LEVEL_PASS {"level":"evergreen","base":49,"expected":62,"added":13,"total":62,"bossCount":4}
+LEVEL_PASS {"level":"lava","base":39,"expected":49,"added":10,"total":49,"bossCount":3}
+LEVEL_PASS {"level":"office","base":27,"expected":34,"added":7,"total":34,"bossCount":3}
+TWO_HITS_PASS
+Canvas/audio are mocked in this engine harness. See separate modifier checks for the final F overlap safeguard verification.

@@ -1,0 +1,438 @@
+{
+  "sauron": {
+    "walk": [
+      {
+        "src": "assets/v881/sauron-walk-0.webp",
+        "box": [
+          0,
+          0,
+          296,
+          296
+        ],
+        "size": [
+          296,
+          296
+        ]
+      },
+      {
+        "src": "assets/v881/sauron-walk-1.webp",
+        "box": [
+          296,
+          0,
+          591,
+          296
+        ],
+        "size": [
+          295,
+          296
+        ]
+      },
+      {
+        "src": "assets/v881/sauron-walk-2.webp",
+        "box": [
+          591,
+          0,
+          887,
+          296
+        ],
+        "size": [
+          296,
+          296
+        ]
+      },
+      {
+        "src": "assets/v881/sauron-walk-3.webp",
+        "box": [
+          887,
+          0,
+          1183,
+          296
+        ],
+        "size": [
+          296,
+          296
+        ]
+      },
+      {
+        "src": "assets/v881/sauron-walk-4.webp",
+        "box": [
+          1183,
+          0,
+          1478,
+          296
+        ],
+        "size": [
+          295,
+          296
+        ]
+      },
+      {
+        "src": "assets/v881/sauron-walk-5.webp",
+        "box": [
+          1478,
+          0,
+          1774,
+          296
+        ],
+        "size": [
+          296,
+          296
+        ]
+      }
+    ],
+    "fire": [
+      {
+        "src": "assets/v881/sauron-fire-0.webp",
+        "box": [
+          0,
+          296,
+          296,
+          591
+        ],
+        "size": [
+          296,
+          295
+        ]
+      },
+      {
+        "src": "assets/v881/sauron-fire-1.webp",
+        "box": [
+          296,
+          296,
+          591,
+          591
+        ],
+        "size": [
+          295,
+          295
+        ]
+      },
+      {
+        "src": "assets/v881/sauron-fire-2.webp",
+        "box": [
+          591,
+          296,
+          887,
+          591
+        ],
+        "size": [
+          296,
+          295
+        ]
+      },
+      {
+        "src": "assets/v881/sauron-fire-3.webp",
+        "box": [
+          887,
+          296,
+          1183,
+          591
+        ],
+        "size": [
+          296,
+          295
+        ]
+      },
+      {
+        "src": "assets/v881/sauron-fire-4.webp",
+        "box": [
+          1183,
+          296,
+          1478,
+          591
+        ],
+        "size": [
+          295,
+          295
+        ]
+      },
+      {
+        "src": "assets/v881/sauron-fire-5.webp",
+        "box": [
+          1478,
+          296,
+          1774,
+          591
+        ],
+        "size": [
+          296,
+          295
+        ]
+      }
+    ],
+    "jump": [
+      {
+        "src": "assets/v881/sauron-jump-0.webp",
+        "box": [
+          0,
+          591,
+          296,
+          887
+        ],
+        "size": [
+          296,
+          296
+        ]
+      },
+      {
+        "src": "assets/v881/sauron-jump-1.webp",
+        "box": [
+          296,
+          591,
+          591,
+          887
+        ],
+        "size": [
+          295,
+          296
+        ]
+      },
+      {
+        "src": "assets/v881/sauron-jump-2.webp",
+        "box": [
+          591,
+          591,
+          887,
+          887
+        ],
+        "size": [
+          296,
+          296
+        ]
+      },
+      {
+        "src": "assets/v881/sauron-jump-3.webp",
+        "box": [
+          887,
+          591,
+          1183,
+          887
+        ],
+        "size": [
+          296,
+          296
+        ]
+      },
+      {
+        "src": "assets/v881/sauron-jump-4.webp",
+        "box": [
+          1183,
+          591,
+          1478,
+          887
+        ],
+        "size": [
+          295,
+          296
+        ]
+      },
+      {
+        "src": "assets/v881/sauron-jump-5.webp",
+        "box": [
+          1478,
+          591,
+          1774,
+          887
+        ],
+        "size": [
+          296,
+          296
+        ]
+      }
+    ]
+  },
+  "skeletor": {
+    "walk": [
+      {
+        "src": "assets/v881/skeletor-walk-0.webp",
+        "box": [
+          0,
+          0,
+          384,
+          315
+        ],
+        "size": [
+          384,
+          315
+        ]
+      },
+      {
+        "src": "assets/v881/skeletor-walk-1.webp",
+        "box": [
+          384,
+          0,
+          768,
+          315
+        ],
+        "size": [
+          384,
+          315
+        ]
+      },
+      {
+        "src": "assets/v881/skeletor-walk-2.webp",
+        "box": [
+          768,
+          0,
+          1152,
+          315
+        ],
+        "size": [
+          384,
+          315
+        ]
+      },
+      {
+        "src": "assets/v881/skeletor-walk-3.webp",
+        "box": [
+          1152,
+          0,
+          1536,
+          315
+        ],
+        "size": [
+          384,
+          315
+        ]
+      }
+    ],
+    "fire": [
+      {
+        "src": "assets/v881/skeletor-fire-0.webp",
+        "box": [
+          0,
+          315,
+          384,
+          630
+        ],
+        "size": [
+          384,
+          315
+        ]
+      },
+      {
+        "src": "assets/v881/skeletor-fire-1.webp",
+        "box": [
+          384,
+          315,
+          768,
+          630
+        ],
+        "size": [
+          384,
+          315
+        ]
+      },
+      {
+        "src": "assets/v881/skeletor-fire-2.webp",
+        "box": [
+          768,
+          315,
+          1152,
+          630
+        ],
+        "size": [
+          384,
+          315
+        ]
+      },
+      {
+        "src": "assets/v881/skeletor-fire-3.webp",
+        "box": [
+          1152,
+          315,
+          1536,
+          630
+        ],
+        "size": [
+          384,
+          315
+        ]
+      }
+    ],
+    "special": [
+      {
+        "src": "assets/v881/skeletor-special-0.webp",
+        "box": [
+          0,
+          630,
+          384,
+          940
+        ],
+        "size": [
+          384,
+          310
+        ]
+      }
+    ],
+    "projectile": [
+      {
+        "src": "assets/v881/skeletor-projectile-0.webp",
+        "box": [
+          590,
+          690,
+          800,
+          835
+        ],
+        "size": [
+          210,
+          145
+        ]
+      }
+    ],
+    "jump": [
+      {
+        "src": "assets/v881/skeletor-jump-0.webp",
+        "box": [
+          0,
+          940,
+          384,
+          1229
+        ],
+        "size": [
+          384,
+          289
+        ]
+      },
+      {
+        "src": "assets/v881/skeletor-jump-1.webp",
+        "box": [
+          384,
+          880,
+          768,
+          1229
+        ],
+        "size": [
+          384,
+          349
+        ]
+      },
+      {
+        "src": "assets/v881/skeletor-jump-2.webp",
+        "box": [
+          768,
+          875,
+          1152,
+          1229
+        ],
+        "size": [
+          384,
+          354
+        ]
+      },
+      {
+        "src": "assets/v881/skeletor-jump-3.webp",
+        "box": [
+          1152,
+          940,
+          1536,
+          1229
+        ],
+        "size": [
+          384,
+          289
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,7 @@
+C-Team v1551
+- Display active alternate names, portraits, stats, and move labels in the Morph Up selection; sort by displayed name, keep base IDs.
+- Show per-teammate remaining special charges on the No Questions health HUD.
+- Deduct 50 points per ordinary damaging hit; direct hazards retain their specified point cost and also drain HP.
+- Permanent alternate costumes do not receive a temporary Morph Up shield. Genuine alternate Morph Ups retain protection.
+- Golduck restores only fallen teammates, up to three per board, while selected and alive.
+- Lord Vader's troopers follow him during the existing five-second summon.

@@ -1,0 +1,1 @@
+Eight selective transparent WebP assets derived from the user-supplied Kanye + Yoshi sheet: idle, walk, spit-egg body without egg/particles, jump, ground pound, hurt, portrait, and tongue tip. Tongue stem is drawn and animated in code. No full source sheets included.

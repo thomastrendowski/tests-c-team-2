@@ -1,0 +1,276 @@
+{
+  "unlocks": [
+    {
+      "key": "maul620",
+      "starter": false,
+      "level": "lava"
+    },
+    {
+      "key": "grinch",
+      "starter": true,
+      "level": null
+    },
+    {
+      "key": "leroy",
+      "starter": true,
+      "level": null
+    },
+    {
+      "key": "mkShang",
+      "starter": false,
+      "level": "office"
+    },
+    {
+      "key": "pridelands",
+      "starter": true,
+      "level": null
+    },
+    {
+      "key": "bride",
+      "starter": true,
+      "level": null
+    }
+  ],
+  "grid": {
+    "scroll": true,
+    "lastBottom": 688.859375,
+    "bodyBottom": 743,
+    "lastHeight": 42,
+    "rows": "175.062px 175.062px 175.062px 175.062px 175.062px 175.062px"
+  },
+  "nav": {
+    "sounds": [
+      {
+        "kind": "menuMove"
+      },
+      {
+        "kind": "menuMove"
+      }
+    ]
+  },
+  "box": {
+    "locked": {
+      "poop": true,
+      "red": false
+    },
+    "unlocked": {
+      "poop": false,
+      "red": true
+    },
+    "coinAudio": [
+      "file:///workspace/scratch/daf1804611be/game/Game/assets/v765/box-coin.mp3"
+    ]
+  },
+  "grease": {
+    "before": 1060,
+    "after": 1066,
+    "vx": 360,
+    "hp": [
+      16,
+      20,
+      20
+    ],
+    "events": [
+      {
+        "kind": "greaseSlip",
+        "dir": 1
+      }
+    ]
+  },
+  "sounds": {
+    "got": true,
+    "voices": [
+      "file:///workspace/scratch/daf1804611be/game/Game/assets/v765/coin-pickup.mp3",
+      "file:///workspace/scratch/daf1804611be/game/Game/assets/v765/storyboard-pickup.mp3",
+      "file:///workspace/scratch/daf1804611be/game/Game/assets/v765/boss-hit.mp3"
+    ]
+  },
+  "attack": {
+    "action": 2,
+    "extra": 1,
+    "stomp": false,
+    "hp": 1,
+    "remaining": 0
+  },
+  "pause": [
+    true,
+    false,
+    true,
+    false
+  ],
+  "chomps": {
+    "outdoors": 3,
+    "old": 0,
+    "cave": 3
+  },
+  "summons": [
+    {
+      "name": "Wednesday Addams",
+      "started": true,
+      "targeted": true,
+      "hp": 2,
+      "held": false,
+      "noTarget": false,
+      "remaining": 1,
+      "after": 1
+    },
+    {
+      "name": "Dora",
+      "started": true,
+      "targeted": true,
+      "hp": 2,
+      "held": false,
+      "noTarget": false,
+      "remaining": 0,
+      "after": 0
+    }
+  ],
+  "errors": [],
+  "failed": [],
+  "allLevels": [
+    {
+      "key": "pridelands",
+      "worldW": 12900,
+      "chefs": 0,
+      "noids": 0
+    },
+    {
+      "key": "gotham",
+      "worldW": 12900,
+      "chefs": 0,
+      "noids": 0
+    },
+    {
+      "key": "waterfall",
+      "worldW": 11700,
+      "chefs": 0,
+      "noids": 0
+    },
+    {
+      "key": "tokoyo",
+      "worldW": 12900,
+      "chefs": 0,
+      "noids": 0
+    },
+    {
+      "key": "goomba",
+      "worldW": 12900,
+      "chefs": 0,
+      "noids": 0
+    },
+    {
+      "key": "mountain",
+      "worldW": 12900,
+      "chefs": 0,
+      "noids": 0
+    },
+    {
+      "key": "playpen",
+      "worldW": 12900,
+      "chefs": 0,
+      "noids": 0
+    },
+    {
+      "key": "wonka",
+      "worldW": 12900,
+      "chefs": 0,
+      "noids": 0
+    },
+    {
+      "key": "space",
+      "worldW": 12900,
+      "chefs": 0,
+      "noids": 0
+    },
+    {
+      "key": "coral",
+      "worldW": 12900,
+      "chefs": 0,
+      "noids": 0
+    },
+    {
+      "key": "jungle",
+      "worldW": 12900,
+      "chefs": 0,
+      "noids": 0
+    },
+    {
+      "key": "desert",
+      "worldW": 12900,
+      "chefs": 0,
+      "noids": 0
+    },
+    {
+      "key": "dazed",
+      "worldW": 11700,
+      "chefs": 0,
+      "noids": 0
+    },
+    {
+      "key": "coonfriends",
+      "worldW": 13177,
+      "chefs": 0,
+      "noids": 0
+    },
+    {
+      "key": "andy",
+      "worldW": 12900,
+      "chefs": 0,
+      "noids": 0
+    },
+    {
+      "key": "pizza",
+      "worldW": 12900,
+      "chefs": 6,
+      "noids": 6
+    },
+    {
+      "key": "spooky",
+      "worldW": 12900,
+      "chefs": 0,
+      "noids": 0
+    },
+    {
+      "key": "sentinel",
+      "worldW": 12900,
+      "chefs": 0,
+      "noids": 0
+    },
+    {
+      "key": "mills",
+      "worldW": 12900,
+      "chefs": 0,
+      "noids": 0
+    },
+    {
+      "key": "meadow",
+      "worldW": 12900,
+      "chefs": 0,
+      "noids": 0
+    },
+    {
+      "key": "snow",
+      "worldW": 18000,
+      "chefs": 0,
+      "noids": 0
+    },
+    {
+      "key": "evergreen",
+      "worldW": 12900,
+      "chefs": 0,
+      "noids": 0
+    },
+    {
+      "key": "lava",
+      "worldW": 12900,
+      "chefs": 0,
+      "noids": 0
+    },
+    {
+      "key": "office",
+      "worldW": 12900,
+      "chefs": 0,
+      "noids": 0
+    }
+  ]
+}

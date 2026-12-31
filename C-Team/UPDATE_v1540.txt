@@ -1,0 +1,1 @@
+v1540: exact-byte deduplication only. Twelve redundant WebP files removed; all original names resolve to byte-identical copies via local asset loader. All distinct sprites, including Harry and Bob, retained. No gameplay or stat changes.

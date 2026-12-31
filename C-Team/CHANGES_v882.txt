@@ -1,0 +1,7 @@
+C-Team v882: Lilo & Stitch aspect ratio correction and supplied hurt sound.
+
+The existing renderer computed destination width from opaque bounds, but drew the complete padded image into that width. This applied an extra horizontal squeeze, strongest in the idle/narrow-pose frames.
+The renderer now uses those same bounds as its source rectangle and preserves one equal X/Y scale. Existing artwork, frame order, character heights, animation timing, attacks and gameplay are retained. The supplied walking sheet is reference only and is not installed as new game artwork.
+Validated the actual draw routine against bounds from all 23 existing Lilo/Stitch walking, jumping and dance frames. Each source/destination aspect ratio matches, with correct anchors and both facing directions. JavaScript syntax and ZIP integrity verified. Browser gameplay remains unverified because local browser access is blocked here.
+
+Added the exact supplied hiiii-stitch MP3 as the shared hurt clip for both Lilo and Stitch, including native playable and Anything Goes supporting paths. Original audio bytes retained.

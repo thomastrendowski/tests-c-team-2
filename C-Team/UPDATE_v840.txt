@@ -1,0 +1,13 @@
+C-Team Playtest v840
+
+Super Bear: Flying Heat Vision now performs a fast pass and fires exactly three laser projectiles, like a TIE fighter pass. Each laser starts at his eye, with eye coordinates matching the current flight pose, and plays the laser sound. Three shots per supporting cast special and three per NYC enemy pass. The flight body itself no longer deals an extra special hit. His punch remains unchanged.
+
+Venom: special is now Web Sling Dash. He leaps up, swings quickly forward around an offscreen web anchor, releases the rope and lands. One pass moves up to 680 pixels in about 1.12 seconds. The web extends past the top of the screen and stays connected to his raised hand. The short fixed-angle web portions of the original sprites are excluded during drawing, so there is only one continuous rope. The swing poses progress once into a landing pose instead of repeatedly cycling. Damage follows actual body contact during the dash. Landing uses the surface at the destination, without snapping to the original height. NYC Venoms use the same motion, land, then shoot their web before the return pass.
+
+Rendering fix: these authored sprites now use their existing body anchors directly, bypassing older drawImage-only foot adjustments that could move the artwork away from the separately drawn hand rope or eye glow.
+
+Both retain five special charges, with no recharge between completed specials. Existing F attacks and nine-fps artwork remain. No new image or audio files were added.
+
+Browser checks: supporting cast and enemy Super Bear fire three shots per pass; Venom travels forward, releases and lands; opposite-direction specials work; five charges succeed and a sixth is rejected for each. No runtime errors reported in these checks. See VALIDATION_v840.json.
+
+Extract the ZIP before opening Start_Local_Test.html.

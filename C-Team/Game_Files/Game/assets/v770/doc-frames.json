@@ -1,0 +1,97 @@
+{
+  "idle": [
+    {
+      "anchorX": 48,
+      "footY": 144,
+      "bodyHeight": 140
+    },
+    {
+      "anchorX": 48,
+      "footY": 144,
+      "bodyHeight": 140
+    },
+    {
+      "anchorX": 48,
+      "footY": 144,
+      "bodyHeight": 140
+    },
+    {
+      "anchorX": 48,
+      "footY": 144,
+      "bodyHeight": 140
+    }
+  ],
+  "walk": [
+    {
+      "anchorX": 74,
+      "footY": 134,
+      "bodyHeight": 140
+    },
+    {
+      "anchorX": 59,
+      "footY": 133,
+      "bodyHeight": 140
+    },
+    {
+      "anchorX": 58,
+      "footY": 134,
+      "bodyHeight": 140
+    },
+    {
+      "anchorX": 46,
+      "footY": 134,
+      "bodyHeight": 140
+    }
+  ],
+  "jump": [
+    {
+      "anchorX": 93,
+      "footY": 143,
+      "bodyHeight": 140
+    },
+    {
+      "anchorX": 93,
+      "footY": 143,
+      "bodyHeight": 140
+    }
+  ],
+  "punch": [
+    {
+      "anchorX": 69,
+      "footY": 127,
+      "bodyHeight": 140
+    },
+    {
+      "anchorX": 63,
+      "footY": 133,
+      "bodyHeight": 140
+    },
+    {
+      "anchorX": 93,
+      "footY": 128,
+      "bodyHeight": 140
+    }
+  ],
+  "throw": [
+    {
+      "anchorX": 69,
+      "footY": 127,
+      "bodyHeight": 140
+    },
+    {
+      "anchorX": 57,
+      "footY": 128,
+      "bodyHeight": 140
+    },
+    {
+      "anchorX": 93,
+      "footY": 128,
+      "bodyHeight": 140
+    },
+    {
+      "anchorX": 64,
+      "footY": 133,
+      "bodyHeight": 140
+    }
+  ]
+}

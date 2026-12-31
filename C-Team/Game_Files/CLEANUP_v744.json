@@ -1,0 +1,57 @@
+{
+  "removed": [
+    {
+      "file": "Game/js/controls-v741.js",
+      "bytes": 8322,
+      "reason": "Retired controls version with no HTML or JavaScript reference."
+    },
+    {
+      "file": "Game/js/controls-v739.js",
+      "bytes": 8322,
+      "reason": "Retired controls version with no HTML or JavaScript reference."
+    },
+    {
+      "file": "Game/js/controls-v736.js",
+      "bytes": 8322,
+      "reason": "Retired controls version with no HTML or JavaScript reference."
+    },
+    {
+      "file": "Game/js/controls-v738.js",
+      "bytes": 8322,
+      "reason": "Retired controls version; remaining references vanished with other retired versions."
+    },
+    {
+      "file": "Game/js/controls-v737.js",
+      "bytes": 8322,
+      "reason": "Retired controls version; remaining references vanished with other retired versions."
+    },
+    {
+      "file": "Game/js/controls-v743.js",
+      "bytes": 8322,
+      "reason": "Retired controls version; remaining references vanished with other retired versions."
+    },
+    {
+      "file": "Game/js/controls-v742.js",
+      "bytes": 8322,
+      "reason": "Retired controls version; remaining references vanished with other retired versions."
+    },
+    {
+      "file": "Game/js/controls-v734.js",
+      "bytes": 8293,
+      "reason": "Retired controls version; remaining references vanished with other retired versions."
+    },
+    {
+      "file": "Game/js/controls-v735.js",
+      "bytes": 8293,
+      "reason": "Retired controls version; remaining references vanished with other retired versions."
+    },
+    {
+      "file": "Game/js/controls-v740.js",
+      "bytes": 8322,
+      "reason": "Retired controls version; remaining references vanished with other retired versions."
+    }
+  ],
+  "bytesRemoved": 83162,
+  "kept": "Live monster sprites and dynamically referenced sprite packs were retained. The original green swamp creature is now also reused by The Thing. Exact duplicate embedded image literals total only 5080 bytes; avoided an extra loader for negligible savings. ZIP uses maximum lossless compression.",
+  "packageRule": "Retired controls versions are excluded from the deliverable archive; controls-v744.js is the sole controls entrypoint."
+}

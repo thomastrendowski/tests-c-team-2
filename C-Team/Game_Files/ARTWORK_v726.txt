@@ -1,0 +1,53 @@
+THE C-TEAM v726 ARTWORK
+
+Generated with the built-in image-generation tool, then cropped/resized and
+encoded as WebP for the game. No external image API or CLI generation was used.
+
+Final assets:
+Game/assets/v726/griffin-room.webp (1200 x 540, opaque WebP)
+Game/assets/v726/stewie-portal.webp (413 x 340, transparent WebP)
+
+Background prompt:
+Use case: stylized-concept. Asset type: finished background image for an
+existing 2D side-scrolling pixel-art platform game. Create a wide 2.22:1
+panorama of the Griffin family's living room from Family Guy in Quahog.
+Recognizable purple/lavender three-seat couch against warm cream walls,
+framed sailboat/landscape picture above couch, side table and standing lamp,
+small old CRT television on a wooden stand toward the right, a simple window
+or doorway on the left. NO PEOPLE OR CHARACTERS. NO PORTAL OR TIME MACHINE:
+that will be a separate foreground sprite. Match the supplied game
+screenshot's richly shaded colorful retro 16-bit/32-bit game background style:
+visible clean pixel clusters, dark crisp edges, textured upholstery and wood,
+warm readable lighting, professionally painted game asset. Do not draw like
+simple flat geometric browser canvas shapes. Composition is a flat front-on
+side-view stage, NO isometric perspective, no oblique room corner, no depth
+corridor. Furnishings sit behind a clear unobstructed walking strip. The
+horizontal walkable floor boundary must be exactly at 87.4 percent down the
+image; a brown carpet/wood floor extends across the remaining bottom 12.6
+percent. Furniture bottom edges sit just above this baseline. Leave both
+leftmost and rightmost 15 percent of the stage open for separate portal
+sprites. Entire frame filled by the room, no outer border, no title, no
+labels, no HUD, no text or watermark. Wide landscape image, preferably
+1800x810.
+
+Portal prompt:
+Use case: stylized-concept. Asset type: one standalone foreground sprite for
+a 2D side-scrolling game. Create Stewie Griffin's eccentric time-travel portal
+machine, matching the richly shaded retro pixel-art living-room background
+just shown. A compact walk-through sci-fi portal booth with a tall
+oval/circular turquoise glowing doorway in a cream-and-teal metal frame,
+sturdy low platform under the doorway, visible copper wires, small gears and
+a cable connected to a little control console on its right with buttons and
+a green screen. The doorway must be large enough for a game character to
+walk into, not a handheld device. Front view, almost perfectly flat
+side-scroller view; visible subtle depth only on metal edges. Professionally
+drawn detailed sprite with crisp dark outlines, clean pixel clusters,
+highlights and grounded solid proportions; not simplistic geometric code
+shapes. Strong silhouette, all parts connected to one compact machine; a
+little red status light. Make the entire machine visible with 5 percent clear
+margin around every edge, feet and cables not cropped. NO people, NO Stewie
+character, NO room, NO scenery, NO floor plane, NO cast shadow extending beyond
+the machine. Actual TRANSPARENT background, preserve clean alpha including
+around wires, no white rectangle or checkerboard. No title, labels, text or
+watermark. One machine only, not a sprite sheet. Sprite should be usable at
+around 150 pixels tall in-game.

@@ -1,0 +1,25 @@
+C-Team v884
+
+- Wonder Woman uses the supplied run, melee and shield-dash poses as lossless WebP frames. No lasso animation is installed.
+- Fixed the walking renderer that ignored her NPC animation clock. The actual movement controller now advances all seven supplied run poses.
+- Shield Dash advances through its first four poses, holds pose four until the dash stops, and travels at 1800 px/s (three times its former speed). The attack retains its profile-based travel range.
+- Local Test starts with Wonder Woman unlocked and suppresses unlock award popups. Normal Story unlocks her by defeating Wonder Woman in ¡Vámonos! Jungle; existing Jungle completion also remains valid.
+- The supplied Wonder Woman MP3 plays on character selection.
+- Superman and Green Lantern use explicit sprite bounds and ground anchors, avoiding file:// canvas-read fallback margins. Their standing/walking/attack bodies retain a consistent 96-pixel display height.
+- Green Lantern cycles all six attack poses and releases the new WebP energy bolt on the last pose. It uses Ganon's actual magic attack sound, not the generic fire sound.
+- Justice League Unite's Batman uses his Supporting Cast run and throw frames with an independent clock. Green Lantern walks in, stops, cycles his cast frames, releases on the last frame and runs out. Both helpers stand flush to the cast's ground line.
+- Superman's overhead eye lasers always aim downward toward enemies or the ground. Supporting Cast Superman also fires downward.
+- Manually removed a detached piece of the neighboring cape from Hamburglar's second throw frame. All other character pixels and all 13 Hamburglar frame dimensions are preserved. His portrait now points to a physical WebP, and throw-frame indices are clamped to valid poses.
+
+VERIFICATION
+11 focused v884 checks passed, including actual movement-driven frame cycling, fast-dash velocity and pose hold, Local Test startup, normal Story boss unlock, Ganon sound routing, last-frame projectile release, helper animation and grounding, downward lasers and Hamburglar cleanup.
+Prior 24-board/42-Morph roster and combat checks, team switching, Morph stats and Lilo/Stitch aspect checks passed.
+Existing asset files, embedded image payloads and main menu background remain byte-for-byte unchanged. New supplied Wonder Woman frame pixels are preserved exactly in WebP crops.
+These are Node controller/draw-command simulations and pixel audits, not a full browser gameplay playthrough.
+
+NEW PROJECTILE ART
+Asset: Game_Files/Game/assets/v884/lantern-energy.webp
+Generated with the built-in image generator, then losslessly encoded as WebP.
+Final prompt: Keep the emerald pixel-art projectile and white-green core; remove large white/gray fog, haze, outer light rays and background smears; fully transparent margins; one compact green energy bolt pointing right with crisp edges and restrained green glow.
+
+Launch Start_Game.html for the normal game or Start_Local_Test.html for the isolated unlocked test save.

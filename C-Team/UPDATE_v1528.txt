@@ -1,0 +1,8 @@
+C-Team v1528: Trophy Case alternate forms
+- 31 unique thresholds, one at each trophy count from 1 to 31.
+- Trophy Case > Alternative Forms: equip or unequip earned skins; one per base fighter.
+- Existing trophy saves count immediately. Invalid saved skin selections are discarded.
+- Alternate appearances preserve base combat identity, statistics and hurt sounds. Existing variant art is reused. Clayface's single alternate rotates Catwoman / Poison Ivy on hits.
+- Supporting Cast menus and Anything Goes selection exclude the transferred alternate entries; scripted encounters retain access to their original assets.
+- No new standalone fighter slots or new image files.
+QA: JS syntax, unlock thresholds, equip exclusivity, saved unlock migration, locked selection fallback, roster filters, Trophy Case tab, and referenced asset existence tested using Node VM. Live browser gameplay not verified; alternate art and animation alignment may require visual tuning. Base combat effects and audio are retained where variants have incompatible combat kits.

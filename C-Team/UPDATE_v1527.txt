@@ -1,0 +1,13 @@
+C-Team v1527
+- Yoda's Mace companion assist interval doubles from 3.6 to 7.2 seconds; ordinary Yoda attack recharge is doubled without changing star ratings.
+- Supporting-only Lord Vader Before Lava deploys three existing Stormtroopers for five seconds; one blaster shot each, existing Force Push preserved.
+- The Coon: actual normal attack invokes the four-frame claw slash; special is the dash.
+- Symbiote Spidey: opaque-body-based sizing and foot alignment. JaMarcus Russell, God Emperor Doom, Emperor Palpatine and Christmas Wolverine: ground alignment.
+- Poison Ivy jump rendered at 1/1.1 of former size. Catwoman uses one jump pose.
+- Mace Windu & Yoda uses Mace's native attack and special paths.
+- Emperor Palpatine keeps Force Lightning and summons two TIE fighters for his special, including in lava.
+- Pirate Eric Cartman UI and encounter name updated.
+- Shrek & Donkey supporting cast unlocks after Office Hours. Shrek keeps his ordinary kit; Donkey follows and performs a short damaging lunge every ten seconds. Existing Shrek and Donkey art is reused.
+- Knuckles: supplied WebP jump image, normal Pizza Toss retained, Amy-style sparkle dash special. Amy supporting version uses native hammer and its four sprite frames.
+- All newly added art is WebP. Automated VM tests in QA/probe1527.cjs; not a full browser playthrough.
+- Donkey Kong OG: supplied WebP jump sprite. Barrel Roll stays the regular attack. Special burrows, emerges mounted on Rambi, uses the existing Rambi attack for ten seconds, and returns to OG. The special must start on solid ground.

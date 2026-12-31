@@ -1,0 +1,64 @@
+const fs=require('fs'),vm=require('vm'),assert=require('assert'),path=require('path');
+const source=fs.readFileSync(process.argv[2]||path.join(__dirname,'../Game_Files/Game/js/cteam-v664.js'),'utf8');
+const S={player:{x:1000,y:350,w:45,h:96,active:true,onGround:true,facing:1},playerCount:1,groundY:500,levelKey:'dazed',screen:'play',worldW:2000,platforms:[]};
+const P={route:{mode:'underground'}},save={completed:{}},no=()=>{},result={sounds:[],slashes:0,pushes:0};
+const W={__CT611_PIPE__:P,__CT586__:{npcFire:no,npcDraw:no,catalog:()=>[]},__CT619__:{rows:()=>[]},__CT669__:{guestFire:no,guestDraw:no,guestHandles:no},__CT620__:{sound:(...a)=>result.sounds.push(a),slash:()=>result.slashes++,forcePush:()=>result.pushes++,waves:[]},__CT733__:{drawEntity:no},__CT611_GUESTS__:[],__CT679__:{map:{}},CTEAM_FACTS719:{guest:{}},__CT710__:{metadata:no},__CT708__:{wrapActivate:f=>W.activate=f(no),account:()=>({remaining:1}),consume:no},__V461_DOSSIER_QA__:{readCopy:e=>['',e.body],names:()=>({supporting:W.__CT619__.rows().map(r=>r.name)})},__CT1509_STATUS__:{ready:true},__CT880_STATS__:{seconds:()=>2.5,range:()=>1000},__CT731__:{portal:()=>null},__CT849_AUDIO__:{enter:no,leave:no},__CT712__:{hostileHits:(p,b,seen)=>seen.add(S.player)},__CT743__:{configure:no},__CT553__:{save:()=>save,persist:no},__CT601__:{hurt:()=>true},__CT1410__:{actions:new Map()},__CT771__:{abilityLabels:()=>['','']},__CT1471__:{attacks:new Map()},__CT1503_LINK__:{casts:new Map()},__CT720__:{rechargeSeconds:p=>p._ct586NPC.key==='link1503'?6.5:4.5},__CT874__:{enabled:()=>false}};
+const c=vm.createContext({window:W,STATE:S,S,P,canvas:{width:1000,height:600},V97_JUMP_REL:[0,1.2/1.4],loadSpriteFrames:paths=>paths.map(src=>({src,naturalWidth:100,naturalHeight:100})),__V530_PROFILE_PATHS:{},clamp:(v,a,b)=>Math.max(a,Math.min(v,b)),step:no,buildWorld:no,CHARACTER_NAMES:['Crash Bandicoot'],Image:function(){},DAZED_BG_SRC:'',room:(title,x,w,art,portal)=>({title,x,w,art,portal,enemies:[]}),enemy:(a,name,kind,x,h,hp,extra)=>{const e={name,kind,x,h,hp,maxHp:hp,room:a,...extra};a.enemies.push(e);return e;},ps:()=>[S.player],live:e=>e&&e.hp>0,portalRoom:null,playAudioSafe:no,Audio:function(){},__CTEAM_ASSETS:{},hurtPlayer:()=>true,hurtPlayer2:()=>true,hurtPlayerFromEnvironment:()=>true,v97CooldownRemaining:()=>0,v97SpecialReady:()=>true,v97UpdateOneHUD:no,v97UpdateSpecialHUD:no,console,document:{getElementById:()=>null}});
+function run(from,to){const start=source.indexOf(from),end=source.indexOf(to,start+from.length);assert(start>=0&&end>start,from);vm.runInContext(source.slice(start,end),c);}
+run('// v1517: Luke uses','// v1520: explicit sprite');
+const L=W.__CT1517_LUKE__;assert.equal(L.walk.length,4);assert.equal(L.attack.length,6);assert.equal(L.force.length,2);
+assert.equal(W.__CT619__.rows().filter(e=>e.key==='luke1517').length,1);assert.equal(W.__CT586__.catalog().filter(e=>e.key==='luke1517').length,1);assert(W.__CT1509_STATUS__.ready);
+run('function createDagobah1512(){','function tickDagobahEnemy1512(');
+const world=vm.runInContext('createDagobah1512()',c),a=c.portalRoom;
+assert.equal(world.worldW,2000);assert.equal(a.enemies.map(e=>e.name).join(','),'Poppy,Luke Skywalker,Yoda');assert.equal(a.enemies[1].hp,3);assert.equal(a.enemies[2].hp,4);assert(a.middle.disabled);assert(a.enemies[1].hidden);assert.equal(a.middle.y,535);assert.equal(a.banks[0].x,0);assert.equal(a.banks[2].x+a.banks[2].w,2000);
+S.player.y=334;S.player.x=300;
+c.liftDagobah1512(a.switches[0]);for(let i=0;i<10;i++)c.tickDagobah1512(a,.1);assert.equal(a.middle.y,422);assert(!a.middle.disabled);assert.equal(a.logs.length,0);assert.equal(world.platforms.length,3);assert(a.last.disabled);assert(a.enemies[2].hidden);c.liftDagobah1512(a.switches[1]);for(let i=0;i<10;i++)c.tickDagobah1512(a,.1);assert(!a.last.disabled);assert.equal(a.last.y,430);
+let luke=a.enemies[1];luke.hidden=false;luke.facing=1;assert(L.start(luke,false,true));const lx=luke.x;for(let i=0;i<5;i++)L.enemyTick(luke,L.frameTime,800,1250,422);assert(Math.abs(luke.y-(422-luke.h))<.001);assert(luke.x>lx);const landedX=luke.x;for(let i=0;i<2;i++)L.enemyTick(luke,L.frameTime/2,800,1250,422);assert(Math.abs(luke.y-(422-luke.h))<.001);assert.equal(luke.x,landedX);
+while(L.acts.has(luke))L.enemyTick(luke,.1,800,1250,422);assert(L.start(luke,true,true));for(let i=0;i<3;i++)L.enemyTick(luke,.1,800,1250,422);assert.equal(W.__CT620__.waves.length,1);
+run('// v1518: attack recharge',"\n})();\n\n(()=>{const style=document.createElement('style')");
+const C=W.__CT1518_RECHARGE__,p=S.player;
+for(const key of ['cap1471','link1503','thor1471']){
+ p._ct586NPC={key};const map=key==='link1503'?W.__CT1503_LINK__.casts:W.__CT1471__.attacks;
+ assert(C.ready(p));map.set(p,{special:false});C.begin(p);assert(!C.ready(p));C.tick(.5);assert(C.timer(p).active);map.delete(p);C.tick(.05);assert(!C.timer(p).active);assert(C.timer(p).left===C.timer(p).total);assert(!C.ready(p));C.tick(C.timer(p).total);assert(C.ready(p));
+}
+p._ct586NPC.key='cap1471';W.__CT1471__.attacks.set(p,{special:true});C.shield(p,.5);assert(C.protectedDash(p));assert.equal(c.hurtPlayer(),false);assert.equal(W.__CT601__.hurt(p),false);C.tick(.1);W.__CT1471__.attacks.delete(p);C.tick(.25);assert(C.protectedDash(p));C.tick(.25);assert(!C.protectedDash(p));assert.equal(c.hurtPlayer(),true);
+run('// v1516: canonical labels','// v1516: all 32');
+for(const e of [{type:'playable',row:0,body:''},{type:'morph',choice:{name:'Test',attackName:'Beam',extraPowerName:'Blast'},body:''},{type:'morph',choice:{name:'Test'},body:'ATTACK: Beam SPECIAL: Blast'}])assert(/ATTACK:\s*\S[\s\S]*SPECIAL:\s*\S/.test(W.__V461_DOSSIER_QA__.readCopy(e)[1]));
+console.log('PASS Luke registration, source frame count, Dagobah lift, uppercut, charge timer lifecycle, dash immunity and dossier labels');
+const states=new Map(),events=[],bursts=[],boss={x:340,y:420,w:50,h:80,hp:3,name:'Test midboss'},regular={x:950,y:420,w:40,h:80,hp:1};
+const targets=new Map([['mid',{e:boss,boss:true}],['regular',{e:regular,boss:false}]]);let spent=0,finished=0,normalHits=0;
+Object.assign(c,{states,events,bursts,Q:{killRegular:q=>q.e.hp=0},SFX:{boom:no},live:e=>e&&e.hp>0,is:()=>true,v1358CombatTargets:()=>targets,v1343BossPresent:()=>true,v1358AttackAllowed:()=>true,v1358CombatHit:(e)=>{e.hp--;normalHits++;return true;},rectsOverlap:(a,b)=>a.x<b.x+b.w&&a.x+a.w>b.x&&a.y<b.y+b.h&&a.y+a.h>b.y,basicEnemyBox:e=>e});
+W.__CT841_VISIBLE__=()=>true;W.__V521_QA__={sounds:{magic:''}};W.__CT1474_FINISH__={eligible:e=>e===boss,midboss:e=>{e.hp=0;finished++;return true;}};
+W.__CT708__.account=()=>({key:'skeletor',remaining:5});W.__CT708__.consume=()=>spent++;
+S.player.x=300;S.player.y=400;
+run('function unlock(a){','function staleCaptures()');
+let a1={account:{key:'skeletor'},dir:1,id:'test'};states.set(p,a1);c.landing(p,a1);assert.strictEqual(a1.target,boss);c.tick(p,.26,{});assert.equal(a1.phase,'control');assert.equal(spent,1);c.tick(p,.1,{jumpEdge:true});assert.equal(boss.hp,0);assert.equal(finished,1);assert.equal(regular.hp,1);assert(!states.has(p));
+boss.hp=3;W.__CT1474_FINISH__.eligible=()=>false;let a2={account:{key:'skeletor'},dir:1,id:'test2'};states.set(p,a2);c.landing(p,a2);c.tick(p,.26,{});assert.equal(boss.hp,2);assert.equal(finished,1);assert.equal(normalHits,1);assert.equal(spent,2);
+Object.assign(c,{flamingoPlacementActive:()=>true,flamingoSurfaces:()=>({moving:[]}),flamingoSupport:()=>true,flamingoSpots:()=>[{x:900,y:470,w:26,h:26,collected:false}],pickFlamingoSpot:(spots,x,occupied)=>spots.find(s=>!occupied.some(o=>o.x===s.x)),v552FlamingoGoal:()=>6});
+S.levelKey='pridelands';S.collected=5;S.carrots=[];run('function repairFlamingoLocations(){','(()=>{\n let elapsed=0;');
+c.repairFlamingoLocations();assert.equal(S.carrots.length,1);assert.equal(S.collected,5);c.repairFlamingoLocations();assert.equal(S.carrots.length,1);
+
+// Bubble ownership: swapping in either direction does not transfer the bubble to another slot.
+S.p1ActiveIndex=0;S.p1Team=[0,1,2];S.player._ct572Red=true;
+const swap=(side=1,dir=1)=>{S.p1ActiveIndex=(S.p1ActiveIndex+dir+3)%3;delete S.player._ct572Red;return true;};
+c.switchPlayerCharacter=swap;W.__CT764_SWAP__={cycle:swap};W.__CT763_SWAP__={back:side=>swap(side,-1)};
+run('// v1519: red bubble ownership','// v1518: attack recharge');
+c.switchPlayerCharacter(1);assert(!p._ct572Red);W.__CT763_SWAP__.back(1);assert(p._ct572Red);
+delete p._ct572Red;W.__CT764_SWAP__.cycle(1);W.__CT763_SWAP__.back(1);assert(!p._ct572Red);
+run('function advanceBarrel(a,q,dt){',' function tickBarrel(a,dt){');
+const ledges=[{x:0,w:800,y:200}],barrel=()=>({row:0,x:100,y:188,dir:1,angle:0,falling:false,vy:0});
+let dk=barrel(),jungle=barrel();c.advanceBarrel({dk:{},ledges},dk,.1);c.advanceBarrel({ledges},jungle,.1);
+assert(Math.abs((dk.x-100)/(jungle.x-100)-.72)<1e-8);
+const progression=fs.readFileSync(path.join(path.dirname(process.argv[2]||path.join(__dirname,'../Game_Files/Game/js/cteam-v664.js')),'cteam-v720-progression.js'),'utf8');
+const save2={powerUp720:{version:1,earned:['morphPower1','morphPower2','morphExtra1','red'],milestones:{a:'morphPower1',b:'morphPower2',c:'morphExtra1',d:'red'}}};
+const B={state:{screen:'play'},names:[],stats:()=>({}),rows:()=>[]};const pc=vm.createContext({B,window:{__CT553__:{save:()=>save2,persist:()=>true}}});
+const progTop=progression.slice(progression.indexOf('const S=B.state'),progression.indexOf('let morphRows853'));
+const chargeCode=progression.match(/function regularCharges\(max\)\{[^}]+\}/)[0];
+vm.runInContext(progTop+';'+chargeCode+';globalThis.qa={ids,cards,data,has,current,regularCharges,morphUses,available:()=>{}};',pc);
+const U=pc.qa,d=U.data();assert.equal(d.version,2);assert.equal(d.earned.length,3);assert(!d.milestones.b);assert.equal(U.ids.length,12);assert.equal(U.ids[7],'red');assert.equal(U.ids[8],'morphPower1');
+d.earned=[];assert.equal(U.current({range:5}).range,1);assert.equal(U.current({range:2}).range,.25);assert.equal(U.regularCharges(5),1);assert.equal(U.morphUses(),2);
+d.earned=['range','extra','morphExtra1'];assert.equal(U.current({range:5}).range,3);assert.equal(U.regularCharges(5),3);assert.equal(U.morphUses(),4);
+d.earned.push('range2','extra2');assert.equal(U.current({range:5}).range,5);assert.equal(U.regularCharges(5),5);assert.equal(U.regularCharges(2),2);
+assert(source.includes("if(S.levelKey==='tokoyo'&&e?.name==='Godzilla'&&e!==S.player&&e!==S.player2)return {name:'Godzilla',mode:'groundPound'"));
+assert(source.includes("if(level==='tokoyo'){const r=oldBossRule1201.apply(this,arguments);return {...r,hp:3"));
+console.log('PASS bubble slot ownership and consumption, DK speed -28% cumulative, upgrade layout, save migration, quarter-star range floor, two-stage special charges, Tokyo boss rules');

@@ -1,0 +1,8 @@
+C-Team v1507
+- Link on foot is now a Morph Up, unlocked on Epic Penultimate Lava Level. Link & Epona remains an independent Supporting Cast character. Existing player spin, five-arrow mounted special and supplied WebP frames retained.
+- Amy Rose restored as a Morph Up with her existing native kit; unlocked on Unhappy Little Accidents (Painting, Level 6), where she appears in the second portal encounter.
+- Morph Up selection grid: eight columns by four rows, with 32 slots.
+- On the lava board only, the former axe bridge challenge is now Fire Temple. Push the stone onto the switch, the iron gate lifts and the provided MP3 plays once. Defeat Link on foot (3 hits), then on Epona (3 hits). Both phases accept action, stomp and charged special hits; mounted arrows travel in straight lines with 3-star recharge (6.5 seconds). The exit portal returns the party to the original outdoor path. As in other isolated challenges, local attacks use challenge-specific hitboxes, rather than running the full outdoor combat simulation.
+- Level 5 and spooky axe bridge encounters unchanged.
+- Link selection uses the provided MP3.
+- Scripted logic and scope checks passed; live browser/controller playtest remains to be done.

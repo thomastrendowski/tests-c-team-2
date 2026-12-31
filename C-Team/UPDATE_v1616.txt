@@ -1,0 +1,13 @@
+v1616
+- Matched Symbiote Spidey's walk and shooting height to idle, retained jump/special/NYC Venom.
+- Office Hours Symbiote Spidey patrols and launches a single straight web per attack, no aerial web swing.
+- Range +1 twice: original maximum retained, base loses one star per unearned stage, 0.5 minimum.
+- Reworked Kansas tornado artwork with animated curved funnel, dust and spiral layers.
+- My Leg!!! flamingos drawn in a single opaque, steady pass.
+- Blooper and Enguarde alternate every five seconds in the reef portal with gentle tracking; Flounder patrols there.
+- Mando & Grogu uses the existing This Is the Way selection clip for hurt.
+- Nami replaces Amy in the final boss lineup and updated cropped storyboard; Sebastian replaces Nami in caves.
+- Flounder patrols below Dory, shoots gently homing bubbles; three added narwhals.
+- Sebastian and Flounder added to supporting cast, unlocked on completing My Leg!!!.
+- Reef wave 1 requires Blooper and Flounder; wave 2 requires Dory and Nemo.
+- All newly added visual files are WebP. JS syntax checked; live browser unavailable in this environment.

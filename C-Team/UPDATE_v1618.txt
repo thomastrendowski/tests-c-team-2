@@ -1,0 +1,6 @@
+v1618
+- Fixed the actual startup exception: the v1616 sea module and opaque flamingo wrapper were appended after the main engine's closing scope. Both now execute inside the engine and can access its private STATE, sprite loader, draw functions, and frame hooks.
+- Enemy update and draw call sites now tolerate an unavailable sea module rather than throwing a second exception.
+- Added a startup check for the actual main catalog, supporting roster, and dossier names. Each new character must occur exactly once with the coral completion unlock before final v1618 title is assigned.
+- All six launchers reference the new v1618 script. Old script removed.
+- Verified source structure via parsing the complete game script, JS syntax, and a scoped harness testing both roster rows, level unlocks, regular enemy setup, enemy update/draw, and both boss swimmer waves. Full browser playtest unavailable.

@@ -1,0 +1,64 @@
+{
+  "errors": [],
+  "secondTree": {
+    "index": 1,
+    "mode": "underground",
+    "roster": [
+      {
+        "name": "Dixie Kong & Rambi",
+        "x": 348,
+        "lane": {
+          "left": 330,
+          "right": 360
+        }
+      },
+      {
+        "name": "Donkey Kong & Rambi",
+        "x": 483,
+        "lane": {
+          "left": 465,
+          "right": 495
+        }
+      },
+      {
+        "name": "Crocodile",
+        "x": 231.86666666666667,
+        "lane": {
+          "left": 220,
+          "right": 240
+        }
+      },
+      {
+        "name": "Crocodile",
+        "x": 648.1333333333332,
+        "lane": {
+          "left": 640,
+          "right": 660
+        }
+      }
+    ],
+    "dk": [
+      {
+        "src": "file:///workspace/scratch/45cbd2fad4a1/game/Game/assets/v751/dk-walk-0.webp",
+        "loaded": 240
+      },
+      {
+        "src": "file:///workspace/scratch/45cbd2fad4a1/game/Game/assets/v751/dk-walk-1.webp",
+        "loaded": 240
+      },
+      {
+        "src": "file:///workspace/scratch/45cbd2fad4a1/game/Game/assets/v751/dk-walk-2.webp",
+        "loaded": 240
+      },
+      {
+        "src": "file:///workspace/scratch/45cbd2fad4a1/game/Game/assets/v751/dk-walk-3.webp",
+        "loaded": 240
+      }
+    ]
+  },
+  "audio": {
+    "soundCount": 2,
+    "sameClip": true,
+    "projectiles": 1
+  }
+}

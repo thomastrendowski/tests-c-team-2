@@ -1,0 +1,5 @@
+v1554 includes every v1553 change.
+- Wardrobe Malfunctions dossier opens at Select a character with a ??? portrait.
+- Locked forms show only ??? in the dropdown and cannot be selected, practiced, or exposed by Previous/Next.
+- Unlocked forms remain fully available. Mystery screen counter shows unlocked / total.
+- Trophy Case costume purchase list is unchanged, allowing informed spending of credits. 

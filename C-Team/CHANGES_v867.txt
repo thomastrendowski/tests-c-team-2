@@ -1,0 +1,15 @@
+C-Team v867
+
+- Isolated Jubilee's firing pose from the neighboring sprite.
+- Replaced Juggernaut's walking and ground-pound art with the supplied sheet across supporting cast, Mystique's summon, and enemies. Ground-pound timing and damage logic retained.
+- Removed remaining unassigned Goomba placeholders from Sentinel Factory, including respawn cleanup.
+- Added Mega Man to the Wolverine and Cyclops room with ANY ATTACK damage rules.
+- Replaced all factory Kool-Aid Man patrols with Jubilee, using her fireworks attack.
+- Added two Christmas Walter White and two Christmas Darth Vader enemies on Misfit Toys platforms, with C blocks nearby. Walter cooks and throws blue candy; enemy Vader walks and swings the candy cane. Supporting cast versions also support Walter's candy attacks and Vader's Force special.
+- Candy projectiles advance through the three supplied blue candy sprites and hold the final frame. Walter uses Share Bear's split/explosion sound; Vader swings use the lightsaber sound and his supporting-cast Force uses the Force sound.
+- Redistributed eligible ground enemies in Mordor, Sentinel Factory, and Misfit Toys while retaining room bosses and platform enemies in their locations.
+- Stored each image payload once in the local-safe embedded image pack. Raster payloads are WebP. Images over 60 KB use quality 90 for alpha artwork or 84 for opaque artwork. Smaller images remain lossless. Dimensions and alpha channels are retained.
+- Removed redundant physical image copies. Existing virtual asset paths remain supported for compatibility. Local HTML startup remains supported.
+- Added fallback lookup for the Tokyo supporting cast roster to prevent a missing catalog entry from aborting that level's build.
+
+Extract the entire ZIP into a new folder, then open Start_Game.html or Start_Local_Test.html.

@@ -1,0 +1,6 @@
+C-Team v1526
+New Supporting Cast entries (unlocked after Office Hours): Maggie (Ray Gun), God Emperor Doom, Christmas Wolverine, Christmas Deadpool & Wolverine, Symbiote Spidey, Emperor Palpatine, JaMarcus Russell, Mace Windu & Yoda.
+Existing supplied Coon and Poison Ivy sheets replace their visual frames. Coon's regular claw slash and special claw dash are separate.
+Maggie inherits Gru's beam kit with a purple ray; Doom uses white electricity; Symbiote uses Venom's web kit; Palpatine uses Professor Chaos lightning; Russell uses Browns QB throws without cycling uniforms. The Christmas duo uses the regular duo combo and Taco Mobile. Mace uses his original lightsaber and Force Push; Yoda is a persistent companion who swings when an enemy is nearby, with a 3.6-second cooldown.
+All new sprite image files are WebP; existing game asset formats are otherwise unchanged.
+Automated profile integration test: QA/probe1526.cjs. This is a headless mock engine test, not a complete interactive playthrough. Solo Christmas Wolverine uses a close-range slash and dash with estimated solo stats rather than a preexisting independently selectable Wolverine stat row.

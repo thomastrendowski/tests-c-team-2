@@ -1,0 +1,7 @@
+v1514 - Tutorial portal completion
+- Removed the bottom Exit Tutorial button and its menu-return dependency.
+- Prioritize tutorial exit Action/Down before character attack handlers.
+- Keep boss, crossing and flamingo checks, save tutorial completion and Cookie Monster unlock, then automatically return to main menu (after acknowledging first-time unlock).
+- Includes v1513 Dagobah fixes.
+- Added trophy #31: THIS Was Your Team?! (Awesomeo, Little Debbie, Li’l Sebastian), awarded only for tutorial completion. Existing tutorial-completion saves receive the trophy retroactively. Updated the Prize Room counter and progress bar.
+- Trophy 31 uses a large gold C emblem in the unlock pop-up, achievement card and trophy cabinet.

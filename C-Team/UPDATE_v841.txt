@@ -1,0 +1,6 @@
+v841 refinements
+Removed stray NYC Green Goblin actors.
+Venom cycles swing frames 0, 1, 2 at 9 fps, holds frame 2, and lands. Later swing frame is unused.
+Super Bear flying charge deals contact damage and has a red whoosh trail. No eye lasers.
+Supporting cast attack entry points and hostile web projectiles require the shooter to be on screen.
+Validation: JS syntax and isolated animation, landing, projectile visibility, and contact damage logic passed. Full browser visual test unavailable in this environment.

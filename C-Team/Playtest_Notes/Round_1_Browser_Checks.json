@@ -1,0 +1,279 @@
+{
+  "report": [
+    {
+      "name": "Deadpool gain routes the played audio and selection uses Hula",
+      "gain": 3,
+      "linkedPlayed": true,
+      "selected": "dance.mp3"
+    },
+    {
+      "name": "Initial APIs and catalog",
+      "ready": true,
+      "captains": 1,
+      "plants": 1,
+      "homer": "The Simpson Family Joins In!"
+    },
+    {
+      "name": "Cereal build and Trix ownership",
+      "bowls": 3,
+      "trix": [
+        1,
+        1,
+        1
+      ],
+      "captainArrays": 5,
+      "captainCopyChoices": [
+        "crunch",
+        "crunch",
+        "crunch",
+        "crunch",
+        "crunch"
+      ],
+      "crunchEnemies": []
+    },
+    {
+      "name": "Cereal update after stale cast",
+      "staleRemoved": true
+    },
+    {
+      "name": "Flamingo active ability restrictions",
+      "idle": true,
+      "attack": false,
+      "surf": false,
+      "dance": false
+    },
+    {
+      "name": "NYC roster and flight only bear",
+      "bearCount": 3,
+      "bearMoves": [
+        "fly"
+      ],
+      "supergirls": 4,
+      "draw": [
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "name": "Special boss one HP and repeated activation",
+      "first": true,
+      "duplicate": false,
+      "hpAfterDuplicate": 5,
+      "sameActivationOtherRoute": false,
+      "next": true,
+      "finalHp": 4
+    },
+    {
+      "name": "Morph health equip and watcher",
+      "ok": true,
+      "afterWatcher": 2,
+      "again": true,
+      "afterEquip": 2,
+      "dead": false
+    },
+    {
+      "name": "Kool Aid walking and dash render",
+      "rendered": [
+        "kool-walk-0.webp",
+        "kool-walk-1.webp",
+        "kool-walk-2.webp",
+        "kool-walk-3.webp"
+      ]
+    },
+    {
+      "name": "Plant and Captain attacks share existing projectile engine",
+      "plantFire": true,
+      "flames": 3,
+      "captainFire": true,
+      "anchors": 3
+    },
+    {
+      "name": "Clayface nearest, copy and hit restore",
+      "choice": "Captain Crunch",
+      "copied": true,
+      "key": "crunch",
+      "restored": true,
+      "rangeExcludes": true
+    },
+    {
+      "name": "Deadpool selection isolation",
+      "event": [
+        {
+          "kind": "characterSelection",
+          "name": "Lilo & Stitch"
+        }
+      ],
+      "actorRestored": true
+    },
+    {
+      "name": "Character switching preserves living morph and lost morph stays lost",
+      "one": true,
+      "two": true,
+      "restoredHP": 2,
+      "noResurrection": true
+    },
+    {
+      "name": "Captain special uses anchors",
+      "ok": true,
+      "anchors": 3
+    },
+    {
+      "name": "Morph depletion through real damage prevents re-equip",
+      "forms": [
+        {
+          "key": "koolaid760",
+          "reEquip": false
+        },
+        {
+          "key": "homerMarge",
+          "reEquip": false
+        },
+        {
+          "key": "supergirl617",
+          "reEquip": false
+        }
+      ]
+    },
+    {
+      "name": "Player two morph switching retains HP",
+      "one": true,
+      "two": true,
+      "hp": 2
+    },
+    {
+      "name": "Clayface actual double jump and damage reversion",
+      "copied": true,
+      "doubleJumpRestored": true,
+      "copiedAgain": true,
+      "damageRestored": true
+    },
+    {
+      "name": "Extended cereal and NYC simulation",
+      "boards": [
+        {
+          "key": "mills",
+          "ok": true,
+          "trix": [
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "key": "meadow",
+          "ok": true
+        }
+      ]
+    },
+    {
+      "name": "Supporting cast catalog uniqueness",
+      "entries": 268,
+      "duplicates": []
+    },
+    {
+      "name": "All boards build, update and draw",
+      "boards": [
+        {
+          "key": "pridelands",
+          "ok": true
+        },
+        {
+          "key": "gotham",
+          "ok": true
+        },
+        {
+          "key": "waterfall",
+          "ok": true
+        },
+        {
+          "key": "tokoyo",
+          "ok": true
+        },
+        {
+          "key": "goomba",
+          "ok": true
+        },
+        {
+          "key": "mountain",
+          "ok": true
+        },
+        {
+          "key": "playpen",
+          "ok": true
+        },
+        {
+          "key": "wonka",
+          "ok": true
+        },
+        {
+          "key": "space",
+          "ok": true
+        },
+        {
+          "key": "coral",
+          "ok": true
+        },
+        {
+          "key": "jungle",
+          "ok": true
+        },
+        {
+          "key": "desert",
+          "ok": true
+        },
+        {
+          "key": "dazed",
+          "ok": true
+        },
+        {
+          "key": "coonfriends",
+          "ok": true
+        },
+        {
+          "key": "andy",
+          "ok": true
+        },
+        {
+          "key": "pizza",
+          "ok": true
+        },
+        {
+          "key": "spooky",
+          "ok": true
+        },
+        {
+          "key": "sentinel",
+          "ok": true
+        },
+        {
+          "key": "mills",
+          "ok": true
+        },
+        {
+          "key": "meadow",
+          "ok": true
+        },
+        {
+          "key": "snow",
+          "ok": true
+        },
+        {
+          "key": "evergreen",
+          "ok": true
+        },
+        {
+          "key": "lava",
+          "ok": true
+        },
+        {
+          "key": "office",
+          "ok": true
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "missing": []
+}

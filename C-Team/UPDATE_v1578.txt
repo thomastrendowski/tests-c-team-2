@@ -1,0 +1,2 @@
+Includes v1577 fixes. First Haunted Hollow portal: Freddy now uses the high repeating Bowser jump pattern from Level 5, while retaining his axe-only defeat rule. Michael Myers patrols the full right-hand platform, reverses at each edge, and pauses to slash nearby players rather than getting stuck chasing beyond the lane.
+After clearing Haunted Hollow’s axe bridge, the outdoor gate no longer forces players to stay on the right. Both directions remain open. Other gates retain their existing rules.

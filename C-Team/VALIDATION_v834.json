@@ -1,0 +1,1155 @@
+{
+  "focused_checks": {
+    "r": {
+      "clay": {
+        "first": true,
+        "second": true,
+        "lockedF": 11.899999999999999,
+        "form": "joker",
+        "remaining": 99,
+        "used": 2,
+        "afterFirstUsed": 2
+      },
+      "psy": {
+        "age": 0.9600000000000007,
+        "worldTime": 0,
+        "frames": [
+          {
+            "width": 25,
+            "height": 38,
+            "car": false
+          },
+          {
+            "width": 25,
+            "height": 38,
+            "car": false
+          },
+          {
+            "width": 25,
+            "height": 38,
+            "car": false
+          }
+        ]
+      },
+      "joker": [
+        "http://localhost:8765/assets/v713/ghostbusters-beam.mp3"
+      ],
+      "zoidberg": {
+        "ok": true,
+        "sounds": [
+          "http://localhost:8765/assets/v713/ghostbusters-beam.mp3"
+        ],
+        "form": "Bender"
+      },
+      "lgm": {
+        "ok": true,
+        "sounds": [
+          "http://localhost:8765/assets/v713/ghostbusters-beam.mp3"
+        ]
+      },
+      "incorrectCarFrames": [],
+      "ahsoka": [
+        {
+          "index": 0,
+          "w": 208,
+          "h": 374,
+          "crop": [
+            12,
+            12,
+            184,
+            350
+          ],
+          "foot": 472,
+          "target": 472,
+          "renderHeight": 89.99999999999999
+        },
+        {
+          "index": 1,
+          "w": 136,
+          "h": 343,
+          "crop": [
+            0,
+            0,
+            136,
+            343
+          ],
+          "foot": 472,
+          "target": 472,
+          "renderHeight": 89.99999999999999
+        },
+        {
+          "index": 2,
+          "w": 213,
+          "h": 375,
+          "crop": [
+            12,
+            12,
+            189,
+            351
+          ],
+          "foot": 472,
+          "target": 472,
+          "renderHeight": 89.99999999999999
+        },
+        {
+          "index": 3,
+          "w": 136,
+          "h": 343,
+          "crop": [
+            0,
+            0,
+            136,
+            343
+          ],
+          "foot": 472,
+          "target": 472,
+          "renderHeight": 89.99999999999999
+        }
+      ]
+    },
+    "errors": []
+  },
+  "roster_F_smoke_test": {
+    "r": [
+      {
+        "row": 69,
+        "name": "Abraham Lincoln: Vampire Hunter",
+        "cars": [],
+        "error": null
+      },
+      {
+        "row": 16,
+        "name": "Ahsoka Tano",
+        "cars": [],
+        "error": null
+      },
+      {
+        "row": 8,
+        "name": "Awesomeo",
+        "cars": [],
+        "error": null
+      },
+      {
+        "row": 91,
+        "name": "Bluey & Bingo",
+        "cars": [],
+        "error": null
+      },
+      {
+        "row": 19,
+        "name": "Bob Ross",
+        "cars": [],
+        "error": null
+      },
+      {
+        "row": 40,
+        "name": "Browns QBs 99\u201326",
+        "cars": [],
+        "error": null
+      },
+      {
+        "row": 80,
+        "name": "Buddy the Elf",
+        "cars": [],
+        "error": null
+      },
+      {
+        "row": 49,
+        "name": "Butters",
+        "cars": [],
+        "error": null
+      },
+      {
+        "row": 10,
+        "name": "Buzz",
+        "cars": [],
+        "error": null
+      },
+      {
+        "row": 39,
+        "name": "Chuck Norris",
+        "cars": [],
+        "error": null
+      },
+      {
+        "row": 94,
+        "name": "Clayface",
+        "cars": [],
+        "error": null
+      },
+      {
+        "row": 79,
+        "name": "Colonel Sanders",
+        "cars": [],
+        "error": null
+      },
+      {
+        "row": 60,
+        "name": "Cookie Monster",
+        "cars": [],
+        "error": null
+      },
+      {
+        "row": 82,
+        "name": "Cruella de Vil",
+        "cars": [],
+        "error": null
+      },
+      {
+        "row": 45,
+        "name": "Daenerys",
+        "cars": [],
+        "error": null
+      },
+      {
+        "row": 62,
+        "name": "Darth Vader",
+        "cars": [],
+        "error": null
+      },
+      {
+        "row": 4,
+        "name": "Deadpool & Wolverine",
+        "cars": [],
+        "error": null
+      },
+      {
+        "row": 36,
+        "name": "Donkey + Dragon",
+        "cars": [],
+        "error": null
+      },
+      {
+        "row": 22,
+        "name": "Dora",
+        "cars": [],
+        "error": null
+      },
+      {
+        "row": 89,
+        "name": "Dr. Octopus",
+        "cars": [],
+        "error": null
+      },
+      {
+        "row": 61,
+        "name": "Dr. Robotnik",
+        "cars": [],
+        "error": null
+      },
+      {
+        "row": 46,
+        "name": "Dr. Trendowski",
+        "cars": [],
+        "error": null
+      },
+      {
+        "row": 11,
+        "name": "Eeyore",
+        "cars": [],
+        "error": null
+      },
+      {
+        "row": 86,
+        "name": "Forrest Gump",
+        "cars": [],
+        "error": null
+      },
+      {
+        "row": 64,
+        "name": "Ganon",
+        "cars": [],
+        "error": null
+      },
+      {
+        "row": 21,
+        "name": "Godzilla",
+        "cars": [],
+        "error": null
+      },
+      {
+        "row": 54,
+        "name": "Granny",
+        "cars": [],
+        "error": null
+      },
+      {
+        "row": 20,
+        "name": "Grimace",
+        "cars": [],
+        "error": null
+      },
+      {
+        "row": 52,
+        "name": "Groundskeeper Willie",
+        "cars": [],
+        "error": null
+      },
+      {
+        "row": 18,
+        "name": "Hank Hill",
+        "cars": [],
+        "error": null
+      },
+      {
+        "row": 66,
+        "name": "Harley Quinn",
+        "cars": [],
+        "error": null
+      },
+      {
+        "row": 28,
+        "name": "Harry Vanderspiegel",
+        "cars": [],
+        "error": null
+      },
+      {
+        "row": 44,
+        "name": "Hermey & Rudolph",
+        "cars": [],
+        "error": null
+      },
+      {
+        "row": 87,
+        "name": "Kanye + Yoshi",
+        "cars": [],
+        "error": null
+      },
+      {
+        "row": 88,
+        "name": "Katniss + My Little Pony",
+        "cars": [],
+        "error": null
+      },
+      {
+        "row": 78,
+        "name": "Lara Croft",
+        "cars": [],
+        "error": null
+      },
+      {
+        "row": 76,
+        "name": "Li'l Sebastian",
+        "cars": [],
+        "error": null
+      },
+      {
+        "row": 92,
+        "name": "Lilo & Stitch",
+        "cars": [],
+        "error": null
+      },
+      {
+        "row": 55,
+        "name": "Little Debbie",
+        "cars": [],
+        "error": null
+      },
+      {
+        "row": 24,
+        "name": "Little Green Man",
+        "cars": [],
+        "error": null
+      },
+      {
+        "row": 33,
+        "name": "Lucky",
+        "cars": [],
+        "error": null
+      },
+      {
+        "row": 53,
+        "name": "Maggie",
+        "cars": [],
+        "error": null
+      },
+      {
+        "row": 12,
+        "name": "Meg",
+        "cars": [],
+        "error": null
+      },
+      {
+        "row": 9,
+        "name": "Michael Jackson",
+        "cars": [],
+        "error": null
+      },
+      {
+        "row": 0,
+        "name": "Michael Scott",
+        "cars": [],
+        "error": null
+      },
+      {
+        "row": 71,
+        "name": "Mike Tyson",
+        "cars": [],
+        "error": null
+      },
+      {
+        "row": 6,
+        "name": "Minion",
+        "cars": [],
+        "error": null
+      },
+      {
+        "row": 70,
+        "name": "Motaro",
+        "cars": [],
+        "error": null
+      },
+      {
+        "row": 57,
+        "name": "Mrs. Butterworth",
+        "cars": [],
+        "error": null
+      },
+      {
+        "row": 17,
+        "name": "Ms. Frizzle",
+        "cars": [],
+        "error": null
+      },
+      {
+        "row": 72,
+        "name": "Mulan & Mushu",
+        "cars": [],
+        "error": null
+      },
+      {
+        "row": 34,
+        "name": "Mystique",
+        "cars": [],
+        "error": null
+      },
+      {
+        "row": 26,
+        "name": "Nala",
+        "cars": [],
+        "error": null
+      },
+      {
+        "row": 83,
+        "name": "Nami",
+        "cars": [],
+        "error": null
+      },
+      {
+        "row": 27,
+        "name": "Oompa Loompa",
+        "cars": [],
+        "error": null
+      },
+      {
+        "row": 85,
+        "name": "Oprah",
+        "cars": [],
+        "error": null
+      },
+      {
+        "row": 65,
+        "name": "Optimus Prime",
+        "cars": [],
+        "error": null
+      },
+      {
+        "row": 2,
+        "name": "Patrick",
+        "cars": [],
+        "error": null
+      },
+      {
+        "row": 81,
+        "name": "Pirate Batman",
+        "cars": [],
+        "error": null
+      },
+      {
+        "row": 73,
+        "name": "Professor Timothy",
+        "cars": [],
+        "error": null
+      },
+      {
+        "row": 14,
+        "name": "Psyduck",
+        "cars": [],
+        "error": null
+      },
+      {
+        "row": 50,
+        "name": "Ralph Wiggum",
+        "cars": [],
+        "error": null
+      },
+      {
+        "row": 63,
+        "name": "Samus",
+        "cars": [],
+        "error": null
+      },
+      {
+        "row": 29,
+        "name": "Sauron",
+        "cars": [],
+        "error": null
+      },
+      {
+        "row": 13,
+        "name": "Scooby",
+        "cars": [],
+        "error": null
+      },
+      {
+        "row": 23,
+        "name": "Shaq(tis)",
+        "cars": [],
+        "error": null
+      },
+      {
+        "row": 47,
+        "name": "Share Bear",
+        "cars": [],
+        "error": null
+      },
+      {
+        "row": 77,
+        "name": "Shredder",
+        "cars": [],
+        "error": null
+      },
+      {
+        "row": 67,
+        "name": "Skeletor",
+        "cars": [],
+        "error": null
+      },
+      {
+        "row": 74,
+        "name": "Sketchy Hot Dog",
+        "cars": [],
+        "error": null
+      },
+      {
+        "row": 48,
+        "name": "Slimer",
+        "cars": [],
+        "error": null
+      },
+      {
+        "row": 38,
+        "name": "Snape",
+        "cars": [],
+        "error": null
+      },
+      {
+        "row": 42,
+        "name": "Spidey (Fantastic 4)",
+        "cars": [],
+        "error": null
+      },
+      {
+        "row": 58,
+        "name": "Stay Puft",
+        "cars": [],
+        "error": null
+      },
+      {
+        "row": 35,
+        "name": "T-Rex (Jurassic Park)",
+        "cars": [],
+        "error": null
+      },
+      {
+        "row": 51,
+        "name": "The Rock",
+        "cars": [],
+        "error": null
+      },
+      {
+        "row": 75,
+        "name": "Wednesday Addams",
+        "cars": [],
+        "error": null
+      },
+      {
+        "row": 37,
+        "name": "Wicked Witch",
+        "cars": [],
+        "error": null
+      },
+      {
+        "row": 41,
+        "name": "Wilma",
+        "cars": [],
+        "error": null
+      },
+      {
+        "row": 15,
+        "name": "Zoidberg",
+        "cars": [],
+        "error": null
+      }
+    ],
+    "errors": []
+  },
+  "psychic_pulse": {
+    "age": 1.4000000000000008,
+    "world_clock": 0,
+    "expired": true
+  },
+  "asset_recovery": {
+    "restored_images": [
+      {
+        "index": 185,
+        "size": [
+          136,
+          57
+        ],
+        "bbox": [
+          0,
+          0,
+          136,
+          57
+        ],
+        "file": "image-data-v624-02.js"
+      },
+      {
+        "index": 220,
+        "size": [
+          65,
+          152
+        ],
+        "bbox": [
+          0,
+          0,
+          65,
+          152
+        ],
+        "file": "image-data-v624-02.js"
+      },
+      {
+        "index": 270,
+        "size": [
+          1,
+          1
+        ],
+        "bbox": null,
+        "file": "image-data-v624-02.js"
+      },
+      {
+        "index": 291,
+        "size": [
+          1,
+          1
+        ],
+        "bbox": null,
+        "file": "image-data-v624-02.js"
+      },
+      {
+        "index": 399,
+        "size": [
+          1,
+          1
+        ],
+        "bbox": null,
+        "file": "image-data-v624-03.js"
+      },
+      {
+        "index": 477,
+        "size": [
+          1,
+          1
+        ],
+        "bbox": null,
+        "file": "image-data-v624-03.js"
+      },
+      {
+        "index": 480,
+        "size": [
+          1,
+          1
+        ],
+        "bbox": null,
+        "file": "image-data-v624-03.js"
+      },
+      {
+        "index": 498,
+        "size": [
+          86,
+          95
+        ],
+        "bbox": [
+          0,
+          0,
+          86,
+          95
+        ],
+        "file": "image-data-v624-03.js"
+      },
+      {
+        "index": 519,
+        "size": [
+          1,
+          1
+        ],
+        "bbox": null,
+        "file": "image-data-v624-04.js"
+      },
+      {
+        "index": 682,
+        "size": [
+          1,
+          1
+        ],
+        "bbox": null,
+        "file": "image-data-v624-04.js"
+      },
+      {
+        "index": 690,
+        "size": [
+          1,
+          1
+        ],
+        "bbox": null,
+        "file": "image-data-v624-04.js"
+      },
+      {
+        "index": 867,
+        "size": [
+          98,
+          104
+        ],
+        "bbox": [
+          0,
+          0,
+          98,
+          104
+        ],
+        "file": "image-data-v624-05.js"
+      },
+      {
+        "index": 910,
+        "size": [
+          185,
+          228
+        ],
+        "bbox": [
+          18,
+          18,
+          167,
+          210
+        ],
+        "file": "image-data-v624-05.js"
+      },
+      {
+        "index": 931,
+        "size": [
+          1,
+          1
+        ],
+        "bbox": null,
+        "file": "image-data-v624-05.js"
+      },
+      {
+        "index": 956,
+        "size": [
+          1,
+          1
+        ],
+        "bbox": null,
+        "file": "image-data-v624-06.js"
+      },
+      {
+        "index": 969,
+        "size": [
+          1,
+          1
+        ],
+        "bbox": null,
+        "file": "image-data-v624-06.js"
+      },
+      {
+        "index": 1078,
+        "size": [
+          135,
+          209
+        ],
+        "bbox": [
+          4,
+          4,
+          131,
+          205
+        ],
+        "file": "image-data-v624-06.js"
+      },
+      {
+        "index": 1086,
+        "size": [
+          1,
+          1
+        ],
+        "bbox": null,
+        "file": "image-data-v624-06.js"
+      },
+      {
+        "index": 1130,
+        "size": [
+          77,
+          95
+        ],
+        "bbox": [
+          4,
+          4,
+          73,
+          91
+        ],
+        "file": "image-data-v624-07.js"
+      },
+      {
+        "index": 1209,
+        "size": [
+          78,
+          129
+        ],
+        "bbox": [
+          2,
+          2,
+          78,
+          129
+        ],
+        "file": "image-data-v624-07.js"
+      },
+      {
+        "index": 1243,
+        "size": [
+          1,
+          1
+        ],
+        "bbox": null,
+        "file": "image-data-v624-07.js"
+      },
+      {
+        "index": 1305,
+        "size": [
+          1,
+          1
+        ],
+        "bbox": null,
+        "file": "image-data-v624-08.js"
+      },
+      {
+        "index": 1333,
+        "size": [
+          1,
+          1
+        ],
+        "bbox": null,
+        "file": "image-data-v624-08.js"
+      },
+      {
+        "index": 1341,
+        "size": [
+          1,
+          1
+        ],
+        "bbox": null,
+        "file": "image-data-v624-08.js"
+      },
+      {
+        "index": 1348,
+        "size": [
+          1,
+          1
+        ],
+        "bbox": null,
+        "file": "image-data-v624-08.js"
+      },
+      {
+        "index": 1378,
+        "size": [
+          1,
+          1
+        ],
+        "bbox": null,
+        "file": "image-data-v624-08.js"
+      },
+      {
+        "index": 1396,
+        "size": [
+          1,
+          1
+        ],
+        "bbox": null,
+        "file": "image-data-v624-08.js"
+      },
+      {
+        "index": 1411,
+        "size": [
+          1,
+          1
+        ],
+        "bbox": null,
+        "file": "image-data-v624-08.js"
+      },
+      {
+        "index": 1482,
+        "size": [
+          102,
+          97
+        ],
+        "bbox": [
+          0,
+          0,
+          102,
+          97
+        ],
+        "file": "image-data-v624-09.js"
+      },
+      {
+        "index": 1625,
+        "size": [
+          1,
+          1
+        ],
+        "bbox": null,
+        "file": "image-data-v624-09.js"
+      },
+      {
+        "index": 1659,
+        "size": [
+          1,
+          1
+        ],
+        "bbox": null,
+        "file": "image-data-v624-09.js"
+      },
+      {
+        "index": 1752,
+        "size": [
+          1,
+          1
+        ],
+        "bbox": null,
+        "file": "image-data-v624-10.js"
+      },
+      {
+        "index": 1795,
+        "size": [
+          320,
+          180
+        ],
+        "bbox": [
+          0,
+          0,
+          320,
+          180
+        ],
+        "file": "image-data-v624-10.js"
+      },
+      {
+        "index": 1863,
+        "size": [
+          1,
+          1
+        ],
+        "bbox": null,
+        "file": "image-data-v624-11.js"
+      },
+      {
+        "index": 1938,
+        "size": [
+          1,
+          1
+        ],
+        "bbox": null,
+        "file": "image-data-v624-11.js"
+      },
+      {
+        "index": 1947,
+        "size": [
+          1,
+          1
+        ],
+        "bbox": null,
+        "file": "image-data-v624-11.js"
+      },
+      {
+        "index": 1957,
+        "size": [
+          451,
+          306
+        ],
+        "bbox": [
+          127,
+          39,
+          324,
+          300
+        ],
+        "file": "image-data-v624-11.js"
+      },
+      {
+        "index": 1983,
+        "size": [
+          1,
+          1
+        ],
+        "bbox": null,
+        "file": "image-data-v624-11.js"
+      },
+      {
+        "index": 2034,
+        "size": [
+          1,
+          1
+        ],
+        "bbox": null,
+        "file": "image-data-v624-12.js"
+      },
+      {
+        "index": 2052,
+        "size": [
+          1,
+          1
+        ],
+        "bbox": null,
+        "file": "image-data-v624-12.js"
+      },
+      {
+        "index": 2105,
+        "size": [
+          67,
+          90
+        ],
+        "bbox": [
+          0,
+          0,
+          67,
+          90
+        ],
+        "file": "image-data-v624-12.js"
+      },
+      {
+        "index": 2115,
+        "size": [
+          1,
+          1
+        ],
+        "bbox": null,
+        "file": "image-data-v624-12.js"
+      },
+      {
+        "index": 2265,
+        "size": [
+          1,
+          1
+        ],
+        "bbox": null,
+        "file": "image-data-v624-13.js"
+      },
+      {
+        "index": 2278,
+        "size": [
+          107,
+          93
+        ],
+        "bbox": [
+          3,
+          3,
+          104,
+          90
+        ],
+        "file": "image-data-v624-13.js"
+      },
+      {
+        "index": 2279,
+        "size": [
+          1,
+          1
+        ],
+        "bbox": null,
+        "file": "image-data-v624-13.js"
+      },
+      {
+        "index": 2472,
+        "size": [
+          1,
+          1
+        ],
+        "bbox": null,
+        "file": "image-data-v624-15.js"
+      },
+      {
+        "index": 2481,
+        "size": [
+          94,
+          119
+        ],
+        "bbox": [
+          2,
+          1,
+          92,
+          117
+        ],
+        "file": "image-data-v624-15.js"
+      },
+      {
+        "index": 2516,
+        "size": [
+          1,
+          1
+        ],
+        "bbox": null,
+        "file": "image-data-v624-15.js"
+      },
+      {
+        "index": 2609,
+        "size": [
+          1,
+          1
+        ],
+        "bbox": null,
+        "file": "image-data-v624-15.js"
+      },
+      {
+        "index": 2614,
+        "size": [
+          1,
+          1
+        ],
+        "bbox": null,
+        "file": "image-data-v624-15.js"
+      },
+      {
+        "index": 2740,
+        "size": [
+          1,
+          1
+        ],
+        "bbox": null,
+        "file": "image-data-v624-15.js"
+      },
+      {
+        "index": 2774,
+        "size": [
+          1,
+          1
+        ],
+        "bbox": null,
+        "file": "image-data-v624-16.js"
+      },
+      {
+        "index": 2806,
+        "size": [
+          1,
+          1
+        ],
+        "bbox": null,
+        "file": "image-data-v624-16.js"
+      }
+    ],
+    "restored_aliases": 136,
+    "other_image_changes_preserved": 2
+  }
+}

@@ -1,0 +1,11 @@
+C-Team v1577
+- Russell's transformed Brady throw has mild target steering; normal Brady is unchanged.
+- Fire Tunic Link fairy is composited after the player, with a visible glow and a fallback while art loads.
+- Cabbage Patch Snape uses nine new transparent WebP frames. F launches a purple, two-target chain orb. Special freezes visible enemies for five seconds in purple bubbles.
+- Bob teddy throw uses Browns QB audio. Casper possession uses rewind.
+- Catwoman, both Vader variants (including Before the High Ground attack frame 2), and Woody's sheep receive ground alignment corrections.
+- Mando/Grogu use one approved jump frame; the second laser angles downward.
+- Rex & Woody name simplified; Woody's profile describes Bo Peep and sheep.
+- Prize Room shows original and alternate portraits; missing Little Debbie and Snape portraits have explicit existing source paths. Equip/unequip plays the resulting character's available selection audio (shared base cue if no unique voice).
+- Removed superseded Snape art and the unused Mando/Grogu jump frame.
+Validation: JS syntax, supplied sprite crop inspection, isolated five-second freeze and restoration checks. Live Chromium executable was unavailable, so no interactive playtest was performed.

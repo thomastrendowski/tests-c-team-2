@@ -1,0 +1,592 @@
+{
+  "catalog": {
+    "regular": 80,
+    "morphs": [
+      "Barbarian Homer + Mage Marge",
+      "Bluey + Bingo",
+      "Charizard",
+      "Clayface",
+      "Count Chocula",
+      "Crash Bandicoot",
+      "Darth Maul",
+      "Death Star",
+      "Dr. Doom",
+      "Frodo + Gimli",
+      "Goku",
+      "Grinch + Max",
+      "Hobgoblin",
+      "Iron Man",
+      "John Wick",
+      "Joker + Batmobile",
+      "King Kong",
+      "Larry",
+      "Leroy Jenkins",
+      "Maleficent",
+      "McFly + DeLorean",
+      "Mega Man",
+      "Megazord",
+      "Michael Jordan",
+      "Michael Myers",
+      "Michelangelo",
+      "Ms. Pac-Man",
+      "Night King",
+      "Olaf",
+      "Princess Peach",
+      "Randall",
+      "Randy Marsh",
+      "Shaggy + Mystery Machine",
+      "Shang Tsung",
+      "Snoopy + Woodstock",
+      "Storm",
+      "Supergirl",
+      "T-101",
+      "Thanos",
+      "The Bride",
+      "Uncle Eddie + RV",
+      "Woody"
+    ],
+    "support": [
+      "Abominable Snowman",
+      "Aladdin on Magic Carpet",
+      "Amy Rose",
+      "Apocalypse",
+      "Army Man · Bazooka",
+      "Army Man · Grenade",
+      "Army Man · Radio",
+      "Army Man · Rifle",
+      "Bane",
+      "Bartman",
+      "Bebop",
+      "Bender",
+      "Bobby Hill",
+      "Boo",
+      "Brian Griffin",
+      "Buzz Bee",
+      "Call Girl",
+      "Captain Crunch",
+      "Casper the Friendly Ghost",
+      "Catwoman",
+      "Chain Chomp",
+      "Chuck E. Cheese",
+      "Cosmic Brownie",
+      "Crazy Cat Lady",
+      "Creature from the Black Lagoon",
+      "Crocodile",
+      "Dexter Morgan",
+      "Diddy Kong & Dynamo",
+      "Dilophosaurus",
+      "Dixie Kong & Rambi",
+      "Donatello",
+      "Donkey Kong & Rambi",
+      "Dory",
+      "Duffman",
+      "Evil-Lyn",
+      "Fastpass",
+      "Flying Koopa",
+      "Fred Flintstone",
+      "Freddy Krueger",
+      "Frosty the Snowman",
+      "Gambit",
+      "Gandalf",
+      "Goomba",
+      "Green Goblin",
+      "Green M&M",
+      "Grim Reaper",
+      "Hamburglar",
+      "Homeless Jafar",
+      "Hulk Hogan",
+      "Human Kite",
+      "Iago",
+      "Iceman",
+      "Jafar",
+      "Jax",
+      "Jovie",
+      "Juggernaut",
+      "Kano",
+      "Kermit the Frog",
+      "Kitana",
+      "Kodos",
+      "Kool-Aid Man",
+      "Legolas",
+      "Leonardo (Leo)",
+      "Link + Epona",
+      "Lisa Simpson",
+      "Little Caesar",
+      "Liu Kang",
+      "Loch Ness Monster",
+      "Lord Vader (Before Lava)",
+      "Mace Windu",
+      "Mage Marge",
+      "McDonald's Fries",
+      "Meeko",
+      "Megatron",
+      "Metroid",
+      "Mint-Berry Crunch",
+      "Mordor Orc",
+      "Mosquito",
+      "Mr. Potato Head",
+      "Mummy",
+      "Mysterion",
+      "Nemo",
+      "Nightcrawler",
+      "Oatmeal Creme Pie",
+      "Orko & Battle Cat",
+      "Otto the Orange",
+      "Peddler & Camel",
+      "Penguin",
+      "Peter Venkman",
+      "Poison Ivy",
+      "Pongo",
+      "Principal Skinner",
+      "Rampage",
+      "Raphael",
+      "Ray Stantz",
+      "Red M&M",
+      "Rex",
+      "Riddler",
+      "Road Runner",
+      "Rocksteady",
+      "Ronald McDonald",
+      "Santa with Bazooka",
+      "Scar",
+      "Scorpion",
+      "Sentinel",
+      "Shao Kahn",
+      "Snap",
+      "Snuffleupagus",
+      "Sonya Blade",
+      "Stewie Griffin",
+      "Sub-Zero",
+      "Swiper",
+      "The Coon",
+      "TIE Fighter",
+      "Timon",
+      "Tommy + Reptar",
+      "Tony the Tiger",
+      "Toolshed",
+      "Toucan Sam",
+      "Trix Rabbit",
+      "Troll",
+      "Troll Moe",
+      "Tupperware",
+      "Werewolf",
+      "Willy Wonka",
+      "Winnie the Pooh",
+      "Wonder Tweek",
+      "Wonder Woman",
+      "Xena",
+      "Yellow M&M",
+      "Yeti",
+      "Yukon Cornelius",
+      "Zebra Cakes Zebra"
+    ],
+    "amy": {
+      "levelKey": "wonka",
+      "name": "Amy Rose",
+      "emoji": "💗",
+      "origin": "Somewhere Very Pink",
+      "location": "Bikini Bottom",
+      "description": "Regular attack: Drops her hammer and sends a heart blast along the ground.\nBonus attack: Dashes forward.",
+      "special": "Regular attack: Drops her hammer and sends a heart blast along the ground.",
+      "number": 1,
+      "engine": "native",
+      "key": "wonka",
+      "sprite": "data:image/webp;base64,UklGRvYBAABXRUJQVlA4TOkBAAAvHUALENfANLJtJ8/9nGTOZXxF83TwFUlSAo422Eay1ealuAKIoRJqpQ7fA8ilPlTkJbaRbLW5jKEEF9KH738IkYv1S5AXQbZNncdx5sf//wD8Ow5k1A7gBITGA/i7Q7tY4vUewmzDfj9Wt6mTABdtpiFEsdLrCgAaOQwKrDXmvMsDDLJs24rjhhh3EeIJAgLK85+pyoJ0//dE9H8C3P+xXy8mTVmkXbtMYZPplqnHPTYPzQIRwmY3LPZ27MRwjSYJgr6xSPfHDmGTMNhk0p3e7FBgkz4ViASZ+9Yi3SCwCUlEE2GzmbGFOKSwgSyGW4LAkEotOUTCZnFqY/yqL/qIwWKQ3MzQ5f0lRRlyU+jyMR5ZD3NzUWGU+jEeSQ+3QMdOLu8fNQ/dkj3bfwJFDKUZdOHgqdykRYEO7RJINiNzFpXTcTW5lRbJFDmZW3rshO6b3NrjC3rzNC05vt7q69uTMzP39fZaquRbTyfkBaVKyr6nM6dzLldJ4FvPCSagkysieVpXvWeOzIXU8F01ufsmMgnokkrFzUYSGco14ZbyrRZHwg8phkUpV5GyxCIyCTJpzegwupovS0ZvJffRm69lwejN13LBn1DmfKm0PjrgOSkzrcrTR5ca4GuZUK6+PZEEnLc0Ft77JwMA",
+      "stats": {
+        "speed": 4,
+        "jump": 4,
+        "range": 4,
+        "recharge": 4,
+        "power": 4
+      },
+      "noRecharge": false,
+      "unlockLevel": "coral",
+      "starter": false,
+      "unlockLabel": "Complete Bikini Bottom"
+    },
+    "controls": [
+      {
+        "left": "arrowleft",
+        "right": "arrowright",
+        "up": "arrowup",
+        "down": "arrowdown",
+        "jump": "p",
+        "power": "o",
+        "special": "[",
+        "swap": "i",
+        "swapBack": "u",
+        "duo": "j"
+      },
+      {
+        "left": "a",
+        "right": "d",
+        "up": "w",
+        "down": "s",
+        "jump": "c",
+        "power": "v",
+        "special": "x",
+        "swap": "b",
+        "swapBack": "z",
+        "duo": "n"
+      }
+    ]
+  },
+  "equip": {
+    "ok": true,
+    "swap": true,
+    "active": "bingo",
+    "shieldBefore": 3,
+    "shieldAfter": 3,
+    "cooldown": 1.3,
+    "before": {
+      "key": "morph:bluey772:blueyBingo772",
+      "max": 5,
+      "name": "Bluey + Bingo",
+      "remaining": 5,
+      "entry": {
+        "used": 0
+      }
+    },
+    "after": {
+      "key": "morph:bluey772:blueyBingo772",
+      "max": 5,
+      "name": "Bluey + Bingo",
+      "remaining": 5,
+      "entry": {
+        "used": 0
+      }
+    },
+    "stats": {
+      "speed": 5,
+      "jump": 5,
+      "range": 5,
+      "recharge": 5,
+      "power": 5,
+      "extraPower": 5
+    }
+  },
+  "animation": [
+    "bluey-0",
+    "bluey-1",
+    "bluey-2",
+    "bluey-3",
+    "bingo-0",
+    "bingo-1",
+    "bingo-2",
+    "bingo-3"
+  ],
+  "balloon": {
+    "ok": true,
+    "events": [
+      {
+        "kind": "balloonHit",
+        "hits": 1,
+        "boss": false
+      },
+      {
+        "kind": "balloonHit",
+        "hits": 2,
+        "boss": false
+      },
+      {
+        "kind": "balloonHit",
+        "hits": 3,
+        "boss": false
+      }
+    ],
+    "remaining": 0,
+    "alive": [
+      false,
+      false,
+      false
+    ]
+  },
+  "feather": {
+    "ok": true,
+    "raised": [
+      54.04552479966543,
+      54.04552479966543
+    ],
+    "events": [
+      {
+        "kind": "featherSlam",
+        "boss": false
+      },
+      {
+        "kind": "featherSlam",
+        "boss": false
+      }
+    ],
+    "alive": [
+      false,
+      false
+    ]
+  },
+  "dance": {
+    "ok": true,
+    "durations": [
+      {
+        "name": "enemy",
+        "time": 3,
+        "boss": false
+      },
+      {
+        "name": "enemy",
+        "time": 3,
+        "boss": false
+      },
+      {
+        "name": "Test Boss",
+        "time": 0.8,
+        "boss": true
+      }
+    ],
+    "oneSecond": [
+      {
+        "name": "enemy",
+        "time": 1.983333333333337
+      },
+      {
+        "name": "enemy",
+        "time": 1.983333333333337
+      }
+    ],
+    "remaining": 0
+  },
+  "cart": {
+    "ok": true,
+    "hits": [
+      {
+        "kind": "cartHit",
+        "boss": false
+      }
+    ],
+    "alive": false,
+    "extra": {
+      "key": "morph:bluey772:blueyBingo772",
+      "max": 5,
+      "name": "Bluey + Bingo",
+      "remaining": 4,
+      "entry": {
+        "used": 1
+      }
+    }
+  },
+  "keyboard": {
+    "before": "bluey",
+    "after": "bingo"
+  },
+  "pad": {
+    "before": "bingo",
+    "after": "bluey"
+  },
+  "amy": {
+    "ok": true,
+    "costume": {
+      "levelKey": "wonka",
+      "cfg": {
+        "key": "amy",
+        "name": "Amy",
+        "pickup": "💗",
+        "levelEmoji": "🍫",
+        "level": "Wonka Factory",
+        "power": "Heart Form",
+        "origin": "Somewhere Very Pink",
+        "description": "Pink hearts in a candy factory somehow feels less suspicious than everything else happening here.",
+        "sound": "Original Amy laugh F sound"
+      },
+      "acquiredAt": 7.115200000000032
+    },
+    "choice": "Amy Rose",
+    "extra": {
+      "key": "supporting:native:wonka:Amy Rose",
+      "max": 2,
+      "name": "Amy Rose",
+      "remaining": 2,
+      "entry": {
+        "used": 0
+      }
+    },
+    "copy": [
+      "Sonic said he needed space. Funny—my hammer reaches that space.",
+      "Regular attack: Drops her hammer and sends a heart blast along the ground.\nBonus attack: Dashes forward."
+    ]
+  },
+  "rain": {
+    "active": true,
+    "paused": true,
+    "loop": true
+  },
+  "selection": {
+    "height": 24
+  },
+  "jumps": [
+    {
+      "character": "bluey",
+      "phase": "jump",
+      "loaded": true
+    },
+    {
+      "character": "bluey",
+      "phase": "fall",
+      "loaded": true
+    },
+    {
+      "character": "bingo",
+      "phase": "jump",
+      "loaded": true
+    },
+    {
+      "character": "bingo",
+      "phase": "fall",
+      "loaded": true
+    }
+  ],
+  "levels": [
+    {
+      "key": "pridelands",
+      "enemies": 13,
+      "nessie": 0,
+      "kermit": 0
+    },
+    {
+      "key": "gotham",
+      "enemies": 10,
+      "nessie": 0,
+      "kermit": 0
+    },
+    {
+      "key": "waterfall",
+      "enemies": 4,
+      "nessie": 0,
+      "kermit": 0
+    },
+    {
+      "key": "tokoyo",
+      "enemies": 20,
+      "nessie": 3,
+      "kermit": 0
+    },
+    {
+      "key": "goomba",
+      "enemies": 29,
+      "nessie": 0,
+      "kermit": 0
+    },
+    {
+      "key": "mountain",
+      "enemies": 0,
+      "nessie": 0,
+      "kermit": 0
+    },
+    {
+      "key": "playpen",
+      "enemies": 26,
+      "nessie": 0,
+      "kermit": 0
+    },
+    {
+      "key": "wonka",
+      "enemies": 28,
+      "nessie": 0,
+      "kermit": 0
+    },
+    {
+      "key": "space",
+      "enemies": 14,
+      "nessie": 0,
+      "kermit": 0
+    },
+    {
+      "key": "coral",
+      "enemies": 16,
+      "nessie": 3,
+      "kermit": 0
+    },
+    {
+      "key": "jungle",
+      "enemies": 12,
+      "nessie": 0,
+      "kermit": 0
+    },
+    {
+      "key": "desert",
+      "enemies": 12,
+      "nessie": 0,
+      "kermit": 0
+    },
+    {
+      "key": "dazed",
+      "enemies": 16,
+      "nessie": 0,
+      "kermit": 1
+    },
+    {
+      "key": "coonfriends",
+      "enemies": 0,
+      "nessie": 0,
+      "kermit": 0
+    },
+    {
+      "key": "andy",
+      "enemies": 7,
+      "nessie": 0,
+      "kermit": 0
+    },
+    {
+      "key": "pizza",
+      "enemies": 36,
+      "nessie": 0,
+      "kermit": 0
+    },
+    {
+      "key": "spooky",
+      "enemies": 31,
+      "nessie": 0,
+      "kermit": 0
+    },
+    {
+      "key": "sentinel",
+      "enemies": 36,
+      "nessie": 0,
+      "kermit": 0
+    },
+    {
+      "key": "mills",
+      "enemies": 19,
+      "nessie": 0,
+      "kermit": 0
+    },
+    {
+      "key": "meadow",
+      "enemies": 16,
+      "nessie": 0,
+      "kermit": 0
+    },
+    {
+      "key": "snow",
+      "enemies": 31,
+      "nessie": 0,
+      "kermit": 0
+    },
+    {
+      "key": "evergreen",
+      "enemies": 10,
+      "nessie": 0,
+      "kermit": 0
+    },
+    {
+      "key": "lava",
+      "enemies": 24,
+      "nessie": 0,
+      "kermit": 0
+    },
+    {
+      "key": "office",
+      "enemies": 39,
+      "nessie": 0,
+      "kermit": 0
+    }
+  ],
+  "errors": []
+}

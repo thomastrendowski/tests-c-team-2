@@ -1,0 +1,10 @@
+Generated using the built-in image generator: C-emblem reward box, dull empty box, ordinary brick block, Evil-Lyn walking/staff poses, Bobby Hill living room (then revised to smaller furniture). Transparent character/box sprites cropped and saved as lossless WebP; room saved as WebP quality 85. Crouch pose excluded. Evil-Lyn staff pose uses a body anchor.
+
+Existing game artwork reused: Mr. Potato Head and Rex sheets trimmed to soles and converted to lossless WebP; original Retired pizza character v309 walk/attack images; solo Wolverine walk/claw frames; Harry Vanderspiegel monster rush; Boo ghosts and existing magic/attack audio. Boo is already in Supporting Cast.
+
+X-Men image generation was rejected, so existing sprite sheets were used:
+Nightcrawler, X-Men: Reign of Apocalypse, uploaded by Belial:
+https://www.spriters-resource.com/game_boy_advance/xmenroa/asset/23937/
+Jubilee, Marvel vs. Capcom, uploaded by Magma MK-II / sheet credit Magma Dragoon:
+https://www.spriters-resource.com/arcade/marvelvscapcom/asset/38812/
+Selected frames were background-keyed, cropped and converted to lossless WebP. Rights remain with their owners.

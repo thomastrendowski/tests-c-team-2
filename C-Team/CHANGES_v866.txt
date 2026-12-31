@@ -1,0 +1,32 @@
+C-TEAM v866 | Combat and Morph repair | 2026-11-05
+
+MORPH UPS
+- All 42 use a shared temporary-form lifecycle. A pickup immediately installs the chosen body and abilities, with that Morph Up's current star ratings and protection count.
+- Protection depletion restores the original character and original stats. Old delayed swap and Maggie renderer conflicts no longer override the new body.
+- The shared pickup is a star. The selector previews a choice and its sound; double-click or confirm the same choice, or Continue, to proceed. Browsing another choice does not auto-confirm it.
+- Bowser's Morph ratings are four stars throughout.
+
+COMBAT AND PROGRESSION
+- Shared special-only boss damage accepts F powers and extra specials across character identities; ordinary jumps retain their separate rules.
+- Yoshi's final tongue implementation now damages bosses on contact. Legacy Ganon and Skeletor projectiles also use the boss damage route.
+- Boss captures/levitation release after two seconds. Jump-only boss contact uses swept feet checks.
+- Mordor TNT receives Action before character attacks consume the input. TIE enemies are removed from the Mordor target population.
+- Randall uses visible, tightly cropped goat walking frames in the Office Hours Doom/Thanos encounter.
+- Diddy/Dynamo and Metroid share the same Goomba platform with separate patrol lanes.
+- Completed exits accept Down or Action from any character and show the required flamingo/boss status. The old Toasty finish sound is removed.
+- Existing forcefield powers draw a blue field. Frodo's boss body is half its previous size; existing field cycles remain two seconds on, two off.
+
+LEVELS AND CAST
+- Evergreen bus Otto and Skinner stay on the interior floor. Bobby Hill joins the level with his supporting-cast kick. Brian and Stewie have four HP each.
+- Apu, Horatio McCallister, Sideshow Bob and the red-dog Poochie have Supporting Cast entries. Duffman uses his restored colored walking art.
+- Tommy/Reptar guests are included in the ordinary F-power target path.
+- Misfit Toys: periodic snow, no igloos or jelly cannons, no workshop ice obstruction; Yukon patrols remain at the former igloo areas. Dedicated igloo/cannon WebP files removed.
+- Haunted Hallow: ghost actors draw Boo sprites; old Count Chocula/wolf variants removed, canonical Grim Reaper and Werewolf patrols added.
+- Cereal bowls have one grounded Trix each, without the rise/shrink cycle. Poochie is replaced by Tony the Tiger.
+- Sentinel Factory: Wolverine/Cyclops first encounter, no Orko encounter; Batman replaces generic placeholder behavior, plus a Jubilee patrol.
+- Cyclops and Jubilee are Supporting Cast with supplied forward-order WebP walk frames. Cyclops uses the Supergirl beam and a ground-pound extra special. Jubilee uses fireworks with Maggie's fireworks sounds.
+- Deadpool/Wolverine hurt sound uses the switch cue. Chuck Norris's stats joke restored. Skeletor walking is seven FPS; new walking art uses seven FPS without replacing established authored exceptions.
+- Painting Lakitu follows a stable world-space flight path and resets correctly.
+
+VALIDATION
+See VALIDATION_v866.json. Browser checks cover all 42 transformation/stat restorations, all 80 playable identities through the shared special damage gate, focused combat and level checks, and load/update/draw smoke checks on all 24 boards. This is not a full manual campaign playthrough or a claim that every move has been playtested against every boss.

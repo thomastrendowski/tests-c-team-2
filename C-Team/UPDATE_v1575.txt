@@ -1,0 +1,6 @@
+C-Team v1575 — Tutu Eeyore update
+- Original Eeyore and all character stats unchanged.
+- Tutu attack uses rain cloud visuals and existing Hawaiian dance audio. Alternating visible enemies receive lightning (rounding up if odd); the rest dance for five seconds. Bosses struck use the existing boss hit rules.
+- Tutu special: Tigger jumps in, throws three honey pots with the Browns QB sound, and leaves. Pots arc and create damaging honey puddles.
+- Ten separate transparent WebP files cropped from the supplied sheet: five walk, one jump, three throw and one pot. No source sheet included.
+- Syntax check and isolated attack/special logic checks passed; full interactive browser test not available.

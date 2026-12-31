@@ -1,0 +1,1154 @@
+{
+  "build": 849,
+  "baseBuild": 848,
+  "method": "Chromium headless integration checks, deterministic simulation steps, source/asset comparison and JavaScript syntax checks. Not a full human campaign playthrough.",
+  "core": {
+    "errors": [],
+    "tests": {
+      "startup": {
+        "build": 849,
+        "roster": 80,
+        "morphs": 42,
+        "forrest": "Level 1",
+        "levelCount": 24
+      },
+      "gotham": {
+        "steps": [
+          2260,
+          2450,
+          3020,
+          3220
+        ],
+        "bounds": [
+          2462,
+          2898
+        ],
+        "observed": [
+          2670.75,
+          2898
+        ],
+        "gifts": 3,
+        "active": true,
+        "ivy": [
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      "gravity": {
+        "cases": [
+          {
+            "name": "Timon",
+            "foot": 472,
+            "onGround": true,
+            "pending": false,
+            "supported": true
+          },
+          {
+            "name": "Goomba",
+            "foot": 472,
+            "onGround": true,
+            "pending": false,
+            "supported": true
+          },
+          {
+            "name": "Ivy",
+            "foot": 472,
+            "onGround": true,
+            "pending": false,
+            "supported": true
+          },
+          {
+            "name": "WalkerOnPlatform",
+            "foot": 320,
+            "onGround": true,
+            "pending": false,
+            "supported": true
+          }
+        ],
+        "flyerTracked": false
+      },
+      "buttersCooldown": {
+        "first": {
+          "row": 49,
+          "chaos": 8,
+          "phase": "active"
+        },
+        "during": {
+          "chaos": 7.0000000000000036,
+          "phase": "active",
+          "remaining": 12
+        },
+        "after": {
+          "phase": "recharge",
+          "total": 12,
+          "remaining": 12
+        }
+      },
+      "morphDamage": {
+        "identity": {
+          "equipped": true,
+          "engine": "extra",
+          "key": "thanos",
+          "extra": "thanos",
+          "morph": true
+        },
+        "started": true,
+        "shots": [
+          {
+            "t": 0,
+            "captured": false,
+            "alive": true,
+            "hp": 1
+          },
+          {
+            "t": 0.5,
+            "captured": true,
+            "alive": true,
+            "hp": 1
+          },
+          {
+            "t": 1,
+            "captured": true,
+            "alive": true,
+            "hp": 1
+          },
+          {
+            "t": 1.5,
+            "captured": false,
+            "alive": false,
+            "hp": 1
+          },
+          {
+            "t": 2,
+            "captured": false,
+            "alive": false,
+            "hp": 1
+          }
+        ],
+        "end": {
+          "alive": false,
+          "hp": 1
+        },
+        "events": [
+          {
+            "kind": "sound",
+            "sound": "magic",
+            "time": 18.03333333333359
+          },
+          {
+            "kind": "start",
+            "key": "thanos",
+            "attack": "f"
+          },
+          {
+            "kind": "projectile",
+            "frame": 4
+          },
+          {
+            "kind": "hit",
+            "attack": "thanos",
+            "boss": false
+          },
+          {
+            "kind": "sound",
+            "sound": "burst",
+            "time": 19.500000000000174
+          },
+          {
+            "kind": "burst",
+            "balls": 12
+          },
+          {
+            "kind": "hit",
+            "attack": "thanos",
+            "boss": false
+          }
+        ],
+        "captures": 0
+      },
+      "audio": {
+        "offPaused": true,
+        "onTracked": true,
+        "stopped": true,
+        "loops": 0
+      },
+      "deferredReward": {
+        "owned": false,
+        "pending": true,
+        "persisted": false,
+        "modal": false
+      },
+      "restartDiscardsReward": {
+        "pending": 0,
+        "persisted": false
+      },
+      "commitReward": {
+        "persisted": true,
+        "modal": "CHARACTER UNLOCKED: Forrest GumpSPEED: 4\u2605 \u00b7 JUMP: 1\u2605 \u00b7 RANGE: 2\u2605 \u00b7 RECHARGE: 2\u2605Mama said you never know what you are gonna get. The chocolate now has a damage radius.ATTACK: Randomly throws one large chocolate, an explosive chocolate, three chocolates, one chocolate or performs a dash.\nSPECIAL: Dashes through enemies.CONTINUE",
+        "notices": 0
+      },
+      "compactPopup": {
+        "card": {
+          "height": 332,
+          "scroll": 332
+        },
+        "portrait": {
+          "w": 100,
+          "h": 96,
+          "loaded": 256
+        },
+        "continueVisible": true
+      },
+      "smallPopup": {
+        "height": 285,
+        "scroll": 285,
+        "viewport": 600
+      }
+    }
+  },
+  "focused": {
+    "errors": [],
+    "tests": {
+      "actualTimonLift": {
+        "captured": true,
+        "hpBefore": 3,
+        "hpAfter": 2,
+        "highestY": 292,
+        "foot": 472,
+        "ground": 472,
+        "onGround": true,
+        "falls": 0,
+        "captures": 0
+      },
+      "bossDefenses": [
+        {
+          "type": "tnt",
+          "shield": false,
+          "ok": false,
+          "hp": 3
+        },
+        {
+          "type": "forcefield",
+          "shield": false,
+          "ok": false,
+          "hp": 3
+        },
+        {
+          "type": "normal",
+          "shield": true,
+          "ok": false,
+          "hp": 3
+        },
+        {
+          "type": "normal",
+          "shield": false,
+          "ok": true,
+          "hp": 2
+        }
+      ],
+      "jokerDefeat": {
+        "hits": [
+          true,
+          true,
+          true
+        ],
+        "hp": 0,
+        "defeated": true,
+        "active": false
+      },
+      "runtimeProfile": {
+        "samples": [
+          {
+            "phase": "before",
+            "medianMs": 29.299999999813735,
+            "p95Ms": 37.5
+          },
+          {
+            "phase": "after5MorphCycles",
+            "medianMs": 30.299999999813735,
+            "p95Ms": 37.90000000037253
+          }
+        ],
+        "captures": 0,
+        "shots": 0,
+        "waves": 0,
+        "enemyLoops": 0
+      }
+    }
+  },
+  "release": {
+    "errors": [],
+    "tests": {
+      "finalGravityAndGeometry": {
+        "landed": true,
+        "foot": 320,
+        "jokerBounds": [
+          2462,
+          2898
+        ],
+        "steps": [
+          2260,
+          2450,
+          3020,
+          3220
+        ],
+        "retiredGuide": false,
+        "guide": [
+          [
+            "BOSS BATTLES",
+            "Bosses don\u2019t always fight the same way. Their attacks and weaknesses may change. Watch the HUD for instructions on how to defeat each boss."
+          ]
+        ]
+      },
+      "portraits": [
+        {
+          "name": "Thanos",
+          "loaded": 224,
+          "count": 1
+        },
+        {
+          "name": "Iron Man",
+          "loaded": 320,
+          "count": 1
+        },
+        {
+          "name": "Leroy Jenkins",
+          "loaded": 181,
+          "count": 1
+        }
+      ],
+      "oldSavePreserved": {
+        "version": 553,
+        "gotham": true,
+        "forrest": true,
+        "story": true,
+        "leroy": true,
+        "roster": 80,
+        "morphs": 42
+      },
+      "allLevelsFinalBuild": [
+        {
+          "key": "pridelands",
+          "ready": true
+        },
+        {
+          "key": "gotham",
+          "ready": true
+        },
+        {
+          "key": "waterfall",
+          "ready": true
+        },
+        {
+          "key": "tokoyo",
+          "ready": true
+        },
+        {
+          "key": "goomba",
+          "ready": true
+        },
+        {
+          "key": "mountain",
+          "ready": true
+        },
+        {
+          "key": "playpen",
+          "ready": true
+        },
+        {
+          "key": "wonka",
+          "ready": true
+        },
+        {
+          "key": "space",
+          "ready": true
+        },
+        {
+          "key": "coral",
+          "ready": true
+        },
+        {
+          "key": "jungle",
+          "ready": true
+        },
+        {
+          "key": "desert",
+          "ready": true
+        },
+        {
+          "key": "dazed",
+          "ready": true
+        },
+        {
+          "key": "coonfriends",
+          "ready": true
+        },
+        {
+          "key": "andy",
+          "ready": true
+        },
+        {
+          "key": "pizza",
+          "ready": true
+        },
+        {
+          "key": "spooky",
+          "ready": true
+        },
+        {
+          "key": "sentinel",
+          "ready": true
+        },
+        {
+          "key": "mills",
+          "ready": true
+        },
+        {
+          "key": "meadow",
+          "ready": true
+        },
+        {
+          "key": "snow",
+          "ready": true
+        },
+        {
+          "key": "evergreen",
+          "ready": true
+        },
+        {
+          "key": "lava",
+          "ready": true
+        },
+        {
+          "key": "office",
+          "ready": true
+        }
+      ],
+      "oneMainLoop": {
+        "starts": 1
+      }
+    }
+  },
+  "morphAudit": {
+    "count": 42,
+    "errors": [],
+    "results": [
+      {
+        "name": "Amy Rose",
+        "key": "wonka",
+        "engine": "native",
+        "equipped": true,
+        "fHits": 5,
+        "extraStarted": true,
+        "extraHits": 5,
+        "phase": "recharge",
+        "cleanup": {
+          "captures": 0,
+          "shots": 0,
+          "waves": 0,
+          "actions": 0
+        },
+        "morphAfterCleanup": false
+      },
+      {
+        "name": "Barbarian Homer + Mage Marge",
+        "key": "homerMarge",
+        "engine": "extra",
+        "equipped": true,
+        "fHits": 5,
+        "extraStarted": true,
+        "extraHits": 2,
+        "phase": "recharge",
+        "cleanup": {
+          "captures": 0,
+          "shots": 0,
+          "waves": 0,
+          "actions": 0
+        },
+        "morphAfterCleanup": false
+      },
+      {
+        "name": "Bowser",
+        "key": "bowser774",
+        "engine": "bowser774",
+        "equipped": true,
+        "fHits": 2,
+        "extraStarted": true,
+        "extraHits": 5,
+        "phase": "recharge",
+        "cleanup": {
+          "captures": 0,
+          "shots": 0,
+          "waves": 0,
+          "actions": 0
+        },
+        "morphAfterCleanup": false
+      },
+      {
+        "name": "Charizard",
+        "key": "charizard",
+        "engine": "v440",
+        "equipped": true,
+        "fHits": 5,
+        "extraStarted": true,
+        "extraHits": 2,
+        "phase": "recharge",
+        "cleanup": {
+          "captures": 0,
+          "shots": 0,
+          "waves": 0,
+          "actions": 0
+        },
+        "morphAfterCleanup": false
+      },
+      {
+        "name": "Count Chocula",
+        "key": "mills",
+        "engine": "native",
+        "equipped": true,
+        "fHits": 5,
+        "extraStarted": true,
+        "extraHits": 5,
+        "phase": "recharge",
+        "cleanup": {
+          "captures": 0,
+          "shots": 0,
+          "waves": 0,
+          "actions": 0
+        },
+        "morphAfterCleanup": false
+      },
+      {
+        "name": "Crash Bandicoot",
+        "key": "crash623",
+        "engine": "npc",
+        "equipped": true,
+        "fHits": 2,
+        "extraStarted": true,
+        "extraHits": 4,
+        "phase": "recharge",
+        "cleanup": {
+          "captures": 0,
+          "shots": 0,
+          "waves": 0,
+          "actions": 0
+        },
+        "morphAfterCleanup": false
+      },
+      {
+        "name": "Darth Maul",
+        "key": "maul620",
+        "engine": "npc",
+        "equipped": true,
+        "fHits": 2,
+        "extraStarted": true,
+        "extraHits": 5,
+        "phase": "recharge",
+        "cleanup": {
+          "captures": 0,
+          "shots": 0,
+          "waves": 0,
+          "actions": 0
+        },
+        "morphAfterCleanup": false
+      },
+      {
+        "name": "Death Star",
+        "key": "death",
+        "engine": "v460",
+        "equipped": true,
+        "fHits": 5,
+        "extraStarted": true,
+        "extraHits": 5,
+        "phase": "recharge",
+        "cleanup": {
+          "captures": 0,
+          "shots": 0,
+          "waves": 0,
+          "actions": 0
+        },
+        "morphAfterCleanup": false
+      },
+      {
+        "name": "Dr. Doom",
+        "key": "doom",
+        "engine": "extra",
+        "equipped": true,
+        "fHits": 4,
+        "extraStarted": true,
+        "extraHits": 5,
+        "phase": "recharge",
+        "cleanup": {
+          "captures": 0,
+          "shots": 0,
+          "waves": 0,
+          "actions": 0
+        },
+        "morphAfterCleanup": false
+      },
+      {
+        "name": "Frodo + Gimli",
+        "key": "frodo",
+        "engine": "v478",
+        "equipped": true,
+        "fHits": 0,
+        "extraStarted": true,
+        "extraHits": 5,
+        "phase": "recharge",
+        "cleanup": {
+          "captures": 0,
+          "shots": 0,
+          "waves": 0,
+          "actions": 0
+        },
+        "morphAfterCleanup": false
+      },
+      {
+        "name": "Goku",
+        "key": "goku",
+        "engine": "v440",
+        "equipped": true,
+        "fHits": 5,
+        "extraStarted": true,
+        "extraHits": 5,
+        "phase": "recharge",
+        "cleanup": {
+          "captures": 0,
+          "shots": 0,
+          "waves": 0,
+          "actions": 0
+        },
+        "morphAfterCleanup": false
+      },
+      {
+        "name": "Grinch + Max",
+        "key": "grinch",
+        "engine": "v478",
+        "equipped": true,
+        "fHits": 4,
+        "extraStarted": true,
+        "extraHits": 4,
+        "phase": "recharge",
+        "cleanup": {
+          "captures": 0,
+          "shots": 0,
+          "waves": 0,
+          "actions": 0
+        },
+        "morphAfterCleanup": false
+      },
+      {
+        "name": "Iron Man",
+        "key": "sentinel",
+        "engine": "native",
+        "equipped": true,
+        "fHits": 4,
+        "extraStarted": true,
+        "extraHits": 2,
+        "phase": "recharge",
+        "cleanup": {
+          "captures": 0,
+          "shots": 0,
+          "waves": 0,
+          "actions": 0
+        },
+        "morphAfterCleanup": false
+      },
+      {
+        "name": "Jafar",
+        "key": "jafar743",
+        "engine": "npc",
+        "equipped": true,
+        "fHits": 5,
+        "extraStarted": true,
+        "extraHits": 4,
+        "phase": "recharge",
+        "cleanup": {
+          "captures": 0,
+          "shots": 0,
+          "waves": 0,
+          "actions": 0
+        },
+        "morphAfterCleanup": false
+      },
+      {
+        "name": "John Wick",
+        "key": "greenGoblin",
+        "engine": "extra",
+        "equipped": true,
+        "fHits": 4,
+        "extraStarted": true,
+        "extraHits": 2,
+        "phase": "recharge",
+        "cleanup": {
+          "captures": 0,
+          "shots": 0,
+          "waves": 0,
+          "actions": 0
+        },
+        "morphAfterCleanup": false
+      },
+      {
+        "name": "Joker + Batmobile",
+        "key": "joker",
+        "engine": "v460",
+        "equipped": true,
+        "fHits": 5,
+        "extraStarted": true,
+        "extraHits": 5,
+        "phase": "recharge",
+        "cleanup": {
+          "captures": 0,
+          "shots": 0,
+          "waves": 0,
+          "actions": 0
+        },
+        "morphAfterCleanup": false
+      },
+      {
+        "name": "King Kong",
+        "key": "jungle",
+        "engine": "native",
+        "equipped": true,
+        "fHits": 5,
+        "extraStarted": true,
+        "extraHits": 4,
+        "phase": "recharge",
+        "cleanup": {
+          "captures": 0,
+          "shots": 0,
+          "waves": 0,
+          "actions": 0
+        },
+        "morphAfterCleanup": false
+      },
+      {
+        "name": "Kool-Aid Man",
+        "key": "koolaid760",
+        "engine": "npc",
+        "equipped": true,
+        "fHits": 2,
+        "extraStarted": true,
+        "extraHits": 4,
+        "phase": "recharge",
+        "cleanup": {
+          "captures": 0,
+          "shots": 0,
+          "waves": 0,
+          "actions": 0
+        },
+        "morphAfterCleanup": false
+      },
+      {
+        "name": "Leroy Jenkins",
+        "key": "leroy",
+        "engine": "final",
+        "equipped": true,
+        "fHits": 5,
+        "extraStarted": true,
+        "extraHits": 5,
+        "phase": "recharge",
+        "cleanup": {
+          "captures": 0,
+          "shots": 0,
+          "waves": 0,
+          "actions": 0
+        },
+        "morphAfterCleanup": false
+      },
+      {
+        "name": "Maleficent",
+        "key": "fairy629",
+        "engine": "npc",
+        "equipped": true,
+        "fHits": 1,
+        "extraStarted": true,
+        "extraHits": 5,
+        "phase": "recharge",
+        "cleanup": {
+          "captures": 0,
+          "shots": 0,
+          "waves": 0,
+          "actions": 0
+        },
+        "morphAfterCleanup": false
+      },
+      {
+        "name": "McFly + DeLorean",
+        "key": "delorean",
+        "engine": "v460",
+        "equipped": true,
+        "fHits": 5,
+        "extraStarted": true,
+        "extraHits": 0,
+        "phase": "recharge",
+        "cleanup": {
+          "captures": 0,
+          "shots": 0,
+          "waves": 0,
+          "actions": 0
+        },
+        "morphAfterCleanup": false
+      },
+      {
+        "name": "Mega Man",
+        "key": "megaman616",
+        "engine": "npc",
+        "equipped": true,
+        "fHits": 1,
+        "extraStarted": true,
+        "extraHits": 5,
+        "phase": "recharge",
+        "cleanup": {
+          "captures": 0,
+          "shots": 0,
+          "waves": 0,
+          "actions": 0
+        },
+        "morphAfterCleanup": false
+      },
+      {
+        "name": "Megazord",
+        "key": "mkMega",
+        "engine": "extra",
+        "equipped": true,
+        "fHits": 3,
+        "extraStarted": true,
+        "extraHits": 5,
+        "phase": "recharge",
+        "cleanup": {
+          "captures": 0,
+          "shots": 0,
+          "waves": 0,
+          "actions": 0
+        },
+        "morphAfterCleanup": false
+      },
+      {
+        "name": "Michael Jordan",
+        "key": "jordan",
+        "engine": "extra",
+        "equipped": true,
+        "fHits": 3,
+        "extraStarted": true,
+        "extraHits": 3,
+        "phase": "recharge",
+        "cleanup": {
+          "captures": 0,
+          "shots": 0,
+          "waves": 0,
+          "actions": 0
+        },
+        "morphAfterCleanup": false
+      },
+      {
+        "name": "Michael Myers",
+        "key": "myers",
+        "engine": "extra",
+        "equipped": true,
+        "fHits": 3,
+        "extraStarted": true,
+        "extraHits": 5,
+        "phase": "recharge",
+        "cleanup": {
+          "captures": 0,
+          "shots": 0,
+          "waves": 0,
+          "actions": 0
+        },
+        "morphAfterCleanup": false
+      },
+      {
+        "name": "Michelangelo",
+        "key": "tokoyo",
+        "engine": "native",
+        "equipped": true,
+        "fHits": 5,
+        "extraStarted": true,
+        "extraHits": 5,
+        "phase": "recharge",
+        "cleanup": {
+          "captures": 0,
+          "shots": 0,
+          "waves": 0,
+          "actions": 0
+        },
+        "morphAfterCleanup": false
+      },
+      {
+        "name": "Miss Piggy",
+        "key": "piggy779",
+        "engine": "regular769",
+        "equipped": true,
+        "fHits": 5,
+        "extraStarted": true,
+        "extraHits": 5,
+        "phase": "recharge",
+        "cleanup": {
+          "captures": 0,
+          "shots": 0,
+          "waves": 0,
+          "actions": 0
+        },
+        "morphAfterCleanup": false
+      },
+      {
+        "name": "Ms. Pac-Man",
+        "key": "msPacman",
+        "engine": "v440",
+        "equipped": true,
+        "fHits": 3,
+        "extraStarted": true,
+        "extraHits": 4,
+        "phase": "recharge",
+        "cleanup": {
+          "captures": 0,
+          "shots": 0,
+          "waves": 0,
+          "actions": 0
+        },
+        "morphAfterCleanup": false
+      },
+      {
+        "name": "Night King",
+        "key": "goomba",
+        "engine": "native",
+        "equipped": true,
+        "fHits": 5,
+        "extraStarted": true,
+        "extraHits": 5,
+        "phase": "recharge",
+        "cleanup": {
+          "captures": 0,
+          "shots": 0,
+          "waves": 0,
+          "actions": 0
+        },
+        "morphAfterCleanup": false
+      },
+      {
+        "name": "Pocahontas",
+        "key": "pocahontas811",
+        "engine": "npc",
+        "equipped": true,
+        "fHits": 1,
+        "extraStarted": true,
+        "extraHits": 5,
+        "phase": "recharge",
+        "cleanup": {
+          "captures": 0,
+          "shots": 0,
+          "waves": 0,
+          "actions": 0
+        },
+        "morphAfterCleanup": false
+      },
+      {
+        "name": "Randall",
+        "key": "randall769",
+        "engine": "regular769",
+        "equipped": true,
+        "fHits": 0,
+        "extraStarted": true,
+        "extraHits": 5,
+        "cleanup": {
+          "captures": 0,
+          "shots": 0,
+          "waves": 0,
+          "actions": 0
+        },
+        "morphAfterCleanup": false
+      },
+      {
+        "name": "Randy Marsh",
+        "key": "randy",
+        "engine": "npc",
+        "equipped": true,
+        "fHits": 2,
+        "extraStarted": true,
+        "extraHits": 4,
+        "phase": "recharge",
+        "cleanup": {
+          "captures": 0,
+          "shots": 0,
+          "waves": 0,
+          "actions": 0
+        },
+        "morphAfterCleanup": false
+      },
+      {
+        "name": "Shaggy + Mystery Machine",
+        "key": "mystery",
+        "engine": "v460",
+        "equipped": true,
+        "fHits": 4,
+        "extraStarted": true,
+        "extraHits": 4,
+        "phase": "recharge",
+        "cleanup": {
+          "captures": 0,
+          "shots": 0,
+          "waves": 0,
+          "actions": 0
+        },
+        "morphAfterCleanup": false
+      },
+      {
+        "name": "Shang Tsung",
+        "key": "mkShang",
+        "engine": "extra",
+        "equipped": true,
+        "fHits": 3,
+        "extraStarted": true,
+        "extraHits": 5,
+        "phase": "recharge",
+        "cleanup": {
+          "captures": 0,
+          "shots": 0,
+          "waves": 0,
+          "actions": 0
+        },
+        "morphAfterCleanup": false
+      },
+      {
+        "name": "Snoopy + Woodstock",
+        "key": "snoopy",
+        "engine": "final",
+        "equipped": true,
+        "fHits": 3,
+        "extraStarted": true,
+        "extraHits": 5,
+        "phase": "recharge",
+        "cleanup": {
+          "captures": 0,
+          "shots": 0,
+          "waves": 0,
+          "actions": 0
+        },
+        "morphAfterCleanup": false
+      },
+      {
+        "name": "Storm",
+        "key": "storm",
+        "engine": "v440",
+        "equipped": true,
+        "fHits": 5,
+        "extraStarted": true,
+        "extraHits": 2,
+        "phase": "recharge",
+        "cleanup": {
+          "captures": 0,
+          "shots": 0,
+          "waves": 0,
+          "actions": 0
+        },
+        "morphAfterCleanup": false
+      },
+      {
+        "name": "Supergirl",
+        "key": "supergirl617",
+        "engine": "npc",
+        "equipped": true,
+        "fHits": 2,
+        "extraStarted": true,
+        "extraHits": 4,
+        "phase": "recharge",
+        "cleanup": {
+          "captures": 0,
+          "shots": 0,
+          "waves": 0,
+          "actions": 0
+        },
+        "morphAfterCleanup": false
+      },
+      {
+        "name": "T-101",
+        "key": "pridelands",
+        "engine": "native",
+        "equipped": true,
+        "fHits": 4,
+        "extraStarted": true,
+        "extraHits": 4,
+        "phase": "recharge",
+        "cleanup": {
+          "captures": 0,
+          "shots": 0,
+          "waves": 0,
+          "actions": 0
+        },
+        "morphAfterCleanup": false
+      },
+      {
+        "name": "Thanos",
+        "key": "thanos",
+        "engine": "extra",
+        "equipped": true,
+        "fHits": 4,
+        "extraStarted": true,
+        "extraHits": 5,
+        "phase": "recharge",
+        "cleanup": {
+          "captures": 0,
+          "shots": 0,
+          "waves": 0,
+          "actions": 0
+        },
+        "morphAfterCleanup": false
+      },
+      {
+        "name": "The Bride",
+        "key": "bride",
+        "engine": "extra",
+        "equipped": true,
+        "fHits": 5,
+        "extraStarted": true,
+        "extraHits": 2,
+        "phase": "recharge",
+        "cleanup": {
+          "captures": 0,
+          "shots": 0,
+          "waves": 0,
+          "actions": 0
+        },
+        "morphAfterCleanup": false
+      },
+      {
+        "name": "Uncle Eddie + RV",
+        "key": "eddie",
+        "engine": "v460",
+        "equipped": true,
+        "fHits": 5,
+        "extraStarted": true,
+        "extraHits": 5,
+        "phase": "recharge",
+        "cleanup": {
+          "captures": 0,
+          "shots": 0,
+          "waves": 0,
+          "actions": 0
+        },
+        "morphAfterCleanup": false
+      },
+      {
+        "name": "Woody",
+        "key": "desert",
+        "engine": "native",
+        "equipped": true,
+        "fHits": 5,
+        "extraStarted": true,
+        "extraHits": 5,
+        "phase": "recharge",
+        "cleanup": {
+          "captures": 0,
+          "shots": 0,
+          "waves": 0,
+          "actions": 0
+        },
+        "morphAfterCleanup": false
+      }
+    ],
+    "note": "fHits and extraHits count defeated staged regular enemies, using the maximum observation across the initial placement and targeted follow-ups. Zero does not establish a bug for support or interaction-based moves. morphAfterCleanup is expected to be false."
+  }
+}

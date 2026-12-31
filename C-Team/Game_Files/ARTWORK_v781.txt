@@ -1,0 +1,5 @@
+All new gameplay assets are WebP in Game/assets/v781.
+
+Doc Ock: deterministic crops from the user-supplied Dr_Octopus_walk new.png, in supplied order, with the bottom pose used only for idle. Removed near-transparent background artifacts and isolated the connected sprite. No AI redraw of the supplied Doc Ock poses.
+
+Optimus: built-in image generation produced a right-facing red cab/blue chassis truck and four mechanical folding poses. Prompt set: match the supplied robot and truck, crouch and tuck arms; fold torso forward and blue legs backward; pivot cab and extend chassis; settle remaining panels into truck mode. Four distinct intermediate frames in a spaced 2x2 sheet, crisp retro pixel art, genuine transparent alpha, no text or ground. Converted and cropped to WebP. Gameplay prepends the original standing pose and appends the truck; the full six-frame sequence reverses after the dash.

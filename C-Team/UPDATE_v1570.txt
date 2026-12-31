@@ -1,0 +1,6 @@
+v1570
+- Dossier base profiles are independent of equipped alternate costumes; wardrobe dossiers retain their own previews. Ironman and King Kong use base sprites. Bowser ground alignment adjusted. Ganon quote updated.
+- Replaced Butters hurt sound with supplied clip; old asset removed.
+- Haunted Hollow: Freddy returns from above with a sparkle, then is restricted to right bank. Myers enters walking from the right, plays selection sound, tracks and attacks nearby players. Bridge marked disabled after collapse.
+- Alternate costume specials dispatched through charge ledger in combat portals before legacy key masks; native room targets scoped to active enemies. Existing spring/maze puzzle restrictions retained.
+- JavaScript syntax and replacement clip checked. Browser runtime unavailable in this environment; live playtest required.

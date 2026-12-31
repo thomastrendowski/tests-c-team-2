@@ -1,0 +1,114 @@
+{
+  "houses": [
+    {
+      "x": 1750,
+      "w": 1060,
+      "floor": 472
+    },
+    {
+      "x": 5050,
+      "w": 1060,
+      "floor": 472
+    },
+    {
+      "x": 8650,
+      "w": 1060,
+      "floor": 472
+    }
+  ],
+  "patrols": [
+    {
+      "x": 2255,
+      "minX": 1835,
+      "maxX": 2675,
+      "floor": 472
+    },
+    {
+      "x": 5555,
+      "minX": 5135,
+      "maxX": 5975,
+      "floor": 472
+    },
+    {
+      "x": 9155,
+      "minX": 8735,
+      "maxX": 9575,
+      "floor": 472
+    }
+  ],
+  "patrol": {
+    "dx": 83.99999999997817,
+    "poses": [
+      "walk-0",
+      "walk-1",
+      "walk-2",
+      "walk-3"
+    ],
+    "bounded": true
+  },
+  "walk": {
+    "poses": [
+      "walk-0",
+      "walk-1",
+      "walk-2",
+      "walk-3"
+    ],
+    "stopped": "walk-1",
+    "xs": [
+      {
+        "x": 300.6111111111111,
+        "vx": 36.666666666666664,
+        "walk": {
+          "elapsed": 0,
+          "moving": false
+        }
+      },
+      {
+        "x": 399.5,
+        "vx": 360,
+        "walk": {
+          "elapsed": 0,
+          "moving": false
+        }
+      },
+      {
+        "x": 519.5,
+        "vx": 360,
+        "walk": {
+          "elapsed": 0,
+          "moving": false
+        }
+      },
+      {
+        "x": 639.5,
+        "vx": 360,
+        "walk": {
+          "elapsed": 0,
+          "moving": false
+        }
+      },
+      {
+        "x": 759.5,
+        "vx": 360,
+        "walk": {
+          "elapsed": 0,
+          "moving": false
+        }
+      }
+    ]
+  },
+  "combo": {
+    "ok": true,
+    "slash": true,
+    "shared": true,
+    "before": 5,
+    "after": 4,
+    "cd": 1.0000000000000036
+  },
+  "stomp": {
+    "hp": 0,
+    "alive": false
+  },
+  "render": true,
+  "errors": []
+}

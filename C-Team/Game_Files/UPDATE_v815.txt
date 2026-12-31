@@ -1,0 +1,10 @@
+v815
+Lilo & Stitch restored to playable roster, unlocked by Waterfall, using existing shared duo attacks, hurt audio, dance and swap logic.
+Jafar foot crop and ground contact correction.
+Death Star summons two opposing TIE fighters and directional lasers.
+Leroy Jenkins available from the start.
+Mulan & Mushu use a combined WebP portrait. Removed Mulan arm-extended second jump pose.
+Avalanche effect shakes while crossing the screen.
+Randall added before Pizza Panic final bosses with an encounter gate. Randall Morph Up unlock moved to Pizza Panic. Existing final bosses preserved.
+Drawing skips unloaded or zero-size sources, fixing reported InvalidStateError. Repeated rider cleanup scans deduplicated per tick. Wonka/Pizza offscreen enemy rendering culled without changing simulation.
+Validation: JS syntax, complete initialization, targeted roster/unlock/attack/encounter tests, opposing fighters/lasers, 30 Wonka mock frames and rendered sprite/effect checks. Previous v814 regression checks passed. No full manual browser playthrough or audio listening performed.

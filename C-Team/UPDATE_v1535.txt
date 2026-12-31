@@ -1,0 +1,7 @@
+C-Team v1535 - Casper possession correction
+
+Casper possession identity is now recorded on both the player and the possessed enemy, independent of the temporary supporting-cast kit. Both historical possession-rendering paths use a white sprite contour for Casper, with no green tint. Ordinary Slimer keeps his usual green visual.
+A successful damage event ejects Casper and clears the host's possession markers using the existing Slimer release routine. A dedicated contact check covers another hostile touching Casper's possessed body in the dossier practice arena. The profile explains both hit-based release and hold-Jump release.
+The ghost-dash special and all other v1534 changes remain unchanged.
+
+Validation: JavaScript syntax and isolated possession identity, white outline color, hit release, and Slimer separation tests passed. Full live gameplay remains unverified because the local Chromium executable is unavailable.

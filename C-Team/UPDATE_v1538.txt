@@ -1,0 +1,1 @@
+v1538: Asset cleanup only. Removed 99 unused or redundant WebP sprite frames; retained all current effect and audio paths. Maggie/Palpatine alternate preloads share the existing live renderer frames. No combat/stat changes. v1537 archive preserved.

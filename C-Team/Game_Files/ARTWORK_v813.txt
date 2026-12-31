@@ -1,0 +1,3 @@
+Source: user-supplied Warrior_and_Dragon_Sprite_Sheet_CLEAN.png. Existing character, dragon, bomb and horse poses were cropped directly and saved as WebP.
+
+New snow effects: built-in image generation, using the supplied sheet as a style reference only. Prompt: transparent side-scrolling arcade avalanche effects sheet, six separated effects in three columns and two rows. Top row: powder mound, rising snow mound, burrow puff. Bottom row: small rightward avalanche crest, large rolling wall, enormous avalanche at maximum force. Clean outlined cartoon style, white snow, pale blue shadows, ice chunks and spray. No characters, scenery, terrain, text or floor shadow. Effect frames were extracted into assets/v813/snow-0..2.webp and avalanche-0..2.webp.

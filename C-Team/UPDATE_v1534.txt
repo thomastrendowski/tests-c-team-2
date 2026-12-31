@@ -1,0 +1,12 @@
+C-Team v1534 - Alternate form combat and dossier maintenance
+
+- Casper: Action uses Slimer's possession mechanic without spending a special charge; possession glow is white. Special uses Casper's existing ghost dash.
+- Clayface: Damage is monitored both at the damage handler and frame level, switching Catwoman / Poison Ivy after returning to Clayface for one second. Both forms share the base character's special-charge ledger.
+- Harley Quinn & Bowser Mobile: melee damage is issued only as the fourth hammer frame begins.
+- Knuckles: Sonic assistance lasts three seconds and has orbiting stars.
+- Shao Kahn: four fighters (Goro, Kung Lao, Baraka, Sub-Zero) are summoned sequentially at visible enemy positions, using a rising entrance.
+- Simba: Timon uses kick sprites and melee damage; Pumbaa jumps and applies area damage on landing. No generic projectiles.
+- Dr. Bravestone: special uses existing punch frames to launch a returning boomerang, without the normal ground rumble. The boomerang tracks the moving player on return and the punch pose is used to catch it.
+- All 36 alternate form dossier entries have individual original quotes; combat copy updated for changed attacks.
+
+Validation: node syntax check and isolated tests passed for Clayface transition/alternation, Timon/Pumbaa damage, profile quote count, and timing constants. Full browser gameplay was not verified because Chromium is missing its executable in the test environment. No new character or music assets were added.

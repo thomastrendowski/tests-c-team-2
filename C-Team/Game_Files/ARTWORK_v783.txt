@@ -1,0 +1,7 @@
+v783 artwork
+Optimus: built-in image generation with the existing Optimus game sprite as identity/style reference, followed by alpha cleanup, whole-figure crops and lossless WebP preparation. Saved assets: Game/assets/v783/optimus-walk-0.webp through optimus-walk-3.webp.
+Prompt: Use case: precise-object-edit. Four-frame pixel-art side-view Optimus Prime walking strip, preserving the provided red/silver/blue robot. All face right, equally spaced, full-body, stable torso/proportions and ground baseline. Frame 1: left foot forward/right back; frame 2: close passing/crossing feet under hips; frame 3: right foot forward/left back; frame 4: opposite passing/crossing pose. Subtle opposite arm swing. Genuine transparent background; generous empty gaps; no shadows, floor, glow, text, grid or borders. Crisp reference-style pixel art; no truck or transformation in this sheet.
+Michael Jordan: user-supplied Michael Jordan Basketball Sprite Atlas (1).png; four connected figure crops in left-to-right order, transparent WebP; no invented animation. Saved assets: Game/assets/v783/jordan-walk-0.webp through jordan-walk-3.webp.
+Bowser: separate right-hand fireball cropped from the original Bowser’s Complete Attack Sprite Sheet.png. Saved asset: Game/assets/v783/bowser-fireball.webp.
+Hobgoblin portrait: converted from the existing glider artwork.
+DeLorean and Randall: existing artwork leveled around wheel/hoof contacts, alpha cleaned and stored as WebP. Contact coordinates are embedded in the renderer.

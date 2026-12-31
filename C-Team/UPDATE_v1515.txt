@@ -1,0 +1,6 @@
+v1515
+- Move tutorial exit and Dagobah switch hooks within game engine scope; fix STATE ReferenceError.
+- Fade the gold dash trail on Li’l Sebastian while preserving existing art.
+- Add a funny lesson before first protective-bubble/poop box.
+- Replace Extra Jump with Stamina, next to Agility; retain old save ID. Stamina also restores one recharge-rating step for playable characters only; no-recharge stats remain exempt. No new maximum rating. Morph and supporting recharge unchanged.
+- Playable Jump is also lowered by one step until Stamina is earned, subject to the existing minimum two-star traversal rating.

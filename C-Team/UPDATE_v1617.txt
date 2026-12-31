@@ -1,0 +1,5 @@
+v1617
+- Explicitly registered Sebastian and Flounder in both the main catalog and Supporting Cast dossier catalog.
+- Both entries have unique IDs, existing WebP portraits, attack descriptions, and My Leg!!! completion gates. Local test makes them available.
+- Updated all six HTML launchers to load the renamed v1617 game script, avoiding an old script being reused.
+- Syntax check and isolated initialization/catalog/unlock tests passed. A full browser playtest was unavailable.

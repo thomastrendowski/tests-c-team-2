@@ -1,0 +1,10 @@
+C-Team v1579
+- Fire Tunic Link fairy is rendered directly with Link, including character practice. It follows the player until one revive is consumed; resets on a new board.
+- Little Debbie & Fudgie: forward-only gentle cake tracking; special throws an enlarged existing cake and explodes on landing, without Wonka bar. Range-four explosion retained.
+- Mando & Grogu: body-scale and torso anchor calibrated against the same helmet size across idle, walk, jump, saber, gun and special. Laser positions and green Force origin adjusted.
+- Ms. Frizzle & Liz: range rating 3.5, preserving the existing lance dash and bus special.
+- Rex & Woody: Slinky returns smoothly, walks only when moving, otherwise uses planted-paw pose.
+- Low Gravity Samus: missile launches immediately on F; cooldown and special unchanged.
+- Cabbage Patch Snape: freeze uses visible-target render mode and preserves status on release; F uses supplied wand pose for longer and fires earlier.
+- Darth Vader (Before the High Ground): recharge rating 5.
+Validation: JS syntax checked; isolated real canvas fairy render and one-use/reset behavior tested; Debbie forward tracking and explosion radius checked. Full live browser playtest was unavailable.

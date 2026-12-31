@@ -1,0 +1,5 @@
+Chuck E. Cheese transparent character art:
+"Chuck E. Cheese Photo Puppet (Full Body PNG)" by liikotuari.
+https://www.deviantart.com/liikotuari/art/Chuck-E-Cheese-Photo-Puppet-Full-Body-PNG-913953517
+Converted to WebP for this game. Movement/throw feedback and pizza-slice projectiles are animated by the game renderer.
+The image-generation service was unavailable during this edit; no new AI-generated walking sheet is represented as having been produced.

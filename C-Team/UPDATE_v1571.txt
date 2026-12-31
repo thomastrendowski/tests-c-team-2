@@ -1,0 +1,7 @@
+v1571
+- Corrected Ronald throw pose dispatch and Harley Bowser Mobile fixed attack frame scale.
+- JaMarcus Russell special throws Brady’s deflated football and explodes on landing.
+- Fire Tunic Link: recharge 5; floating fairy, once-per-board full HP revive, Riddler magic sound and one soft flash.
+- Experimental Super Sonic supporting cast uses existing Sonic art, sparkles, spinning dash and supplied sound; no distinct Super Sonic sprite sheet was attached.
+- Retains v1570 fixes.
+- Syntax and focused behavior simulations checked; browser runtime unavailable.

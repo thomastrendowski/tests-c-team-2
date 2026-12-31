@@ -1,0 +1,4 @@
+Includes v1579 and v1580 changes, plus:
+- Donkey Kong OG retains his Rambi mount; Diddy Kong & Dynamo and Dixie Kong & Rambi join for the mount duration, seek targets, use their original flight-stomp / charge sounds and attacks.
+- Golduck's individual firing poses use measured opaque foot positions. Giant Chicken grounded render correction.
+- Haunted Hollow axe bridge: first Freddy patrols without jumping or attacking, only the axe can cause his defeat. Returning Freddy keeps his separate normal combat logic.

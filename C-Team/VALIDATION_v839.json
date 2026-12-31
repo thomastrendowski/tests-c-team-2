@@ -1,0 +1,723 @@
+{
+  "attacksAndCharges": {
+    "result": {
+      "fps": [
+        9,
+        9
+      ],
+      "entries": [
+        {
+          "name": "Carnage",
+          "stats": {
+            "speed": 5,
+            "jump": 5,
+            "range": 1,
+            "recharge": 5,
+            "power": 5,
+            "extraPower": 5
+          }
+        },
+        {
+          "name": "Super Bear",
+          "stats": {
+            "speed": 5,
+            "jump": 5,
+            "range": 1,
+            "recharge": 5,
+            "power": 5,
+            "extraPower": 5
+          }
+        },
+        {
+          "name": "Venom",
+          "stats": {
+            "speed": 5,
+            "jump": 5,
+            "range": 4,
+            "recharge": 5,
+            "power": 5,
+            "extraPower": 5
+          }
+        },
+        {
+          "name": "Wonder Woman",
+          "stats": {
+            "speed": 5,
+            "jump": 5,
+            "range": 1,
+            "recharge": 5,
+            "power": 5,
+            "extraPower": 5
+          }
+        }
+      ],
+      "Venom": {
+        "key": "venom",
+        "F": true,
+        "poses": [
+          "venom-shoot-0",
+          "venom-shoot-1",
+          "venom-shoot-2",
+          "venom-shoot-3"
+        ],
+        "shots": [],
+        "special": true,
+        "position": {
+          "x": 175,
+          "y": 416
+        },
+        "flight": {
+          "x": 340,
+          "y": 366.8854449541036,
+          "key": "venom-swing-2"
+        },
+        "finished": true,
+        "charges": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          false
+        ]
+      },
+      "Super Bear": {
+        "key": "bear",
+        "F": true,
+        "poses": [
+          "bear-punch-0",
+          "bear-punch-1",
+          "bear-punch-2",
+          "bear-punch-3"
+        ],
+        "shots": [],
+        "special": true,
+        "position": {
+          "x": 175,
+          "y": 416
+        },
+        "flight": {
+          "x": 370,
+          "y": 353.7882302751979,
+          "key": "bear-fly-4"
+        },
+        "finished": true,
+        "charges": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          false
+        ]
+      },
+      "enemies": [
+        {
+          "name": "Venom",
+          "phase": "swing",
+          "y": 400,
+          "h": 72
+        },
+        {
+          "name": "Venom",
+          "phase": "swing",
+          "y": 400,
+          "h": 72
+        },
+        {
+          "name": "Venom",
+          "phase": "swing",
+          "y": 400,
+          "h": 72
+        },
+        {
+          "name": "Venom",
+          "phase": "swing",
+          "y": 280,
+          "h": 72
+        },
+        {
+          "name": "Super Bear",
+          "phase": "fly",
+          "y": 400,
+          "h": 72
+        },
+        {
+          "name": "Super Bear",
+          "phase": "fly",
+          "y": 400,
+          "h": 72
+        },
+        {
+          "name": "Super Bear",
+          "phase": "fly",
+          "y": 280,
+          "h": 72
+        }
+      ],
+      "venomLanding": {
+        "move": "swing",
+        "shots": [
+          "web"
+        ]
+      },
+      "bearShots": [
+        "laser"
+      ],
+      "events": [
+        {
+          "kind": "projectile",
+          "type": "laser",
+          "hostile": false
+        },
+        {
+          "kind": "finished",
+          "move": "fly"
+        },
+        {
+          "kind": "start",
+          "character": "Super Bear",
+          "move": "fly",
+          "special": true
+        },
+        {
+          "kind": "sound",
+          "type": "laser"
+        },
+        {
+          "kind": "projectile",
+          "type": "laser",
+          "hostile": false
+        },
+        {
+          "kind": "sound",
+          "type": "laser"
+        },
+        {
+          "kind": "projectile",
+          "type": "laser",
+          "hostile": false
+        },
+        {
+          "kind": "sound",
+          "type": "laser"
+        },
+        {
+          "kind": "projectile",
+          "type": "laser",
+          "hostile": false
+        },
+        {
+          "kind": "sound",
+          "type": "laser"
+        },
+        {
+          "kind": "projectile",
+          "type": "laser",
+          "hostile": false
+        },
+        {
+          "kind": "finished",
+          "move": "fly"
+        },
+        {
+          "kind": "start",
+          "character": "Super Bear",
+          "move": "fly",
+          "special": true
+        },
+        {
+          "kind": "sound",
+          "type": "laser"
+        },
+        {
+          "kind": "projectile",
+          "type": "laser",
+          "hostile": false
+        },
+        {
+          "kind": "sound",
+          "type": "laser"
+        },
+        {
+          "kind": "projectile",
+          "type": "laser",
+          "hostile": false
+        },
+        {
+          "kind": "sound",
+          "type": "laser"
+        },
+        {
+          "kind": "projectile",
+          "type": "laser",
+          "hostile": false
+        },
+        {
+          "kind": "sound",
+          "type": "laser"
+        },
+        {
+          "kind": "projectile",
+          "type": "laser",
+          "hostile": false
+        },
+        {
+          "kind": "finished",
+          "move": "fly"
+        },
+        {
+          "kind": "nycSetup",
+          "venom": 4,
+          "superBear": 3
+        },
+        {
+          "kind": "projectile",
+          "type": "web",
+          "hostile": true
+        },
+        {
+          "kind": "projectile",
+          "type": "laser",
+          "hostile": true
+        }
+      ],
+      "whipBoxes": [
+        null,
+        null,
+        {
+          "x": 25,
+          "y": 4,
+          "w": 133.33333333333331,
+          "h": 52
+        },
+        {
+          "x": 25,
+          "y": 4,
+          "w": 213.8095238095238,
+          "h": 52
+        },
+        null
+      ]
+    },
+    "errors": []
+  },
+  "focusedTimingAndNYC": {
+    "result": {
+      "web": {
+        "spawn": 261,
+        "target": 363,
+        "earlyAlive": true,
+        "afterImpactAlive": false,
+        "sounds": [
+          {
+            "kind": "sound",
+            "type": "web"
+          }
+        ]
+      },
+      "wonderDash": true,
+      "dashSounds": [
+        {
+          "kind": "dashSound",
+          "key": "wonder838",
+          "player": 1
+        }
+      ],
+      "wonderRange": 1,
+      "whip": true,
+      "whipReach": [
+        0,
+        0,
+        133.33333333333331,
+        213.8095238095238,
+        0
+      ],
+      "nyc": {
+        "counts": {
+          "Venom": 4,
+          "Super Bear": 3
+        },
+        "venomPose": "venom-swing-2",
+        "venomMoved": true,
+        "projectiles": [
+          {
+            "kind": "projectile",
+            "type": "laser",
+            "hostile": true
+          },
+          {
+            "kind": "projectile",
+            "type": "laser",
+            "hostile": true
+          },
+          {
+            "kind": "projectile",
+            "type": "laser",
+            "hostile": true
+          },
+          {
+            "kind": "projectile",
+            "type": "laser",
+            "hostile": true
+          },
+          {
+            "kind": "projectile",
+            "type": "web",
+            "hostile": true
+          },
+          {
+            "kind": "projectile",
+            "type": "laser",
+            "hostile": true
+          },
+          {
+            "kind": "projectile",
+            "type": "web",
+            "hostile": true
+          },
+          {
+            "kind": "projectile",
+            "type": "laser",
+            "hostile": true
+          },
+          {
+            "kind": "projectile",
+            "type": "laser",
+            "hostile": true
+          },
+          {
+            "kind": "projectile",
+            "type": "web",
+            "hostile": true
+          }
+        ],
+        "numeric": true
+      }
+    },
+    "errors": []
+  },
+  "roster": {
+    "result": {
+      "count": 80,
+      "failed": []
+    },
+    "errors": []
+  },
+  "controls": {
+    "result": [
+      {
+        "name": "Venom",
+        "keyStartsF": "shoot",
+        "actionCompleted": true,
+        "specialViaGameHandler": true,
+        "walk": [
+          "venom-walk-0",
+          "venom-walk-1",
+          "venom-walk-2",
+          "venom-walk-3"
+        ]
+      },
+      {
+        "name": "Super Bear",
+        "keyStartsF": "punch",
+        "actionCompleted": true,
+        "specialViaGameHandler": true,
+        "walk": [
+          "bear-run-0",
+          "bear-run-1",
+          "bear-run-2",
+          "bear-run-3",
+          "bear-run-4",
+          "bear-run-5",
+          "bear-run-6",
+          "bear-run-7"
+        ]
+      }
+    ],
+    "errors": []
+  },
+  "newAssets": [
+    {
+      "file": "bear-run-1.webp",
+      "size": [
+        204,
+        166
+      ],
+      "bytes": 29950
+    },
+    {
+      "file": "venom-shoot-2.webp",
+      "size": [
+        201,
+        144
+      ],
+      "bytes": 17478
+    },
+    {
+      "file": "bear-punch-2.webp",
+      "size": [
+        268,
+        162
+      ],
+      "bytes": 30018
+    },
+    {
+      "file": "bear-run-0.webp",
+      "size": [
+        206,
+        168
+      ],
+      "bytes": 27034
+    },
+    {
+      "file": "venom-idle-0.webp",
+      "size": [
+        134,
+        153
+      ],
+      "bytes": 17518
+    },
+    {
+      "file": "bear-punch-0.webp",
+      "size": [
+        180,
+        159
+      ],
+      "bytes": 26646
+    },
+    {
+      "file": "bear-fly-3.webp",
+      "size": [
+        300,
+        129
+      ],
+      "bytes": 29708
+    },
+    {
+      "file": "bear-punch-3.webp",
+      "size": [
+        184,
+        160
+      ],
+      "bytes": 26930
+    },
+    {
+      "file": "venom-jump-3.webp",
+      "size": [
+        143,
+        98
+      ],
+      "bytes": 12862
+    },
+    {
+      "file": "venom-walk-3.webp",
+      "size": [
+        155,
+        146
+      ],
+      "bytes": 14600
+    },
+    {
+      "file": "venom-jump-0.webp",
+      "size": [
+        126,
+        103
+      ],
+      "bytes": 11416
+    },
+    {
+      "file": "bear-run-3.webp",
+      "size": [
+        202,
+        162
+      ],
+      "bytes": 29104
+    },
+    {
+      "file": "venom-jump-1.webp",
+      "size": [
+        140,
+        153
+      ],
+      "bytes": 13392
+    },
+    {
+      "file": "bear-run-5.webp",
+      "size": [
+        198,
+        167
+      ],
+      "bytes": 25996
+    },
+    {
+      "file": "bear-fly-4.webp",
+      "size": [
+        315,
+        118
+      ],
+      "bytes": 31092
+    },
+    {
+      "file": "venom-jump-2.webp",
+      "size": [
+        188,
+        124
+      ],
+      "bytes": 14814
+    },
+    {
+      "file": "bear-run-4.webp",
+      "size": [
+        199,
+        167
+      ],
+      "bytes": 27232
+    },
+    {
+      "file": "venom-shoot-1.webp",
+      "size": [
+        163,
+        144
+      ],
+      "bytes": 16068
+    },
+    {
+      "file": "venom-swing-3.webp",
+      "size": [
+        236,
+        182
+      ],
+      "bytes": 14052
+    },
+    {
+      "file": "venom-walk-1.webp",
+      "size": [
+        127,
+        148
+      ],
+      "bytes": 15330
+    },
+    {
+      "file": "bear-fly-5.webp",
+      "size": [
+        275,
+        125
+      ],
+      "bytes": 29624
+    },
+    {
+      "file": "venom-swing-0.webp",
+      "size": [
+        176,
+        176
+      ],
+      "bytes": 12670
+    },
+    {
+      "file": "bear-run-7.webp",
+      "size": [
+        168,
+        149
+      ],
+      "bytes": 22666
+    },
+    {
+      "file": "venom-walk-0.webp",
+      "size": [
+        149,
+        147
+      ],
+      "bytes": 15888
+    },
+    {
+      "file": "bear-fly-0.webp",
+      "size": [
+        189,
+        149
+      ],
+      "bytes": 27104
+    },
+    {
+      "file": "bear-fly-2.webp",
+      "size": [
+        273,
+        133
+      ],
+      "bytes": 30094
+    },
+    {
+      "file": "venom-shoot-0.webp",
+      "size": [
+        143,
+        147
+      ],
+      "bytes": 16108
+    },
+    {
+      "file": "venom-shoot-3.webp",
+      "size": [
+        279,
+        147
+      ],
+      "bytes": 18448
+    },
+    {
+      "file": "bear-punch-1.webp",
+      "size": [
+        184,
+        161
+      ],
+      "bytes": 28016
+    },
+    {
+      "file": "venom-swing-1.webp",
+      "size": [
+        179,
+        199
+      ],
+      "bytes": 12088
+    },
+    {
+      "file": "bear-run-2.webp",
+      "size": [
+        210,
+        167
+      ],
+      "bytes": 29344
+    },
+    {
+      "file": "venom-walk-2.webp",
+      "size": [
+        134,
+        145
+      ],
+      "bytes": 15608
+    },
+    {
+      "file": "bear-fly-1.webp",
+      "size": [
+        218,
+        153
+      ],
+      "bytes": 29738
+    },
+    {
+      "file": "bear-run-6.webp",
+      "size": [
+        178,
+        165
+      ],
+      "bytes": 23996
+    },
+    {
+      "file": "venom-swing-2.webp",
+      "size": [
+        182,
+        156
+      ],
+      "bytes": 12876
+    }
+  ],
+  "newAssetBytes": 755508
+}

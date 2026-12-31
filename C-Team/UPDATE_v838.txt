@@ -1,0 +1,11 @@
+C-Team Playtest v838
+
+Replaced Carnage and Wonder Woman with the latest supplied sprite sheets, cropped to transparent lossless WebP. Animation runs at 7 fps. Fixed pixel scale and grounded alignment preserve consistent body size across poses.
+
+Carnage: eight running poses. F is a range-one melee slash with Mike Tyson-style knockback. Special uses all five last-row tentacle-whip poses. Both use the Motaro tentacle whoosh sound. NYC Carnage enemies run ground patrols and use the tentacle whip. Removed the old grab, throw and web swing mechanics and sprite files.
+
+Wonder Woman: seven visible running poses from the new sheet, four punch poses for F and six shield-dash poses for her special. All ratings, including special charges, are five stars. NYC Wonder Woman alternates punch and shield dash. Replaced previous supporting cast artwork and entry routing.
+
+Both characters have five special charges and no recharge delay between completed specials. Removed 49 old sprite files. All 80 playable characters passed an attack/draw smoke check without runtime errors. New attacks and every special animation pose were checked in the browser. See VALIDATION_v838.json for detailed results.
+
+Extract this ZIP before opening Start_Local_Test.html.

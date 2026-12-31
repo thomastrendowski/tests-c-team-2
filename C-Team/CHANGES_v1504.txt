@@ -1,0 +1,8 @@
+v1504 — Dossier registration and horizontal shield spin
+- Corrected a private portrait-table reference that interrupted Cat in the Hat registration and prevented the later Link registration.
+- On-foot Link and the original Link & Epona are separate Supporting Cast choices, each with a stable identity. Link is introduced on Ninten-Don't.
+- Restored The Cat in the Hat to the Morph Up roster and selection screens using the existing v1501 fish toss and Thing 1/Thing 2 umbrella special. The Things remain Supporting Cast.
+- Mounted Link & Epona animation uses a seconds-based 7 FPS clock, including the mounted phase of the new Link's special; five arrows remain rapid.
+- Captain America's shield projects a rotating circular face onto the horizontal ground plane instead of rotating an already flattened oval. No combat changes.
+- Preserved the cropped Pride Lands storyboard and original v1503 assets.
+- All launchers point to v1504. Syntax checks and isolated execution of the original registration blocks and actual dossier option generation passed, including Link attack/special and Cat attack/summon. A full browser gameplay test is still outstanding because the local Chromium binary is unavailable.

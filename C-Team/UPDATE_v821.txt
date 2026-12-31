@@ -1,0 +1,21 @@
+C-Team v821
+
+Sound changes
+Thanos uses the latest uploaded I Am Inevitable clip on selection, Morph Up pickup, F, and special/slam.
+Randall uses his existing Get Over Here clip, the same source called by Scorpion’s spear.
+Michael Jordan’s I Took It Personally clip has three times its previous amplitude, with a limiter. Measured RMS ratio: 3.000.
+Selection audio is a single directly controlled player. Only a character-card click starts it. Clicking another card or leaving the selection stops it immediately. The prior clone-based player could not stop its clone; it is replaced.
+The same mapped voice plays when a Morph Up is successfully acquired in the game.
+
+Homer and Marge family special
+Maggie and Santa’s Little Helper drop together. The dog runs to and stuns nearby enemies. Maggie uses all 22 original fairy animation frames, then hits the nearest target. The dog uses all five stun frames. Lisa and Bart follow Maggie’s completed sequence. Surviving stunned enemies resume their previous movement.
+
+Portraits
+All portrait renderers share a transparent portrait pipeline. Existing alpha sprites retain their alpha. Flat portrait backgrounds are removed from the outer edges. Portrait art with a complex background falls back to a transparent gameplay sprite. The profile canvas and selection portrait images do not paint a colored backdrop. Cleaned portraits are reused by the native character grid.
+
+Size reduction
+Removed incomplete duplicate video download, retired original storyboards, superseded sound files, an unused combined coconut sheet, and older sound notes. Active WebP storyboards remain. Exact duplicate sprite bytes are reused from existing embedded image arrays through the local resolver. Character art is not recompressed. The original intro video is retained.
+See SIZE_REDUCTION_v821.json for the removal list and bytes.
+
+Checks
+JavaScript syntax; focused audio interruption, click-only trigger and pickup tests; Thanos F/special tests; Maggie/dog full animation, stun ordering and movement restoration; portrait alpha preservation and background removal; all 42 selection files present and distinct. Browser gameplay was not run.

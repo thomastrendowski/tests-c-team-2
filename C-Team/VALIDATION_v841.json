@@ -1,0 +1,14 @@
+{
+  "frames": [
+    0,
+    1,
+    2,
+    2,
+    2
+  ],
+  "landing": true,
+  "offscreenBlocked": true,
+  "bearLasers": 0,
+  "bearContactDamage": true,
+  "syntax": "passed"
+}

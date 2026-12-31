@@ -1,0 +1,4 @@
+C-Team v1607
+- Tigger: standing frame tigger-walk-0 is idle-only; the four moving poses loop 4, 3, 2, 1. The same sequence is used in the patrol, controllable kit, and Eeyore summon. Honey throw and jump unchanged.
+- Bowser: restore the missing forward-stride frame from the original supplied game artwork, matching the current size, skin palette and shell details. The four genuinely distinct poses loop 0, 2, 1, 4 in the shared actor/boss, preview, and bridge renderers. Remove near-duplicate walk-3 asset. Retain v1606's 6% walking render adjustment, single jump and special frames.
+- QA: syntax and runtime regression passed, including previous v1606 tests, eight consecutive loop selections per character and separate Tigger idle. Actual in-browser visual playtest not performed.

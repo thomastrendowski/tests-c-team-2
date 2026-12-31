@@ -1,0 +1,90 @@
+{
+  "sprites": {
+    "bowser": [
+      "walk-0",
+      "walk-1",
+      "walk-2",
+      "walk-3"
+    ],
+    "amy": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "bowserPaths": [
+      "v775/bowser-walk-0.webp",
+      "v775/bowser-walk-1.webp",
+      "v775/bowser-walk-2.webp",
+      "v775/bowser-walk-3.webp"
+    ],
+    "amyNative": "amy",
+    "noRejectedArt": true,
+    "name": "Bluey & Bingo"
+  },
+  "airSwitch": {
+    "before": "bluey",
+    "after": "bingo",
+    "held": "bingo",
+    "thirdPress": "bluey",
+    "remaining": 0,
+    "shieldBefore": 3,
+    "shieldAfter": 3,
+    "cooldown": 1.6833333333333333,
+    "carts": 0,
+    "dance": 0
+  },
+  "player2": {
+    "before": "bluey",
+    "after": "bingo",
+    "shieldBefore": 3,
+    "shieldAfter": 3,
+    "remaining": 5
+  },
+  "extraButton": {
+    "cart": true,
+    "dance": true,
+    "usesCart": 4,
+    "usesDance": 3
+  },
+  "controllerJump": {
+    "before": "bingo",
+    "after": "bluey",
+    "switched": true
+  },
+  "flame": {
+    "frames": [
+      {
+        "t": 0.1,
+        "kinds": [
+          "idle"
+        ]
+      },
+      {
+        "t": 0.21,
+        "kinds": [
+          "idle",
+          "flame"
+        ],
+        "flameWidth": 69.12
+      },
+      {
+        "t": 0.4,
+        "kinds": [
+          "idle",
+          "flame"
+        ],
+        "flameWidth": 432
+      },
+      {
+        "t": 0.85,
+        "kinds": [
+          "idle"
+        ]
+      }
+    ],
+    "removedClippedPose": true,
+    "fullFlameLoaded": true
+  },
+  "errors": []
+}

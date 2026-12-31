@@ -1,0 +1,7 @@
+v1503 — Link (Supporting Cast)
+- New on-foot Link entry, independent of Link + Epona; no playable or Morph Up roster changes.
+- Seven walk frames, jump pose, seven spin frames extracted from the supplied sprite sheet.
+- Speed 3, jump 4, range 3, recharge 3, power 3. Standard supporting-cast Special charge count.
+- Attack: advancing spinning sword dash at Range 3.
+- Special: underground transition, mounted charge at Range 3 with contact damage, five rapid Range 5 fire arrows using the original mounted art and Perry's bicycle-kick sound, underground return to foot.
+- Static JS validation and isolated behavior test passed; complete browser playtest pending because the local Chromium binary was unavailable.

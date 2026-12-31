@@ -1,0 +1,15 @@
+C-TEAM v813: MULAN & MUSHU
+
+Replaced Mulan's active walking, jumping, casting, horse, projectile, explosion and profile art with frames cropped from Warrior_and_Dragon_Sprite_Sheet_CLEAN.png. Mushu also uses the supplied movement and jump poses. New assets are transparent WebP.
+
+Mulan and Mushu are both visible. Duo Switch or an air jump swaps the leader and companion positions using the existing duo input flow, with shared health, cooldown and special charges. Each player's duo state is independent. Existing stats, level placement and hurt sound are retained.
+
+ACTION: Dragon Bomb. Cycle the kneeling preparation poses, play three existing flame sound cues during frame four, launch one dragon bomb, cycle poses five and six, and hold the final pose. The bomb explodes with the existing bomb effect and explosion sound. The attack uses the existing recharge rating. Waterfall boss Mulan and Mushu use the same new Dragon Bomb art and hostile attack.
+
+SPECIAL: Avalanche Charge. Crouch and burrow under snow, emerge mounted on the supplied black horse, cycle four running frames across the visible screen, and spawn a large avalanche behind the horse. The avalanche sweeps the visible screen, including enemies behind the starting position, using the existing damage and boss vulnerability rules. It uses the existing Technodrome and rumble sounds. At the far side the horse sinks into snow and the duo returns to its exact starting position. One normal special charge is used.
+
+The snow transition and avalanche effect sprites were generated separately; the character poses were not regenerated. Dedicated obsolete v706 Mulan walk files were removed. Shared historical explosion images remain because Pirate Batman also uses them.
+
+Verification: JavaScript syntax and full script initialization; Dragon Bomb cooldown, three flame cues, single launch and explosion; avalanche charge use and reset in both directions; enemies behind the starting point; normal game step and draw paths; Waterfall boss attack; air jump swap; two-player isolation; unrelated NYC stage smoke check; sound references; all 36 WebP assets decode with alpha. Rendered frame checks covered the duo, jumps, bomb poses, burrow, horse, avalanche and reset. No full manual browser playthrough or live audio listening test was performed.
+
+Extract the entire ZIP and open Start_Game.html, or Start_Local_Test.html for the unlocked test game.

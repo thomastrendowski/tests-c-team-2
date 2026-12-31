@@ -1,0 +1,11 @@
+C-TEAM v1518 | Gameplay debugging
+- Corrected Luke's registration scope (STATE ReferenceError) and supporting cast listing. Luke unlocks after Wherever Psyduck Lives.
+- Dagobah is two screens wide. Luke (3 HP, any attack) rides the middle platform raised by the switch. Yoda remains at the end (4 HP).
+- Luke retains the supplied four walking frames, six-frame saber uppercut (rise on frame 5, land on 6), two Force frames and existing Mace Windu MP3 effects.
+- Yoda's summoned Obi-Wan and Mace Windu select airborne sprites and both appear in the dossier description.
+- Skeletor's possession prioritizes an eligible midboss and instantly defeats it on explosion, following Doom's existing eligibility rules. Other vulnerable bosses take normal special damage.
+- Captain America, Thor and Link have a tracked attack cooldown, including the HUD. Captain America's shield dash protects him from damage during the dash and for 0.5 seconds after it ends.
+- Pride Lands: restore missing uncollected flamingos at reachable locations without changing the collected count.
+- Regular-character SPECIAL ATTACKS +2 now restores up to two special charges toward the existing maximum, including promoted characters. Minimum one whole charge; Morph Up and other upgrades unchanged.
+- Existing full-stat practice and Local Test behavior preserved.
+Validation: Both JavaScript files parse. AST confirms Luke and the recharge module share the main STATE scope. QA/verify_v1518.cjs tests isolated gameplay functions, registration and progression. Full interactive browser playthrough not performed.

@@ -1,0 +1,7 @@
+C-Team v1521 - portal, collision, sprite and survival fixes
+Fire Temple: native combat room with first stone switch, 3 HP Link, three alternating moving platforms, second stone switch, 3 HP mounted Link, and exit portal. Haunted Hollow: native combat room and standard HUD, axe-only Freddy, optional Ghostface.
+Werewolf native patrol/stomp, Demogorgon ground patrol through ledges, explicit King Boo purple-flame hit path. NYC route reference corrected.
+Snoopy: one dazed enemy or boss at a time, recharge rating 3, supplied hurt MP3, Woodstock effects inside portals. Red bubble carried through portal transitions. Ms. Frizzle jump draw bounds corrected. Kansas: Snuffleupagus removed, temporary enemy labels and collision outlines, two Superman encounters on separate second-half platforms. Swoop/Santa/Elf frame fixes and increased stadium snow.
+Survival: 24 entries per page; top-right enemy cards instead of overhead HP bars. Existing survival hit rules retained.
+Validation: Node syntax, engine initialization, scripted build/render/step of Kansas, Haunted Hollow, NYC, and Fire Temple, native room switch and actual HP damage logic, exits, axe bypass, werewolf patrol/stomp, Snoopy single target. Live Chromium unavailable; real browser gameplay and visual details still require playtesting.
+Level 23 first Fire Temple entrance moved from x=650 to x=1320. The early Gandalf and Legolas patrols are now entirely before the first brick wall, with clear space before the entrance.

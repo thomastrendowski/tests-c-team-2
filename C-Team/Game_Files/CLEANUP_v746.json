@@ -1,0 +1,11 @@
+{
+  "new_images": 36,
+  "new_image_bytes": 287896,
+  "new_formats": [
+    "WEBP"
+  ],
+  "storyboard_thumbnails_bytes": 21440,
+  "crouch_pose_included": false,
+  "controls_bundle": "controls-v746.js",
+  "shared_legacy_sprite_assets": "retained to preserve references"
+}

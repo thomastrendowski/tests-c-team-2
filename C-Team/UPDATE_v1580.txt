@@ -1,0 +1,3 @@
+Includes every v1579 change plus:
+- Christmas Vader: explicitly routed special with purple travelling Force Push, existing force casting sprite and sound, five full seconds of screen snowfall.
+- Christmas Deadpool & Wolverine: Deadpool shoots snowballs instead of bullets; normal duo is unchanged.

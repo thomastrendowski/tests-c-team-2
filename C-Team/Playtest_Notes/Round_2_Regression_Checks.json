@@ -1,0 +1,57 @@
+{
+  "result": {
+    "trix": [
+      1,
+      1,
+      1
+    ],
+    "staleRemoved": true,
+    "collection": {
+      "idle": true,
+      "attack": false,
+      "catActions": false,
+      "leroyActions": false
+    },
+    "boss": {
+      "first": true,
+      "duplicate": false,
+      "hpAfterDuplicate": 5,
+      "next": true,
+      "hp": 4
+    },
+    "nyc": {
+      "bears": 3,
+      "supergirls": 4
+    },
+    "catalog": {
+      "captains": 1,
+      "piranha": 1
+    },
+    "beforeReload": [
+      {
+        "name": "Bluey & Bingo",
+        "unlocked": true
+      },
+      {
+        "name": "Mrs. Butterworth",
+        "unlocked": true
+      }
+    ]
+  },
+  "restored": {
+    "roster": [
+      {
+        "name": "Bluey & Bingo",
+        "unlocked": true
+      },
+      {
+        "name": "Mrs. Butterworth",
+        "unlocked": true
+      }
+    ],
+    "notice": false,
+    "saveKey": true
+  },
+  "errors": [],
+  "missing": []
+}

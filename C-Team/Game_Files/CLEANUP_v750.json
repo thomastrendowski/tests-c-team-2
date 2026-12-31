@@ -1,0 +1,11 @@
+{
+  "new_images": 0,
+  "new_audio": 0,
+  "controls_bundle": "controls-v750.js",
+  "reused_art": [
+    "Buzz Bee WebP",
+    "Casper WebP",
+    "existing platform textures"
+  ],
+  "borat_clip_identified": false
+}

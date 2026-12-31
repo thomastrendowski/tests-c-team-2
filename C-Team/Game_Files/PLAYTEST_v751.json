@@ -1,0 +1,403 @@
+{
+  "errors": [],
+  "painting": {
+    "checks": [
+      {
+        "name": "Troll",
+        "hp": 0,
+        "dead": true,
+        "vy": -309.99999999999994
+      },
+      {
+        "name": "Pongo",
+        "hp": 0,
+        "dead": true,
+        "vy": -309.99999999999994
+      },
+      {
+        "name": "Hulk Hogan",
+        "hp": 0,
+        "dead": true,
+        "vy": -309.99999999999994
+      },
+      {
+        "name": "Crocodile",
+        "hp": 0,
+        "dead": true,
+        "vy": -309.99999999999994
+      },
+      {
+        "name": "Chain Chomp",
+        "hp": 0,
+        "dead": true,
+        "vy": -309.99999999999994
+      },
+      {
+        "name": "Troll",
+        "hp": 0,
+        "dead": true,
+        "vy": -309.99999999999994
+      },
+      {
+        "name": "Pongo",
+        "hp": 0,
+        "dead": true,
+        "vy": 0
+      },
+      {
+        "name": "Hulk Hogan",
+        "hp": 0,
+        "dead": true,
+        "vy": -309.99999999999994
+      },
+      {
+        "name": "Crocodile",
+        "hp": 0,
+        "dead": true,
+        "vy": -309.99999999999994
+      },
+      {
+        "name": "Chain Chomp",
+        "hp": 0,
+        "dead": true,
+        "vy": -309.99999999999994
+      },
+      {
+        "name": "Troll",
+        "hp": 0,
+        "dead": true,
+        "vy": -309.99999999999994
+      },
+      {
+        "name": "Pongo",
+        "hp": 0,
+        "dead": true,
+        "vy": -309.99999999999994
+      },
+      {
+        "name": "Hulk Hogan",
+        "hp": 0,
+        "dead": true,
+        "vy": -309.99999999999994
+      },
+      {
+        "name": "Crocodile",
+        "hp": 0,
+        "dead": true,
+        "vy": -309.99999999999994
+      }
+    ],
+    "rooms": [
+      {
+        "fraction": 0.3333333333333333,
+        "name": "CRASH BANDICOOT · DEFEAT TO UNLOCK"
+      },
+      {
+        "fraction": 0.6666666666666666,
+        "name": "CRASH BANDICOOT · SECOND ENCOUNTER"
+      }
+    ],
+    "bricks": 0,
+    "cboxes": 5
+  },
+  "support": [
+    {
+      "key": "diddyyoshi751",
+      "ok": true,
+      "half": {
+        "shots": [
+          {
+            "kind": "shell",
+            "vx": -350
+          }
+        ],
+        "facing": -1
+      },
+      "after": [
+        {
+          "kind": "shell",
+          "vx": -350,
+          "r": 16
+        }
+      ],
+      "casts": 0,
+      "events": []
+    },
+    {
+      "key": "dynamo751",
+      "ok": true,
+      "half": {
+        "shots": [
+          {
+            "kind": "feather",
+            "vx": -350
+          },
+          {
+            "kind": "feather",
+            "vx": -350
+          },
+          {
+            "kind": "feather",
+            "vx": -350
+          }
+        ],
+        "facing": -1
+      },
+      "after": [
+        {
+          "kind": "feather",
+          "vx": -350,
+          "r": 16
+        },
+        {
+          "kind": "feather",
+          "vx": -350,
+          "r": 16
+        },
+        {
+          "kind": "feather",
+          "vx": -350,
+          "r": 16
+        }
+      ],
+      "casts": 0,
+      "events": []
+    },
+    {
+      "key": "orkocat751",
+      "ok": true,
+      "half": {
+        "shots": [
+          {
+            "kind": "purple",
+            "vx": -350
+          }
+        ],
+        "facing": -1
+      },
+      "after": [
+        {
+          "kind": "purple",
+          "vx": -350,
+          "r": 22
+        }
+      ],
+      "casts": 0,
+      "events": []
+    },
+    {
+      "key": "apocalypse747",
+      "ok": true,
+      "half": {
+        "cast": 0.49999999999999994,
+        "shots": [],
+        "facing": -1
+      },
+      "after": [
+        {
+          "kind": "field",
+          "vx": -430,
+          "r": 75
+        }
+      ],
+      "casts": 0,
+      "events": [
+        {
+          "kind": "fieldReleased",
+          "time": 4.516666666666656,
+          "dir": -1
+        }
+      ]
+    }
+  ],
+  "cave0": {
+    "cave": 0,
+    "sample": [
+      {
+        "active": false,
+        "warning": true,
+        "surface": 585,
+        "time": 6.016666666666651,
+        "phase": 6.016666666666651
+      },
+      {
+        "active": false,
+        "warning": true,
+        "surface": 585,
+        "time": 6.516666666666649,
+        "phase": 6.516666666666649
+      },
+      {
+        "active": true,
+        "warning": false,
+        "surface": 514.6111111111231,
+        "time": 7.116666666666647,
+        "phase": 0.11666666666664671
+      },
+      {
+        "active": true,
+        "warning": false,
+        "surface": 541.904761904753,
+        "time": 8.11666666666665,
+        "phase": 1.1166666666666494
+      },
+      {
+        "active": false,
+        "warning": true,
+        "surface": 585,
+        "time": 13.616666666666923,
+        "phase": 6.616666666666923
+      }
+    ],
+    "pause": true,
+    "events": [
+      {
+        "kind": "caveQuake",
+        "time": 6.016666666666651,
+        "cave": 0
+      },
+      {
+        "kind": "caveQuake",
+        "time": 13.000000000000226,
+        "cave": 0
+      }
+    ],
+    "plats": [
+      {
+        "x": 250,
+        "y": 372,
+        "disabled": false
+      },
+      {
+        "x": 510,
+        "y": 317,
+        "disabled": false
+      },
+      {
+        "x": 800,
+        "y": 372,
+        "disabled": false
+      }
+    ]
+  },
+  "cave1": {
+    "cave": 1,
+    "sample": [
+      {
+        "active": false,
+        "warning": true,
+        "surface": 585,
+        "time": 6.016666666666651,
+        "phase": 6.016666666666651
+      },
+      {
+        "active": false,
+        "warning": true,
+        "surface": 585,
+        "time": 6.516666666666649,
+        "phase": 6.516666666666649
+      },
+      {
+        "active": true,
+        "warning": false,
+        "surface": 514.6111111111231,
+        "time": 7.116666666666647,
+        "phase": 0.11666666666664671
+      },
+      {
+        "active": true,
+        "warning": false,
+        "surface": 541.904761904753,
+        "time": 8.11666666666665,
+        "phase": 1.1166666666666494
+      },
+      {
+        "active": false,
+        "warning": true,
+        "surface": 585,
+        "time": 13.616666666666923,
+        "phase": 6.616666666666923
+      }
+    ],
+    "pause": true,
+    "events": [
+      {
+        "kind": "caveQuake",
+        "time": 6.016666666666651,
+        "cave": 1
+      },
+      {
+        "kind": "caveQuake",
+        "time": 13.000000000000226,
+        "cave": 1
+      }
+    ],
+    "plats": [
+      {
+        "x": 250,
+        "y": 372,
+        "disabled": false
+      },
+      {
+        "x": 510,
+        "y": 317,
+        "disabled": false
+      },
+      {
+        "x": 800,
+        "y": 372,
+        "disabled": false
+      }
+    ]
+  },
+  "snake": {
+    "start": 1450,
+    "end": 1577.2999999999984,
+    "lane": {
+      "left": 1306.55,
+      "right": 1596.55,
+      "x": 1577.2999999999984,
+      "dir": -1
+    }
+  },
+  "tree": {
+    "width": 960,
+    "enemies": [
+      {
+        "name": "Dixie Kong & Rambi",
+        "x": 503,
+        "w": 104,
+        "lane": {
+          "left": 455,
+          "right": 545
+        }
+      },
+      {
+        "name": "Crocodile",
+        "x": 201.86666666666667,
+        "w": 76,
+        "lane": {
+          "left": 176,
+          "right": 224
+        }
+      },
+      {
+        "name": "Crocodile",
+        "x": 708.1333333333332,
+        "w": 76,
+        "lane": {
+          "left": 686,
+          "right": 734
+        }
+      }
+    ]
+  },
+  "yoshi": {
+    "afterStomp": 2,
+    "mode": "SPECIAL",
+    "wrong": false,
+    "special": true,
+    "finish": true,
+    "hp": 0
+  }
+}

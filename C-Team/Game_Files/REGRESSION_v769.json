@@ -1,0 +1,103 @@
+{
+  "before": {
+    "unlocked": false,
+    "chars": [
+      {
+        "row": 87,
+        "name": "Kanye + Yoshi",
+        "level": null,
+        "unlocked": true
+      },
+      {
+        "row": 88,
+        "name": "Katniss + My Little Pony",
+        "level": null,
+        "unlocked": true
+      },
+      {
+        "row": 26,
+        "name": "Nala",
+        "level": "pridelands",
+        "unlocked": false
+      }
+    ],
+    "morphs": [
+      {
+        "name": "Larry",
+        "engine": "regular769",
+        "key": "larry769",
+        "starter": false,
+        "level": "goomba",
+        "unlocked": false
+      },
+      {
+        "name": "Randall",
+        "engine": "regular769",
+        "key": "randall769",
+        "starter": false,
+        "level": "office",
+        "unlocked": false
+      }
+    ]
+  },
+  "waveGate": {
+    "wave": 1,
+    "randall": 3
+  },
+  "exit": {
+    "ready": true,
+    "entered": true,
+    "screen": "epilogue"
+  },
+  "after": {
+    "completed": true,
+    "unlocked": true,
+    "randall": true
+  },
+  "reload": {
+    "complete": true,
+    "unlocked": true
+  },
+  "migration": {
+    "favorites": [
+      "Kanye + Yoshi",
+      "Katniss + My Little Pony"
+    ],
+    "morphFavorites": [
+      "regular769:larry769",
+      "regular769:randall769"
+    ]
+  },
+  "switching": {
+    "initial": 87,
+    "a": true,
+    "second": 88,
+    "b": true,
+    "third": 0,
+    "c": true,
+    "back": 88,
+    "p2first": 88,
+    "d": true,
+    "p2second": 87,
+    "e": true,
+    "p2back": 88
+  },
+  "larryMid": {
+    "name": "Larry",
+    "fired": true,
+    "shot": true
+  },
+  "secret": {
+    "equipped": true,
+    "extra": true,
+    "changed": true,
+    "clean": true,
+    "native": "diddyyoshi751"
+  },
+  "local": {
+    "unlocked": true,
+    "chars": true,
+    "morphs": true
+  },
+  "errors": []
+}

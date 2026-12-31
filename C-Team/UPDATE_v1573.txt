@@ -1,0 +1,9 @@
+The C-Team v1573
+- Replaced Patrick & SpongeBob's Wardrobe Malfunction with Little Debbie & Fudgie. Prior unlock credit transfers to the new costume; Patrick's native moves remain unchanged.
+- Six walk frames, one jump, three throw frames, one special pose, one cake slice and two blast frames. All fourteen new assets are trimmed WebP. Idle reuses walk frame 0. No separate giant-cake sprite.
+- Normal attack: reuse Browns QB throw timing, arc/wobble physics and throw sound, with a cake slice. Range 4, recharge 5, other ratings inherited from Little Debbie.
+- Special: a scaled-up cake slice rises near nearest enemy ahead, Fudgie shoots chocolate into it, two supplied explosion frames and TNT explosion sound play, with a four-star total blast span (same convention as other four-star specials). The earlier Forrest chocolate files were absent; reuse existing Charlie Bucket chocolate sprite.
+- Ralph Wiggum: native speed 2 even before campaign agility milestone.
+- Super Sonic: existing spin selection sound, coin hurt sound, golden bouncing ring effect on accepted damage. Robotnik's three costumes unchanged.
+- 54 costume credits: 31 base trophies, +12 from odd counts 1 through 23, +6 from counts 25 through 30, +5 campaign completion.
+- Verified all 14 new WebP images, registry and asset references, syntax, and simulated both directions of special. Browser executable unavailable for full live gameplay test.

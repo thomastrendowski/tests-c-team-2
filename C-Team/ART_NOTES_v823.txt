@@ -1,0 +1,9 @@
+Portrait asset paths: Game_Files/Game/assets/v823/
+Built-in image editing was used for transparent cutouts and the repaired claw/hover frames. Existing transparent game art supplies the remaining portraits. No live pixel-removal filter runs in the game.
+
+Portrait prompt: Remove only the background and rectangular border. Preserve the existing character illustration, colors, clothing, weapons, vehicles and every named companion. Preserve the original composition. Use actual alpha transparency and fully opaque character colors. No new writing, backdrop or shadow panel.
+
+Freddy repair prompt: Preserve the side-view stance and costume; extend the cut-off glove/claws into a transparent margin and complete the slash arc.
+DeLorean repair prompt: Preserve the airborne car, driver and blue hover jets; remove detached sprite leakage on a transparent background.
+
+Original art was retained where a clean transparent gameplay frame was already available. Paired Homer/Marge and Grinch/Max portraits use each original character frame side by side.

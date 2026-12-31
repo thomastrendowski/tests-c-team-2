@@ -1,0 +1,284 @@
+{
+  "r": [
+    {
+      "test": "linkDamage",
+      "copyDebug": {
+        "copied": true,
+        "base": false,
+        "nearest": "goomba",
+        "row": 94,
+        "cd": 0,
+        "ground": 472,
+        "cam": 0,
+        "box": {
+          "x": 350,
+          "y": 362,
+          "w": 96,
+          "h": 110
+        },
+        "ex": 350,
+        "ey": 362,
+        "eh": 110,
+        "flags": [
+          true,
+          true,
+          false,
+          false,
+          1
+        ],
+        "targets": true
+      },
+      "fired": true,
+      "x": 300,
+      "dir": 1,
+      "dead": true,
+      "stillCopy": true
+    },
+    {
+      "test": "firstHit",
+      "reverted": true,
+      "cooldown": 12,
+      "h": 56
+    },
+    {
+      "test": "linkDamage",
+      "copyDebug": {
+        "copied": true,
+        "base": false,
+        "nearest": "goomba",
+        "row": 94,
+        "cd": 0,
+        "ground": 472,
+        "cam": 0,
+        "box": {
+          "x": 350,
+          "y": 362,
+          "w": 96,
+          "h": 110
+        },
+        "ex": 350,
+        "ey": 362,
+        "eh": 110,
+        "flags": [
+          true,
+          true,
+          false,
+          false,
+          1
+        ],
+        "targets": true
+      },
+      "fired": true,
+      "x": 450,
+      "dir": 1,
+      "dead": true,
+      "stillCopy": true
+    },
+    {
+      "test": "firstHit",
+      "reverted": true,
+      "cooldown": 12,
+      "h": 56
+    },
+    {
+      "test": "linkDamage",
+      "copyDebug": {
+        "copied": true,
+        "base": false,
+        "nearest": "goomba",
+        "row": 94,
+        "cd": 0,
+        "ground": 472,
+        "cam": 0,
+        "box": {
+          "x": 350,
+          "y": 362,
+          "w": 96,
+          "h": 110
+        },
+        "ex": 350,
+        "ey": 362,
+        "eh": 110,
+        "flags": [
+          true,
+          true,
+          false,
+          false,
+          1
+        ],
+        "targets": true
+      },
+      "fired": true,
+      "x": 100,
+      "dir": -1,
+      "dead": true,
+      "stillCopy": true
+    },
+    {
+      "test": "firstHit",
+      "reverted": true,
+      "cooldown": 12,
+      "h": 56
+    },
+    {
+      "test": "failedCopy",
+      "noTarget": false,
+      "serialUnchanged": true,
+      "charges": true,
+      "ready": true
+    },
+    {
+      "test": "catalog",
+      "names": [
+        {
+          "name": "Mario",
+          "key": "mario865"
+        },
+        {
+          "name": "Shy Guy",
+          "key": "shyguy865"
+        }
+      ]
+    },
+    {
+      "test": "dash",
+      "name": "Mario",
+      "fire": true,
+      "dead": true,
+      "x": 452
+    },
+    {
+      "test": "groundPound",
+      "name": "Mario",
+      "special": true,
+      "remaining": 1,
+      "afterStart": 1,
+      "before": 2,
+      "dead": true,
+      "landed": true,
+      "kind": "stomp",
+      "loaded": true
+    },
+    {
+      "test": "dash",
+      "name": "Shy Guy",
+      "fire": true,
+      "dead": true,
+      "x": 452
+    },
+    {
+      "test": "groundPound",
+      "name": "Shy Guy",
+      "special": true,
+      "remaining": 1,
+      "afterStart": 1,
+      "before": 2,
+      "dead": true,
+      "landed": true,
+      "kind": "stomp",
+      "loaded": true
+    },
+    {
+      "test": "levelSmoke",
+      "smoke": [
+        {
+          "level": "pridelands",
+          "ok": true
+        },
+        {
+          "level": "gotham",
+          "ok": true
+        },
+        {
+          "level": "waterfall",
+          "ok": true
+        },
+        {
+          "level": "tokoyo",
+          "ok": true
+        },
+        {
+          "level": "goomba",
+          "ok": true
+        },
+        {
+          "level": "mountain",
+          "ok": true
+        },
+        {
+          "level": "playpen",
+          "ok": true
+        },
+        {
+          "level": "wonka",
+          "ok": true
+        },
+        {
+          "level": "space",
+          "ok": true
+        },
+        {
+          "level": "coral",
+          "ok": true
+        },
+        {
+          "level": "jungle",
+          "ok": true
+        },
+        {
+          "level": "desert",
+          "ok": true
+        },
+        {
+          "level": "dazed",
+          "ok": true
+        },
+        {
+          "level": "coonfriends",
+          "ok": true
+        },
+        {
+          "level": "andy",
+          "ok": true
+        },
+        {
+          "level": "pizza",
+          "ok": true
+        },
+        {
+          "level": "spooky",
+          "ok": true
+        },
+        {
+          "level": "sentinel",
+          "ok": true
+        },
+        {
+          "level": "mills",
+          "ok": true
+        },
+        {
+          "level": "meadow",
+          "ok": true
+        },
+        {
+          "level": "snow",
+          "ok": true
+        },
+        {
+          "level": "evergreen",
+          "ok": true
+        },
+        {
+          "level": "lava",
+          "ok": true
+        },
+        {
+          "level": "office",
+          "ok": true
+        }
+      ]
+    }
+  ],
+  "errors": []
+}

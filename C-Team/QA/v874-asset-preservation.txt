@@ -1,0 +1,1 @@
+Compared every existing non-hidden file against v873. No files were removed. Only the main game JavaScript and four HTML launchers changed. All pre-existing image, sound, music, sprite and storyboard payloads are byte-identical.

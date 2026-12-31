@@ -1,0 +1,74 @@
+[
+  {
+    "removed": "assets/v1300/jordan-walk-2.webp",
+    "retained": "assets/v1300/jordan-walk-0.webp",
+    "sha256": "e31502bfead33159d2bec664f0dac10f01e4eff670a88e3bba904de3e25d5f66",
+    "bytes": 39352
+  },
+  {
+    "removed": "assets/v1536/samus-attack-1.webp",
+    "retained": "assets/v1536/samus-idle-0.webp",
+    "sha256": "366cd8a12932aca0fe65f3427d6ed5589bb74143892e2e4a04996a0f6d3b6675",
+    "bytes": 9100
+  },
+  {
+    "removed": "assets/v1536/samus-jump-0.webp",
+    "retained": "assets/v1536/samus-attack-0.webp",
+    "sha256": "84ba13841dfa1bc978947fd59ff8f830afbe95019d56e6e0774176e629f62f8b",
+    "bytes": 9452
+  },
+  {
+    "removed": "assets/v1537/maggie-attack-1.webp",
+    "retained": "assets/v1537/maggie-idle-0.webp",
+    "sha256": "4f273edc6916b5ec97b5fe57a04941b0aba4007943c3136614e29ba5a9f2b105",
+    "bytes": 34906
+  },
+  {
+    "removed": "assets/v1421/butters-walk-0.webp",
+    "retained": "assets/v1421/butters-idle.webp",
+    "sha256": "bb2dc99621cd0f357155596ef47b2d77907eb3f944bddf57fcd001ec7382fef3",
+    "bytes": 46756
+  },
+  {
+    "removed": "assets/v1421/ike-walk-0.webp",
+    "retained": "assets/v1421/ike-idle.webp",
+    "sha256": "186625ebdd781a4dfc230f4f872dc03702ee667c58ddc1000544953ef5515ddb",
+    "bytes": 35290
+  },
+  {
+    "removed": "assets/v1029/gizmo-walk-0.webp",
+    "retained": "assets/v1029/gizmo-idle-0.webp",
+    "sha256": "22100d8b30d9582212e841654059bba1445d0684499cadcc317ae59bbfdf54cb",
+    "bytes": 44094
+  },
+  {
+    "removed": "assets/v914/mosquito-3.webp",
+    "retained": "assets/v914/mosquito-1.webp",
+    "sha256": "3cd1e7d6e68c538a3179e27193e491de42fdea9cc4ed7489a7f93057bd570adb",
+    "bytes": 52944
+  },
+  {
+    "removed": "assets/v1440/peter-walk-0.webp",
+    "retained": "assets/v1440/peter-idle.webp",
+    "sha256": "dc18286a2b35bec67a8dbbaeec2a7a17001a51a87fc6deed6664c7ac91aec4fb",
+    "bytes": 52330
+  },
+  {
+    "removed": "assets/v1440/chicken-walk-0.webp",
+    "retained": "assets/v1440/chicken-idle.webp",
+    "sha256": "842ea1a8f3a64bf54b336414f35386b4e1b7c757bf89078a305b2a43735ad7ba",
+    "bytes": 68396
+  },
+  {
+    "removed": "assets/v1015/lara-pistol-0.webp",
+    "retained": "assets/v1015/lara-idle.webp",
+    "sha256": "4168d64b0ade7b704a5e9424ebecf5a27f2c1d1ff24538661224207891bd5f7a",
+    "bytes": 33282
+  },
+  {
+    "removed": "assets/v1001/wick-kick-0.webp",
+    "retained": "assets/v1001/wick-jump-0.webp",
+    "sha256": "49c150603f3c6d9111a0f35fdc1385f21e29003e6868bae6c9761405bb86cb8e",
+    "bytes": 7576
+  }
+]

@@ -1,0 +1,12 @@
+C-Team v1549
+- Clayface Catfishing: original Clayface appears, then transforms into Harley Quinn and runs her existing helper special.
+- Gandalf: only original jump frame 8 (matching supplied screenshot) for alternate form; shared NPC assets retained. White magic orb homes toward enemies and sends another orb onward when it hits. Reuses Share Bear's launch and split sounds.
+- Low Gravity Samus: ball rotates according to actual horizontal movement.
+- Mace Windu with Yoda: Force Push retained, random 5–20 second Yoda dash assist.
+- Grimace's fries helper: roughly three attacks during the ten-second summon if targets are available.
+- Maggie raygun: dropped pies enlarged by 20%, including hitbox.
+- Pirate Butters: waiting Jack Sparrow follows and matches idle/walk/jump movement.
+- Astronaut Cookie Monster: recharge rating 5. Rewrote alternate form quotes.
+- Startup only: optional loading spotlight rotates character images and existing quotes every 3 seconds. Remove loading-spotlight-v1549.js script tag from launchers to disable. No new loading delay.
+- Pirate Eric Cartman/The Coon: added supplied Beefcake hurt clip.
+Validation: JavaScript syntax and targeted isolated logic checks passed. Browser executable unavailable in this environment; full visual/gameplay playtest remains necessary.

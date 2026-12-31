@@ -1,0 +1,9 @@
+v1553
+- Fire Temple: gate-side enemy patrols use the full deck from gate to far end; mounted Link fires fresh five-arrow volleys, with swept hit checks and normal damage invulnerability.
+- Darunia and Zelda explicitly load local WebP frames and fall back to another loaded frame. No enemy contact damage or new enemy cast while art is unavailable.
+- Link (Fire Tunic): immune to fire arrows, lava surge, temple lava, lava dragon contact/fireballs and explicitly fire-type boss projectiles. Lava falls still return the player to a platform; ordinary attacks still hurt.
+- Gandalf: hit targets glow for half a second, then release a new orb and existing split sound. Team recharge bonus uses selected team and is capped at five.
+- Golduck: verified three revivals per board, only for zero-health teammates; no healing or invulnerability from the passive for living characters.
+- All 48 wardrobe forms use base-first display names; IDs, unlocks, and saved choices unchanged. Revised alternate quotes and selected base quotes. Preserved Fire Tunic Link's existing quote.
+- Level preview uses the masked Darth Vader portrait; loading profiles now use fallback sprite paths and Mike Tyson's existing jump sprite.
+- JavaScript syntax and targeted logic tests passed. Full live game playthrough not performed in this environment.

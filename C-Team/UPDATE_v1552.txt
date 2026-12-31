@@ -1,0 +1,2 @@
+C-Team v1552
+Fix silent failure after character-selection NEXT: share alternate Morph Up selection utilities across the game modules. Preserve sorted alternate names, portraits, stats, and moves. Log selection exceptions, restore the character selection canvas if the transition fails. No combat changes or asset replacements.

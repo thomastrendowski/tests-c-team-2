@@ -1,0 +1,20 @@
+THE C-TEAM v727 ARTWORK
+
+All final artwork in Game/assets/v727/ is WebP.
+
+New generated pixel artwork: cave-entry.webp, crypt-entry.webp, cave-room.webp,
+crypt-room.webp, coin.webp, egg.webp, lift.webp. Generated using the built-in
+image tool, then resized/cropped and encoded as WebP. The cave entrance is a
+plain sandstone arch, not a tiger head. The crypt entrance is a stone arch
+with teal lights. The backgrounds are separate illustrated images rather than
+rooms drawn from browser primitives.
+
+aladdin-0.webp through aladdin-5.webp: six transparent carpet poses extracted
+from the user's supplied Cave-of-Wonders-Pixel-Art-Board reference. Source
+labels, neighboring sprites and transparent margins are excluded. The same
+frames are reused by the cave boss and Supporting Cast character.
+
+Iago, Peter Venkman and Ray Stantz reuse existing game artwork. Proton beams
+reuse the existing Ghostbusters sound. Cave music is the existing cave track.
+
+No additional artwork is required for each revisit or for the second player.

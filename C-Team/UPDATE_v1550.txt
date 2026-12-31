@@ -1,0 +1,8 @@
+C-Team v1550
+- Loading screen: full-width bottom strip, two distinct character profiles and their lines, rotating every five seconds while loading. No new delay.
+- Tutorial: storyboard notice before collection, repeated per tutorial run; first C box explained.
+- Pridelands: font-independent pink flamingo icon, same collectible and hitbox.
+- Normal character selection: alphabetized by equipped form, names in grid/header/team slots, matching combat ratings and attack/special labels. IDs unchanged.
+- Gameplay team health labels and status reflect equipped forms. Gandalf: prevent an unintended inherited shield on initial costume install; damage path still needs live playtest.
+- Reset all progress: pointer-only trusted click, no controller focus, explicit irreversible confirmation.
+- Performance: skip redundant team HUD DOM writes. Pizza Panic needs live FPS measurement to establish other causes.

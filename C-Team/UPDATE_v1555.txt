@@ -1,0 +1,8 @@
+C-Team v1555
+- Alternate identity names: standalone names for distinct characters; parenthetical descriptors for same-character costumes. Emperor Palpatine is also treated as a distinct character.
+- Joker solo: no vehicle-engine idle loop. Actual vehicle forms retain their sounds.
+- Loading quotes: use gameplay idle/walk frames (or known gameplay frame crop) only; skip to a valid gameplay sprite if an image is unavailable. Two-card 5-second rotation retained.
+- Link (Fire Tunic): check live alternate identity, including permanent kit identity. Block fire/lava environmental damage, blue dragon fire and lingering flames, other dragon breath, fireball and boss fire hitboxes, and classified fire attacks; no penalty or score loss for absorbed hits. Non-fire attacks remain dangerous.
+- Replaced the 19 prior red-tunic individual frames in place with the user's supplied Master Sword art: idle, four walks, jump, seven slashes, five boomerang poses and projectile. Existing blue glow art replaces old coordinates for the procedural glow. No superseded sprite files or full sheet included. Existing audio and timing retained.
+- Build title and cache parameter now report v1555.
+Validation: Node syntax checks and focused damage-path tests (including second player and nonfire damage), patrol/Golduck/Gandalf regression tests; visual review of extracted sprites. Full interactive level playtest was not available in this environment.

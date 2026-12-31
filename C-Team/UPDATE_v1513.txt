@@ -1,0 +1,5 @@
+v1513 - Dagobah fixes
+- On the first log, extend to x=0 and center portals clear of divider. Other logs and moving platforms retain their spacing.
+- In the Dagobah room, inset both portals to fit the screen.
+- Route Action/Down to switches ahead of character attack handlers, with a hold-to-consume latch and overlap-based reach.
+- Smurf spawns and patrols on the middle platform; no changes to Yoda HP or progression.

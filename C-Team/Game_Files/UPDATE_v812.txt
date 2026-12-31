@@ -1,0 +1,13 @@
+C-TEAM v812
+
+This version completes and checks the v811 cast update. Lilo and Stitch appear together and share the wave attack, hurt sound, and Hawaiian dance. The dance freezes visible enemies for the song and five seconds after it finishes. The three crouch, jump, and spread poses for each character use the cleaned transparent WebP frames. Lilo and Stitch have speed 2 and all other ratings 3.
+
+Waterfall bosses: Ms. Frizzle, Pocahontas, Lilo & Stitch, and Mulan + Mushu. Pocahontas replaces Olaf as the Waterfall Morph Up, has four stars in all ratings, sends Meeko with Action, and uses Colors of the Wind with a colorful screenwide leaf sweep as her special. Olaf is removed from playable and Morph Up catalogs and his dedicated falling snowball and snowstorm attacks are removed. Old saved Olaf Morph picks migrate to Pocahontas.
+
+Shaq desert bosses include Jafar in Night King's previous position. Jafar replaces Hobgoblin as the desert Morph Up; Hobgoblin now equips with his existing pumpkin and glider moves in Supporting Cast. Night King, Grinch + Max, and The Bride are available from the start as Morph Ups. Jafar's magic and monster sounds begin together on his cobra transformation. The Shaq background is based on the actual Yoshi's Island style level art, retaining the original scenery and adding distant Jafar and cobra statues. Both affected storyboards are WebP.
+
+Doctor Doom joins Hobgoblin in the NYC cave. Both have three HP and accept any damaging attack. Defeating Doom unlocks his Morph Up. King Moonracer's existing moving charge is retained. Evil-Lyn's attack sprite uses opaque bounds to remove excess transparent canvas padding and anchor the pose to her feet.
+
+Unused temporary image data files (61,603,840 bytes) were removed. No unrelated game assets were deleted or recompressed. New and changed visual assets are WebP.
+
+Checks performed: JavaScript syntax; full script initialization in a mocked browser; Waterfall, desert, and NYC stage build, step, and draw; Waterfall and desert boss waves; Pocahontas and Jafar equip and attack activation; Hobgoblin Supporting Cast equip; Doom cave HP and unlock; starter Morph Up flags; Hawaiian song plus five-second countdown; transparency and proportions of all six jump frames; references to recent assets; ZIP integrity. A full manual browser playthrough and live audio listening test have not been performed.

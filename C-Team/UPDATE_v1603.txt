@@ -1,0 +1,6 @@
+v1603
+- Replaced all former Symbiote Spidey frames with the supplied somersault sheet (12 cropped WebP frames); removed obsolete attack frames 2 and 3.
+- Normal attack retains existing tracking/damage logic, with shots and sounds at 0.10, 0.31, 0.52 seconds.
+- Symbiote Somersault: launches into a flip with a rotating tucked pose, then lands; up to six homing black webs, one per regular enemy, up to three per boss, with normal boss damage restrictions and staggered impacts. Spider-sense remains unchanged.
+- Emperor Palpatine: Sith Apprentices replaces TIE flyby; existing Darth Maul and Count Dooku pursue and attack for ten seconds using Yoda's companion behavior.
+- Updated dossier and build number. Syntax and isolated combat logic checks passed; full browser playtest unavailable.

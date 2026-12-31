@@ -1,0 +1,39 @@
+THE C-TEAM v826
+Extract into a NEW folder. Start_Local_Test.html has all-unlocked testing;
+Start_Game.html uses normal progression. All v825 content is included.
+
+FRAME PACING
+- Reuse Morph Up definitions and character catalogs during each update/render,
+  rather than repeatedly rebuilding them dozens of times per frame.
+- Reuse recursive midboss discovery within that phase. Live collision/enemy
+  states remain uncached.
+- Hidden controls no longer force layout measurements every update/render.
+- Physics advances in fixed 1/60-second steps, with bounded catch-up. Gameplay
+  speed is consistent across 30/60/120/144-Hz rendering. Pausing, loading and
+  hidden-tab returns discard accumulated simulation time.
+- Same Chromium profiling workload, 120 update/draw frames: average combined
+  work fell from 89.4 ms to 18.9 ms. This measures the test environment and is
+  not a guarantee of a particular Windows frame rate.
+
+LEVEL EXITS
+- Exit input is processed before character F handlers. This fixes characters
+  consuming the Action press and failing to exit despite meeting requirements.
+- The wider interaction area now shares one check with context-action routing.
+- Prevent repeated completion attempts after a successful exit.
+- Rooms with defeated enemies cannot block completion solely because their
+  cleared flag has not caught up yet. Living required encounters still block.
+- Corrected the tutorial's state reference in the delayed midboss lesson.
+
+VALIDATION
+- Levels 1 and 2: Minion, Bluey/Bingo and Homer/Marge all exit successfully.
+- Player 2 can exit. Both wider margins work. Missing flamingos, unfinished
+  bosses, questions, pausing and being too far away correctly block exit.
+- Fixed clock tested at 30/60/120/144 Hz, pause/resume and long interruption.
+- Previous portal lesson/cue timing, sound cutoff, 42 Morph sounds, Freeze,
+  Bane, Wienermobile, grounding, Thanos, Iago and family-special checks pass.
+- JavaScript syntax and packaged archive integrity checked.
+
+ARTWORK LIMITATION
+The image service rejected the new Batmobile redraw again. Existing smoothed
+art remains in place. No replacement art, portraits, sounds or storyboards
+were removed. Normal Windows gameplay still benefits from user playtesting.

@@ -1,0 +1,27 @@
+Artwork integration — v770
+
+NYC comic: built-in image generation, then WebP conversion.
+Final asset: Game/assets/v733/story-meadow.webp
+Gallery preview: Game/assets/v733/thumb-meadow.webp
+Full export: Media/Storyboards/meadow/storyboard.png
+
+Final edit prompt:
+Keep the accepted four-panel comic, NYC rooftop, four main characters, pizza gag
+and flamingo revelation. Spider-Man says "Give me some of that Minion's Pizza!"
+in panel 1. Dr. Octopus says "Four arms. No rooftop permit." in panel 2. Shredder
+says "I need the other pizza for the turtles." in panel 3. Empty the pizza box
+in front of Shredder. Spider-Man opens the other pizza box; it glows pink.
+Preserve the pink flamingo devices and all four characters' spiral eyes in
+panel 4. No goblins. Keep the existing colorful comic style and readable text.
+
+Sprite sources:
+User-provided Dr. Octopus Retro Sprite Sheet.png and revised Sheet(1).png.
+Built-in image generation produced a cleaned version of the full atlas using
+the prompt: background extraction; preserve original pixel sprites, pose, scale
+and arrangement; remove headings, background and training targets; transparent
+alpha. Exact matching body poses selected by the revised sheet were cropped
+from this cleaned full atlas. New images use lossless transparent WebP.
+The supplied rock is a separate sprite; game code positions it during the
+windup and releases it on the final pose. The supplied pixel portrait and voice
+clip are retained. Foot/anchor crop metadata: Game/assets/v770/doc-frames.json.
+All Doc assets: Game/assets/v770/.

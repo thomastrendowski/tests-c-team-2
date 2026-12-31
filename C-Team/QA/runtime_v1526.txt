@@ -1,0 +1,32 @@
+INITIALIZED 1526
+CATALOG 419
+PROFILE Maggie (Ray Gun) gru1427 maggieRay1526 {"speed":4,"jump":4,"range":4,"recharge":4,"power":4,"extraPower":4}
+DRAW true FIRE true
+SPECIAL true
+PROFILE God Emperor Doom godDoom1526 godDoom1526 {"speed":3,"jump":2,"range":3,"recharge":1,"power":3,"extraPower":3}
+DRAW true FIRE true
+SPECIAL true
+PROFILE Christmas Wolverine holidayWolv1526 holidayWolv1526 {"speed":3,"jump":3,"range":1,"recharge":4,"power":3,"extraPower":3}
+DRAW true FIRE true
+SPECIAL true
+PROFILE Christmas Deadpool & Wolverine holidayDuo1526 holidayDuo1526 {"speed":3,"jump":3,"range":4,"recharge":4,"power":4}
+DRAW true FIRE true
+SPECIAL true
+PROFILE Symbiote Spidey venom839 symbiote1526 {"speed":5,"jump":5,"range":4,"recharge":5,"power":5,"extraPower":5}
+DRAW true FIRE true
+SPECIAL true
+PROFILE Emperor Palpatine palpatine1526 palpatine1526 {"speed":5,"jump":5,"range":5,"recharge":5,"power":5,"extraPower":5}
+DRAW true FIRE true
+SPECIAL true
+PROFILE JaMarcus Russell russell1526 russell1526 {"speed":3,"jump":2,"range":3,"recharge":5,"power":1}
+DRAW true FIRE true
+SPECIAL true
+PROFILE Mace Windu & Yoda mace620 maceYoda1526 {"speed":5,"jump":5,"range":5,"recharge":5,"power":5,"extraPower":2}
+DRAW true FIRE true
+SPECIAL true
+PROFILE Poison Ivy ivy1036 undefined {"speed":3,"jump":3,"range":3,"recharge":3,"power":3}
+DRAW true FIRE true
+SPECIAL false
+PROFILE The Coon coon undefined {"speed":3,"jump":3,"range":3,"recharge":3,"power":3,"extraPower":2}
+DRAW true FIRE true
+SPECIAL true

@@ -1,0 +1,97 @@
+{
+  "errors": [],
+  "walk": {
+    "moving": [
+      "idle",
+      "walk"
+    ],
+    "idle": [
+      "idle"
+    ],
+    "stats": {
+      "speed": 5,
+      "jump": 5,
+      "range": 5,
+      "recharge": 5,
+      "power": 5,
+      "extraPower": 5
+    }
+  },
+  "extra": {
+    "starts": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      false
+    ],
+    "remaining": 0
+  },
+  "left": {
+    "dir": -1,
+    "origin": {
+      "x": 884.8181818181819,
+      "y": 437.9090909090909
+    },
+    "length": 528
+  },
+  "boards": [
+    {
+      "key": "goomba",
+      "names": [
+        "Diddy Kong & Dynamo",
+        "Kanye + Yoshi"
+      ]
+    },
+    {
+      "key": "jungle",
+      "names": [
+        "Diddy Kong & Dynamo",
+        "Kanye + Yoshi"
+      ]
+    },
+    {
+      "key": "office",
+      "names": [
+        "Diddy Kong & Dynamo",
+        "Kanye + Yoshi"
+      ]
+    },
+    {
+      "key": "lava",
+      "names": [
+        "Diddy Kong & Dynamo",
+        "Kanye + Yoshi"
+      ]
+    },
+    {
+      "key": "mountain",
+      "names": [
+        "Diddy Kong & Dynamo",
+        "Kanye + Yoshi"
+      ]
+    },
+    {
+      "key": "desert",
+      "names": [
+        "Diddy Kong & Dynamo",
+        "Kanye + Yoshi"
+      ]
+    },
+    {
+      "key": "spooky",
+      "names": [
+        "Diddy Kong & Dynamo",
+        "Kanye + Yoshi"
+      ]
+    },
+    {
+      "key": "sentinel",
+      "names": [
+        "Diddy Kong & Dynamo",
+        "Kanye + Yoshi"
+      ]
+    }
+  ]
+}

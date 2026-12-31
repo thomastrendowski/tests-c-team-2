@@ -1,0 +1,2003 @@
+{
+  "build": 866,
+  "scope": "Automated browser regression and focused controlled combat checks, not a full manual campaign playthrough.",
+  "runtime_errors": [],
+  "checks": [
+    {
+      "test": "42MorphsFromMaggie",
+      "morphTests": [
+        {
+          "name": "Amy Rose",
+          "ok": true,
+          "id": "Amy Rose",
+          "stats": {
+            "speed": 4,
+            "jump": 4,
+            "range": 4,
+            "recharge": 4,
+            "power": 4
+          },
+          "normal": true,
+          "restored": {
+            "recharge": 4,
+            "speed": 3,
+            "jump": 4,
+            "range": 5,
+            "power": 3
+          },
+          "original": {
+            "recharge": 4,
+            "speed": 3,
+            "jump": 4,
+            "range": 5,
+            "power": 3
+          }
+        },
+        {
+          "name": "Barbarian Homer + Mage Marge",
+          "ok": true,
+          "id": "Barbarian Homer + Mage Marge",
+          "stats": {
+            "speed": 5,
+            "jump": 4,
+            "range": 5,
+            "recharge": 4,
+            "power": 4
+          },
+          "normal": true,
+          "restored": {
+            "recharge": 4,
+            "speed": 3,
+            "jump": 4,
+            "range": 5,
+            "power": 3
+          },
+          "original": {
+            "recharge": 4,
+            "speed": 3,
+            "jump": 4,
+            "range": 5,
+            "power": 3
+          }
+        },
+        {
+          "name": "Bowser",
+          "ok": true,
+          "id": "Bowser",
+          "stats": {
+            "speed": 4,
+            "jump": 4,
+            "range": 4,
+            "recharge": 4,
+            "power": 4,
+            "extraPower": 4,
+            "_ct866Bowser": true
+          },
+          "normal": true,
+          "restored": {
+            "recharge": 4,
+            "speed": 3,
+            "jump": 4,
+            "range": 5,
+            "power": 3
+          },
+          "original": {
+            "recharge": 4,
+            "speed": 3,
+            "jump": 4,
+            "range": 5,
+            "power": 3
+          }
+        },
+        {
+          "name": "Charizard",
+          "ok": true,
+          "id": "Charizard",
+          "stats": {
+            "speed": 5,
+            "jump": 4,
+            "range": 5,
+            "recharge": 4,
+            "power": 4
+          },
+          "normal": true,
+          "restored": {
+            "recharge": 4,
+            "speed": 3,
+            "jump": 4,
+            "range": 5,
+            "power": 3
+          },
+          "original": {
+            "recharge": 4,
+            "speed": 3,
+            "jump": 4,
+            "range": 5,
+            "power": 3
+          }
+        },
+        {
+          "name": "Count Chocula",
+          "ok": true,
+          "id": "Count Chocula",
+          "stats": {
+            "speed": 5,
+            "jump": 4,
+            "range": 5,
+            "recharge": 4,
+            "power": 4
+          },
+          "normal": true,
+          "restored": {
+            "recharge": 4,
+            "speed": 3,
+            "jump": 4,
+            "range": 5,
+            "power": 3
+          },
+          "original": {
+            "recharge": 4,
+            "speed": 3,
+            "jump": 4,
+            "range": 5,
+            "power": 3
+          }
+        },
+        {
+          "name": "Crash Bandicoot",
+          "ok": true,
+          "id": "Crash Bandicoot",
+          "stats": {
+            "speed": 5,
+            "jump": 5,
+            "range": 1,
+            "recharge": 5,
+            "power": 5
+          },
+          "normal": true,
+          "restored": {
+            "recharge": 4,
+            "speed": 3,
+            "jump": 4,
+            "range": 5,
+            "power": 3
+          },
+          "original": {
+            "recharge": 4,
+            "speed": 3,
+            "jump": 4,
+            "range": 5,
+            "power": 3
+          }
+        },
+        {
+          "name": "Darth Maul",
+          "ok": true,
+          "id": "Darth Maul",
+          "stats": {
+            "speed": 5,
+            "jump": 5,
+            "range": 5,
+            "recharge": 5,
+            "power": 5
+          },
+          "normal": true,
+          "restored": {
+            "recharge": 4,
+            "speed": 3,
+            "jump": 4,
+            "range": 5,
+            "power": 3
+          },
+          "original": {
+            "recharge": 4,
+            "speed": 3,
+            "jump": 4,
+            "range": 5,
+            "power": 3
+          }
+        },
+        {
+          "name": "Death Star",
+          "ok": true,
+          "id": "Death Star",
+          "stats": {
+            "speed": 4,
+            "jump": 4,
+            "range": 5,
+            "recharge": 4
+          },
+          "normal": true,
+          "restored": {
+            "recharge": 4,
+            "speed": 3,
+            "jump": 4,
+            "range": 5,
+            "power": 3
+          },
+          "original": {
+            "recharge": 4,
+            "speed": 3,
+            "jump": 4,
+            "range": 5,
+            "power": 3
+          }
+        },
+        {
+          "name": "Dr. Doom",
+          "ok": true,
+          "id": "Dr. Doom",
+          "stats": {
+            "speed": 5,
+            "jump": 5,
+            "range": 3,
+            "recharge": 3,
+            "power": 3
+          },
+          "normal": true,
+          "restored": {
+            "recharge": 4,
+            "speed": 3,
+            "jump": 4,
+            "range": 5,
+            "power": 3
+          },
+          "original": {
+            "recharge": 4,
+            "speed": 3,
+            "jump": 4,
+            "range": 5,
+            "power": 3
+          }
+        },
+        {
+          "name": "Frodo + Gimli",
+          "ok": true,
+          "id": "Frodo + Gimli",
+          "stats": {
+            "speed": 4,
+            "jump": 4,
+            "range": 4,
+            "recharge": 4
+          },
+          "normal": true,
+          "restored": {
+            "recharge": 4,
+            "speed": 3,
+            "jump": 4,
+            "range": 5,
+            "power": 3
+          },
+          "original": {
+            "recharge": 4,
+            "speed": 3,
+            "jump": 4,
+            "range": 5,
+            "power": 3
+          }
+        },
+        {
+          "name": "Goku",
+          "ok": true,
+          "id": "Goku",
+          "stats": {
+            "speed": 4,
+            "jump": 4,
+            "range": 5,
+            "recharge": 4
+          },
+          "normal": true,
+          "restored": {
+            "recharge": 4,
+            "speed": 3,
+            "jump": 4,
+            "range": 5,
+            "power": 3
+          },
+          "original": {
+            "recharge": 4,
+            "speed": 3,
+            "jump": 4,
+            "range": 5,
+            "power": 3
+          }
+        },
+        {
+          "name": "Grinch + Max",
+          "ok": true,
+          "id": "Grinch + Max",
+          "stats": {
+            "speed": 4,
+            "jump": 4,
+            "range": 5,
+            "recharge": 4
+          },
+          "normal": true,
+          "restored": {
+            "recharge": 4,
+            "speed": 3,
+            "jump": 4,
+            "range": 5,
+            "power": 3
+          },
+          "original": {
+            "recharge": 4,
+            "speed": 3,
+            "jump": 4,
+            "range": 5,
+            "power": 3
+          }
+        },
+        {
+          "name": "Iron Man",
+          "ok": true,
+          "id": "Iron Man",
+          "stats": {
+            "speed": 4,
+            "jump": 4,
+            "range": 5,
+            "recharge": 4,
+            "power": 4
+          },
+          "normal": true,
+          "restored": {
+            "recharge": 4,
+            "speed": 3,
+            "jump": 4,
+            "range": 5,
+            "power": 3
+          },
+          "original": {
+            "recharge": 4,
+            "speed": 3,
+            "jump": 4,
+            "range": 5,
+            "power": 3
+          }
+        },
+        {
+          "name": "Jafar",
+          "ok": true,
+          "id": "Jafar",
+          "stats": {
+            "speed": 4,
+            "jump": 4,
+            "range": 4,
+            "recharge": 4,
+            "power": 4,
+            "extraPower": 4
+          },
+          "normal": true,
+          "restored": {
+            "recharge": 4,
+            "speed": 3,
+            "jump": 4,
+            "range": 5,
+            "power": 3
+          },
+          "original": {
+            "recharge": 4,
+            "speed": 3,
+            "jump": 4,
+            "range": 5,
+            "power": 3
+          }
+        },
+        {
+          "name": "John Wick",
+          "ok": true,
+          "id": "John Wick",
+          "stats": {
+            "speed": 4,
+            "jump": 4,
+            "range": 4,
+            "recharge": 4,
+            "power": 4
+          },
+          "normal": true,
+          "restored": {
+            "recharge": 4,
+            "speed": 3,
+            "jump": 4,
+            "range": 5,
+            "power": 3
+          },
+          "original": {
+            "recharge": 4,
+            "speed": 3,
+            "jump": 4,
+            "range": 5,
+            "power": 3
+          }
+        },
+        {
+          "name": "Joker + Batmobile",
+          "ok": true,
+          "id": "Joker + Batmobile",
+          "stats": {
+            "speed": 4,
+            "jump": 4,
+            "range": 5,
+            "recharge": 4,
+            "power": 4
+          },
+          "normal": true,
+          "restored": {
+            "recharge": 4,
+            "speed": 3,
+            "jump": 4,
+            "range": 5,
+            "power": 3
+          },
+          "original": {
+            "recharge": 4,
+            "speed": 3,
+            "jump": 4,
+            "range": 5,
+            "power": 3
+          }
+        },
+        {
+          "name": "King Kong",
+          "ok": true,
+          "id": "King Kong",
+          "stats": {
+            "speed": 4,
+            "jump": 4,
+            "range": 3,
+            "recharge": 4,
+            "power": 4
+          },
+          "normal": true,
+          "restored": {
+            "recharge": 4,
+            "speed": 3,
+            "jump": 4,
+            "range": 5,
+            "power": 3
+          },
+          "original": {
+            "recharge": 4,
+            "speed": 3,
+            "jump": 4,
+            "range": 5,
+            "power": 3
+          }
+        },
+        {
+          "name": "Kool-Aid Man",
+          "ok": true,
+          "id": "Kool-Aid Man",
+          "stats": {
+            "speed": 5,
+            "jump": 5,
+            "range": 5,
+            "recharge": 5,
+            "power": 5,
+            "extraPower": 5
+          },
+          "normal": true,
+          "restored": {
+            "recharge": 4,
+            "speed": 3,
+            "jump": 4,
+            "range": 5,
+            "power": 3
+          },
+          "original": {
+            "recharge": 4,
+            "speed": 3,
+            "jump": 4,
+            "range": 5,
+            "power": 3
+          }
+        },
+        {
+          "name": "Leroy Jenkins",
+          "ok": true,
+          "id": "Leroy Jenkins",
+          "stats": {
+            "speed": 5,
+            "jump": 3,
+            "range": 4,
+            "recharge": 4
+          },
+          "normal": true,
+          "restored": {
+            "recharge": 4,
+            "speed": 3,
+            "jump": 4,
+            "range": 5,
+            "power": 3
+          },
+          "original": {
+            "recharge": 4,
+            "speed": 3,
+            "jump": 4,
+            "range": 5,
+            "power": 3
+          }
+        },
+        {
+          "name": "Maleficent",
+          "ok": true,
+          "id": "Maleficent",
+          "stats": {
+            "speed": 5,
+            "jump": 5,
+            "range": 5,
+            "recharge": 5,
+            "power": 5
+          },
+          "normal": true,
+          "restored": {
+            "recharge": 4,
+            "speed": 3,
+            "jump": 4,
+            "range": 5,
+            "power": 3
+          },
+          "original": {
+            "recharge": 4,
+            "speed": 3,
+            "jump": 4,
+            "range": 5,
+            "power": 3
+          }
+        },
+        {
+          "name": "McFly + DeLorean",
+          "ok": true,
+          "id": "McFly + DeLorean",
+          "stats": {
+            "speed": 4,
+            "jump": 4,
+            "range": 5,
+            "recharge": 4
+          },
+          "normal": true,
+          "restored": {
+            "recharge": 4,
+            "speed": 3,
+            "jump": 4,
+            "range": 5,
+            "power": 3
+          },
+          "original": {
+            "recharge": 4,
+            "speed": 3,
+            "jump": 4,
+            "range": 5,
+            "power": 3
+          }
+        },
+        {
+          "name": "Mega Man",
+          "ok": true,
+          "id": "Mega Man",
+          "stats": {
+            "speed": 5,
+            "jump": 5,
+            "range": 5,
+            "recharge": 5,
+            "power": 5
+          },
+          "normal": true,
+          "restored": {
+            "recharge": 4,
+            "speed": 3,
+            "jump": 4,
+            "range": 5,
+            "power": 3
+          },
+          "original": {
+            "recharge": 4,
+            "speed": 3,
+            "jump": 4,
+            "range": 5,
+            "power": 3
+          }
+        },
+        {
+          "name": "Megazord",
+          "ok": true,
+          "id": "Megazord",
+          "stats": {
+            "speed": 4,
+            "jump": 4,
+            "range": 4,
+            "recharge": 4,
+            "power": 4
+          },
+          "normal": true,
+          "restored": {
+            "recharge": 4,
+            "speed": 3,
+            "jump": 4,
+            "range": 5,
+            "power": 3
+          },
+          "original": {
+            "recharge": 4,
+            "speed": 3,
+            "jump": 4,
+            "range": 5,
+            "power": 3
+          }
+        },
+        {
+          "name": "Michael Jordan",
+          "ok": true,
+          "id": "Michael Jordan",
+          "stats": {
+            "speed": 4,
+            "jump": 4,
+            "range": 4,
+            "recharge": 4,
+            "power": 4
+          },
+          "normal": true,
+          "restored": {
+            "recharge": 4,
+            "speed": 3,
+            "jump": 4,
+            "range": 5,
+            "power": 3
+          },
+          "original": {
+            "recharge": 4,
+            "speed": 3,
+            "jump": 4,
+            "range": 5,
+            "power": 3
+          }
+        },
+        {
+          "name": "Michael Myers",
+          "ok": true,
+          "id": "Michael Myers",
+          "stats": {
+            "speed": 3,
+            "jump": 5,
+            "range": 5,
+            "recharge": 3,
+            "power": 3
+          },
+          "normal": true,
+          "restored": {
+            "recharge": 4,
+            "speed": 3,
+            "jump": 4,
+            "range": 5,
+            "power": 3
+          },
+          "original": {
+            "recharge": 4,
+            "speed": 3,
+            "jump": 4,
+            "range": 5,
+            "power": 3
+          }
+        },
+        {
+          "name": "Michelangelo",
+          "ok": true,
+          "id": "Michelangelo",
+          "stats": {
+            "speed": 5,
+            "jump": 5,
+            "range": 5,
+            "recharge": 4,
+            "power": 5
+          },
+          "normal": true,
+          "restored": {
+            "recharge": 4,
+            "speed": 3,
+            "jump": 4,
+            "range": 5,
+            "power": 3
+          },
+          "original": {
+            "recharge": 4,
+            "speed": 3,
+            "jump": 4,
+            "range": 5,
+            "power": 3
+          }
+        },
+        {
+          "name": "Miss Piggy",
+          "ok": true,
+          "id": "Miss Piggy",
+          "stats": {
+            "speed": 4,
+            "jump": 4,
+            "range": 4,
+            "recharge": 4,
+            "power": 5,
+            "extraPower": 5
+          },
+          "normal": true,
+          "restored": {
+            "recharge": 4,
+            "speed": 3,
+            "jump": 4,
+            "range": 5,
+            "power": 3
+          },
+          "original": {
+            "recharge": 4,
+            "speed": 3,
+            "jump": 4,
+            "range": 5,
+            "power": 3
+          }
+        },
+        {
+          "name": "Ms. Pac-Man",
+          "ok": true,
+          "id": "Ms. Pac-Man",
+          "stats": {
+            "speed": 5,
+            "jump": 5,
+            "range": 1,
+            "recharge": 3,
+            "power": 5
+          },
+          "normal": true,
+          "restored": {
+            "recharge": 4,
+            "speed": 3,
+            "jump": 4,
+            "range": 5,
+            "power": 3
+          },
+          "original": {
+            "recharge": 4,
+            "speed": 3,
+            "jump": 4,
+            "range": 5,
+            "power": 3
+          }
+        },
+        {
+          "name": "Night King",
+          "ok": true,
+          "id": "Night King",
+          "stats": {
+            "speed": 3,
+            "jump": 3,
+            "range": 5,
+            "recharge": 5,
+            "power": 5
+          },
+          "normal": true,
+          "restored": {
+            "recharge": 4,
+            "speed": 3,
+            "jump": 4,
+            "range": 5,
+            "power": 3
+          },
+          "original": {
+            "recharge": 4,
+            "speed": 3,
+            "jump": 4,
+            "range": 5,
+            "power": 3
+          }
+        },
+        {
+          "name": "Pocahontas",
+          "ok": true,
+          "id": "Pocahontas",
+          "stats": {
+            "speed": 4,
+            "jump": 4,
+            "range": 4,
+            "recharge": 4,
+            "power": 4,
+            "extraPower": 4
+          },
+          "normal": true,
+          "restored": {
+            "recharge": 4,
+            "speed": 3,
+            "jump": 4,
+            "range": 5,
+            "power": 3
+          },
+          "original": {
+            "recharge": 4,
+            "speed": 3,
+            "jump": 4,
+            "range": 5,
+            "power": 3
+          }
+        },
+        {
+          "name": "Randall",
+          "ok": true,
+          "id": "Randall",
+          "stats": {
+            "speed": 5,
+            "jump": 5,
+            "range": 5,
+            "recharge": 5,
+            "power": 5,
+            "extraPower": 5
+          },
+          "normal": true,
+          "restored": {
+            "recharge": 4,
+            "speed": 3,
+            "jump": 4,
+            "range": 5,
+            "power": 3
+          },
+          "original": {
+            "recharge": 4,
+            "speed": 3,
+            "jump": 4,
+            "range": 5,
+            "power": 3
+          }
+        },
+        {
+          "name": "Randy Marsh",
+          "ok": true,
+          "id": "Randy Marsh",
+          "stats": {
+            "speed": 4,
+            "jump": 5,
+            "range": 5,
+            "recharge": 5,
+            "power": 5
+          },
+          "normal": true,
+          "restored": {
+            "recharge": 4,
+            "speed": 3,
+            "jump": 4,
+            "range": 5,
+            "power": 3
+          },
+          "original": {
+            "recharge": 4,
+            "speed": 3,
+            "jump": 4,
+            "range": 5,
+            "power": 3
+          }
+        },
+        {
+          "name": "Shaggy + Mystery Machine",
+          "ok": true,
+          "id": "Shaggy + Mystery Machine",
+          "stats": {
+            "speed": 4,
+            "jump": 4,
+            "range": 3,
+            "recharge": 4,
+            "power": 4
+          },
+          "normal": true,
+          "restored": {
+            "recharge": 4,
+            "speed": 3,
+            "jump": 4,
+            "range": 5,
+            "power": 3
+          },
+          "original": {
+            "recharge": 4,
+            "speed": 3,
+            "jump": 4,
+            "range": 5,
+            "power": 3
+          }
+        },
+        {
+          "name": "Shang Tsung",
+          "ok": true,
+          "id": "Shang Tsung",
+          "stats": {
+            "speed": 4,
+            "jump": 4,
+            "range": 3,
+            "recharge": 4,
+            "power": 4
+          },
+          "normal": true,
+          "restored": {
+            "recharge": 4,
+            "speed": 3,
+            "jump": 4,
+            "range": 5,
+            "power": 3
+          },
+          "original": {
+            "recharge": 4,
+            "speed": 3,
+            "jump": 4,
+            "range": 5,
+            "power": 3
+          }
+        },
+        {
+          "name": "Snoopy + Woodstock",
+          "ok": true,
+          "id": "Snoopy + Woodstock",
+          "stats": {
+            "speed": 4,
+            "jump": 4,
+            "range": 5,
+            "recharge": 4
+          },
+          "normal": true,
+          "restored": {
+            "recharge": 4,
+            "speed": 3,
+            "jump": 4,
+            "range": 5,
+            "power": 3
+          },
+          "original": {
+            "recharge": 4,
+            "speed": 3,
+            "jump": 4,
+            "range": 5,
+            "power": 3
+          }
+        },
+        {
+          "name": "Storm",
+          "ok": true,
+          "id": "Storm",
+          "stats": {
+            "speed": 4,
+            "jump": 5,
+            "range": 5,
+            "recharge": 4
+          },
+          "normal": true,
+          "restored": {
+            "recharge": 4,
+            "speed": 3,
+            "jump": 4,
+            "range": 5,
+            "power": 3
+          },
+          "original": {
+            "recharge": 4,
+            "speed": 3,
+            "jump": 4,
+            "range": 5,
+            "power": 3
+          }
+        },
+        {
+          "name": "Supergirl",
+          "ok": true,
+          "id": "Supergirl",
+          "stats": {
+            "speed": 5,
+            "jump": 5,
+            "range": 5,
+            "recharge": 3,
+            "power": 4
+          },
+          "normal": true,
+          "restored": {
+            "recharge": 4,
+            "speed": 3,
+            "jump": 4,
+            "range": 5,
+            "power": 3
+          },
+          "original": {
+            "recharge": 4,
+            "speed": 3,
+            "jump": 4,
+            "range": 5,
+            "power": 3
+          }
+        },
+        {
+          "name": "T-101",
+          "ok": true,
+          "id": "T-101",
+          "stats": {
+            "speed": 5,
+            "jump": 5,
+            "range": 5,
+            "recharge": 0,
+            "power": 5
+          },
+          "normal": true,
+          "restored": {
+            "recharge": 4,
+            "speed": 3,
+            "jump": 4,
+            "range": 5,
+            "power": 3
+          },
+          "original": {
+            "recharge": 4,
+            "speed": 3,
+            "jump": 4,
+            "range": 5,
+            "power": 3
+          }
+        },
+        {
+          "name": "Thanos",
+          "ok": true,
+          "id": "Thanos",
+          "stats": {
+            "speed": 5,
+            "jump": 4,
+            "range": 5,
+            "recharge": 4,
+            "power": 5
+          },
+          "normal": true,
+          "restored": {
+            "recharge": 4,
+            "speed": 3,
+            "jump": 4,
+            "range": 5,
+            "power": 3
+          },
+          "original": {
+            "recharge": 4,
+            "speed": 3,
+            "jump": 4,
+            "range": 5,
+            "power": 3
+          }
+        },
+        {
+          "name": "The Bride",
+          "ok": true,
+          "id": "The Bride",
+          "stats": {
+            "speed": 4,
+            "jump": 4,
+            "range": 4,
+            "recharge": 4,
+            "power": 4
+          },
+          "normal": true,
+          "restored": {
+            "recharge": 4,
+            "speed": 3,
+            "jump": 4,
+            "range": 5,
+            "power": 3
+          },
+          "original": {
+            "recharge": 4,
+            "speed": 3,
+            "jump": 4,
+            "range": 5,
+            "power": 3
+          }
+        },
+        {
+          "name": "Uncle Eddie + RV",
+          "ok": true,
+          "id": "Uncle Eddie + RV",
+          "stats": {
+            "speed": 5,
+            "jump": 2,
+            "range": 5,
+            "recharge": 5,
+            "power": 5
+          },
+          "normal": true,
+          "restored": {
+            "recharge": 4,
+            "speed": 3,
+            "jump": 4,
+            "range": 5,
+            "power": 3
+          },
+          "original": {
+            "recharge": 4,
+            "speed": 3,
+            "jump": 4,
+            "range": 5,
+            "power": 3
+          }
+        },
+        {
+          "name": "Woody",
+          "ok": true,
+          "id": "Woody",
+          "stats": {
+            "speed": 5,
+            "jump": 5,
+            "range": 5,
+            "recharge": 5,
+            "power": 5
+          },
+          "normal": true,
+          "restored": {
+            "recharge": 4,
+            "speed": 3,
+            "jump": 4,
+            "range": 5,
+            "power": 3
+          },
+          "original": {
+            "recharge": 4,
+            "speed": 3,
+            "jump": 4,
+            "range": 5,
+            "power": 3
+          }
+        }
+      ]
+    },
+    {
+      "test": "supportF",
+      "name": "Cyclops",
+      "fired": true,
+      "dead": true
+    },
+    {
+      "test": "supportSpecial",
+      "name": "Cyclops",
+      "extra": true,
+      "dead": true,
+      "spent": true
+    },
+    {
+      "test": "supportF",
+      "name": "Jubilee",
+      "fired": true,
+      "dead": true
+    },
+    {
+      "test": "supportSpecial",
+      "name": "Jubilee",
+      "extra": true,
+      "dead": true,
+      "spent": true
+    },
+    {
+      "test": "supportF",
+      "name": "Poochie",
+      "fired": true,
+      "dead": true
+    },
+    {
+      "test": "supportSpecial",
+      "name": "Poochie",
+      "extra": true,
+      "dead": true,
+      "spent": true
+    },
+    {
+      "test": "supportF",
+      "name": "Apu",
+      "fired": true,
+      "dead": true
+    },
+    {
+      "test": "supportSpecial",
+      "name": "Apu",
+      "extra": true,
+      "dead": true,
+      "spent": true
+    },
+    {
+      "test": "supportF",
+      "name": "Horatio McCallister",
+      "fired": true,
+      "dead": true
+    },
+    {
+      "test": "supportSpecial",
+      "name": "Horatio McCallister",
+      "extra": true,
+      "dead": true,
+      "spent": true
+    },
+    {
+      "test": "supportF",
+      "name": "Sideshow Bob",
+      "fired": true,
+      "dead": true
+    },
+    {
+      "test": "supportSpecial",
+      "name": "Sideshow Bob",
+      "extra": true,
+      "dead": true,
+      "spent": true
+    },
+    {
+      "test": "sharedPlatform",
+      "data": [
+        {
+          "name": "Metroid",
+          "feet": 352,
+          "platform": 352
+        },
+        {
+          "name": "Diddy Kong & Dynamo",
+          "feet": 352,
+          "platform": 352
+        }
+      ]
+    },
+    {
+      "test": "all80SpecialRule",
+      "matrix": [
+        {
+          "row": 69,
+          "f": true,
+          "extra": true,
+          "hp": 2
+        },
+        {
+          "row": 16,
+          "f": true,
+          "extra": true,
+          "hp": 2
+        },
+        {
+          "row": 8,
+          "f": true,
+          "extra": true,
+          "hp": 2
+        },
+        {
+          "row": 91,
+          "f": true,
+          "extra": true,
+          "hp": 2
+        },
+        {
+          "row": 19,
+          "f": true,
+          "extra": true,
+          "hp": 2
+        },
+        {
+          "row": 40,
+          "f": true,
+          "extra": true,
+          "hp": 2
+        },
+        {
+          "row": 80,
+          "f": true,
+          "extra": true,
+          "hp": 2
+        },
+        {
+          "row": 49,
+          "f": true,
+          "extra": true,
+          "hp": 2
+        },
+        {
+          "row": 10,
+          "f": true,
+          "extra": true,
+          "hp": 2
+        },
+        {
+          "row": 39,
+          "f": true,
+          "extra": true,
+          "hp": 2
+        },
+        {
+          "row": 94,
+          "f": true,
+          "extra": true,
+          "hp": 2
+        },
+        {
+          "row": 79,
+          "f": true,
+          "extra": true,
+          "hp": 2
+        },
+        {
+          "row": 60,
+          "f": true,
+          "extra": true,
+          "hp": 2
+        },
+        {
+          "row": 82,
+          "f": true,
+          "extra": true,
+          "hp": 2
+        },
+        {
+          "row": 45,
+          "f": true,
+          "extra": true,
+          "hp": 2
+        },
+        {
+          "row": 62,
+          "f": true,
+          "extra": true,
+          "hp": 2
+        },
+        {
+          "row": 4,
+          "f": true,
+          "extra": true,
+          "hp": 2
+        },
+        {
+          "row": 36,
+          "f": true,
+          "extra": true,
+          "hp": 2
+        },
+        {
+          "row": 22,
+          "f": true,
+          "extra": true,
+          "hp": 2
+        },
+        {
+          "row": 89,
+          "f": true,
+          "extra": true,
+          "hp": 2
+        },
+        {
+          "row": 61,
+          "f": true,
+          "extra": true,
+          "hp": 2
+        },
+        {
+          "row": 46,
+          "f": true,
+          "extra": true,
+          "hp": 2
+        },
+        {
+          "row": 11,
+          "f": true,
+          "extra": true,
+          "hp": 2
+        },
+        {
+          "row": 86,
+          "f": true,
+          "extra": true,
+          "hp": 2
+        },
+        {
+          "row": 64,
+          "f": true,
+          "extra": true,
+          "hp": 2
+        },
+        {
+          "row": 21,
+          "f": true,
+          "extra": true,
+          "hp": 2
+        },
+        {
+          "row": 54,
+          "f": true,
+          "extra": true,
+          "hp": 2
+        },
+        {
+          "row": 20,
+          "f": true,
+          "extra": true,
+          "hp": 2
+        },
+        {
+          "row": 52,
+          "f": true,
+          "extra": true,
+          "hp": 2
+        },
+        {
+          "row": 18,
+          "f": true,
+          "extra": true,
+          "hp": 2
+        },
+        {
+          "row": 66,
+          "f": true,
+          "extra": true,
+          "hp": 2
+        },
+        {
+          "row": 28,
+          "f": true,
+          "extra": true,
+          "hp": 2
+        },
+        {
+          "row": 44,
+          "f": true,
+          "extra": true,
+          "hp": 2
+        },
+        {
+          "row": 87,
+          "f": true,
+          "extra": true,
+          "hp": 2
+        },
+        {
+          "row": 88,
+          "f": true,
+          "extra": true,
+          "hp": 2
+        },
+        {
+          "row": 78,
+          "f": true,
+          "extra": true,
+          "hp": 2
+        },
+        {
+          "row": 76,
+          "f": true,
+          "extra": true,
+          "hp": 2
+        },
+        {
+          "row": 92,
+          "f": true,
+          "extra": true,
+          "hp": 2
+        },
+        {
+          "row": 55,
+          "f": true,
+          "extra": true,
+          "hp": 2
+        },
+        {
+          "row": 24,
+          "f": true,
+          "extra": true,
+          "hp": 2
+        },
+        {
+          "row": 33,
+          "f": true,
+          "extra": true,
+          "hp": 2
+        },
+        {
+          "row": 53,
+          "f": true,
+          "extra": true,
+          "hp": 2
+        },
+        {
+          "row": 12,
+          "f": true,
+          "extra": true,
+          "hp": 2
+        },
+        {
+          "row": 9,
+          "f": true,
+          "extra": true,
+          "hp": 2
+        },
+        {
+          "row": 0,
+          "f": true,
+          "extra": true,
+          "hp": 2
+        },
+        {
+          "row": 71,
+          "f": true,
+          "extra": true,
+          "hp": 2
+        },
+        {
+          "row": 6,
+          "f": true,
+          "extra": true,
+          "hp": 2
+        },
+        {
+          "row": 70,
+          "f": true,
+          "extra": true,
+          "hp": 2
+        },
+        {
+          "row": 57,
+          "f": true,
+          "extra": true,
+          "hp": 2
+        },
+        {
+          "row": 17,
+          "f": true,
+          "extra": true,
+          "hp": 2
+        },
+        {
+          "row": 72,
+          "f": true,
+          "extra": true,
+          "hp": 2
+        },
+        {
+          "row": 34,
+          "f": true,
+          "extra": true,
+          "hp": 2
+        },
+        {
+          "row": 26,
+          "f": true,
+          "extra": true,
+          "hp": 2
+        },
+        {
+          "row": 83,
+          "f": true,
+          "extra": true,
+          "hp": 2
+        },
+        {
+          "row": 27,
+          "f": true,
+          "extra": true,
+          "hp": 2
+        },
+        {
+          "row": 85,
+          "f": true,
+          "extra": true,
+          "hp": 2
+        },
+        {
+          "row": 65,
+          "f": true,
+          "extra": true,
+          "hp": 2
+        },
+        {
+          "row": 2,
+          "f": true,
+          "extra": true,
+          "hp": 2
+        },
+        {
+          "row": 81,
+          "f": true,
+          "extra": true,
+          "hp": 2
+        },
+        {
+          "row": 73,
+          "f": true,
+          "extra": true,
+          "hp": 2
+        },
+        {
+          "row": 14,
+          "f": true,
+          "extra": true,
+          "hp": 2
+        },
+        {
+          "row": 50,
+          "f": true,
+          "extra": true,
+          "hp": 2
+        },
+        {
+          "row": 63,
+          "f": true,
+          "extra": true,
+          "hp": 2
+        },
+        {
+          "row": 29,
+          "f": true,
+          "extra": true,
+          "hp": 2
+        },
+        {
+          "row": 13,
+          "f": true,
+          "extra": true,
+          "hp": 2
+        },
+        {
+          "row": 23,
+          "f": true,
+          "extra": true,
+          "hp": 2
+        },
+        {
+          "row": 47,
+          "f": true,
+          "extra": true,
+          "hp": 2
+        },
+        {
+          "row": 77,
+          "f": true,
+          "extra": true,
+          "hp": 2
+        },
+        {
+          "row": 67,
+          "f": true,
+          "extra": true,
+          "hp": 2
+        },
+        {
+          "row": 74,
+          "f": true,
+          "extra": true,
+          "hp": 2
+        },
+        {
+          "row": 48,
+          "f": true,
+          "extra": true,
+          "hp": 2
+        },
+        {
+          "row": 38,
+          "f": true,
+          "extra": true,
+          "hp": 2
+        },
+        {
+          "row": 42,
+          "f": true,
+          "extra": true,
+          "hp": 2
+        },
+        {
+          "row": 58,
+          "f": true,
+          "extra": true,
+          "hp": 2
+        },
+        {
+          "row": 35,
+          "f": true,
+          "extra": true,
+          "hp": 2
+        },
+        {
+          "row": 51,
+          "f": true,
+          "extra": true,
+          "hp": 2
+        },
+        {
+          "row": 75,
+          "f": true,
+          "extra": true,
+          "hp": 2
+        },
+        {
+          "row": 37,
+          "f": true,
+          "extra": true,
+          "hp": 2
+        },
+        {
+          "row": 41,
+          "f": true,
+          "extra": true,
+          "hp": 2
+        },
+        {
+          "row": 15,
+          "f": true,
+          "extra": true,
+          "hp": 2
+        }
+      ]
+    },
+    {
+      "test": "levelSmoke",
+      "level": "pridelands",
+      "ok": true
+    },
+    {
+      "test": "levelSmoke",
+      "level": "gotham",
+      "ok": true
+    },
+    {
+      "test": "levelSmoke",
+      "level": "waterfall",
+      "ok": true
+    },
+    {
+      "test": "levelSmoke",
+      "level": "tokoyo",
+      "ok": true
+    },
+    {
+      "test": "levelSmoke",
+      "level": "goomba",
+      "ok": true
+    },
+    {
+      "test": "levelSmoke",
+      "level": "mountain",
+      "ok": true
+    },
+    {
+      "test": "levelSmoke",
+      "level": "playpen",
+      "ok": true
+    },
+    {
+      "test": "levelSmoke",
+      "level": "wonka",
+      "ok": true
+    },
+    {
+      "test": "levelSmoke",
+      "level": "space",
+      "ok": true
+    },
+    {
+      "test": "levelSmoke",
+      "level": "coral",
+      "ok": true
+    },
+    {
+      "test": "levelSmoke",
+      "level": "jungle",
+      "ok": true
+    },
+    {
+      "test": "levelSmoke",
+      "level": "desert",
+      "ok": true
+    },
+    {
+      "test": "levelSmoke",
+      "level": "dazed",
+      "ok": true
+    },
+    {
+      "test": "levelSmoke",
+      "level": "coonfriends",
+      "ok": true
+    },
+    {
+      "test": "levelSmoke",
+      "level": "andy",
+      "ok": true
+    },
+    {
+      "test": "levelSmoke",
+      "level": "pizza",
+      "ok": true
+    },
+    {
+      "test": "levelSmoke",
+      "level": "spooky",
+      "ok": true
+    },
+    {
+      "test": "levelSmoke",
+      "level": "sentinel",
+      "ok": true
+    },
+    {
+      "test": "levelSmoke",
+      "level": "mills",
+      "ok": true
+    },
+    {
+      "test": "levelSmoke",
+      "level": "meadow",
+      "ok": true
+    },
+    {
+      "test": "levelSmoke",
+      "level": "snow",
+      "ok": true
+    },
+    {
+      "test": "levelSmoke",
+      "level": "evergreen",
+      "ok": true
+    },
+    {
+      "test": "levelSmoke",
+      "level": "lava",
+      "ok": true
+    },
+    {
+      "test": "levelSmoke",
+      "level": "office",
+      "ok": true
+    },
+    {
+      "test": "yoshiTongueBoss",
+      "fired": true,
+      "hp": 3,
+      "pass": true
+    },
+    {
+      "test": "ganonProjectileBoss",
+      "hp": 3,
+      "pass": true
+    },
+    {
+      "test": "bossCaptureCap",
+      "captured": false,
+      "feet": 472,
+      "ground": 472,
+      "pass": true
+    },
+    {
+      "test": "bus",
+      "actors": [
+        {
+          "name": "Otto",
+          "feet": 412,
+          "floor": 412
+        },
+        {
+          "name": "Principal Skinner",
+          "feet": 412,
+          "floor": 412
+        }
+      ],
+      "bobby": true
+    },
+    {
+      "test": "snow",
+      "igloos": 0,
+      "guns": 0,
+      "yukons": 5,
+      "workshopPlatforms": 0
+    },
+    {
+      "test": "cereal",
+      "trix": [
+        {
+          "feet": 472,
+          "floor": 472
+        },
+        {
+          "feet": 472,
+          "floor": 472
+        },
+        {
+          "feet": 472,
+          "floor": 472
+        }
+      ],
+      "poochie": 0,
+      "tony": 4
+    },
+    {
+      "test": "haunted",
+      "boos": 4,
+      "oldEnemies": 0,
+      "newCast": [
+        "Werewolf",
+        "Grim Reaper",
+        "Werewolf",
+        "Grim Reaper",
+        "Werewolf",
+        "Grim Reaper"
+      ]
+    },
+    {
+      "test": "sentinel",
+      "rooms": [
+        {
+          "title": "WOLVERINE & CYCLOPS",
+          "names": [
+            "Wolverine",
+            "Cyclops"
+          ]
+        },
+        {
+          "title": "T-101 \u00b7 MIDBOSS",
+          "names": [
+            "T-101"
+          ]
+        },
+        {
+          "title": "MEGA MAN \u00b7 MIDBOSS",
+          "names": [
+            "Mega Man"
+          ]
+        }
+      ],
+      "jubilee": true,
+      "batman": 1
+    },
+    {
+      "test": "randallOffice",
+      "present": true,
+      "drawn": true,
+      "hp": 3,
+      "active": true
+    },
+    {
+      "test": "brianStewie",
+      "bosses": [
+        {
+          "name": "Brian Griffin",
+          "hp": 4,
+          "max": 4
+        },
+        {
+          "name": "Stewie Griffin",
+          "hp": 4,
+          "max": 4
+        }
+      ]
+    },
+    {
+      "test": "mordorTNT",
+      "armed": true,
+      "state": true
+    },
+    {
+      "test": "morphActualDamageReturn",
+      "beforeShield": 3,
+      "hits": [
+        2,
+        1,
+        0,
+        0,
+        0
+      ],
+      "active": false,
+      "base": 53,
+      "name": "Maggie"
+    },
+    {
+      "test": "jumpBossContact",
+      "hp": 3,
+      "pass": true
+    },
+    {
+      "test": "selectorPreviewAndConfirm",
+      "first_choice_stays_on_selector": true,
+      "second_choice_stays_on_selector": true,
+      "continue_opens_level_selection": true,
+      "preview_sounds": [
+        "Randy Marsh",
+        "Bowser"
+      ]
+    }
+  ],
+  "visual_review": [
+    "42 actual Morph Up bodies rendered in a contact sheet after immediate equip, including Maggie to Randy; frame/attack behavior was not exhaustively playtested.",
+    "Supplied Cyclops/Jubilee walk frames cropped in forward order to WebP.",
+    "Existing Simpsons colored art restored."
+  ]
+}

@@ -1,0 +1,446 @@
+{
+  "results": [
+    {
+      "name": "Fresh roster has three fixed starters, 81 playable entries and a path for all others",
+      "ready": true,
+      "starters": [
+        "Awesomeo",
+        "Li'l Sebastian",
+        "Little Debbie"
+      ],
+      "count": 81,
+      "noPath": [],
+      "blueyLocked": true,
+      "nightLocked": true,
+      "leroyMorph": false
+    },
+    {
+      "name": "Six additional favorites produce nine starting characters",
+      "favorites": 6,
+      "available": 9,
+      "distinct": 9
+    },
+    {
+      "name": "Bluey and Bingo completion unlock and saved label",
+      "level": "playpen",
+      "number": 7,
+      "unlocked": true,
+      "label": "Complete Level 7 · PlayPlace",
+      "saved": true
+    },
+    {
+      "name": "Unlocks show the dossier content in a profile queue",
+      "visible": true,
+      "heading": "CHARACTER UNLOCKED: Bluey & Bingo",
+      "queue": 4
+    },
+    {
+      "name": "All boards build, update and render; targeted room rosters",
+      "boards": [
+        {
+          "level": "pridelands",
+          "ok": true,
+          "newEnemies": [
+            {
+              "name": "Forrest Gump",
+              "hp": 2,
+              "maxHp": 2,
+              "rule": "ANY ATTACK",
+              "reward": "forrest"
+            }
+          ],
+          "night": []
+        },
+        {
+          "level": "gotham",
+          "ok": true,
+          "newEnemies": [],
+          "night": []
+        },
+        {
+          "level": "waterfall",
+          "ok": true,
+          "newEnemies": [
+            {
+              "name": "Cruella de Vil",
+              "hp": 2,
+              "maxHp": 2,
+              "rule": "ANY ATTACK",
+              "reward": "cruella"
+            },
+            {
+              "name": "Katniss + My Little Pony",
+              "hp": 2,
+              "maxHp": 2,
+              "rule": "ANY ATTACK",
+              "reward": "katniss"
+            }
+          ],
+          "night": []
+        },
+        {
+          "level": "tokoyo",
+          "ok": true,
+          "newEnemies": [
+            {
+              "name": "Oprah",
+              "hp": 3,
+              "maxHp": 3,
+              "rule": "ANY ATTACK",
+              "reward": "oprah"
+            }
+          ],
+          "night": []
+        },
+        {
+          "level": "goomba",
+          "ok": true,
+          "newEnemies": [],
+          "night": []
+        },
+        {
+          "level": "mountain",
+          "ok": true,
+          "newEnemies": [
+            {
+              "name": "Leroy Jenkins",
+              "hp": 3,
+              "maxHp": 3,
+              "rule": "ANY ATTACK",
+              "reward": "leroy"
+            }
+          ],
+          "night": []
+        },
+        {
+          "level": "playpen",
+          "ok": true,
+          "newEnemies": [],
+          "night": []
+        },
+        {
+          "level": "wonka",
+          "ok": true,
+          "newEnemies": [],
+          "night": []
+        },
+        {
+          "level": "space",
+          "ok": true,
+          "newEnemies": [
+            {
+              "name": "Mrs. Butterworth",
+              "hp": 3,
+              "maxHp": 3,
+              "rule": "ANY ATTACK",
+              "reward": "butterworth"
+            }
+          ],
+          "night": []
+        },
+        {
+          "level": "coral",
+          "ok": true,
+          "newEnemies": [],
+          "night": []
+        },
+        {
+          "level": "jungle",
+          "ok": true,
+          "newEnemies": [],
+          "night": []
+        },
+        {
+          "level": "desert",
+          "ok": true,
+          "newEnemies": [],
+          "night": [
+            {
+              "name": "Night King",
+              "hp": 3
+            }
+          ]
+        },
+        {
+          "level": "dazed",
+          "ok": true,
+          "newEnemies": [],
+          "night": []
+        },
+        {
+          "level": "coonfriends",
+          "ok": true,
+          "newEnemies": [],
+          "night": []
+        },
+        {
+          "level": "andy",
+          "ok": true,
+          "newEnemies": [],
+          "night": []
+        },
+        {
+          "level": "pizza",
+          "ok": true,
+          "newEnemies": [],
+          "night": []
+        },
+        {
+          "level": "spooky",
+          "ok": true,
+          "newEnemies": [],
+          "night": []
+        },
+        {
+          "level": "sentinel",
+          "ok": true,
+          "newEnemies": [],
+          "night": []
+        },
+        {
+          "level": "mills",
+          "ok": true,
+          "newEnemies": [],
+          "night": []
+        },
+        {
+          "level": "meadow",
+          "ok": true,
+          "newEnemies": [],
+          "night": []
+        },
+        {
+          "level": "snow",
+          "ok": true,
+          "newEnemies": [],
+          "night": []
+        },
+        {
+          "level": "evergreen",
+          "ok": true,
+          "newEnemies": [],
+          "night": []
+        },
+        {
+          "level": "lava",
+          "ok": true,
+          "newEnemies": [],
+          "night": []
+        },
+        {
+          "level": "office",
+          "ok": true,
+          "newEnemies": [],
+          "night": []
+        }
+      ]
+    },
+    {
+      "name": "Night King replaces exactly one Fred in Shaqtis",
+      "night": 1,
+      "fred": 1,
+      "nightRender": true
+    },
+    {
+      "name": "Defeating each new midboss unlocks its reward before level completion",
+      "rewards": [
+        {
+          "name": "Mrs. Butterworth",
+          "hp": 0,
+          "flag": "butterworth",
+          "earned": true,
+          "available": true
+        },
+        {
+          "name": "Cruella de Vil",
+          "hp": 0,
+          "flag": "cruella",
+          "earned": true,
+          "available": true
+        },
+        {
+          "name": "Katniss + My Little Pony",
+          "hp": 0,
+          "flag": "katniss",
+          "earned": true,
+          "available": true
+        },
+        {
+          "name": "Oprah",
+          "hp": 0,
+          "flag": "oprah",
+          "earned": true,
+          "available": true
+        },
+        {
+          "name": "Forrest Gump",
+          "hp": 0,
+          "flag": "forrest",
+          "earned": true,
+          "available": true
+        },
+        {
+          "name": "Leroy Jenkins",
+          "hp": 0,
+          "flag": "leroy",
+          "earned": true,
+          "available": true
+        },
+        {
+          "name": "Night King",
+          "hp": 0,
+          "flag": "nightKing",
+          "earned": true,
+          "available": true
+        }
+      ]
+    },
+    {
+      "name": "Goomba cave replaces Donkey Kong and keeps Peach",
+      "mode": "underground",
+      "port": true,
+      "cave": [
+        {
+          "title": "CAVE GUARDIANS · KANYE + YOSHI & PEACH",
+          "enemies": [
+            {
+              "name": "Princess Peach",
+              "kind": "peach774"
+            },
+            {
+              "name": "Kanye + Yoshi",
+              "kind": "round2847",
+              "reward": "kanyeYoshi"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Crocodile cycles all four cropped frames in the actual Painting renderer",
+      "indices": [
+        {
+          "kind": "crocFrame",
+          "index": 0
+        },
+        {
+          "kind": "crocFrame",
+          "index": 1
+        },
+        {
+          "kind": "crocFrame",
+          "index": 2
+        },
+        {
+          "kind": "crocFrame",
+          "index": 3
+        }
+      ],
+      "images": [
+        {
+          "loaded": true,
+          "w": 256,
+          "h": 236
+        },
+        {
+          "loaded": true,
+          "w": 256,
+          "h": 244
+        },
+        {
+          "loaded": true,
+          "w": 256,
+          "h": 232
+        },
+        {
+          "loaded": true,
+          "w": 254,
+          "h": 256
+        }
+      ]
+    },
+    {
+      "name": "Catwoman stationary Gotham whip and all four-star supporting stats",
+      "count": 4,
+      "start": [
+        1050,
+        3650,
+        6950,
+        9300
+      ],
+      "end": [
+        1050,
+        3650,
+        6950,
+        9300
+      ],
+      "speeds": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "whips": 1,
+      "stats": {
+        "speed": 4,
+        "jump": 4,
+        "range": 4,
+        "recharge": 4,
+        "power": 4,
+        "extraPower": 4
+      },
+      "extra": 4,
+      "extraName": "Whip",
+      "loaded": [
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "name": "Catwoman F claw and Special whip use distinct requested audio",
+      "f": true,
+      "special": true,
+      "claw": true,
+      "tail": true,
+      "charges": 4,
+      "pose": true
+    },
+    {
+      "name": "Leroy regular dash and original chicken special work",
+      "dash": true,
+      "moved": 300,
+      "special": true,
+      "question": false,
+      "paused": false,
+      "flames": 2,
+      "actor": [
+        {
+          "t": 0.6666666666666671,
+          "fired": 2
+        }
+      ],
+      "transition": null
+    },
+    {
+      "name": "Stay Puft selection plays entrance instead of hurt",
+      "intro": true,
+      "hurt": false
+    },
+    {
+      "name": "Yeti removed and selection grid has no overlaps or clipping",
+      "yeti": 0,
+      "leroy": [
+        "character"
+      ],
+      "characters": 81,
+      "gridBottom": 505,
+      "controlTop": 512,
+      "canvasH": 540,
+      "overlap": false
+    }
+  ],
+  "errors": [],
+  "missing": []
+}

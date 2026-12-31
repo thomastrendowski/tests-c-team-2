@@ -1,0 +1,15 @@
+{
+  "result": {
+    "ok": true,
+    "draws": [
+      {
+        "source": 5481,
+        "frameWidth": 189,
+        "frameHeight": 200
+      }
+    ],
+    "shot": true,
+    "flames": 3
+  },
+  "errors": []
+}

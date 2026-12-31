@@ -1,0 +1,5 @@
+v1619
+- Bluey & Bingo's character selection and unlock cue uses the existing Dance Mode tune.
+- New supplied 1.75-second hurt clip is routed to regular and active duo in-game damage, not selection.
+- Dance Mode's existing special music remains unchanged.
+- Verified source scope, JS syntax, both audio files decode, selection/damage routing using the actual selection controller in an isolated harness. Full browser playback not available in this environment.

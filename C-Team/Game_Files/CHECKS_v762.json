@@ -1,0 +1,824 @@
+{
+  "roster": [
+    {
+      "name": "Amy Rose",
+      "key": "wonka",
+      "engine": "native",
+      "level": "coral",
+      "starter": false
+    },
+    {
+      "name": "Barbarian Homer + Mage Marge",
+      "key": "homerMarge",
+      "engine": "extra",
+      "level": "evergreen",
+      "starter": false
+    },
+    {
+      "name": "Charizard",
+      "key": "charizard",
+      "engine": "v440",
+      "level": "dazed",
+      "starter": false
+    },
+    {
+      "name": "Clayface",
+      "key": "clayface",
+      "engine": "extra",
+      "level": "gotham",
+      "starter": false
+    },
+    {
+      "name": "Count Chocula",
+      "key": "mills",
+      "engine": "native",
+      "level": "mills",
+      "starter": false
+    },
+    {
+      "name": "Crash Bandicoot",
+      "key": "crash623",
+      "engine": "npc",
+      "level": "mountain",
+      "starter": false
+    },
+    {
+      "name": "Darth Maul",
+      "key": "maul620",
+      "engine": "npc",
+      "level": null,
+      "starter": true
+    },
+    {
+      "name": "Death Star",
+      "key": "death",
+      "engine": "v460",
+      "level": "lava",
+      "starter": false
+    },
+    {
+      "name": "Dr. Doom",
+      "key": "doom",
+      "engine": "extra",
+      "level": "office",
+      "starter": false
+    },
+    {
+      "name": "Frodo + Gimli",
+      "key": "frodo",
+      "engine": "v478",
+      "level": "mountain",
+      "starter": false
+    },
+    {
+      "name": "Goku",
+      "key": "goku",
+      "engine": "v440",
+      "level": "pridelands",
+      "starter": false
+    },
+    {
+      "name": "Grinch + Max",
+      "key": "grinch",
+      "engine": "v478",
+      "level": null,
+      "starter": true
+    },
+    {
+      "name": "Iron Man",
+      "key": "sentinel",
+      "engine": "native",
+      "level": "meadow",
+      "starter": false
+    },
+    {
+      "name": "John Wick",
+      "key": "greenGoblin",
+      "engine": "extra",
+      "level": "space",
+      "starter": false
+    },
+    {
+      "name": "Joker + Batmobile",
+      "key": "joker",
+      "engine": "v460",
+      "level": "office",
+      "starter": false
+    },
+    {
+      "name": "Kanye + Yoshi",
+      "key": "diddyyoshi751",
+      "engine": "npc",
+      "level": "goomba",
+      "starter": false
+    },
+    {
+      "name": "Katniss & My Little Pony",
+      "key": "katniss752",
+      "engine": "npc",
+      "level": "lava",
+      "starter": false
+    },
+    {
+      "name": "King Kong",
+      "key": "jungle",
+      "engine": "native",
+      "level": "tokoyo",
+      "starter": false
+    },
+    {
+      "name": "Leroy Jenkins",
+      "key": "leroy",
+      "engine": "final",
+      "level": null,
+      "starter": true
+    },
+    {
+      "name": "Maleficent",
+      "key": "fairy629",
+      "engine": "npc",
+      "level": "office",
+      "starter": false
+    },
+    {
+      "name": "McFly + DeLorean",
+      "key": "delorean",
+      "engine": "v460",
+      "level": "space",
+      "starter": false
+    },
+    {
+      "name": "Mega Man",
+      "key": "megaman616",
+      "engine": "npc",
+      "level": "sentinel",
+      "starter": false
+    },
+    {
+      "name": "Megazord",
+      "key": "mkMega",
+      "engine": "extra",
+      "level": "tokoyo",
+      "starter": false
+    },
+    {
+      "name": "Michael Jordan",
+      "key": "jordan",
+      "engine": "extra",
+      "level": "dazed",
+      "starter": false
+    },
+    {
+      "name": "Michael Myers",
+      "key": "myers",
+      "engine": "extra",
+      "level": "spooky",
+      "starter": false
+    },
+    {
+      "name": "Michelangelo",
+      "key": "tokoyo",
+      "engine": "native",
+      "level": "pizza",
+      "starter": false
+    },
+    {
+      "name": "Ms. Pac-Man",
+      "key": "msPacman",
+      "engine": "v440",
+      "level": "wonka",
+      "starter": false
+    },
+    {
+      "name": "Night King",
+      "key": "goomba",
+      "engine": "native",
+      "level": "desert",
+      "starter": false
+    },
+    {
+      "name": "Olaf",
+      "key": "olaf",
+      "engine": "v437",
+      "level": "waterfall",
+      "starter": false
+    },
+    {
+      "name": "Princess Peach",
+      "key": "peach",
+      "engine": "final",
+      "level": "goomba",
+      "starter": false
+    },
+    {
+      "name": "Randy Marsh",
+      "key": "randy",
+      "engine": "npc",
+      "level": "coonfriends",
+      "starter": false
+    },
+    {
+      "name": "Shaggy + Mystery Machine",
+      "key": "mystery",
+      "engine": "v460",
+      "level": "spooky",
+      "starter": false
+    },
+    {
+      "name": "Shang Tsung",
+      "key": "mkShang",
+      "engine": "extra",
+      "level": null,
+      "starter": true
+    },
+    {
+      "name": "Snoopy + Woodstock",
+      "key": "snoopy",
+      "engine": "final",
+      "level": "playpen",
+      "starter": false
+    },
+    {
+      "name": "Storm",
+      "key": "storm",
+      "engine": "v440",
+      "level": "sentinel",
+      "starter": false
+    },
+    {
+      "name": "Supergirl",
+      "key": "supergirl617",
+      "engine": "npc",
+      "level": "meadow",
+      "starter": false
+    },
+    {
+      "name": "T-101",
+      "key": "pridelands",
+      "engine": "native",
+      "level": null,
+      "starter": true
+    },
+    {
+      "name": "Thanos",
+      "key": "thanos",
+      "engine": "extra",
+      "level": "office",
+      "starter": false
+    },
+    {
+      "name": "The Bride",
+      "key": "bride",
+      "engine": "extra",
+      "level": null,
+      "starter": true
+    },
+    {
+      "name": "Uncle Eddie + RV",
+      "key": "eddie",
+      "engine": "v460",
+      "level": "snow",
+      "starter": false
+    },
+    {
+      "name": "Wonder Woman",
+      "key": "wonderWoman",
+      "engine": "v440",
+      "level": "jungle",
+      "starter": false
+    },
+    {
+      "name": "Woody",
+      "key": "desert",
+      "engine": "native",
+      "level": "andy",
+      "starter": false
+    }
+  ],
+  "support": [
+    {
+      "name": "Dixie Kong & Rambi",
+      "kind": "guest",
+      "engine": "npc",
+      "key": "dixie732"
+    },
+    {
+      "name": "Gandalf",
+      "kind": "guest",
+      "engine": "npc",
+      "key": "gandalf620"
+    },
+    {
+      "name": "Kool-Aid Man",
+      "kind": "guest",
+      "engine": "npc",
+      "key": "koolaid760"
+    },
+    {
+      "name": "Lord Vader (Before Lava)",
+      "kind": "guest",
+      "engine": "npc",
+      "key": "lordvader682"
+    },
+    {
+      "name": "Mint-Berry Crunch",
+      "kind": "guest",
+      "engine": "npc",
+      "key": "mintSupport762"
+    },
+    {
+      "name": "Orko & Battle Cat",
+      "kind": "guest",
+      "engine": "npc",
+      "key": "orkocat751"
+    },
+    {
+      "name": "Tommy + Reptar",
+      "kind": "guest",
+      "engine": "npc",
+      "key": "tommySupport762"
+    }
+  ],
+  "supportUse": [
+    {
+      "name": "Tommy + Reptar",
+      "equipped": true,
+      "guest": true,
+      "attacked": true
+    },
+    {
+      "name": "Mint-Berry Crunch",
+      "equipped": true,
+      "guest": true,
+      "attacked": true
+    },
+    {
+      "name": "Dixie Kong & Rambi",
+      "equipped": true,
+      "guest": true,
+      "attacked": true
+    },
+    {
+      "name": "Orko & Battle Cat",
+      "equipped": true,
+      "guest": true,
+      "attacked": true
+    },
+    {
+      "name": "Gandalf",
+      "equipped": true,
+      "guest": true,
+      "attacked": true
+    },
+    {
+      "name": "Lord Vader (Before Lava)",
+      "equipped": true,
+      "guest": true,
+      "attacked": true
+    },
+    {
+      "name": "Kool-Aid Man",
+      "equipped": true,
+      "guest": true,
+      "attacked": true
+    }
+  ],
+  "randy": {
+    "exists": true,
+    "running": true,
+    "paused": true,
+    "removed": true,
+    "bosses": [
+      "Butters",
+      "Randy Marsh"
+    ],
+    "bossSuppressed": true,
+    "stomp": true
+  },
+  "playplace": {
+    "bosses": [
+      "Little Debbie",
+      "Snoopy + Woodstock"
+    ],
+    "tommy": 3
+  },
+  "pizza": {
+    "bosses": [
+      {
+        "name": "Xena",
+        "hp": 3
+      },
+      {
+        "name": "Kool-Aid Man",
+        "hp": 3
+      }
+    ],
+    "shots": [
+      {
+        "kind": "enemyShot",
+        "name": "Xena",
+        "type": "ring"
+      },
+      {
+        "kind": "enemyShot",
+        "name": "Kool-Aid Man",
+        "type": "kool"
+      }
+    ],
+    "chefs": [
+      {
+        "patrol": true,
+        "attack": 0,
+        "fire": false
+      },
+      {
+        "patrol": true,
+        "attack": 0,
+        "fire": false
+      },
+      {
+        "patrol": true,
+        "attack": 0,
+        "fire": false
+      },
+      {
+        "patrol": true,
+        "attack": 0,
+        "fire": false
+      },
+      {
+        "patrol": true,
+        "attack": 0,
+        "fire": false
+      },
+      {
+        "patrol": true,
+        "attack": 0,
+        "fire": false
+      }
+    ],
+    "noids": 6,
+    "xenaFrames": [
+      [
+        true,
+        true,
+        true,
+        true
+      ],
+      [
+        true,
+        true,
+        true,
+        true
+      ]
+    ]
+  },
+  "kansas": {
+    "names": [
+      "Snuffleupagus",
+      "John Wick"
+    ],
+    "shots": 4,
+    "oneAlive": true,
+    "bothDead": false
+  },
+  "factory": {
+    "count": 2,
+    "shots": [
+      {
+        "kind": "enemyShot",
+        "name": "Mega Man",
+        "type": "mega"
+      }
+    ]
+  },
+  "pony": {
+    "equipped": true,
+    "ok": true,
+    "before": 4,
+    "after": 3,
+    "rainbows": 1
+  },
+  "nyc": [
+    "Xena",
+    "Dr. Doom",
+    "Supergirl",
+    "Bebop",
+    "Rocksteady"
+  ],
+  "simpsons": {
+    "chef": 0
+  },
+  "myers": 2,
+  "megaCharge": {
+    "charged": true,
+    "released": true
+  },
+  "freezeOverlay": {
+    "generic": [],
+    "olaf": [
+      "❄️"
+    ],
+    "grabs": []
+  },
+  "unlocks": {
+    "before": {
+      "megaman616": false,
+      "myers": false,
+      "randy": false,
+      "snoopy": false,
+      "diddyyoshi751": false,
+      "katniss752": false,
+      "bride": true,
+      "mkShang": true,
+      "maul620": true,
+      "jordan": false,
+      "greenGoblin": false
+    },
+    "after": true,
+    "jordanAfter": true,
+    "wickAfter": true,
+    "namiBefore": false,
+    "namiAfter": true,
+    "plan": [
+      {
+        "name": "Abraham Lincoln: Vampire Hunter",
+        "key": "spooky"
+      },
+      {
+        "name": "Ahsoka Tano",
+        "key": "andy"
+      },
+      {
+        "name": "Bob Ross",
+        "key": "mountain"
+      },
+      {
+        "name": "Browns QBs 99–26",
+        "key": "desert"
+      },
+      {
+        "name": "Buddy the Elf",
+        "key": "snow"
+      },
+      {
+        "name": "Butters",
+        "key": "coonfriends"
+      },
+      {
+        "name": "Buzz",
+        "key": "andy"
+      },
+      {
+        "name": "Chuck Norris",
+        "key": "office"
+      },
+      {
+        "name": "Colonel Sanders",
+        "key": "pizza"
+      },
+      {
+        "name": "Cookie Monster",
+        "key": "playpen"
+      },
+      {
+        "name": "Daenerys",
+        "key": "lava"
+      },
+      {
+        "name": "Darth Vader",
+        "key": "lava"
+      },
+      {
+        "name": "Deadpool & Wolverine",
+        "key": "office"
+      },
+      {
+        "name": "Donkey + Dragon",
+        "key": "pridelands"
+      },
+      {
+        "name": "Dora",
+        "key": "jungle"
+      },
+      {
+        "name": "Dr. Robotnik",
+        "key": "mills"
+      },
+      {
+        "name": "Dr. Trendowski",
+        "key": "office"
+      },
+      {
+        "name": "Eeyore",
+        "key": "mountain"
+      },
+      {
+        "name": "Ganon",
+        "key": "goomba"
+      },
+      {
+        "name": "Godzilla",
+        "key": "tokoyo"
+      },
+      {
+        "name": "Granny",
+        "key": "dazed"
+      },
+      {
+        "name": "Grimace",
+        "key": "playpen"
+      },
+      {
+        "name": "Groundskeeper Willie",
+        "key": "evergreen"
+      },
+      {
+        "name": "Hank Hill",
+        "key": "coonfriends"
+      },
+      {
+        "name": "Harley Quinn",
+        "key": "gotham"
+      },
+      {
+        "name": "Harry Vanderspiegel",
+        "key": "pizza"
+      },
+      {
+        "name": "Hermey & Rudolph",
+        "key": "snow"
+      },
+      {
+        "name": "Hobgoblin",
+        "key": "meadow"
+      },
+      {
+        "name": "Lara Croft",
+        "key": "jungle"
+      },
+      {
+        "name": "Larry",
+        "key": "goomba"
+      },
+      {
+        "name": "Little Debbie",
+        "key": "playpen"
+      },
+      {
+        "name": "Little Green Man",
+        "key": "andy"
+      },
+      {
+        "name": "Lucky",
+        "key": "mills"
+      },
+      {
+        "name": "Maggie",
+        "key": "evergreen"
+      },
+      {
+        "name": "Meg",
+        "key": "coonfriends"
+      },
+      {
+        "name": "Michael Jackson",
+        "key": "mills"
+      },
+      {
+        "name": "Michael Scott",
+        "key": "desert"
+      },
+      {
+        "name": "Mike Tyson",
+        "key": "pridelands"
+      },
+      {
+        "name": "Minion",
+        "key": "pizza"
+      },
+      {
+        "name": "Motaro",
+        "key": "jungle"
+      },
+      {
+        "name": "Mr. Freeze",
+        "key": "gotham"
+      },
+      {
+        "name": "Mrs. Butterworth",
+        "key": "wonka"
+      },
+      {
+        "name": "Ms. Frizzle",
+        "key": "waterfall"
+      },
+      {
+        "name": "Mulan + Mushu",
+        "key": "waterfall"
+      },
+      {
+        "name": "Mystique",
+        "key": "sentinel"
+      },
+      {
+        "name": "Nala",
+        "key": "pridelands"
+      },
+      {
+        "name": "Oompa Loompa",
+        "key": "wonka"
+      },
+      {
+        "name": "Optimus Prime",
+        "key": "sentinel"
+      },
+      {
+        "name": "Pirate Batman",
+        "key": "gotham"
+      },
+      {
+        "name": "Pocahontas",
+        "key": "waterfall"
+      },
+      {
+        "name": "Professor Timothy",
+        "key": "sentinel"
+      },
+      {
+        "name": "Psyduck",
+        "key": "dazed"
+      },
+      {
+        "name": "Ralph Wiggum",
+        "key": "evergreen"
+      },
+      {
+        "name": "Samus",
+        "key": "goomba"
+      },
+      {
+        "name": "Sauron",
+        "key": "lava"
+      },
+      {
+        "name": "Scooby",
+        "key": "spooky"
+      },
+      {
+        "name": "Shaq(tis)",
+        "key": "desert"
+      },
+      {
+        "name": "Share Bear",
+        "key": "mountain"
+      },
+      {
+        "name": "Shredder",
+        "key": "meadow"
+      },
+      {
+        "name": "Skeletor",
+        "key": "snow"
+      },
+      {
+        "name": "Sketchy Hot Dog",
+        "key": "wonka"
+      },
+      {
+        "name": "Slimer",
+        "key": "spooky"
+      },
+      {
+        "name": "Snape",
+        "key": "space"
+      },
+      {
+        "name": "Spidey (Fantastic 4)",
+        "key": "meadow"
+      },
+      {
+        "name": "Stay Puft",
+        "key": "tokoyo"
+      },
+      {
+        "name": "T-Rex (Jurassic Park)",
+        "key": "tokoyo"
+      },
+      {
+        "name": "Wednesday Addams",
+        "key": "space"
+      },
+      {
+        "name": "Wicked Witch",
+        "key": "space"
+      },
+      {
+        "name": "Wilma",
+        "key": "dazed"
+      }
+    ],
+    "awards": []
+  },
+  "errors": []
+}

@@ -1,0 +1,11 @@
+C-TEAM v1519 | Debugging and progression
+- Luke: 100-pixel nominal body height like Mace Windu; 7 frames per second for walking, uppercut and Force. Uppercut advances in its facing direction and drops vertically on frame 6 at its current position.
+- Dagobah: exactly three large platforms with two independent lift switches. Luke's middle deck and Yoda's last deck begin submerged. Short stepping logs removed; gaps narrowed to retain jump access.
+- Power Up grid: three rows, 12 cards. Two playable rows (Agility, Stamina, Range +2, Cooldown; Special Attacks +2, Special Attacks +2 stage 2, Range +2 stage 2, Red Bubble). One Morph Up row (Power +2, Special Attacks +2, Shield +1, Shield +1 stage 2).
+- Range and Special Charges lower their starting values to preserve original maximums, with a quarter-star range floor and one whole special charge minimum. Repeated upgrades capped at maximum. Morph Up charges preserve the previous four-charge ceiling.
+- Save migration: previous Morph Power and Morph Special stages combine into their new +2 cards. A redundant past stage's milestone becomes available again for a new upgrade.
+- Red Bubble is tracked separately per team member, including reverse switching and co-op, rather than following or disappearing when swapping. It stays until an actual hit within the board. Existing fresh-board reset remains.
+- Tokyo: all final wave enemies have 3 HP; Godzilla's enemy attack uses the ground pound, not his old plane summon. Playable Godzilla is unchanged.
+- Tokyo Donkey Kong: barrels move 20% more slowly, including falling between ledges; throw interval unchanged. Jungle barrels unaffected.
+- Playable Dr. Doom: maximum recharge rating 1 star, with existing progression penalties when locked and a slower actual attack cooldown.
+Validation: JavaScript syntax and main closure scope checked. QA/verify_v1519.cjs runs isolated regression tests on Luke, platform lifts, bubbles, upgrade migration, range/charges, barrel travel, previous fixes and Tokyo rules. Full interactive browser playthrough not performed (local browser executable unavailable).

@@ -1,0 +1,63 @@
+THE C-TEAM v827
+Extract into a NEW folder. Open Start_Local_Test.html for all-unlocked testing,
+or Start_Game.html for normal progression. Includes all v826 content.
+
+DOSSIER CONTROLLER
+- LT: previous character. RT: next character. One change per trigger press.
+- LB / RB: previous / next dossier section.
+- Stick / D-pad: move in practice. A / Cross: jump. B / Circle: F attack.
+- Y / Triangle: Special. R3: switch Bluey/Bingo. L3: reset the target.
+- Start toggles menu focus. In menu focus, stick / D-pad navigate, A selects,
+  B returns to practice. View / Back closes the dossier.
+- Normal gameplay and menu mappings are retained outside the dossier.
+
+ANIMATION AND SOUND
+- Default animation packs and standard animation clocks capped at 7 fps.
+  Explicitly timed special sequences retain their authored timing.
+- Bluey/Bingo walk at 6 fps, independent of movement speed.
+- Count Chocula's walk has a stable 7 fps renderer and stationary idle pose.
+- Michelangelo has stable ascent/descent jump poses using WebP frames.
+- The Rock rewinds every F; the electrifying-move voice plays on F uses
+  1, 4, 7, etc. The cycle resets when building a new level/practice scene.
+- Goku F uses Little Green Man's proton-beam sound. His dash Special uses
+  the same teleport clip as Morph Up selection.
+- Amy selection uses the supplied Sonic invincibility clip. Her Special loops
+  that clip only while Sonic is on screen, with cleanup on exit/switch/reset.
+- The retired Amy laugh file was removed. Other existing assets are retained.
+
+NEW SPECIALS
+- Amy: Sonic runs across the visible screen with sparkles, hitting enemies
+  as he passes. Sonic is also available in Supporting Cast with a Sparkle Dash.
+- Count Chocula: Breakfast Mascots Unite. Buzz Bee enters from the left,
+  Trix Rabbit drops into the middle, Snap enters from the right, and Toucan
+  Sam flies overhead dropping exploding Froot Loops. Rice treats and honey
+  pots reuse their existing Supporting Cast renderers.
+- Charizard: rise, crash onto the landing surface, thud/flame sounds and
+  six fireballs split between the two directions.
+- Frodo/Gimli: Legolas enters left and Gandalf enters right, firing three
+  arrows/orbs at different heights across the screen.
+- Michelangelo: Leonardo, Raphael, Donatello and a pizza monster emerge
+  from the ground and charge, using contact damage.
+- Snoopy: Pig Pen crosses the screen with a damaging brown dust trail.
+- Pig Pen is a playable starter. F throws a lingering Dirty Bomb cloud;
+  Special performs a fast dash with a trailing dust cloud.
+- Captain Crunch's Supporting Cast F drops three anchors in front of him.
+
+PRACTICE AND VALIDATION
+- New specials defeat the practice target and consume one Special charge.
+- Maggie's dog stuns and Maggie's full fairy sequence defeats the target.
+  Dossier respawning waits for the family special to finish so the result
+  remains visible. The same delay applies to the new long ally specials.
+- Verified Dexter stun followed by Ghostface slash against multiple targets.
+- Verified Sonic music loop, cleanup when he leaves, and dossier-close cleanup.
+- Verified Sonic Supporting Cast F, Pig Pen F/Special damage and movement,
+  Captain Crunch anchor count, first-use Rock voice cycle, character cycling,
+  section switching, menu focus, practice movement and controller exit.
+- New image assets decode successfully with transparency. JavaScript syntax,
+  archive integrity and retention of previous assets are checked.
+
+PLAYTEST NOTES
+Controller input was tested using simulated standard browser gamepads. Actual
+USB/Bluetooth behavior and Windows gameplay still need your playtesting.
+The existing Batmobile artwork remains; the previous redraw limitation has
+not been resolved by this update.

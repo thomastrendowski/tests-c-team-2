@@ -1,0 +1,44 @@
+INITIALIZED 883
+CATALOG 274
+MORPH Amy Rose 4 4 4 4 dx 55.4 vx 390.0 screen play paused false question false cooldown 4.5
+MORPH Barbarian Homer + Mage Marge 5 4 5 4 dx 66.8 vx 480.0 screen play paused false question false cooldown 4.5
+MORPH Bowser 4 4 4 4 dx 55.4 vx 390.0 screen play paused false question false cooldown 4.5
+MORPH Charizard 5 4 5 4 dx 66.8 vx 480.0 screen play paused false question false cooldown 4.5
+MORPH Count Chocula 5 4 5 4 dx 66.8 vx 480.0 screen play paused false question false cooldown 4.5
+MORPH Crash Bandicoot 5 5 1 5 dx 66.8 vx 480.0 screen play paused false question false cooldown 2.5
+MORPH Darth Maul 5 5 5 5 dx 66.8 vx 480.0 screen play paused false question false cooldown 2.5
+MORPH Death Star 4 4 5 4 dx 55.4 vx 390.0 screen play paused false question false cooldown 4.5
+MORPH Dr. Doom 5 5 3 3 dx 66.8 vx 480.0 screen play paused false question false cooldown 6.5
+MORPH Frodo + Gimli 4 4 4 4 dx 55.4 vx 390.0 screen play paused false question false cooldown 4.5
+MORPH Goku 4 4 5 4 dx 55.4 vx 390.0 screen play paused false question false cooldown 4.5
+MORPH Grinch + Max 4 4 5 4 dx 55.4 vx 390.0 screen play paused false question false cooldown 4.5
+MORPH Iron Man 4 4 5 4 dx 55.4 vx 390.0 screen play paused false question false cooldown 4.5
+MORPH Jafar 4 4 4 4 dx 55.4 vx 390.0 screen play paused false question false cooldown 4.5
+MORPH John Wick 4 4 4 4 dx 55.4 vx 390.0 screen play paused false question false cooldown 4.5
+MORPH Joker + Batmobile 4 4 5 4 dx 55.4 vx 390.0 screen play paused false question false cooldown 4.5
+MORPH King Kong 4 4 3 4 dx 55.4 vx 390.0 screen play paused false question false cooldown 4.5
+MORPH Kool-Aid Man 5 5 5 5 dx 66.8 vx 480.0 screen play paused false question false cooldown 2.5
+MORPH Leroy Jenkins 5 3 4 4 dx 66.8 vx 480.0 screen play paused false question false cooldown 4.5
+MORPH Maleficent 5 5 5 5 dx 66.8 vx 480.0 screen play paused false question false cooldown 2.5
+MORPH McFly + DeLorean 4 4 5 4 dx 55.4 vx 390.0 screen play paused false question false cooldown 4.5
+MORPH Mega Man 5 5 5 5 dx 66.8 vx 480.0 screen play paused false question false cooldown 2.5
+MORPH Megazord 4 4 4 4 dx 55.4 vx 390.0 screen play paused false question false cooldown 4.5
+MORPH Michael Jordan 4 4 4 4 dx 55.4 vx 390.0 screen play paused false question false cooldown 4.5
+MORPH Michael Myers 3 5 5 3 dx 44.0 vx 300.0 screen play paused false question false cooldown 6.5
+MORPH Michelangelo 5 5 5 4 dx 66.8 vx 480.0 screen play paused false question false cooldown 4.5
+MORPH Miss Piggy 4 4 4 4 dx 55.4 vx 390.0 screen play paused false question false cooldown 4.5
+MORPH Ms. Pac-Man 5 5 1 3 dx 66.8 vx 480.0 screen play paused false question false cooldown 6.5
+MORPH Night King 3 3 5 5 dx 44.0 vx 300.0 screen play paused false question false cooldown 2.5
+MORPH Pocahontas 4 4 4 4 dx 55.4 vx 390.0 screen play paused false question false cooldown 4.5
+MORPH Randall 5 5 5 5 dx 66.8 vx 480.0 screen play paused false question false cooldown 2.5
+MORPH Randy Marsh 4 5 5 5 dx 55.4 vx 390.0 screen play paused false question false cooldown 2.5
+MORPH Shaggy + Mystery Machine 4 4 3 4 dx 55.4 vx 390.0 screen play paused false question false cooldown 4.5
+MORPH Shang Tsung 4 4 3 4 dx 55.4 vx 390.0 screen play paused false question false cooldown 4.5
+MORPH Snoopy + Woodstock 4 4 5 4 dx 55.4 vx 390.0 screen play paused false question false cooldown 4.5
+MORPH Storm 4 5 5 4 dx 55.4 vx 390.0 screen play paused false question false cooldown 4.5
+MORPH T-101 5 5 5 0 dx 66.8 vx 480.0 screen play paused false question false cooldown 0
+MORPH Thanos 5 4 5 4 dx 66.8 vx 480.0 screen play paused false question false cooldown 4.5
+MORPH The Bride 4 4 4 4 dx 55.4 vx 390.0 screen play paused false question false cooldown 4.5
+MORPH Uncle Eddie + RV 5 2 5 5 dx 66.8 vx 480.0 screen play paused false question false cooldown 2.5
+MORPH Wonder Woman 4 4 4 4 dx 55.4 vx 390.0 screen play paused false question false cooldown 4.5
+MORPH Woody 5 5 5 5 dx 66.8 vx 480.0 screen play paused false question false cooldown 2.5

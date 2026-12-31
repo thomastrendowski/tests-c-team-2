@@ -1,0 +1,9 @@
+C-Team v1556
+- Fire Tunic Link now uses the newly supplied sprite sheet: idle, jump, five walk frames, seven sword frames, five boomerang poses and the projectile. Removed the superseded Link frame files.
+- Fixed God Emperor Doom’s special cooldown meter to stay visible and refill after use on the alternate character identity.
+- Poppy now rises visibly onto the shared middle platform in Wherever Psyduck Lives. Luke and Yoda track the player between raised platforms with short jumps.
+- Haunted Hollow Freddy patrols the bridge without hovering. Taking the axe drops the bridge and Freddy into lava and plays Samus’s hurt cue. Level 5 uses Bowser for the same axe bridge event.
+- Updated Colonel Sanders’s quote to: “Eat my chicken and you may explode… literally.”
+- Haunted Hallow boss arena now reaches the world end; Boo patrols in the second portal render with a fallback ghost and drift toward the player.
+- Crash/Spyro damage now also checks the locally spawned Kingpin actors in NYC.
+- Low Gravity Samus power-up report remains unconfirmed without a reliable reproduction path.

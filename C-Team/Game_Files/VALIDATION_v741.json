@@ -1,0 +1,218 @@
+{
+  "errors": [],
+  "result": [
+    {
+      "key": "desert",
+      "built": true,
+      "rooms": [],
+      "bosses": [
+        {
+          "name": "Fred Flintstone",
+          "hp": 4,
+          "max": 4
+        },
+        {
+          "name": "Fred Flintstone",
+          "hp": 4,
+          "max": 4
+        }
+      ]
+    },
+    {
+      "fredHit": true,
+      "hp": 3
+    },
+    {
+      "key": "jungle",
+      "built": true,
+      "rooms": [],
+      "bosses": []
+    },
+    {
+      "key": "jungle",
+      "roomWidth": 960,
+      "camera": 0,
+      "platforms": 1,
+      "enemies": [
+        {
+          "name": "Dixie Kong & Rambi",
+          "hp": 3
+        },
+        {
+          "name": "Crocodile",
+          "hp": 1
+        },
+        {
+          "name": "Crocodile",
+          "hp": 1
+        }
+      ]
+    },
+    {
+      "key": "jungle",
+      "exit": "outdoor"
+    },
+    {
+      "key": "dazed",
+      "built": true,
+      "rooms": [],
+      "bosses": []
+    },
+    {
+      "key": "dazed",
+      "roomWidth": 960,
+      "camera": 0,
+      "platforms": 1,
+      "enemies": [
+        {
+          "name": "Bobby Hill",
+          "hp": 3
+        },
+        {
+          "name": "Michael Jordan",
+          "hp": 3
+        }
+      ]
+    },
+    {
+      "key": "dazed",
+      "exit": "outdoor"
+    },
+    {
+      "key": "coonfriends",
+      "built": true,
+      "rooms": [],
+      "bosses": []
+    },
+    {
+      "key": "coonfriends",
+      "roomWidth": 960,
+      "camera": 0,
+      "platforms": 1,
+      "enemies": [
+        {
+          "name": "Wonder Tweek",
+          "hp": 4
+        },
+        {
+          "name": "Call Girl",
+          "hp": 4
+        }
+      ]
+    },
+    {
+      "key": "coonfriends",
+      "exit": "outdoor"
+    },
+    {
+      "key": "andy",
+      "built": true,
+      "rooms": [],
+      "bosses": []
+    },
+    {
+      "key": "andy",
+      "roomWidth": 960,
+      "camera": 0,
+      "platforms": 1,
+      "enemies": [
+        {
+          "name": "Army rifle",
+          "hp": 1
+        },
+        {
+          "name": "Army bazooka",
+          "hp": 1
+        },
+        {
+          "name": "Army radio",
+          "hp": 1
+        },
+        {
+          "name": "Army grenade",
+          "hp": 1
+        }
+      ]
+    },
+    {
+      "key": "andy",
+      "exit": "outdoor"
+    },
+    {
+      "key": "spooky",
+      "built": true,
+      "rooms": [],
+      "bosses": [
+        {
+          "name": "John Wick",
+          "hp": 3,
+          "max": 3
+        }
+      ]
+    },
+    {
+      "key": "spooky",
+      "roomWidth": 960,
+      "camera": 0,
+      "platforms": 1,
+      "enemies": [
+        {
+          "name": "Peter Venkman",
+          "hp": 3
+        },
+        {
+          "name": "Ray Stantz",
+          "hp": 3
+        }
+      ]
+    },
+    {
+      "key": "spooky",
+      "exit": "outdoor"
+    },
+    {
+      "key": "evergreen",
+      "built": true,
+      "rooms": [],
+      "bosses": [
+        {
+          "name": "Bartman",
+          "hp": 3,
+          "max": 3
+        },
+        {
+          "name": "Lisa Simpson",
+          "hp": 3,
+          "max": 3
+        },
+        {
+          "name": "Troll Moe",
+          "hp": 3,
+          "max": 3
+        }
+      ]
+    },
+    {
+      "key": "wonka",
+      "built": true,
+      "rooms": [],
+      "bosses": [
+        {
+          "name": "Willy Wonka",
+          "hp": 3,
+          "max": 3
+        },
+        {
+          "name": "Willy Wonka",
+          "hp": 3,
+          "max": 3
+        },
+        {
+          "name": "Willy Wonka",
+          "hp": 3,
+          "max": 3
+        }
+      ]
+    }
+  ]
+}

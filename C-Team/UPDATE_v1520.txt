@@ -1,0 +1,3 @@
+C-Team v1520 - debugging
+Grounded Luke uppercut; DK barrels 10% slower than v1519; King Kong patrol; Clayface hit restores form and routes actual health damage; canonical morph reversion and promoted kit sync protections. Corrected Butterworth unlock gating, Larry's confirmed Ahsoka frame and missing fire frame, Stay Puft cave attack floor alignment, Diddy encounter/unlock moved to Jumanji, hidden Metroid boss label, animated Bowser on bridge with landing fireball, corrected Bride draw path and Kanye + Yoshi attack/special labels, Thing helpers seek enemies. Ms. Frizzle uses the supplied WebP jump art.
+Validation: JavaScript syntax and VM regression harness. Live browser gameplay not verified.

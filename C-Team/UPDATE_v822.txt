@@ -1,0 +1,9 @@
+C-Team v822
+
+Fixed the character selection screen regression. Bluey & Bingo’s portrait renderer now retains the supplied card coordinates, clips to that card, and never clears or changes the shared game canvas. Async image preparation no longer paints into the game canvas. Dedicated portrait rendering refuses the shared game canvas.
+
+Restored assets/loading-portrait-v624.webp for the HTML/CSS requests made before local-loader initializes.
+
+Bartman now enters from beyond the right edge, faces left, performs his F attack from the right side, and continues off the left edge. Maggie and Santa’s Little Helper’s full animations remain in place.
+
+Checks: actual Bluey/Bingo image raster-tested on a 960 x 540 shared canvas. No pixels outside its card change, and asynchronous preparation does not paint. Dedicated portrait painting rejects the game canvas. All four HTML entrypoints use v822 and resolve to the restored boot file. Bart enters beyond the right edge, attacks left once, and exits left; all 22 Maggie frames still play.

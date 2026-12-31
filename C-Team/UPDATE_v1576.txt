@@ -1,0 +1,9 @@
+v1576: Dossier portrait and floor alignment, new transparent Frizzle/Liz sheet, alternate combat and sound update.
+Eeyore Tutu: rain/lightning, 50/50 on a single enemy, other enemies dance. Gandalf: at most two hits per orb.
+Cabbage Patch Snape: original fireball attack; five-second enemy ally special. Base Snape unchanged.
+JaMarcus Russell: ten-second Tom Brady form (speed 3; other stats 5), Brady's throw.
+Super Sonic: regular spin; special invincibility with normal movement and stars, timed to the existing 4.415 second sound.
+Link fairy follows in dossier and play until revive. Mando green Force waves and muzzle shots; jump pose selection.
+Little Debbie: raises a grounded cake marker, throw animation, slight tracking. Frizzle: long lance attack, original bus special.
+New supplied Count, Mando, Casper, sheep sound clips; removed old Count clip and superseded Liz sprites.
+Validation: JavaScript syntax checked and file references reviewed. Live browser playtest unavailable in this workspace.

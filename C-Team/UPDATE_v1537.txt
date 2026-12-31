@@ -1,0 +1,10 @@
+The C-Team v1537
+- 42 alternate forms: Crash & Spyro (alternate for Crash Bandicoot), normal fireball released on frame 2, range 2, recharge 5, other stats 4; range 3 purple dash plus range 1 landing shockwave.
+- Added one unlock token at trophy 11, retaining the six post-campaign forms in the final row.
+- Rebuilt Low Gravity Samus sprites, morph and bomb visual; limited jump height, slowed descent, moved missile emitter.
+- Bob release frame and arcing teddy; Harry rotating pizza and staged UFO capture; bosses take one hit and return.
+- Fire Tunic Link sword cooldown N/A, claw sound, returning spinning boomerang QB sound; adjusted common sprite scale and ground anchors.
+- Gandalf uses source sprite geometry, Fellowship summons and glowing staff; existing team recharge passive retained.
+- Harley traveling heart / hammer thud; Peach/Bowser laugh, spin and flame sounds; pirate helper sound cues; Super Shredder enlarged 25% with synchronized flame expiry.
+- Symbiote blue deflection bubble, nearby enemy hit/knockback; Count Chocula single cleaned jump pose; cleaned Palpatine attack frames and Maggie (Raygun) portrait/idle.
+Validation: JavaScript syntax and mocked simulation QA passed. Chromium executable unavailable in this environment; full live visual/audio playtesting remains to be performed.

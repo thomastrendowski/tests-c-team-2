@@ -1,0 +1,5 @@
+C-Team v1524
+Fire Temple: the existing Link selection sound (identical to the supplied puzzle-solve audio) plays exactly once as each stone reaches its matching switch, including gate one.
+Darunia: replaced the original nine-frame walk/attack assets using the supplied WebP sheet. Both Zelda and Darunia walk and attack at 7 frames/sec. The hammer shockwave is emitted at the penultimate attack frame. All regular and boss enemies remain anchored to separate lanes behind their respective gates on the three large decks. Only Link and Link & Epona are bosses.
+Tokyo/GODZILLA: moved Sully from the lava board to the first and third existing snowman positions, leaving the middle snowman. Removed the legacy transforming/laser robot entries from Tokyo, not from other boards. Updated Sully's supporting cast unlock board.
+Automated engine regression: QA/runtime_v1524.cjs.

@@ -1,0 +1,24 @@
+PASS Every legacy stat definition plus modern form fixtures matches profile, actor and native movement readers
+PASS A stale maximum-stat cache no longer disagrees with the profile/live form
+PASS Story upgrades and fractional ratings match profiles without double penalties
+PASS Two players keep distinct profiles and old v509 controller readers see active ratings
+PASS Final jump integration overrides stacked legacy jump multipliers exactly once for both players
+PASS Special launch velocities are preserved instead of forced to ordinary jump stats
+PASS Harley to Little Debbie to Clayface and back works with stale native and Morph markers
+PASS Anything Goes and P2 forward/backward switching reaches all living slots
+PASS Switching preserves HP, position and velocity and skips only genuinely defeated teammates
+PASS Permanent roster Morphs no longer remain in the temporary pickup/revert registry
+PASS Snack Attack blast reaches boss damage with captured owner/activation and respects blast radius
+PASS No out-of-scope trimCell714 call remains in the Sauron/Skeletor replacement renderer
+PASS Lilo and Stitch use their original full size renderer without the 1/1.3 reduction
+PASS Mushu walking frame 2 uses the body columns and excludes the isolated red dot
+PASS Upgrade descriptions use the requested special attack wording
+TOTAL 15 v881 integration checks passed across 22 form definitions
+PASS Real cooldown controller uses displayed stars instead of a hard-coded 11-second engine timer
+FINAL TOTAL 16 v881 checks passed
+PASS Morph Special charges match the profile including Bowser and formerly capped Jafar/Pocahontas
+PASS Shared ordinary Morph attack geometry obeys displayed range; special power geometry stays authored
+VERIFIED TOTAL 18 v881 checks
+PASS All 23 existing Lilo/Stitch frames preserve aspect ratio, height and anchors in both directions
+PASS All Sauron poses use one fixed scale, with no per-frame normalization or leaked parent scale
+PASS All Skeletor walk, F, special and jump poses use one fixed scale with no missing helper

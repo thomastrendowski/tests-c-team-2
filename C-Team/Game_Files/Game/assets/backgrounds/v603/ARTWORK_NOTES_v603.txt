@@ -1,0 +1,56 @@
+Built-in image generation was used for the raster artwork.
+
+Shelter atlas assets: gotham.png, haunted.png, cave.png, pyramid.png,
+tunnel.png, gold.png, gob.png, tv.png, bus.png, coral.png and pit.png.
+Each shelter pair contains an exterior and matching cutaway interior. Existing
+igloo artwork remains unchanged. Otto is the game's existing sprite, not newly
+created. Runtime source rectangles extract the original transparent atlases.
+
+Final Sauron shockwave prompt:
+Use case: stylized-concept. Asset type: 2D platform game attack sprite atlas.
+Draw an original dark fantasy mace shockwave: a fierce vertical crescent of
+molten orange and gold energy traveling to the RIGHT, white hot core, jagged
+flame tongues and small black rock fragments trailing to the LEFT, grounded
+lower tip, expressive hand-painted comic game art. NO character or weapon,
+no text. Four animation frames in one horizontal row in four evenly spaced
+identical cells. Each crescent is approximately the same height, shifts from
+ignition to full flame to breaking sparks across the 4 frames. True transparent
+background, generous transparent gaps so each cell can be cropped independently.
+Keep rightward travel orientation identical for all four frames. No backdrop,
+no floor, no boxes, no frame labels.
+
+Final Sebastian prompt:
+Use case: precise-object-edit. Game sprite atlas for this same little brown
+pony with cream mane and tail. Remove ONLY his purple saddle blanket and white
+number 7, replacing those areas with the pony's natural brown coat. Keep this
+same pixel-art/cartoon silhouette, same head, mane, dark hooves, colors, facing
+right. Output 8 separate full-body animation frames in a 4 column x 2 row grid,
+identical character size, identical bottom baseline in each row, transparent
+background, ample transparent gaps. Top row: 4 subtly different WALK cycle
+poses, alternately lift forelegs and hindlegs, matching first reference. Bottom
+row: 4 CHARGE poses matching second reference, lean forward and kick hindlegs
+up progressively, same dimensions and scale as walking. No accessories, no
+blanket, no saddle, no numbers, no text, no shadows, no scenery. Every frame
+must show all four legs and whole tail inside its cell.
+References: the game's original sebastian_walk0.png and sebastian_fire0.png.
+
+Final doorway edit prompt template (applied separately to each original pair):
+Use case: precise-object-edit. Edit this two-part game sprite atlas ONLY to
+make the entrance and exit visibly tall enough for a standing character.
+Preserve exterior on LEFT and cutaway interior on RIGHT, SAME dimensions and
+floor line for both variants, detailed sculpted clay-like textures, all existing
+scenery inside and original color scheme, actual transparent background, clear
+transparent gap between the two sprites. Every door must visibly connect to the
+floor at its bottom. No platforms or characters, no text, no backdrop. Door
+openings dark inside on exterior, show continuity with interior on cutaway.
+
+Cave insertion: each entrance must be at least 45 percent of the total shelter
+height and 16 percent of its width; expand BOTH arches upward with the floor
+staying unchanged.
+Pyramid insertion: each entrance must be at least 40 percent of the total
+pyramid height and 12 percent of its width; raise the two side entrance towers
+and enlarge BOTH rectangular door openings upward, keep central triangular
+pyramid.
+Tunnel insertion: each entrance arch must be at least 78 percent of the tunnel
+body height and 18 percent of its width; enlarge BOTH yellow arches and their
+openings upward and outward, keep tunnel body height.

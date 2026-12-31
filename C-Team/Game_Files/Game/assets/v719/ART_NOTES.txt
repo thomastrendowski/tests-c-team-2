@@ -1,0 +1,22 @@
+v719 project artwork
+
+Created with the built-in image-generation tool, using the user's two
+screenshots as visual references. The selected outputs were cropped and
+converted to lossless WebP. All five frames are embedded once in
+Game/js/v719-art.js to avoid duplicate loose image files in the game ZIP.
+
+Godzilla prompt:
+One transparent full-body sprite matching the supplied dark-scaled,
+blue-glowing right-facing Godzilla. Keep the body, tail, feet and pixel
+style; tilt the neck and head fully back so the open mouth points upward.
+No flame projectile, scenery, enemies, text or duplicate poses.
+
+Tyson prompt:
+Four equally spaced transparent full-body poses matching the supplied
+pixel boxer: compact guard; lean forward with mouth open and gloves
+lowered; forward bite with jaws closed and gloves tucked; recovery.
+Same character size, feet on one baseline, large gutters. No opponent
+inside the source sheet, no punching arm, no blood, scenery or text.
+
+Vehicle audio: user-supplied tanweraman-car-pass-by-337871 (1).mp3.
+T-101 laser audio and the bite sound reuse the existing game clips.
