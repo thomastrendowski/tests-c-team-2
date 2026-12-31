@@ -1,3 +1,0 @@
-PASS saved ten-trophy reward migrates to Ghost, old effect off
-PASS normal mode unchanged, five rewards retained
-ALL_SAVE_CHECKS_PASS
