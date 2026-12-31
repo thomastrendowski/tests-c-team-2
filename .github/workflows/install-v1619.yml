@@ -1,0 +1,32 @@
+name: Install C-Team v1619
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/install-v1619.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  install:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Download, verify, and extract the complete release
+        shell: bash
+        run: |
+          set -euo pipefail
+          curl -fL --retry 3 -o "$RUNNER_TEMP/cteam.zip" 'https://github.com/thomastrendowski/tests-c-team-2/releases/download/v1619/C-Team_v1619_Complete.zip'
+          echo "00108bcda0ed53062bbe83e6f17d8b820bcdec38e7f67919e3c33719d36cd73f  $RUNNER_TEMP/cteam.zip" | sha256sum -c -
+          unzip -q "$RUNNER_TEMP/cteam.zip" -d "$RUNNER_TEMP/cteam"
+          test -f "$RUNNER_TEMP/cteam/C-Team_Clean/index.html"
+          test -f "$RUNNER_TEMP/cteam/C-Team_Clean/Game_Files/Game/js/cteam-v1619.js"
+          mkdir -p C-Team
+          cp -a "$RUNNER_TEMP/cteam/C-Team_Clean/." C-Team/
+          printf '%s\n' '<!doctype html><html lang="en"><head><meta charset="utf-8"><meta http-equiv="refresh" content="0;url=./C-Team/"><title>The C-Team v1619</title></head><body><a href="./C-Team/">Launch The C-Team v1619</a></body></html>' > index.html
+          touch .nojekyll
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add --force C-Team index.html .nojekyll
+          git diff --cached --stat | tail -1
+          git commit -m 'Install complete C-Team v1619 build'
+          git push origin HEAD:main
